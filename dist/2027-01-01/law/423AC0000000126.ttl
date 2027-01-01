@@ -1,0 +1,246 @@
+@prefix schema: <https://schema.org/> .
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix dcat: <http://www.w3.org/ns/dcat#> .
+@prefix prov: <http://www.w3.org/ns/prov#> .
+@prefix oa: <http://www.w3.org/ns/oa#> .
+@prefix skos: <http://www.w3.org/2004/02/skos/core#> .
+@prefix eli: <http://data.europa.eu/eli/ontology#> .
+@prefix rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+@prefix sh: <http://www.w3.org/ns/shacl#> .
+@prefix ns: <https://driedsandwich.github.io/jp-law-ages/ns#> .
+
+<https://driedsandwich.github.io/jp-law-ages/2027-01-01/law/423AC0000000126>
+  a schema:WebPage ;
+  dcterms:source <https://laws.e-gov.go.jp/> ;
+  dcterms:license <https://creativecommons.org/licenses/by/4.0/> ;
+  dcterms:rights "出典：e-Gov 法令検索（https://laws.e-gov.go.jp/）の法令データ、公共データ利用規約（第1.0版）。条文から年齢の条件を取り出して加工したのは、この作品の作者です。"@ja, "データは CC BY 4.0（https://creativecommons.org/licenses/by/4.0/）。"@ja, "プログラムは MIT。"@ja ;
+  dcterms:description "法律の本則だけ。附則・別表・政令・省令・「成年」のように歳の字を使わない書き方は入っていない。"@ja ;
+  schema:name "特定Ｂ型肝炎ウイルス感染者給付金等の支給に関する特別措置法"@ja ;
+  schema:mainEntity <https://driedsandwich.github.io/jp-law-ages/2027-01-01/law/423AC0000000126#legislation> .
+
+<https://driedsandwich.github.io/jp-law-ages/2027-01-01/law/423AC0000000126#legislation>
+  a schema:Legislation ;
+  schema:legislationIdentifier "423AC0000000126" ;
+  schema:url <https://driedsandwich.github.io/jp-law-ages/2027-01-01/law/423AC0000000126> ;
+  schema:name "特定Ｂ型肝炎ウイルス感染者給付金等の支給に関する特別措置法"@ja ;
+  schema:identifier "平成二十三年法律第百二十六号" ;
+  schema:version "423AC0000000126_20261120_508AC0000000088" ;
+  eli:first_date_entry_in_force "2026-11-20"^^xsd:date .
+
+<https://driedsandwich.github.io/jp-law-ages/2027-01-01/law/423AC0000000126.json>
+  a dcat:Distribution ;
+  dcterms:source <https://laws.e-gov.go.jp/> ;
+  dcterms:license <https://creativecommons.org/licenses/by/4.0/> ;
+  dcterms:rights "出典：e-Gov 法令検索（https://laws.e-gov.go.jp/）の法令データ、公共データ利用規約（第1.0版）。条文から年齢の条件を取り出して加工したのは、この作品の作者です。"@ja, "データは CC BY 4.0（https://creativecommons.org/licenses/by/4.0/）。"@ja, "プログラムは MIT。"@ja ;
+  dcterms:description "法律の本則だけ。附則・別表・政令・省令・「成年」のように歳の字を使わない書き方は入っていない。"@ja ;
+  dcterms:title "JSON"@ja ;
+  dcat:downloadURL <https://driedsandwich.github.io/jp-law-ages/2027-01-01/law/423AC0000000126.json> ;
+  dcat:mediaType <https://www.iana.org/assignments/media-types/application/json> .
+
+<https://driedsandwich.github.io/jp-law-ages/2027-01-01/law/423AC0000000126.jsonld>
+  a dcat:Distribution ;
+  dcterms:source <https://laws.e-gov.go.jp/> ;
+  dcterms:license <https://creativecommons.org/licenses/by/4.0/> ;
+  dcterms:rights "出典：e-Gov 法令検索（https://laws.e-gov.go.jp/）の法令データ、公共データ利用規約（第1.0版）。条文から年齢の条件を取り出して加工したのは、この作品の作者です。"@ja, "データは CC BY 4.0（https://creativecommons.org/licenses/by/4.0/）。"@ja, "プログラムは MIT。"@ja ;
+  dcterms:description "法律の本則だけ。附則・別表・政令・省令・「成年」のように歳の字を使わない書き方は入っていない。"@ja ;
+  dcterms:title "JSON-LD"@ja ;
+  dcat:downloadURL <https://driedsandwich.github.io/jp-law-ages/2027-01-01/law/423AC0000000126.jsonld> ;
+  dcat:mediaType <https://www.iana.org/assignments/media-types/application/ld+json> .
+
+<https://driedsandwich.github.io/jp-law-ages/2027-01-01/law/423AC0000000126.ttl>
+  a dcat:Distribution ;
+  dcterms:source <https://laws.e-gov.go.jp/> ;
+  dcterms:license <https://creativecommons.org/licenses/by/4.0/> ;
+  dcterms:rights "出典：e-Gov 法令検索（https://laws.e-gov.go.jp/）の法令データ、公共データ利用規約（第1.0版）。条文から年齢の条件を取り出して加工したのは、この作品の作者です。"@ja, "データは CC BY 4.0（https://creativecommons.org/licenses/by/4.0/）。"@ja, "プログラムは MIT。"@ja ;
+  dcterms:description "法律の本則だけ。附則・別表・政令・省令・「成年」のように歳の字を使わない書き方は入っていない。"@ja ;
+  dcterms:title "Turtle"@ja ;
+  dcat:downloadURL <https://driedsandwich.github.io/jp-law-ages/2027-01-01/law/423AC0000000126.ttl> ;
+  dcat:mediaType <https://www.iana.org/assignments/media-types/text/turtle> .
+
+<https://driedsandwich.github.io/jp-law-ages/ns#relations>
+  a skos:ConceptScheme ;
+  skos:prefLabel "比べ方"@ja ;
+  skos:definition "比べ方は条文の文言の型による分類です。誕生日の前日に年齢に達するかなど、法的な当てはめはしていません。"@ja .
+
+<https://driedsandwich.github.io/jp-law-ages/ns#lessThan>
+  a skos:Concept ;
+  skos:prefLabel "未満・満たない"@ja ;
+  skos:notation "lessThan" ;
+  skos:inScheme <https://driedsandwich.github.io/jp-law-ages/ns#relations> .
+
+<https://driedsandwich.github.io/jp-law-ages/ns#atLeast>
+  a skos:Concept ;
+  skos:prefLabel "以上"@ja ;
+  skos:notation "atLeast" ;
+  skos:inScheme <https://driedsandwich.github.io/jp-law-ages/ns#relations> .
+
+<https://driedsandwich.github.io/jp-law-ages/ns#reached>
+  a skos:Concept ;
+  skos:prefLabel "達した・達するまで"@ja ;
+  skos:notation "reached" ;
+  skos:inScheme <https://driedsandwich.github.io/jp-law-ages/ns#relations> .
+
+<https://driedsandwich.github.io/jp-law-ages/ns#fiscalYearEndAfterReaching>
+  a skos:Concept ;
+  skos:prefLabel "達した日より後の最初の三月三十一日まで"@ja ;
+  skos:notation "fiscalYearEndAfterReaching" ;
+  skos:inScheme <https://driedsandwich.github.io/jp-law-ages/ns#relations> .
+
+<https://driedsandwich.github.io/jp-law-ages/ns#turning>
+  a skos:Concept ;
+  skos:prefLabel "その年のうちに達する"@ja ;
+  skos:notation "turning" ;
+  skos:inScheme <https://driedsandwich.github.io/jp-law-ages/ns#relations> .
+
+<https://driedsandwich.github.io/jp-law-ages/ns#atMost>
+  a skos:Concept ;
+  skos:prefLabel "以下"@ja ;
+  skos:notation "atMost" ;
+  skos:inScheme <https://driedsandwich.github.io/jp-law-ages/ns#relations> .
+
+<https://driedsandwich.github.io/jp-law-ages/ns#exact>
+  a skos:Concept ;
+  skos:prefLabel "ちょうど"@ja ;
+  skos:notation "exact" ;
+  skos:inScheme <https://driedsandwich.github.io/jp-law-ages/ns#relations> .
+
+<https://driedsandwich.github.io/jp-law-ages/ns#moreThan>
+  a skos:Concept ;
+  skos:prefLabel "超える"@ja ;
+  skos:notation "moreThan" ;
+  skos:inScheme <https://driedsandwich.github.io/jp-law-ages/ns#relations> .
+
+<https://driedsandwich.github.io/jp-law-ages/ns#upTo>
+  a skos:Concept ;
+  skos:prefLabel "まで"@ja ;
+  skos:notation "upTo" ;
+  skos:inScheme <https://driedsandwich.github.io/jp-law-ages/ns#relations> .
+
+<https://driedsandwich.github.io/jp-law-ages/ns#unclassified>
+  a skos:Concept ;
+  skos:prefLabel "決められない"@ja ;
+  skos:notation "unclassified" ;
+  skos:inScheme <https://driedsandwich.github.io/jp-law-ages/ns#relations> .
+
+<https://driedsandwich.github.io/jp-law-ages/2027-01-01/law/423AC0000000126#a2-p2-n1>
+  a ns:AgeCondition, oa:Annotation ;
+  schema:isPartOf <https://driedsandwich.github.io/jp-law-ages/2027-01-01/law/423AC0000000126#legislation> ;
+  schema:identifier 2496 ;
+  schema:position 1 ;
+  ns:article "2" ;
+  ns:paragraph "2" ;
+  ns:inTable false ;
+  ns:years 7 ;
+  ns:months 0 ;
+  ns:fullAge false ;
+  ns:relation <https://driedsandwich.github.io/jp-law-ages/ns#lessThan> ;
+  ns:exceptionInSentence false ;
+  ns:aiWho "感染した者" ;
+  ns:aiFor "特定Ｂ型肝炎ウイルス感染者の定義に係る接種等の時期" ;
+  ns:checked "agreed" ;
+  ns:apiElement "MainProvision-Article_2-Paragraph_2" ;
+  ns:sourceAnchor "Mp-Ch_1-At_2-Pr_2" ;
+  dcterms:source <https://laws.e-gov.go.jp/law/423AC0000000126/20261120_508AC0000000088#Mp-Ch_1-At_2-Pr_2> ;
+  prov:wasDerivedFrom <https://laws.e-gov.go.jp/api/2/law_data/423AC0000000126_20261120_508AC0000000088?elm=MainProvision-Article_2-Paragraph_2> ;
+  schema:duration "P7Y"^^xsd:duration ;
+  oa:hasTarget [
+    a oa:SpecificResource ;
+    oa:hasSource [
+      a schema:CreativeWork ;
+      schema:text "この法律において「特定Ｂ型肝炎ウイルス感染者」とは、七歳に達するまでの間における集団予防接種等の際の注射器の連続使用によりＢ型肝炎ウイルスに感染した者であって当該Ｂ型肝炎ウイルスが持続的に生体内に存在する状態として厚生労働省令で定めるもの（以下この条において「持続感染の状態」という。）になったもの及びその者の胎内又は産道においてＢ型肝炎ウイルスに感染した者（以下「母子感染者」という。）その他母子感染者に類する者として厚生労働省令で定めるもの（以下「母子感染者に類する者」という。）であって持続感染の状態になったものをいう。"@ja ;
+      dcterms:source <https://laws.e-gov.go.jp/law/423AC0000000126/20261120_508AC0000000088#Mp-Ch_1-At_2-Pr_2>
+    ] ;
+    oa:hasSelector [
+      a oa:TextQuoteSelector ;
+      oa:exact "七歳" ;
+      oa:prefix "法律において「特定Ｂ型肝炎ウイルス感染者」とは、" ;
+      oa:suffix "に達するまでの間における集団予防接種等の際の注射"
+    ], [
+      a oa:TextPositionSelector ;
+      oa:start 26 ;
+      oa:end 28
+    ]
+  ] .
+
+<https://driedsandwich.github.io/jp-law-ages/2027-01-01/law/423AC0000000126#a2-p3-n1>
+  a ns:AgeCondition, oa:Annotation ;
+  schema:isPartOf <https://driedsandwich.github.io/jp-law-ages/2027-01-01/law/423AC0000000126#legislation> ;
+  schema:identifier 2497 ;
+  schema:position 1 ;
+  ns:article "2" ;
+  ns:paragraph "3" ;
+  ns:inTable false ;
+  ns:years 7 ;
+  ns:months 0 ;
+  ns:fullAge false ;
+  ns:relation <https://driedsandwich.github.io/jp-law-ages/ns#lessThan> ;
+  ns:exceptionInSentence false ;
+  ns:aiWho "感染した者" ;
+  ns:aiFor "確定判決等の対象となる損害に係る接種等の時期" ;
+  ns:checked "agreed" ;
+  ns:apiElement "MainProvision-Article_2-Paragraph_3" ;
+  ns:sourceAnchor "Mp-Ch_1-At_2-Pr_3" ;
+  dcterms:source <https://laws.e-gov.go.jp/law/423AC0000000126/20261120_508AC0000000088#Mp-Ch_1-At_2-Pr_3> ;
+  prov:wasDerivedFrom <https://laws.e-gov.go.jp/api/2/law_data/423AC0000000126_20261120_508AC0000000088?elm=MainProvision-Article_2-Paragraph_3> ;
+  schema:duration "P7Y"^^xsd:duration ;
+  oa:hasTarget [
+    a oa:SpecificResource ;
+    oa:hasSource [
+      a schema:CreativeWork ;
+      schema:text "この法律において「確定判決等」とは、七歳に達するまでの間における集団予防接種等の際の注射器の連続使用によりＢ型肝炎ウイルスに感染した者が持続感染の状態になったこと又は母子感染者その他母子感染者に類する者が持続感染の状態になったことによって生じた損害の賠償に係る確定判決又は和解若しくは調停であって、その相手方に国が含まれるものをいう。"@ja ;
+      dcterms:source <https://laws.e-gov.go.jp/law/423AC0000000126/20261120_508AC0000000088#Mp-Ch_1-At_2-Pr_3>
+    ] ;
+    oa:hasSelector [
+      a oa:TextQuoteSelector ;
+      oa:exact "七歳" ;
+      oa:prefix "この法律において「確定判決等」とは、" ;
+      oa:suffix "に達するまでの間における集団予防接種等の際の注射"
+    ], [
+      a oa:TextPositionSelector ;
+      oa:start 18 ;
+      oa:end 20
+    ]
+  ] .
+
+<https://driedsandwich.github.io/jp-law-ages/2027-01-01/law/423AC0000000126#a2-p4-n1>
+  a ns:AgeCondition, oa:Annotation ;
+  schema:isPartOf <https://driedsandwich.github.io/jp-law-ages/2027-01-01/law/423AC0000000126#legislation> ;
+  schema:identifier 2498 ;
+  schema:position 1 ;
+  ns:article "2" ;
+  ns:paragraph "4" ;
+  ns:inTable false ;
+  ns:years 7 ;
+  ns:months 0 ;
+  ns:fullAge false ;
+  ns:relation <https://driedsandwich.github.io/jp-law-ages/ns#lessThan> ;
+  ns:exceptionInSentence false ;
+  ns:aiWho "感染した者" ;
+  ns:aiFor "訴えの提起等の対象となる損害に係る接種等の時期" ;
+  ns:checked "agreed" ;
+  ns:apiElement "MainProvision-Article_2-Paragraph_4" ;
+  ns:sourceAnchor "Mp-Ch_1-At_2-Pr_4" ;
+  dcterms:source <https://laws.e-gov.go.jp/law/423AC0000000126/20261120_508AC0000000088#Mp-Ch_1-At_2-Pr_4> ;
+  prov:wasDerivedFrom <https://laws.e-gov.go.jp/api/2/law_data/423AC0000000126_20261120_508AC0000000088?elm=MainProvision-Article_2-Paragraph_4> ;
+  schema:duration "P7Y"^^xsd:duration ;
+  oa:hasTarget [
+    a oa:SpecificResource ;
+    oa:hasSource [
+      a schema:CreativeWork ;
+      schema:text "この法律において「訴えの提起等」とは、七歳に達するまでの間における集団予防接種等の際の注射器の連続使用によりＢ型肝炎ウイルスに感染した者が持続感染の状態になったこと又は母子感染者その他母子感染者に類する者が持続感染の状態になったことによって生じた損害の賠償の請求に係る訴えの提起又は和解若しくは調停の申立てであって、その相手方に国が含まれるものをいう。"@ja ;
+      dcterms:source <https://laws.e-gov.go.jp/law/423AC0000000126/20261120_508AC0000000088#Mp-Ch_1-At_2-Pr_4>
+    ] ;
+    oa:hasSelector [
+      a oa:TextQuoteSelector ;
+      oa:exact "七歳" ;
+      oa:prefix "この法律において「訴えの提起等」とは、" ;
+      oa:suffix "に達するまでの間における集団予防接種等の際の注射"
+    ], [
+      a oa:TextPositionSelector ;
+      oa:start 19 ;
+      oa:end 21
+    ]
+  ] .
+

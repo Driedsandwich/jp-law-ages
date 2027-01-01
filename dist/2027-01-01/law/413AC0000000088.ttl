@@ -1,0 +1,1109 @@
+@prefix schema: <https://schema.org/> .
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix dcat: <http://www.w3.org/ns/dcat#> .
+@prefix prov: <http://www.w3.org/ns/prov#> .
+@prefix oa: <http://www.w3.org/ns/oa#> .
+@prefix skos: <http://www.w3.org/2004/02/skos/core#> .
+@prefix eli: <http://data.europa.eu/eli/ontology#> .
+@prefix rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+@prefix sh: <http://www.w3.org/ns/shacl#> .
+@prefix ns: <https://driedsandwich.github.io/jp-law-ages/ns#> .
+
+<https://driedsandwich.github.io/jp-law-ages/2027-01-01/law/413AC0000000088>
+  a schema:WebPage ;
+  dcterms:source <https://laws.e-gov.go.jp/> ;
+  dcterms:license <https://creativecommons.org/licenses/by/4.0/> ;
+  dcterms:rights "出典：e-Gov 法令検索（https://laws.e-gov.go.jp/）の法令データ、公共データ利用規約（第1.0版）。条文から年齢の条件を取り出して加工したのは、この作品の作者です。"@ja, "データは CC BY 4.0（https://creativecommons.org/licenses/by/4.0/）。"@ja, "プログラムは MIT。"@ja ;
+  dcterms:description "法律の本則だけ。附則・別表・政令・省令・「成年」のように歳の字を使わない書き方は入っていない。"@ja ;
+  schema:name "確定拠出年金法"@ja ;
+  schema:mainEntity <https://driedsandwich.github.io/jp-law-ages/2027-01-01/law/413AC0000000088#legislation> .
+
+<https://driedsandwich.github.io/jp-law-ages/2027-01-01/law/413AC0000000088#legislation>
+  a schema:Legislation ;
+  schema:legislationIdentifier "413AC0000000088" ;
+  schema:url <https://driedsandwich.github.io/jp-law-ages/2027-01-01/law/413AC0000000088> ;
+  schema:name "確定拠出年金法"@ja ;
+  schema:identifier "平成十三年法律第八十八号" ;
+  schema:version "413AC0000000088_20261201_507AC0000000074" ;
+  eli:first_date_entry_in_force "2026-12-01"^^xsd:date .
+
+<https://driedsandwich.github.io/jp-law-ages/2027-01-01/law/413AC0000000088.json>
+  a dcat:Distribution ;
+  dcterms:source <https://laws.e-gov.go.jp/> ;
+  dcterms:license <https://creativecommons.org/licenses/by/4.0/> ;
+  dcterms:rights "出典：e-Gov 法令検索（https://laws.e-gov.go.jp/）の法令データ、公共データ利用規約（第1.0版）。条文から年齢の条件を取り出して加工したのは、この作品の作者です。"@ja, "データは CC BY 4.0（https://creativecommons.org/licenses/by/4.0/）。"@ja, "プログラムは MIT。"@ja ;
+  dcterms:description "法律の本則だけ。附則・別表・政令・省令・「成年」のように歳の字を使わない書き方は入っていない。"@ja ;
+  dcterms:title "JSON"@ja ;
+  dcat:downloadURL <https://driedsandwich.github.io/jp-law-ages/2027-01-01/law/413AC0000000088.json> ;
+  dcat:mediaType <https://www.iana.org/assignments/media-types/application/json> .
+
+<https://driedsandwich.github.io/jp-law-ages/2027-01-01/law/413AC0000000088.jsonld>
+  a dcat:Distribution ;
+  dcterms:source <https://laws.e-gov.go.jp/> ;
+  dcterms:license <https://creativecommons.org/licenses/by/4.0/> ;
+  dcterms:rights "出典：e-Gov 法令検索（https://laws.e-gov.go.jp/）の法令データ、公共データ利用規約（第1.0版）。条文から年齢の条件を取り出して加工したのは、この作品の作者です。"@ja, "データは CC BY 4.0（https://creativecommons.org/licenses/by/4.0/）。"@ja, "プログラムは MIT。"@ja ;
+  dcterms:description "法律の本則だけ。附則・別表・政令・省令・「成年」のように歳の字を使わない書き方は入っていない。"@ja ;
+  dcterms:title "JSON-LD"@ja ;
+  dcat:downloadURL <https://driedsandwich.github.io/jp-law-ages/2027-01-01/law/413AC0000000088.jsonld> ;
+  dcat:mediaType <https://www.iana.org/assignments/media-types/application/ld+json> .
+
+<https://driedsandwich.github.io/jp-law-ages/2027-01-01/law/413AC0000000088.ttl>
+  a dcat:Distribution ;
+  dcterms:source <https://laws.e-gov.go.jp/> ;
+  dcterms:license <https://creativecommons.org/licenses/by/4.0/> ;
+  dcterms:rights "出典：e-Gov 法令検索（https://laws.e-gov.go.jp/）の法令データ、公共データ利用規約（第1.0版）。条文から年齢の条件を取り出して加工したのは、この作品の作者です。"@ja, "データは CC BY 4.0（https://creativecommons.org/licenses/by/4.0/）。"@ja, "プログラムは MIT。"@ja ;
+  dcterms:description "法律の本則だけ。附則・別表・政令・省令・「成年」のように歳の字を使わない書き方は入っていない。"@ja ;
+  dcterms:title "Turtle"@ja ;
+  dcat:downloadURL <https://driedsandwich.github.io/jp-law-ages/2027-01-01/law/413AC0000000088.ttl> ;
+  dcat:mediaType <https://www.iana.org/assignments/media-types/text/turtle> .
+
+<https://driedsandwich.github.io/jp-law-ages/ns#relations>
+  a skos:ConceptScheme ;
+  skos:prefLabel "比べ方"@ja ;
+  skos:definition "比べ方は条文の文言の型による分類です。誕生日の前日に年齢に達するかなど、法的な当てはめはしていません。"@ja .
+
+<https://driedsandwich.github.io/jp-law-ages/ns#lessThan>
+  a skos:Concept ;
+  skos:prefLabel "未満・満たない"@ja ;
+  skos:notation "lessThan" ;
+  skos:inScheme <https://driedsandwich.github.io/jp-law-ages/ns#relations> .
+
+<https://driedsandwich.github.io/jp-law-ages/ns#atLeast>
+  a skos:Concept ;
+  skos:prefLabel "以上"@ja ;
+  skos:notation "atLeast" ;
+  skos:inScheme <https://driedsandwich.github.io/jp-law-ages/ns#relations> .
+
+<https://driedsandwich.github.io/jp-law-ages/ns#reached>
+  a skos:Concept ;
+  skos:prefLabel "達した・達するまで"@ja ;
+  skos:notation "reached" ;
+  skos:inScheme <https://driedsandwich.github.io/jp-law-ages/ns#relations> .
+
+<https://driedsandwich.github.io/jp-law-ages/ns#fiscalYearEndAfterReaching>
+  a skos:Concept ;
+  skos:prefLabel "達した日より後の最初の三月三十一日まで"@ja ;
+  skos:notation "fiscalYearEndAfterReaching" ;
+  skos:inScheme <https://driedsandwich.github.io/jp-law-ages/ns#relations> .
+
+<https://driedsandwich.github.io/jp-law-ages/ns#turning>
+  a skos:Concept ;
+  skos:prefLabel "その年のうちに達する"@ja ;
+  skos:notation "turning" ;
+  skos:inScheme <https://driedsandwich.github.io/jp-law-ages/ns#relations> .
+
+<https://driedsandwich.github.io/jp-law-ages/ns#atMost>
+  a skos:Concept ;
+  skos:prefLabel "以下"@ja ;
+  skos:notation "atMost" ;
+  skos:inScheme <https://driedsandwich.github.io/jp-law-ages/ns#relations> .
+
+<https://driedsandwich.github.io/jp-law-ages/ns#exact>
+  a skos:Concept ;
+  skos:prefLabel "ちょうど"@ja ;
+  skos:notation "exact" ;
+  skos:inScheme <https://driedsandwich.github.io/jp-law-ages/ns#relations> .
+
+<https://driedsandwich.github.io/jp-law-ages/ns#moreThan>
+  a skos:Concept ;
+  skos:prefLabel "超える"@ja ;
+  skos:notation "moreThan" ;
+  skos:inScheme <https://driedsandwich.github.io/jp-law-ages/ns#relations> .
+
+<https://driedsandwich.github.io/jp-law-ages/ns#upTo>
+  a skos:Concept ;
+  skos:prefLabel "まで"@ja ;
+  skos:notation "upTo" ;
+  skos:inScheme <https://driedsandwich.github.io/jp-law-ages/ns#relations> .
+
+<https://driedsandwich.github.io/jp-law-ages/ns#unclassified>
+  a skos:Concept ;
+  skos:prefLabel "決められない"@ja ;
+  skos:notation "unclassified" ;
+  skos:inScheme <https://driedsandwich.github.io/jp-law-ages/ns#relations> .
+
+<https://driedsandwich.github.io/jp-law-ages/2027-01-01/law/413AC0000000088#a15-p1-i1-n1>
+  a ns:AgeCondition, oa:Annotation ;
+  schema:isPartOf <https://driedsandwich.github.io/jp-law-ages/2027-01-01/law/413AC0000000088#legislation> ;
+  schema:identifier 2203 ;
+  schema:position 1 ;
+  ns:article "15" ;
+  ns:paragraph "1" ;
+  ns:item "1" ;
+  ns:inTable false ;
+  ns:years 60 ;
+  ns:months 0 ;
+  ns:fullAge false ;
+  ns:relation <https://driedsandwich.github.io/jp-law-ages/ns#atLeast> ;
+  ns:exceptionInSentence true ;
+  ns:aiWho "企業型年金加入者" ;
+  ns:aiFor "資格喪失後に企業型年金運用指図者となるか" ;
+  ns:checked "agreed" ;
+  ns:apiElement "MainProvision-Article_15-Paragraph_1-Item_1" ;
+  ns:sourceAnchor "Mp-Ch_2-Se_2-At_15-Pr_1-It_1" ;
+  ns:readWithParent ("for") ;
+  dcterms:source <https://laws.e-gov.go.jp/law/413AC0000000088/20261201_507AC0000000074#Mp-Ch_2-Se_2-At_15-Pr_1-It_1> ;
+  prov:wasDerivedFrom <https://laws.e-gov.go.jp/api/2/law_data/413AC0000000088_20261201_507AC0000000074?elm=MainProvision-Article_15-Paragraph_1-Item_1> ;
+  schema:duration "P60Y"^^xsd:duration ;
+  oa:hasTarget [
+    a oa:SpecificResource ;
+    oa:hasSource [
+      a schema:CreativeWork ;
+      schema:text "六十歳以上の企業型年金加入者であって、第十一条各号（第一号及び第三号を除く。）に該当するに至ったことにより企業型年金加入者の資格を喪失したもの（当該企業型年金に個人別管理資産がある者に限る。）"@ja ;
+      dcterms:source <https://laws.e-gov.go.jp/law/413AC0000000088/20261201_507AC0000000074#Mp-Ch_2-Se_2-At_15-Pr_1-It_1>
+    ] ;
+    oa:hasSelector [
+      a oa:TextQuoteSelector ;
+      oa:exact "六十歳" ;
+      oa:suffix "以上の企業型年金加入者であって、第十一条各号（第"
+    ], [
+      a oa:TextPositionSelector ;
+      oa:start 0 ;
+      oa:end 3
+    ]
+  ] .
+
+<https://driedsandwich.github.io/jp-law-ages/2027-01-01/law/413AC0000000088#a33-p1-n1>
+  a ns:AgeCondition, oa:Annotation ;
+  schema:isPartOf <https://driedsandwich.github.io/jp-law-ages/2027-01-01/law/413AC0000000088#legislation> ;
+  schema:identifier 2204 ;
+  schema:position 1 ;
+  ns:article "33" ;
+  ns:paragraph "1" ;
+  ns:inTable false ;
+  ns:years 60 ;
+  ns:months 0 ;
+  ns:fullAge false ;
+  ns:relation <https://driedsandwich.github.io/jp-law-ages/ns#atLeast> ;
+  ns:exceptionInSentence false ;
+  ns:aiWho "企業型年金加入者であった者" ;
+  ns:aiFor "通算加入者等期間がなくても老齢給付金を請求できる要件" ;
+  ns:checked "agreed" ;
+  ns:apiElement "MainProvision-Article_33-Paragraph_1" ;
+  ns:sourceAnchor "Mp-Ch_2-Se_5-Ss_2-At_33-Pr_1" ;
+  dcterms:source <https://laws.e-gov.go.jp/law/413AC0000000088/20261201_507AC0000000074#Mp-Ch_2-Se_5-Ss_2-At_33-Pr_1> ;
+  prov:wasDerivedFrom <https://laws.e-gov.go.jp/api/2/law_data/413AC0000000088_20261201_507AC0000000074?elm=MainProvision-Article_33-Paragraph_1> ;
+  schema:duration "P60Y"^^xsd:duration ;
+  oa:hasTarget [
+    a oa:SpecificResource ;
+    oa:hasSource [
+      a schema:CreativeWork ;
+      schema:text "ただし、企業型年金加入者であった者であって六十歳以上七十五歳未満のものは、通算加入者等期間を有しない場合であっても、企業型年金加入者となった日その他の厚生労働省令で定める日から起算して五年を経過した日から企業型記録関連運営管理機関等に老齢給付金の支給を請求することができる。"@ja ;
+      dcterms:source <https://laws.e-gov.go.jp/law/413AC0000000088/20261201_507AC0000000074#Mp-Ch_2-Se_5-Ss_2-At_33-Pr_1>
+    ] ;
+    oa:hasSelector [
+      a oa:TextQuoteSelector ;
+      oa:exact "六十歳" ;
+      oa:prefix "ただし、企業型年金加入者であった者であって" ;
+      oa:suffix "以上七十五歳未満のものは、通算加入者等期間を有し"
+    ], [
+      a oa:TextPositionSelector ;
+      oa:start 21 ;
+      oa:end 24
+    ]
+  ] .
+
+<https://driedsandwich.github.io/jp-law-ages/2027-01-01/law/413AC0000000088#a33-p1-n2>
+  a ns:AgeCondition, oa:Annotation ;
+  schema:isPartOf <https://driedsandwich.github.io/jp-law-ages/2027-01-01/law/413AC0000000088#legislation> ;
+  schema:identifier 2205 ;
+  schema:position 2 ;
+  ns:article "33" ;
+  ns:paragraph "1" ;
+  ns:inTable false ;
+  ns:years 75 ;
+  ns:months 0 ;
+  ns:fullAge false ;
+  ns:relation <https://driedsandwich.github.io/jp-law-ages/ns#lessThan> ;
+  ns:exceptionInSentence false ;
+  ns:aiWho "企業型年金加入者であった者" ;
+  ns:aiFor "通算加入者等期間がなくても老齢給付金を請求できる要件" ;
+  ns:checked "agreed" ;
+  ns:apiElement "MainProvision-Article_33-Paragraph_1" ;
+  ns:sourceAnchor "Mp-Ch_2-Se_5-Ss_2-At_33-Pr_1" ;
+  dcterms:source <https://laws.e-gov.go.jp/law/413AC0000000088/20261201_507AC0000000074#Mp-Ch_2-Se_5-Ss_2-At_33-Pr_1> ;
+  prov:wasDerivedFrom <https://laws.e-gov.go.jp/api/2/law_data/413AC0000000088_20261201_507AC0000000074?elm=MainProvision-Article_33-Paragraph_1> ;
+  schema:duration "P75Y"^^xsd:duration ;
+  oa:hasTarget [
+    a oa:SpecificResource ;
+    oa:hasSource [
+      a schema:CreativeWork ;
+      schema:text "ただし、企業型年金加入者であった者であって六十歳以上七十五歳未満のものは、通算加入者等期間を有しない場合であっても、企業型年金加入者となった日その他の厚生労働省令で定める日から起算して五年を経過した日から企業型記録関連運営管理機関等に老齢給付金の支給を請求することができる。"@ja ;
+      dcterms:source <https://laws.e-gov.go.jp/law/413AC0000000088/20261201_507AC0000000074#Mp-Ch_2-Se_5-Ss_2-At_33-Pr_1>
+    ] ;
+    oa:hasSelector [
+      a oa:TextQuoteSelector ;
+      oa:exact "七十五歳" ;
+      oa:prefix "し、企業型年金加入者であった者であって六十歳以上" ;
+      oa:suffix "未満のものは、通算加入者等期間を有しない場合であ"
+    ], [
+      a oa:TextPositionSelector ;
+      oa:start 26 ;
+      oa:end 30
+    ]
+  ] .
+
+<https://driedsandwich.github.io/jp-law-ages/2027-01-01/law/413AC0000000088#a33-p1-i1-n1>
+  a ns:AgeCondition, oa:Annotation ;
+  schema:isPartOf <https://driedsandwich.github.io/jp-law-ages/2027-01-01/law/413AC0000000088#legislation> ;
+  schema:identifier 2206 ;
+  schema:position 1 ;
+  ns:article "33" ;
+  ns:paragraph "1" ;
+  ns:item "1" ;
+  ns:inTable false ;
+  ns:years 60 ;
+  ns:months 0 ;
+  ns:fullAge false ;
+  ns:relation <https://driedsandwich.github.io/jp-law-ages/ns#atLeast> ;
+  ns:exceptionInSentence false ;
+  ns:aiWho "者" ;
+  ns:aiFor "老齢給付金の支給請求に必要な通算加入者等期間の区分" ;
+  ns:checked "agreed" ;
+  ns:apiElement "MainProvision-Article_33-Paragraph_1-Item_1" ;
+  ns:sourceAnchor "Mp-Ch_2-Se_5-Ss_2-At_33-Pr_1-It_1" ;
+  ns:readWithParent ("for") ;
+  dcterms:source <https://laws.e-gov.go.jp/law/413AC0000000088/20261201_507AC0000000074#Mp-Ch_2-Se_5-Ss_2-At_33-Pr_1-It_1> ;
+  prov:wasDerivedFrom <https://laws.e-gov.go.jp/api/2/law_data/413AC0000000088_20261201_507AC0000000074?elm=MainProvision-Article_33-Paragraph_1-Item_1> ;
+  schema:duration "P60Y"^^xsd:duration ;
+  oa:hasTarget [
+    a oa:SpecificResource ;
+    oa:hasSource [
+      a schema:CreativeWork ;
+      schema:text "六十歳以上六十一歳未満の者"@ja ;
+      dcterms:source <https://laws.e-gov.go.jp/law/413AC0000000088/20261201_507AC0000000074#Mp-Ch_2-Se_5-Ss_2-At_33-Pr_1-It_1>
+    ] ;
+    oa:hasSelector [
+      a oa:TextQuoteSelector ;
+      oa:exact "六十歳" ;
+      oa:suffix "以上六十一歳未満の者"
+    ], [
+      a oa:TextPositionSelector ;
+      oa:start 0 ;
+      oa:end 3
+    ]
+  ] .
+
+<https://driedsandwich.github.io/jp-law-ages/2027-01-01/law/413AC0000000088#a33-p1-i1-n2>
+  a ns:AgeCondition, oa:Annotation ;
+  schema:isPartOf <https://driedsandwich.github.io/jp-law-ages/2027-01-01/law/413AC0000000088#legislation> ;
+  schema:identifier 2207 ;
+  schema:position 2 ;
+  ns:article "33" ;
+  ns:paragraph "1" ;
+  ns:item "1" ;
+  ns:inTable false ;
+  ns:years 61 ;
+  ns:months 0 ;
+  ns:fullAge false ;
+  ns:relation <https://driedsandwich.github.io/jp-law-ages/ns#lessThan> ;
+  ns:exceptionInSentence false ;
+  ns:aiWho "者" ;
+  ns:aiFor "老齢給付金の支給請求に必要な通算加入者等期間の区分" ;
+  ns:checked "agreed" ;
+  ns:apiElement "MainProvision-Article_33-Paragraph_1-Item_1" ;
+  ns:sourceAnchor "Mp-Ch_2-Se_5-Ss_2-At_33-Pr_1-It_1" ;
+  ns:readWithParent ("for") ;
+  dcterms:source <https://laws.e-gov.go.jp/law/413AC0000000088/20261201_507AC0000000074#Mp-Ch_2-Se_5-Ss_2-At_33-Pr_1-It_1> ;
+  prov:wasDerivedFrom <https://laws.e-gov.go.jp/api/2/law_data/413AC0000000088_20261201_507AC0000000074?elm=MainProvision-Article_33-Paragraph_1-Item_1> ;
+  schema:duration "P61Y"^^xsd:duration ;
+  oa:hasTarget [
+    a oa:SpecificResource ;
+    oa:hasSource [
+      a schema:CreativeWork ;
+      schema:text "六十歳以上六十一歳未満の者"@ja ;
+      dcterms:source <https://laws.e-gov.go.jp/law/413AC0000000088/20261201_507AC0000000074#Mp-Ch_2-Se_5-Ss_2-At_33-Pr_1-It_1>
+    ] ;
+    oa:hasSelector [
+      a oa:TextQuoteSelector ;
+      oa:exact "六十一歳" ;
+      oa:prefix "六十歳以上" ;
+      oa:suffix "未満の者"
+    ], [
+      a oa:TextPositionSelector ;
+      oa:start 5 ;
+      oa:end 9
+    ]
+  ] .
+
+<https://driedsandwich.github.io/jp-law-ages/2027-01-01/law/413AC0000000088#a33-p1-i2-n1>
+  a ns:AgeCondition, oa:Annotation ;
+  schema:isPartOf <https://driedsandwich.github.io/jp-law-ages/2027-01-01/law/413AC0000000088#legislation> ;
+  schema:identifier 2208 ;
+  schema:position 1 ;
+  ns:article "33" ;
+  ns:paragraph "1" ;
+  ns:item "2" ;
+  ns:inTable false ;
+  ns:years 61 ;
+  ns:months 0 ;
+  ns:fullAge false ;
+  ns:relation <https://driedsandwich.github.io/jp-law-ages/ns#atLeast> ;
+  ns:exceptionInSentence false ;
+  ns:aiWho "者" ;
+  ns:aiFor "老齢給付金の支給請求に必要な通算加入者等期間の区分" ;
+  ns:checked "agreed" ;
+  ns:apiElement "MainProvision-Article_33-Paragraph_1-Item_2" ;
+  ns:sourceAnchor "Mp-Ch_2-Se_5-Ss_2-At_33-Pr_1-It_2" ;
+  ns:readWithParent ("for") ;
+  dcterms:source <https://laws.e-gov.go.jp/law/413AC0000000088/20261201_507AC0000000074#Mp-Ch_2-Se_5-Ss_2-At_33-Pr_1-It_2> ;
+  prov:wasDerivedFrom <https://laws.e-gov.go.jp/api/2/law_data/413AC0000000088_20261201_507AC0000000074?elm=MainProvision-Article_33-Paragraph_1-Item_2> ;
+  schema:duration "P61Y"^^xsd:duration ;
+  oa:hasTarget [
+    a oa:SpecificResource ;
+    oa:hasSource [
+      a schema:CreativeWork ;
+      schema:text "六十一歳以上六十二歳未満の者"@ja ;
+      dcterms:source <https://laws.e-gov.go.jp/law/413AC0000000088/20261201_507AC0000000074#Mp-Ch_2-Se_5-Ss_2-At_33-Pr_1-It_2>
+    ] ;
+    oa:hasSelector [
+      a oa:TextQuoteSelector ;
+      oa:exact "六十一歳" ;
+      oa:suffix "以上六十二歳未満の者"
+    ], [
+      a oa:TextPositionSelector ;
+      oa:start 0 ;
+      oa:end 4
+    ]
+  ] .
+
+<https://driedsandwich.github.io/jp-law-ages/2027-01-01/law/413AC0000000088#a33-p1-i2-n2>
+  a ns:AgeCondition, oa:Annotation ;
+  schema:isPartOf <https://driedsandwich.github.io/jp-law-ages/2027-01-01/law/413AC0000000088#legislation> ;
+  schema:identifier 2209 ;
+  schema:position 2 ;
+  ns:article "33" ;
+  ns:paragraph "1" ;
+  ns:item "2" ;
+  ns:inTable false ;
+  ns:years 62 ;
+  ns:months 0 ;
+  ns:fullAge false ;
+  ns:relation <https://driedsandwich.github.io/jp-law-ages/ns#lessThan> ;
+  ns:exceptionInSentence false ;
+  ns:aiWho "者" ;
+  ns:aiFor "老齢給付金の支給請求に必要な通算加入者等期間の区分" ;
+  ns:checked "agreed" ;
+  ns:apiElement "MainProvision-Article_33-Paragraph_1-Item_2" ;
+  ns:sourceAnchor "Mp-Ch_2-Se_5-Ss_2-At_33-Pr_1-It_2" ;
+  ns:readWithParent ("for") ;
+  dcterms:source <https://laws.e-gov.go.jp/law/413AC0000000088/20261201_507AC0000000074#Mp-Ch_2-Se_5-Ss_2-At_33-Pr_1-It_2> ;
+  prov:wasDerivedFrom <https://laws.e-gov.go.jp/api/2/law_data/413AC0000000088_20261201_507AC0000000074?elm=MainProvision-Article_33-Paragraph_1-Item_2> ;
+  schema:duration "P62Y"^^xsd:duration ;
+  oa:hasTarget [
+    a oa:SpecificResource ;
+    oa:hasSource [
+      a schema:CreativeWork ;
+      schema:text "六十一歳以上六十二歳未満の者"@ja ;
+      dcterms:source <https://laws.e-gov.go.jp/law/413AC0000000088/20261201_507AC0000000074#Mp-Ch_2-Se_5-Ss_2-At_33-Pr_1-It_2>
+    ] ;
+    oa:hasSelector [
+      a oa:TextQuoteSelector ;
+      oa:exact "六十二歳" ;
+      oa:prefix "六十一歳以上" ;
+      oa:suffix "未満の者"
+    ], [
+      a oa:TextPositionSelector ;
+      oa:start 6 ;
+      oa:end 10
+    ]
+  ] .
+
+<https://driedsandwich.github.io/jp-law-ages/2027-01-01/law/413AC0000000088#a33-p1-i3-n1>
+  a ns:AgeCondition, oa:Annotation ;
+  schema:isPartOf <https://driedsandwich.github.io/jp-law-ages/2027-01-01/law/413AC0000000088#legislation> ;
+  schema:identifier 2210 ;
+  schema:position 1 ;
+  ns:article "33" ;
+  ns:paragraph "1" ;
+  ns:item "3" ;
+  ns:inTable false ;
+  ns:years 62 ;
+  ns:months 0 ;
+  ns:fullAge false ;
+  ns:relation <https://driedsandwich.github.io/jp-law-ages/ns#atLeast> ;
+  ns:exceptionInSentence false ;
+  ns:aiWho "者" ;
+  ns:aiFor "老齢給付金の支給請求に必要な通算加入者等期間の区分" ;
+  ns:checked "agreed" ;
+  ns:apiElement "MainProvision-Article_33-Paragraph_1-Item_3" ;
+  ns:sourceAnchor "Mp-Ch_2-Se_5-Ss_2-At_33-Pr_1-It_3" ;
+  ns:readWithParent ("for") ;
+  dcterms:source <https://laws.e-gov.go.jp/law/413AC0000000088/20261201_507AC0000000074#Mp-Ch_2-Se_5-Ss_2-At_33-Pr_1-It_3> ;
+  prov:wasDerivedFrom <https://laws.e-gov.go.jp/api/2/law_data/413AC0000000088_20261201_507AC0000000074?elm=MainProvision-Article_33-Paragraph_1-Item_3> ;
+  schema:duration "P62Y"^^xsd:duration ;
+  oa:hasTarget [
+    a oa:SpecificResource ;
+    oa:hasSource [
+      a schema:CreativeWork ;
+      schema:text "六十二歳以上六十三歳未満の者"@ja ;
+      dcterms:source <https://laws.e-gov.go.jp/law/413AC0000000088/20261201_507AC0000000074#Mp-Ch_2-Se_5-Ss_2-At_33-Pr_1-It_3>
+    ] ;
+    oa:hasSelector [
+      a oa:TextQuoteSelector ;
+      oa:exact "六十二歳" ;
+      oa:suffix "以上六十三歳未満の者"
+    ], [
+      a oa:TextPositionSelector ;
+      oa:start 0 ;
+      oa:end 4
+    ]
+  ] .
+
+<https://driedsandwich.github.io/jp-law-ages/2027-01-01/law/413AC0000000088#a33-p1-i3-n2>
+  a ns:AgeCondition, oa:Annotation ;
+  schema:isPartOf <https://driedsandwich.github.io/jp-law-ages/2027-01-01/law/413AC0000000088#legislation> ;
+  schema:identifier 2211 ;
+  schema:position 2 ;
+  ns:article "33" ;
+  ns:paragraph "1" ;
+  ns:item "3" ;
+  ns:inTable false ;
+  ns:years 63 ;
+  ns:months 0 ;
+  ns:fullAge false ;
+  ns:relation <https://driedsandwich.github.io/jp-law-ages/ns#lessThan> ;
+  ns:exceptionInSentence false ;
+  ns:aiWho "者" ;
+  ns:aiFor "老齢給付金の支給請求に必要な通算加入者等期間の区分" ;
+  ns:checked "agreed" ;
+  ns:apiElement "MainProvision-Article_33-Paragraph_1-Item_3" ;
+  ns:sourceAnchor "Mp-Ch_2-Se_5-Ss_2-At_33-Pr_1-It_3" ;
+  ns:readWithParent ("for") ;
+  dcterms:source <https://laws.e-gov.go.jp/law/413AC0000000088/20261201_507AC0000000074#Mp-Ch_2-Se_5-Ss_2-At_33-Pr_1-It_3> ;
+  prov:wasDerivedFrom <https://laws.e-gov.go.jp/api/2/law_data/413AC0000000088_20261201_507AC0000000074?elm=MainProvision-Article_33-Paragraph_1-Item_3> ;
+  schema:duration "P63Y"^^xsd:duration ;
+  oa:hasTarget [
+    a oa:SpecificResource ;
+    oa:hasSource [
+      a schema:CreativeWork ;
+      schema:text "六十二歳以上六十三歳未満の者"@ja ;
+      dcterms:source <https://laws.e-gov.go.jp/law/413AC0000000088/20261201_507AC0000000074#Mp-Ch_2-Se_5-Ss_2-At_33-Pr_1-It_3>
+    ] ;
+    oa:hasSelector [
+      a oa:TextQuoteSelector ;
+      oa:exact "六十三歳" ;
+      oa:prefix "六十二歳以上" ;
+      oa:suffix "未満の者"
+    ], [
+      a oa:TextPositionSelector ;
+      oa:start 6 ;
+      oa:end 10
+    ]
+  ] .
+
+<https://driedsandwich.github.io/jp-law-ages/2027-01-01/law/413AC0000000088#a33-p1-i4-n1>
+  a ns:AgeCondition, oa:Annotation ;
+  schema:isPartOf <https://driedsandwich.github.io/jp-law-ages/2027-01-01/law/413AC0000000088#legislation> ;
+  schema:identifier 2212 ;
+  schema:position 1 ;
+  ns:article "33" ;
+  ns:paragraph "1" ;
+  ns:item "4" ;
+  ns:inTable false ;
+  ns:years 63 ;
+  ns:months 0 ;
+  ns:fullAge false ;
+  ns:relation <https://driedsandwich.github.io/jp-law-ages/ns#atLeast> ;
+  ns:exceptionInSentence false ;
+  ns:aiWho "者" ;
+  ns:aiFor "老齢給付金の支給請求に必要な通算加入者等期間の区分" ;
+  ns:checked "agreed" ;
+  ns:apiElement "MainProvision-Article_33-Paragraph_1-Item_4" ;
+  ns:sourceAnchor "Mp-Ch_2-Se_5-Ss_2-At_33-Pr_1-It_4" ;
+  ns:readWithParent ("for") ;
+  dcterms:source <https://laws.e-gov.go.jp/law/413AC0000000088/20261201_507AC0000000074#Mp-Ch_2-Se_5-Ss_2-At_33-Pr_1-It_4> ;
+  prov:wasDerivedFrom <https://laws.e-gov.go.jp/api/2/law_data/413AC0000000088_20261201_507AC0000000074?elm=MainProvision-Article_33-Paragraph_1-Item_4> ;
+  schema:duration "P63Y"^^xsd:duration ;
+  oa:hasTarget [
+    a oa:SpecificResource ;
+    oa:hasSource [
+      a schema:CreativeWork ;
+      schema:text "六十三歳以上六十四歳未満の者"@ja ;
+      dcterms:source <https://laws.e-gov.go.jp/law/413AC0000000088/20261201_507AC0000000074#Mp-Ch_2-Se_5-Ss_2-At_33-Pr_1-It_4>
+    ] ;
+    oa:hasSelector [
+      a oa:TextQuoteSelector ;
+      oa:exact "六十三歳" ;
+      oa:suffix "以上六十四歳未満の者"
+    ], [
+      a oa:TextPositionSelector ;
+      oa:start 0 ;
+      oa:end 4
+    ]
+  ] .
+
+<https://driedsandwich.github.io/jp-law-ages/2027-01-01/law/413AC0000000088#a33-p1-i4-n2>
+  a ns:AgeCondition, oa:Annotation ;
+  schema:isPartOf <https://driedsandwich.github.io/jp-law-ages/2027-01-01/law/413AC0000000088#legislation> ;
+  schema:identifier 2213 ;
+  schema:position 2 ;
+  ns:article "33" ;
+  ns:paragraph "1" ;
+  ns:item "4" ;
+  ns:inTable false ;
+  ns:years 64 ;
+  ns:months 0 ;
+  ns:fullAge false ;
+  ns:relation <https://driedsandwich.github.io/jp-law-ages/ns#lessThan> ;
+  ns:exceptionInSentence false ;
+  ns:aiWho "者" ;
+  ns:aiFor "老齢給付金の支給請求に必要な通算加入者等期間の区分" ;
+  ns:checked "agreed" ;
+  ns:apiElement "MainProvision-Article_33-Paragraph_1-Item_4" ;
+  ns:sourceAnchor "Mp-Ch_2-Se_5-Ss_2-At_33-Pr_1-It_4" ;
+  ns:readWithParent ("for") ;
+  dcterms:source <https://laws.e-gov.go.jp/law/413AC0000000088/20261201_507AC0000000074#Mp-Ch_2-Se_5-Ss_2-At_33-Pr_1-It_4> ;
+  prov:wasDerivedFrom <https://laws.e-gov.go.jp/api/2/law_data/413AC0000000088_20261201_507AC0000000074?elm=MainProvision-Article_33-Paragraph_1-Item_4> ;
+  schema:duration "P64Y"^^xsd:duration ;
+  oa:hasTarget [
+    a oa:SpecificResource ;
+    oa:hasSource [
+      a schema:CreativeWork ;
+      schema:text "六十三歳以上六十四歳未満の者"@ja ;
+      dcterms:source <https://laws.e-gov.go.jp/law/413AC0000000088/20261201_507AC0000000074#Mp-Ch_2-Se_5-Ss_2-At_33-Pr_1-It_4>
+    ] ;
+    oa:hasSelector [
+      a oa:TextQuoteSelector ;
+      oa:exact "六十四歳" ;
+      oa:prefix "六十三歳以上" ;
+      oa:suffix "未満の者"
+    ], [
+      a oa:TextPositionSelector ;
+      oa:start 6 ;
+      oa:end 10
+    ]
+  ] .
+
+<https://driedsandwich.github.io/jp-law-ages/2027-01-01/law/413AC0000000088#a33-p1-i5-n1>
+  a ns:AgeCondition, oa:Annotation ;
+  schema:isPartOf <https://driedsandwich.github.io/jp-law-ages/2027-01-01/law/413AC0000000088#legislation> ;
+  schema:identifier 2214 ;
+  schema:position 1 ;
+  ns:article "33" ;
+  ns:paragraph "1" ;
+  ns:item "5" ;
+  ns:inTable false ;
+  ns:years 64 ;
+  ns:months 0 ;
+  ns:fullAge false ;
+  ns:relation <https://driedsandwich.github.io/jp-law-ages/ns#atLeast> ;
+  ns:exceptionInSentence false ;
+  ns:aiWho "者" ;
+  ns:aiFor "老齢給付金の支給請求に必要な通算加入者等期間の区分" ;
+  ns:checked "agreed" ;
+  ns:apiElement "MainProvision-Article_33-Paragraph_1-Item_5" ;
+  ns:sourceAnchor "Mp-Ch_2-Se_5-Ss_2-At_33-Pr_1-It_5" ;
+  ns:readWithParent ("for") ;
+  dcterms:source <https://laws.e-gov.go.jp/law/413AC0000000088/20261201_507AC0000000074#Mp-Ch_2-Se_5-Ss_2-At_33-Pr_1-It_5> ;
+  prov:wasDerivedFrom <https://laws.e-gov.go.jp/api/2/law_data/413AC0000000088_20261201_507AC0000000074?elm=MainProvision-Article_33-Paragraph_1-Item_5> ;
+  schema:duration "P64Y"^^xsd:duration ;
+  oa:hasTarget [
+    a oa:SpecificResource ;
+    oa:hasSource [
+      a schema:CreativeWork ;
+      schema:text "六十四歳以上六十五歳未満の者"@ja ;
+      dcterms:source <https://laws.e-gov.go.jp/law/413AC0000000088/20261201_507AC0000000074#Mp-Ch_2-Se_5-Ss_2-At_33-Pr_1-It_5>
+    ] ;
+    oa:hasSelector [
+      a oa:TextQuoteSelector ;
+      oa:exact "六十四歳" ;
+      oa:suffix "以上六十五歳未満の者"
+    ], [
+      a oa:TextPositionSelector ;
+      oa:start 0 ;
+      oa:end 4
+    ]
+  ] .
+
+<https://driedsandwich.github.io/jp-law-ages/2027-01-01/law/413AC0000000088#a33-p1-i5-n2>
+  a ns:AgeCondition, oa:Annotation ;
+  schema:isPartOf <https://driedsandwich.github.io/jp-law-ages/2027-01-01/law/413AC0000000088#legislation> ;
+  schema:identifier 2215 ;
+  schema:position 2 ;
+  ns:article "33" ;
+  ns:paragraph "1" ;
+  ns:item "5" ;
+  ns:inTable false ;
+  ns:years 65 ;
+  ns:months 0 ;
+  ns:fullAge false ;
+  ns:relation <https://driedsandwich.github.io/jp-law-ages/ns#lessThan> ;
+  ns:exceptionInSentence false ;
+  ns:aiWho "者" ;
+  ns:aiFor "老齢給付金の支給請求に必要な通算加入者等期間の区分" ;
+  ns:checked "agreed" ;
+  ns:apiElement "MainProvision-Article_33-Paragraph_1-Item_5" ;
+  ns:sourceAnchor "Mp-Ch_2-Se_5-Ss_2-At_33-Pr_1-It_5" ;
+  ns:readWithParent ("for") ;
+  dcterms:source <https://laws.e-gov.go.jp/law/413AC0000000088/20261201_507AC0000000074#Mp-Ch_2-Se_5-Ss_2-At_33-Pr_1-It_5> ;
+  prov:wasDerivedFrom <https://laws.e-gov.go.jp/api/2/law_data/413AC0000000088_20261201_507AC0000000074?elm=MainProvision-Article_33-Paragraph_1-Item_5> ;
+  schema:duration "P65Y"^^xsd:duration ;
+  oa:hasTarget [
+    a oa:SpecificResource ;
+    oa:hasSource [
+      a schema:CreativeWork ;
+      schema:text "六十四歳以上六十五歳未満の者"@ja ;
+      dcterms:source <https://laws.e-gov.go.jp/law/413AC0000000088/20261201_507AC0000000074#Mp-Ch_2-Se_5-Ss_2-At_33-Pr_1-It_5>
+    ] ;
+    oa:hasSelector [
+      a oa:TextQuoteSelector ;
+      oa:exact "六十五歳" ;
+      oa:prefix "六十四歳以上" ;
+      oa:suffix "未満の者"
+    ], [
+      a oa:TextPositionSelector ;
+      oa:start 6 ;
+      oa:end 10
+    ]
+  ] .
+
+<https://driedsandwich.github.io/jp-law-ages/2027-01-01/law/413AC0000000088#a33-p1-i6-n1>
+  a ns:AgeCondition, oa:Annotation ;
+  schema:isPartOf <https://driedsandwich.github.io/jp-law-ages/2027-01-01/law/413AC0000000088#legislation> ;
+  schema:identifier 2216 ;
+  schema:position 1 ;
+  ns:article "33" ;
+  ns:paragraph "1" ;
+  ns:item "6" ;
+  ns:inTable false ;
+  ns:years 65 ;
+  ns:months 0 ;
+  ns:fullAge false ;
+  ns:relation <https://driedsandwich.github.io/jp-law-ages/ns#atLeast> ;
+  ns:exceptionInSentence false ;
+  ns:aiWho "者" ;
+  ns:aiFor "老齢給付金の支給請求に必要な通算加入者等期間の区分" ;
+  ns:checked "agreed" ;
+  ns:apiElement "MainProvision-Article_33-Paragraph_1-Item_6" ;
+  ns:sourceAnchor "Mp-Ch_2-Se_5-Ss_2-At_33-Pr_1-It_6" ;
+  ns:readWithParent ("for") ;
+  dcterms:source <https://laws.e-gov.go.jp/law/413AC0000000088/20261201_507AC0000000074#Mp-Ch_2-Se_5-Ss_2-At_33-Pr_1-It_6> ;
+  prov:wasDerivedFrom <https://laws.e-gov.go.jp/api/2/law_data/413AC0000000088_20261201_507AC0000000074?elm=MainProvision-Article_33-Paragraph_1-Item_6> ;
+  schema:duration "P65Y"^^xsd:duration ;
+  oa:hasTarget [
+    a oa:SpecificResource ;
+    oa:hasSource [
+      a schema:CreativeWork ;
+      schema:text "六十五歳以上の者"@ja ;
+      dcterms:source <https://laws.e-gov.go.jp/law/413AC0000000088/20261201_507AC0000000074#Mp-Ch_2-Se_5-Ss_2-At_33-Pr_1-It_6>
+    ] ;
+    oa:hasSelector [
+      a oa:TextQuoteSelector ;
+      oa:exact "六十五歳" ;
+      oa:suffix "以上の者"
+    ], [
+      a oa:TextPositionSelector ;
+      oa:start 0 ;
+      oa:end 4
+    ]
+  ] .
+
+<https://driedsandwich.github.io/jp-law-ages/2027-01-01/law/413AC0000000088#a33-p2-n1>
+  a ns:AgeCondition, oa:Annotation ;
+  schema:isPartOf <https://driedsandwich.github.io/jp-law-ages/2027-01-01/law/413AC0000000088#legislation> ;
+  schema:identifier 2217 ;
+  schema:position 1 ;
+  ns:article "33" ;
+  ns:paragraph "2" ;
+  ns:inTable false ;
+  ns:years 60 ;
+  ns:months 0 ;
+  ns:fullAge false ;
+  ns:relation <https://driedsandwich.github.io/jp-law-ages/ns#reached> ;
+  ns:exceptionInSentence false ;
+  ns:aiWho "その者" ;
+  ns:aiFor "通算加入者等期間に合算する期間の末月" ;
+  ns:checked "agreed" ;
+  ns:apiElement "MainProvision-Article_33-Paragraph_2" ;
+  ns:sourceAnchor "Mp-Ch_2-Se_5-Ss_2-At_33-Pr_2" ;
+  dcterms:source <https://laws.e-gov.go.jp/law/413AC0000000088/20261201_507AC0000000074#Mp-Ch_2-Se_5-Ss_2-At_33-Pr_2> ;
+  prov:wasDerivedFrom <https://laws.e-gov.go.jp/api/2/law_data/413AC0000000088_20261201_507AC0000000074?elm=MainProvision-Article_33-Paragraph_2> ;
+  schema:duration "P60Y"^^xsd:duration ;
+  oa:hasTarget [
+    a oa:SpecificResource ;
+    oa:hasSource [
+      a schema:CreativeWork ;
+      schema:text "前項の通算加入者等期間とは、政令で定めるところにより同項に規定する者の次に掲げる期間（その者が六十歳に達した日の前日が属する月以前の期間に限る。）を合算した期間をいう。"@ja ;
+      dcterms:source <https://laws.e-gov.go.jp/law/413AC0000000088/20261201_507AC0000000074#Mp-Ch_2-Se_5-Ss_2-At_33-Pr_2>
+    ] ;
+    oa:hasSelector [
+      a oa:TextQuoteSelector ;
+      oa:exact "六十歳" ;
+      oa:prefix "により同項に規定する者の次に掲げる期間（その者が" ;
+      oa:suffix "に達した日の前日が属する月以前の期間に限る。）を"
+    ], [
+      a oa:TextPositionSelector ;
+      oa:start 47 ;
+      oa:end 50
+    ]
+  ] .
+
+<https://driedsandwich.github.io/jp-law-ages/2027-01-01/law/413AC0000000088#a34-p1-n1>
+  a ns:AgeCondition, oa:Annotation ;
+  schema:isPartOf <https://driedsandwich.github.io/jp-law-ages/2027-01-01/law/413AC0000000088#legislation> ;
+  schema:identifier 2218 ;
+  schema:position 1 ;
+  ns:article "34" ;
+  ns:paragraph "1" ;
+  ns:inTable false ;
+  ns:years 75 ;
+  ns:months 0 ;
+  ns:fullAge false ;
+  ns:relation <https://driedsandwich.github.io/jp-law-ages/ns#reached> ;
+  ns:exceptionInSentence false ;
+  ns:aiWho "その者" ;
+  ns:aiFor "請求していない者への老齢給付金の支給" ;
+  ns:checked "agreed" ;
+  ns:apiElement "MainProvision-Article_34-Paragraph_1" ;
+  ns:sourceAnchor "Mp-Ch_2-Se_5-Ss_2-At_34-Pr_1" ;
+  dcterms:source <https://laws.e-gov.go.jp/law/413AC0000000088/20261201_507AC0000000074#Mp-Ch_2-Se_5-Ss_2-At_34-Pr_1> ;
+  prov:wasDerivedFrom <https://laws.e-gov.go.jp/api/2/law_data/413AC0000000088_20261201_507AC0000000074?elm=MainProvision-Article_34-Paragraph_1> ;
+  schema:duration "P75Y"^^xsd:duration ;
+  oa:hasTarget [
+    a oa:SpecificResource ;
+    oa:hasSource [
+      a schema:CreativeWork ;
+      schema:text "企業型年金加入者又は企業型年金加入者であった者（当該企業型年金に個人別管理資産がある者に限る。）が前条の規定により老齢給付金の支給を請求することなく七十五歳に達したときは、資産管理機関は、その者に、企業型記録関連運営管理機関等の裁定に基づいて、老齢給付金を支給する。"@ja ;
+      dcterms:source <https://laws.e-gov.go.jp/law/413AC0000000088/20261201_507AC0000000074#Mp-Ch_2-Se_5-Ss_2-At_34-Pr_1>
+    ] ;
+    oa:hasSelector [
+      a oa:TextQuoteSelector ;
+      oa:exact "七十五歳" ;
+      oa:prefix "条の規定により老齢給付金の支給を請求することなく" ;
+      oa:suffix "に達したときは、資産管理機関は、その者に、企業型"
+    ], [
+      a oa:TextPositionSelector ;
+      oa:start 74 ;
+      oa:end 78
+    ]
+  ] .
+
+<https://driedsandwich.github.io/jp-law-ages/2027-01-01/law/413AC0000000088#a37-p1-n1>
+  a ns:AgeCondition, oa:Annotation ;
+  schema:isPartOf <https://driedsandwich.github.io/jp-law-ages/2027-01-01/law/413AC0000000088#legislation> ;
+  schema:identifier 2219 ;
+  schema:position 1 ;
+  ns:article "37" ;
+  ns:paragraph "1" ;
+  ns:inTable false ;
+  ns:years 75 ;
+  ns:months 0 ;
+  ns:fullAge false ;
+  ns:relation <https://driedsandwich.github.io/jp-law-ages/ns#lessThan> ;
+  ns:exceptionInSentence false ;
+  ns:aiWho "その者" ;
+  ns:aiFor "障害状態に該当し障害給付金を請求できる期間の終期" ;
+  ns:checked "agreed" ;
+  ns:apiElement "MainProvision-Article_37-Paragraph_1" ;
+  ns:sourceAnchor "Mp-Ch_2-Se_5-Ss_3-At_37-Pr_1" ;
+  dcterms:source <https://laws.e-gov.go.jp/law/413AC0000000088/20261201_507AC0000000074#Mp-Ch_2-Se_5-Ss_3-At_37-Pr_1> ;
+  prov:wasDerivedFrom <https://laws.e-gov.go.jp/api/2/law_data/413AC0000000088_20261201_507AC0000000074?elm=MainProvision-Article_37-Paragraph_1> ;
+  schema:duration "P75Y"^^xsd:duration ;
+  oa:hasTarget [
+    a oa:SpecificResource ;
+    oa:hasSource [
+      a schema:CreativeWork ;
+      schema:text "企業型年金加入者又は企業型年金加入者であった者（当該企業型年金に個人別管理資産がある者に限る。）が、疾病にかかり、又は負傷し、かつ、その疾病又は負傷及びこれらに起因する疾病（以下「傷病」という。）について初めて医師又は歯科医師の診療を受けた日（以下「初診日」という。）から起算して一年六月を経過した日（その期間内にその傷病が治った場合においては、その治った日（その症状が固定し治療の効果が期待できない状態に至った日を含む。）とし、以下「障害認定日」という。）から七十五歳に達する日の前日までの間において、その傷病により政令で定める程度の障害の状態に該当するに至ったときは、その者は、その期間内に企業型記録関連運営管理機関等に障害給付金の支給を請求することができる。"@ja ;
+      dcterms:source <https://laws.e-gov.go.jp/law/413AC0000000088/20261201_507AC0000000074#Mp-Ch_2-Se_5-Ss_3-At_37-Pr_1>
+    ] ;
+    oa:hasSelector [
+      a oa:TextQuoteSelector ;
+      oa:exact "七十五歳" ;
+      oa:prefix "を含む。）とし、以下「障害認定日」という。）から" ;
+      oa:suffix "に達する日の前日までの間において、その傷病により"
+    ], [
+      a oa:TextPositionSelector ;
+      oa:start 231 ;
+      oa:end 235
+    ]
+  ] .
+
+<https://driedsandwich.github.io/jp-law-ages/2027-01-01/law/413AC0000000088#a37-p2-n1>
+  a ns:AgeCondition, oa:Annotation ;
+  schema:isPartOf <https://driedsandwich.github.io/jp-law-ages/2027-01-01/law/413AC0000000088#legislation> ;
+  schema:identifier 2220 ;
+  schema:position 1 ;
+  ns:article "37" ;
+  ns:paragraph "2" ;
+  ns:inTable false ;
+  ns:years 75 ;
+  ns:months 0 ;
+  ns:fullAge false ;
+  ns:relation <https://driedsandwich.github.io/jp-law-ages/ns#lessThan> ;
+  ns:exceptionInSentence false ;
+  ns:aiWho "その者" ;
+  ns:aiFor "併合障害に該当し障害給付金を請求できる期間の終期" ;
+  ns:checked "agreed" ;
+  ns:apiElement "MainProvision-Article_37-Paragraph_2" ;
+  ns:sourceAnchor "Mp-Ch_2-Se_5-Ss_3-At_37-Pr_2" ;
+  dcterms:source <https://laws.e-gov.go.jp/law/413AC0000000088/20261201_507AC0000000074#Mp-Ch_2-Se_5-Ss_3-At_37-Pr_2> ;
+  prov:wasDerivedFrom <https://laws.e-gov.go.jp/api/2/law_data/413AC0000000088_20261201_507AC0000000074?elm=MainProvision-Article_37-Paragraph_2> ;
+  schema:duration "P75Y"^^xsd:duration ;
+  oa:hasTarget [
+    a oa:SpecificResource ;
+    oa:hasSource [
+      a schema:CreativeWork ;
+      schema:text "企業型年金加入者又は企業型年金加入者であった者（当該企業型年金に個人別管理資産がある者に限る。）が、疾病にかかり、又は負傷し、かつ、その傷病（以下この項において「基準傷病」という。）に係る初診日において基準傷病以外の傷病により障害の状態にある場合であって、基準傷病に係る障害認定日から七十五歳に達する日の前日までの間において、初めて、基準傷病による障害と他の障害とを併合して前項の政令で定める程度の障害の状態に該当するに至ったとき（基準傷病の初診日が、基準傷病以外の傷病（基準傷病以外の傷病が二以上ある場合は、基準傷病以外の全ての傷病）の初診日以降であるときに限る。）は、その者は、その期間内に企業型記録関連運営管理機関等に障害給付金の支給を請求することができる。"@ja ;
+      dcterms:source <https://laws.e-gov.go.jp/law/413AC0000000088/20261201_507AC0000000074#Mp-Ch_2-Se_5-Ss_3-At_37-Pr_2>
+    ] ;
+    oa:hasSelector [
+      a oa:TextQuoteSelector ;
+      oa:exact "七十五歳" ;
+      oa:prefix "にある場合であって、基準傷病に係る障害認定日から" ;
+      oa:suffix "に達する日の前日までの間において、初めて、基準傷"
+    ], [
+      a oa:TextPositionSelector ;
+      oa:start 142 ;
+      oa:end 146
+    ]
+  ] .
+
+<https://driedsandwich.github.io/jp-law-ages/2027-01-01/law/413AC0000000088#a54-p2-n1>
+  a ns:AgeCondition, oa:Annotation ;
+  schema:isPartOf <https://driedsandwich.github.io/jp-law-ages/2027-01-01/law/413AC0000000088#legislation> ;
+  schema:identifier 2221 ;
+  schema:position 1 ;
+  ns:article "54" ;
+  ns:paragraph "2" ;
+  ns:inTable false ;
+  ns:years 60 ;
+  ns:months 0 ;
+  ns:fullAge false ;
+  ns:relation <https://driedsandwich.github.io/jp-law-ages/ns#reached> ;
+  ns:exceptionInSentence false ;
+  ns:aiWho "当該企業型年金加入者" ;
+  ns:aiFor "通算加入者等期間に算入する使用期間の末月" ;
+  ns:checked "agreed" ;
+  ns:apiElement "MainProvision-Article_54-Paragraph_2" ;
+  ns:sourceAnchor "Mp-Ch_2-Se_8-At_54-Pr_2" ;
+  dcterms:source <https://laws.e-gov.go.jp/law/413AC0000000088/20261201_507AC0000000074#Mp-Ch_2-Se_8-At_54-Pr_2> ;
+  prov:wasDerivedFrom <https://laws.e-gov.go.jp/api/2/law_data/413AC0000000088_20261201_507AC0000000074?elm=MainProvision-Article_54-Paragraph_2> ;
+  schema:duration "P60Y"^^xsd:duration ;
+  oa:hasTarget [
+    a oa:SpecificResource ;
+    oa:hasSource [
+      a schema:CreativeWork ;
+      schema:text "前項の規定により資産管理機関が資産の移換を受けたときは、各企業型年金加入者が当該実施事業所の事業主に使用された期間（当該企業型年金加入者が六十歳に達した日の前日が属する月以前の期間に限る。）その他これに準ずる期間のうち政令で定めるものは、当該企業型年金加入者に係る第三十三条第一項の通算加入者等期間に算入するものとする。"@ja ;
+      dcterms:source <https://laws.e-gov.go.jp/law/413AC0000000088/20261201_507AC0000000074#Mp-Ch_2-Se_8-At_54-Pr_2>
+    ] ;
+    oa:hasSelector [
+      a oa:TextQuoteSelector ;
+      oa:exact "六十歳" ;
+      oa:prefix "の事業主に使用された期間（当該企業型年金加入者が" ;
+      oa:suffix "に達した日の前日が属する月以前の期間に限る。）そ"
+    ], [
+      a oa:TextPositionSelector ;
+      oa:start 69 ;
+      oa:end 72
+    ]
+  ] .
+
+<https://driedsandwich.github.io/jp-law-ages/2027-01-01/law/413AC0000000088#a54_2-p2-n1>
+  a ns:AgeCondition, oa:Annotation ;
+  schema:isPartOf <https://driedsandwich.github.io/jp-law-ages/2027-01-01/law/413AC0000000088#legislation> ;
+  schema:identifier 2222 ;
+  schema:position 1 ;
+  ns:article "54_2" ;
+  ns:paragraph "2" ;
+  ns:inTable false ;
+  ns:years 60 ;
+  ns:months 0 ;
+  ns:fullAge false ;
+  ns:relation <https://driedsandwich.github.io/jp-law-ages/ns#reached> ;
+  ns:exceptionInSentence false ;
+  ns:aiWho "当該企業型年金加入者" ;
+  ns:aiFor "通算加入者等期間に算入する使用期間の末月" ;
+  ns:checked "agreed" ;
+  ns:apiElement "MainProvision-Article_54_2-Paragraph_2" ;
+  ns:sourceAnchor "Mp-Ch_2-Se_8-At_54_2-Pr_2" ;
+  dcterms:source <https://laws.e-gov.go.jp/law/413AC0000000088/20261201_507AC0000000074#Mp-Ch_2-Se_8-At_54_2-Pr_2> ;
+  prov:wasDerivedFrom <https://laws.e-gov.go.jp/api/2/law_data/413AC0000000088_20261201_507AC0000000074?elm=MainProvision-Article_54_2-Paragraph_2> ;
+  schema:duration "P60Y"^^xsd:duration ;
+  oa:hasTarget [
+    a oa:SpecificResource ;
+    oa:hasSource [
+      a schema:CreativeWork ;
+      schema:text "前項の規定により資産管理機関が脱退一時金相当額等の移換を受けたときは、各企業型年金加入者等が当該確定給付企業年金の実施事業所の事業主に使用された期間（当該企業型年金加入者が六十歳に達した日の前日が属する月以前の期間に限る。）その他これに準ずる期間のうち政令で定めるものは、当該企業型年金加入者等に係る第三十三条第一項の通算加入者等期間に算入するものとする。"@ja ;
+      dcterms:source <https://laws.e-gov.go.jp/law/413AC0000000088/20261201_507AC0000000074#Mp-Ch_2-Se_8-At_54_2-Pr_2>
+    ] ;
+    oa:hasSelector [
+      a oa:TextQuoteSelector ;
+      oa:exact "六十歳" ;
+      oa:prefix "の事業主に使用された期間（当該企業型年金加入者が" ;
+      oa:suffix "に達した日の前日が属する月以前の期間に限る。）そ"
+    ], [
+      a oa:TextPositionSelector ;
+      oa:start 86 ;
+      oa:end 89
+    ]
+  ] .
+
+<https://driedsandwich.github.io/jp-law-ages/2027-01-01/law/413AC0000000088#a62-p1-i5-n1>
+  a ns:AgeCondition, oa:Annotation ;
+  schema:isPartOf <https://driedsandwich.github.io/jp-law-ages/2027-01-01/law/413AC0000000088#legislation> ;
+  schema:identifier 2223 ;
+  schema:position 1 ;
+  ns:article "62" ;
+  ns:paragraph "1" ;
+  ns:item "5" ;
+  ns:inTable false ;
+  ns:years 60 ;
+  ns:months 0 ;
+  ns:fullAge false ;
+  ns:relation <https://driedsandwich.github.io/jp-law-ages/ns#atLeast> ;
+  ns:exceptionInSentence true ;
+  ns:aiWho "者" ;
+  ns:aiFor "連合会に申し出て個人型年金加入者となれるか" ;
+  ns:checked "agreed" ;
+  ns:apiElement "MainProvision-Article_62-Paragraph_1-Item_5" ;
+  ns:sourceAnchor "Mp-Ch_3-Se_2-At_62-Pr_1-It_5" ;
+  ns:readWithParent ("for") ;
+  dcterms:source <https://laws.e-gov.go.jp/law/413AC0000000088/20261201_507AC0000000074#Mp-Ch_3-Se_2-At_62-Pr_1-It_5> ;
+  prov:wasDerivedFrom <https://laws.e-gov.go.jp/api/2/law_data/413AC0000000088_20261201_507AC0000000074?elm=MainProvision-Article_62-Paragraph_1-Item_5> ;
+  schema:duration "P60Y"^^xsd:duration ;
+  oa:hasTarget [
+    a oa:SpecificResource ;
+    oa:hasSource [
+      a schema:CreativeWork ;
+      schema:text "前各号に掲げる者に該当しない六十歳以上七十歳未満の者であって、申出の日の前日において個人型年金加入者であったもの若しくは個人型年金運用指図者であったもの、第八十二条第一項の規定による個人別管理資産の移換の申出をしたもの、確定給付企業年金法第八十二条の三第一項の規定による脱退一時金相当額の移換の申出をしようとするもの、同法第八十二条の四第一項の規定による残余財産（同法第八十九条第六項に規定する残余財産をいう。以下同じ。）の移換の申出をしようとするもの又は同法第九十一条の二十八第一項の規定による積立金の移換の申出をしようとするもの（企業型掛金拠出者等を除く。）"@ja ;
+      dcterms:source <https://laws.e-gov.go.jp/law/413AC0000000088/20261201_507AC0000000074#Mp-Ch_3-Se_2-At_62-Pr_1-It_5>
+    ] ;
+    oa:hasSelector [
+      a oa:TextQuoteSelector ;
+      oa:exact "六十歳" ;
+      oa:prefix "前各号に掲げる者に該当しない" ;
+      oa:suffix "以上七十歳未満の者であって、申出の日の前日におい"
+    ], [
+      a oa:TextPositionSelector ;
+      oa:start 14 ;
+      oa:end 17
+    ]
+  ] .
+
+<https://driedsandwich.github.io/jp-law-ages/2027-01-01/law/413AC0000000088#a62-p1-i5-n2>
+  a ns:AgeCondition, oa:Annotation ;
+  schema:isPartOf <https://driedsandwich.github.io/jp-law-ages/2027-01-01/law/413AC0000000088#legislation> ;
+  schema:identifier 2224 ;
+  schema:position 2 ;
+  ns:article "62" ;
+  ns:paragraph "1" ;
+  ns:item "5" ;
+  ns:inTable false ;
+  ns:years 70 ;
+  ns:months 0 ;
+  ns:fullAge false ;
+  ns:relation <https://driedsandwich.github.io/jp-law-ages/ns#lessThan> ;
+  ns:exceptionInSentence true ;
+  ns:aiWho "者" ;
+  ns:aiFor "連合会に申し出て個人型年金加入者となれるか" ;
+  ns:checked "agreed" ;
+  ns:apiElement "MainProvision-Article_62-Paragraph_1-Item_5" ;
+  ns:sourceAnchor "Mp-Ch_3-Se_2-At_62-Pr_1-It_5" ;
+  ns:readWithParent ("for") ;
+  dcterms:source <https://laws.e-gov.go.jp/law/413AC0000000088/20261201_507AC0000000074#Mp-Ch_3-Se_2-At_62-Pr_1-It_5> ;
+  prov:wasDerivedFrom <https://laws.e-gov.go.jp/api/2/law_data/413AC0000000088_20261201_507AC0000000074?elm=MainProvision-Article_62-Paragraph_1-Item_5> ;
+  schema:duration "P70Y"^^xsd:duration ;
+  oa:hasTarget [
+    a oa:SpecificResource ;
+    oa:hasSource [
+      a schema:CreativeWork ;
+      schema:text "前各号に掲げる者に該当しない六十歳以上七十歳未満の者であって、申出の日の前日において個人型年金加入者であったもの若しくは個人型年金運用指図者であったもの、第八十二条第一項の規定による個人別管理資産の移換の申出をしたもの、確定給付企業年金法第八十二条の三第一項の規定による脱退一時金相当額の移換の申出をしようとするもの、同法第八十二条の四第一項の規定による残余財産（同法第八十九条第六項に規定する残余財産をいう。以下同じ。）の移換の申出をしようとするもの又は同法第九十一条の二十八第一項の規定による積立金の移換の申出をしようとするもの（企業型掛金拠出者等を除く。）"@ja ;
+      dcterms:source <https://laws.e-gov.go.jp/law/413AC0000000088/20261201_507AC0000000074#Mp-Ch_3-Se_2-At_62-Pr_1-It_5>
+    ] ;
+    oa:hasSelector [
+      a oa:TextQuoteSelector ;
+      oa:exact "七十歳" ;
+      oa:prefix "前各号に掲げる者に該当しない六十歳以上" ;
+      oa:suffix "未満の者であって、申出の日の前日において個人型年"
+    ], [
+      a oa:TextPositionSelector ;
+      oa:start 19 ;
+      oa:end 22
+    ]
+  ] .
+
+<https://driedsandwich.github.io/jp-law-ages/2027-01-01/law/413AC0000000088#a62-p4-i3-n1>
+  a ns:AgeCondition, oa:Annotation ;
+  schema:isPartOf <https://driedsandwich.github.io/jp-law-ages/2027-01-01/law/413AC0000000088#legislation> ;
+  schema:identifier 2225 ;
+  schema:position 1 ;
+  ns:article "62" ;
+  ns:paragraph "4" ;
+  ns:item "3" ;
+  ns:inTable false ;
+  ns:years 70 ;
+  ns:months 0 ;
+  ns:fullAge false ;
+  ns:relation <https://driedsandwich.github.io/jp-law-ages/ns#reached> ;
+  ns:exceptionInSentence false ;
+  ns:aiWho "第五号加入者" ;
+  ns:aiFor "個人型年金加入者の資格を喪失する日" ;
+  ns:checked "agreed" ;
+  ns:apiElement "MainProvision-Article_62-Paragraph_4-Item_3" ;
+  ns:sourceAnchor "Mp-Ch_3-Se_2-At_62-Pr_4-It_3" ;
+  ns:readWithParent ("for") ;
+  dcterms:source <https://laws.e-gov.go.jp/law/413AC0000000088/20261201_507AC0000000074#Mp-Ch_3-Se_2-At_62-Pr_4-It_3> ;
+  prov:wasDerivedFrom <https://laws.e-gov.go.jp/api/2/law_data/413AC0000000088_20261201_507AC0000000074?elm=MainProvision-Article_62-Paragraph_4-Item_3> ;
+  schema:duration "P70Y"^^xsd:duration ;
+  oa:hasTarget [
+    a oa:SpecificResource ;
+    oa:hasSource [
+      a schema:CreativeWork ;
+      schema:text "第五号加入者が七十歳に達したとき。"@ja ;
+      dcterms:source <https://laws.e-gov.go.jp/law/413AC0000000088/20261201_507AC0000000074#Mp-Ch_3-Se_2-At_62-Pr_4-It_3>
+    ] ;
+    oa:hasSelector [
+      a oa:TextQuoteSelector ;
+      oa:exact "七十歳" ;
+      oa:prefix "第五号加入者が" ;
+      oa:suffix "に達したとき。"
+    ], [
+      a oa:TextPositionSelector ;
+      oa:start 7 ;
+      oa:end 10
+    ]
+  ] .
+
+<https://driedsandwich.github.io/jp-law-ages/2027-01-01/law/413AC0000000088#a74_2-p2-n1>
+  a ns:AgeCondition, oa:Annotation ;
+  schema:isPartOf <https://driedsandwich.github.io/jp-law-ages/2027-01-01/law/413AC0000000088#legislation> ;
+  schema:identifier 2226 ;
+  schema:position 1 ;
+  ns:article "74_2" ;
+  ns:paragraph "2" ;
+  ns:inTable false ;
+  ns:years 60 ;
+  ns:months 0 ;
+  ns:fullAge false ;
+  ns:relation <https://driedsandwich.github.io/jp-law-ages/ns#reached> ;
+  ns:exceptionInSentence false ;
+  ns:aiWho "当該個人型年金加入者" ;
+  ns:aiFor "通算加入者等期間に算入する期間の末月" ;
+  ns:checked "agreed" ;
+  ns:apiElement "MainProvision-Article_74_2-Paragraph_2" ;
+  ns:sourceAnchor "Mp-Ch_3-Se_6-At_74_2-Pr_2" ;
+  dcterms:source <https://laws.e-gov.go.jp/law/413AC0000000088/20261201_507AC0000000074#Mp-Ch_3-Se_6-At_74_2-Pr_2> ;
+  prov:wasDerivedFrom <https://laws.e-gov.go.jp/api/2/law_data/413AC0000000088_20261201_507AC0000000074?elm=MainProvision-Article_74_2-Paragraph_2> ;
+  schema:duration "P60Y"^^xsd:duration ;
+  oa:hasTarget [
+    a oa:SpecificResource ;
+    oa:hasSource [
+      a schema:CreativeWork ;
+      schema:text "前項の規定により連合会が脱退一時金相当額等又は残余財産の移換を受けたときは、各個人型年金加入者等が当該確定給付企業年金の実施事業所の事業主に使用された期間その他これに準ずる期間（当該個人型年金加入者が六十歳に達した日の前日が属する月以前の期間に限る。）として政令で定めるものは、当該個人型年金加入者等に係る第七十三条の規定により準用する第三十三条第一項の通算加入者等期間に算入するものとする。"@ja ;
+      dcterms:source <https://laws.e-gov.go.jp/law/413AC0000000088/20261201_507AC0000000074#Mp-Ch_3-Se_6-At_74_2-Pr_2>
+    ] ;
+    oa:hasSelector [
+      a oa:TextQuoteSelector ;
+      oa:exact "六十歳" ;
+      oa:prefix "間その他これに準ずる期間（当該個人型年金加入者が" ;
+      oa:suffix "に達した日の前日が属する月以前の期間に限る。）と"
+    ], [
+      a oa:TextPositionSelector ;
+      oa:start 100 ;
+      oa:end 103
+    ]
+  ] .
+

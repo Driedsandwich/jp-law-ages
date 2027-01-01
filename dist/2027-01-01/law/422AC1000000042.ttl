@@ -1,0 +1,166 @@
+@prefix schema: <https://schema.org/> .
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix dcat: <http://www.w3.org/ns/dcat#> .
+@prefix prov: <http://www.w3.org/ns/prov#> .
+@prefix oa: <http://www.w3.org/ns/oa#> .
+@prefix skos: <http://www.w3.org/2004/02/skos/core#> .
+@prefix eli: <http://data.europa.eu/eli/ontology#> .
+@prefix rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+@prefix sh: <http://www.w3.org/ns/shacl#> .
+@prefix ns: <https://driedsandwich.github.io/jp-law-ages/ns#> .
+
+<https://driedsandwich.github.io/jp-law-ages/2027-01-01/law/422AC1000000042>
+  a schema:WebPage ;
+  dcterms:source <https://laws.e-gov.go.jp/> ;
+  dcterms:license <https://creativecommons.org/licenses/by/4.0/> ;
+  dcterms:rights "出典：e-Gov 法令検索（https://laws.e-gov.go.jp/）の法令データ、公共データ利用規約（第1.0版）。条文から年齢の条件を取り出して加工したのは、この作品の作者です。"@ja, "データは CC BY 4.0（https://creativecommons.org/licenses/by/4.0/）。"@ja, "プログラムは MIT。"@ja ;
+  dcterms:description "法律の本則だけ。附則・別表・政令・省令・「成年」のように歳の字を使わない書き方は入っていない。"@ja ;
+  schema:name "ＰＴＡ・青少年教育団体共済法"@ja ;
+  schema:mainEntity <https://driedsandwich.github.io/jp-law-ages/2027-01-01/law/422AC1000000042#legislation> .
+
+<https://driedsandwich.github.io/jp-law-ages/2027-01-01/law/422AC1000000042#legislation>
+  a schema:Legislation ;
+  schema:legislationIdentifier "422AC1000000042" ;
+  schema:url <https://driedsandwich.github.io/jp-law-ages/2027-01-01/law/422AC1000000042> ;
+  schema:name "ＰＴＡ・青少年教育団体共済法"@ja ;
+  schema:identifier "平成二十二年法律第四十二号" ;
+  schema:version "422AC1000000042_20200401_429AC0000000045" ;
+  eli:first_date_entry_in_force "2020-04-01"^^xsd:date .
+
+<https://driedsandwich.github.io/jp-law-ages/2027-01-01/law/422AC1000000042.json>
+  a dcat:Distribution ;
+  dcterms:source <https://laws.e-gov.go.jp/> ;
+  dcterms:license <https://creativecommons.org/licenses/by/4.0/> ;
+  dcterms:rights "出典：e-Gov 法令検索（https://laws.e-gov.go.jp/）の法令データ、公共データ利用規約（第1.0版）。条文から年齢の条件を取り出して加工したのは、この作品の作者です。"@ja, "データは CC BY 4.0（https://creativecommons.org/licenses/by/4.0/）。"@ja, "プログラムは MIT。"@ja ;
+  dcterms:description "法律の本則だけ。附則・別表・政令・省令・「成年」のように歳の字を使わない書き方は入っていない。"@ja ;
+  dcterms:title "JSON"@ja ;
+  dcat:downloadURL <https://driedsandwich.github.io/jp-law-ages/2027-01-01/law/422AC1000000042.json> ;
+  dcat:mediaType <https://www.iana.org/assignments/media-types/application/json> .
+
+<https://driedsandwich.github.io/jp-law-ages/2027-01-01/law/422AC1000000042.jsonld>
+  a dcat:Distribution ;
+  dcterms:source <https://laws.e-gov.go.jp/> ;
+  dcterms:license <https://creativecommons.org/licenses/by/4.0/> ;
+  dcterms:rights "出典：e-Gov 法令検索（https://laws.e-gov.go.jp/）の法令データ、公共データ利用規約（第1.0版）。条文から年齢の条件を取り出して加工したのは、この作品の作者です。"@ja, "データは CC BY 4.0（https://creativecommons.org/licenses/by/4.0/）。"@ja, "プログラムは MIT。"@ja ;
+  dcterms:description "法律の本則だけ。附則・別表・政令・省令・「成年」のように歳の字を使わない書き方は入っていない。"@ja ;
+  dcterms:title "JSON-LD"@ja ;
+  dcat:downloadURL <https://driedsandwich.github.io/jp-law-ages/2027-01-01/law/422AC1000000042.jsonld> ;
+  dcat:mediaType <https://www.iana.org/assignments/media-types/application/ld+json> .
+
+<https://driedsandwich.github.io/jp-law-ages/2027-01-01/law/422AC1000000042.ttl>
+  a dcat:Distribution ;
+  dcterms:source <https://laws.e-gov.go.jp/> ;
+  dcterms:license <https://creativecommons.org/licenses/by/4.0/> ;
+  dcterms:rights "出典：e-Gov 法令検索（https://laws.e-gov.go.jp/）の法令データ、公共データ利用規約（第1.0版）。条文から年齢の条件を取り出して加工したのは、この作品の作者です。"@ja, "データは CC BY 4.0（https://creativecommons.org/licenses/by/4.0/）。"@ja, "プログラムは MIT。"@ja ;
+  dcterms:description "法律の本則だけ。附則・別表・政令・省令・「成年」のように歳の字を使わない書き方は入っていない。"@ja ;
+  dcterms:title "Turtle"@ja ;
+  dcat:downloadURL <https://driedsandwich.github.io/jp-law-ages/2027-01-01/law/422AC1000000042.ttl> ;
+  dcat:mediaType <https://www.iana.org/assignments/media-types/text/turtle> .
+
+<https://driedsandwich.github.io/jp-law-ages/ns#relations>
+  a skos:ConceptScheme ;
+  skos:prefLabel "比べ方"@ja ;
+  skos:definition "比べ方は条文の文言の型による分類です。誕生日の前日に年齢に達するかなど、法的な当てはめはしていません。"@ja .
+
+<https://driedsandwich.github.io/jp-law-ages/ns#lessThan>
+  a skos:Concept ;
+  skos:prefLabel "未満・満たない"@ja ;
+  skos:notation "lessThan" ;
+  skos:inScheme <https://driedsandwich.github.io/jp-law-ages/ns#relations> .
+
+<https://driedsandwich.github.io/jp-law-ages/ns#atLeast>
+  a skos:Concept ;
+  skos:prefLabel "以上"@ja ;
+  skos:notation "atLeast" ;
+  skos:inScheme <https://driedsandwich.github.io/jp-law-ages/ns#relations> .
+
+<https://driedsandwich.github.io/jp-law-ages/ns#reached>
+  a skos:Concept ;
+  skos:prefLabel "達した・達するまで"@ja ;
+  skos:notation "reached" ;
+  skos:inScheme <https://driedsandwich.github.io/jp-law-ages/ns#relations> .
+
+<https://driedsandwich.github.io/jp-law-ages/ns#fiscalYearEndAfterReaching>
+  a skos:Concept ;
+  skos:prefLabel "達した日より後の最初の三月三十一日まで"@ja ;
+  skos:notation "fiscalYearEndAfterReaching" ;
+  skos:inScheme <https://driedsandwich.github.io/jp-law-ages/ns#relations> .
+
+<https://driedsandwich.github.io/jp-law-ages/ns#turning>
+  a skos:Concept ;
+  skos:prefLabel "その年のうちに達する"@ja ;
+  skos:notation "turning" ;
+  skos:inScheme <https://driedsandwich.github.io/jp-law-ages/ns#relations> .
+
+<https://driedsandwich.github.io/jp-law-ages/ns#atMost>
+  a skos:Concept ;
+  skos:prefLabel "以下"@ja ;
+  skos:notation "atMost" ;
+  skos:inScheme <https://driedsandwich.github.io/jp-law-ages/ns#relations> .
+
+<https://driedsandwich.github.io/jp-law-ages/ns#exact>
+  a skos:Concept ;
+  skos:prefLabel "ちょうど"@ja ;
+  skos:notation "exact" ;
+  skos:inScheme <https://driedsandwich.github.io/jp-law-ages/ns#relations> .
+
+<https://driedsandwich.github.io/jp-law-ages/ns#moreThan>
+  a skos:Concept ;
+  skos:prefLabel "超える"@ja ;
+  skos:notation "moreThan" ;
+  skos:inScheme <https://driedsandwich.github.io/jp-law-ages/ns#relations> .
+
+<https://driedsandwich.github.io/jp-law-ages/ns#upTo>
+  a skos:Concept ;
+  skos:prefLabel "まで"@ja ;
+  skos:notation "upTo" ;
+  skos:inScheme <https://driedsandwich.github.io/jp-law-ages/ns#relations> .
+
+<https://driedsandwich.github.io/jp-law-ages/ns#unclassified>
+  a skos:Concept ;
+  skos:prefLabel "決められない"@ja ;
+  skos:notation "unclassified" ;
+  skos:inScheme <https://driedsandwich.github.io/jp-law-ages/ns#relations> .
+
+<https://driedsandwich.github.io/jp-law-ages/2027-01-01/law/422AC1000000042#a2-p2-n1>
+  a ns:AgeCondition, oa:Annotation ;
+  schema:isPartOf <https://driedsandwich.github.io/jp-law-ages/2027-01-01/law/422AC1000000042#legislation> ;
+  schema:identifier 2389 ;
+  schema:position 1 ;
+  ns:article "2" ;
+  ns:paragraph "2" ;
+  ns:inTable false ;
+  ns:years 18 ;
+  ns:months 0 ;
+  ns:fullAge false ;
+  ns:relation <https://driedsandwich.github.io/jp-law-ages/ns#atMost> ;
+  ns:exceptionInSentence false ;
+  ns:aiWho "青少年" ;
+  ns:aiFor "青少年の定義" ;
+  ns:checked "agreed" ;
+  ns:apiElement "MainProvision-Article_2-Paragraph_2" ;
+  ns:sourceAnchor "Mp-Ch_1-At_2-Pr_2" ;
+  dcterms:source <https://laws.e-gov.go.jp/law/422AC1000000042/20200401_429AC0000000045#Mp-Ch_1-At_2-Pr_2> ;
+  prov:wasDerivedFrom <https://laws.e-gov.go.jp/api/2/law_data/422AC1000000042_20200401_429AC0000000045?elm=MainProvision-Article_2-Paragraph_2> ;
+  schema:duration "P18Y"^^xsd:duration ;
+  oa:hasTarget [
+    a oa:SpecificResource ;
+    oa:hasSource [
+      a schema:CreativeWork ;
+      schema:text "この法律において「青少年教育団体」とは、青少年（おおむね十八歳以下の者をいう。以下同じ。）の体験活動その他青少年の健全な育成を目的とする活動を行う社会教育関係団体（社会教育法（昭和二十四年法律第二百七号）第十条に規定する社会教育関係団体をいう。）又はその連合体をいう。"@ja ;
+      dcterms:source <https://laws.e-gov.go.jp/law/422AC1000000042/20200401_429AC0000000045#Mp-Ch_1-At_2-Pr_2>
+    ] ;
+    oa:hasSelector [
+      a oa:TextQuoteSelector ;
+      oa:exact "十八歳" ;
+      oa:prefix "において「青少年教育団体」とは、青少年（おおむね" ;
+      oa:suffix "以下の者をいう。以下同じ。）の体験活動その他青少"
+    ], [
+      a oa:TextPositionSelector ;
+      oa:start 28 ;
+      oa:end 31
+    ]
+  ] .
+

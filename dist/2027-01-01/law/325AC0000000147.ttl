@@ -1,0 +1,408 @@
+@prefix schema: <https://schema.org/> .
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix dcat: <http://www.w3.org/ns/dcat#> .
+@prefix prov: <http://www.w3.org/ns/prov#> .
+@prefix oa: <http://www.w3.org/ns/oa#> .
+@prefix skos: <http://www.w3.org/2004/02/skos/core#> .
+@prefix eli: <http://data.europa.eu/eli/ontology#> .
+@prefix rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+@prefix sh: <http://www.w3.org/ns/shacl#> .
+@prefix ns: <https://driedsandwich.github.io/jp-law-ages/ns#> .
+
+<https://driedsandwich.github.io/jp-law-ages/2027-01-01/law/325AC0000000147>
+  a schema:WebPage ;
+  dcterms:source <https://laws.e-gov.go.jp/> ;
+  dcterms:license <https://creativecommons.org/licenses/by/4.0/> ;
+  dcterms:rights "出典：e-Gov 法令検索（https://laws.e-gov.go.jp/）の法令データ、公共データ利用規約（第1.0版）。条文から年齢の条件を取り出して加工したのは、この作品の作者です。"@ja, "データは CC BY 4.0（https://creativecommons.org/licenses/by/4.0/）。"@ja, "プログラムは MIT。"@ja ;
+  dcterms:description "法律の本則だけ。附則・別表・政令・省令・「成年」のように歳の字を使わない書き方は入っていない。"@ja ;
+  schema:name "国籍法"@ja ;
+  schema:mainEntity <https://driedsandwich.github.io/jp-law-ages/2027-01-01/law/325AC0000000147#legislation> .
+
+<https://driedsandwich.github.io/jp-law-ages/2027-01-01/law/325AC0000000147#legislation>
+  a schema:Legislation ;
+  schema:legislationIdentifier "325AC0000000147" ;
+  schema:url <https://driedsandwich.github.io/jp-law-ages/2027-01-01/law/325AC0000000147> ;
+  schema:name "国籍法"@ja ;
+  schema:identifier "昭和二十五年法律第百四十七号" ;
+  schema:version "325AC0000000147_20250601_504AC0000000068" ;
+  eli:first_date_entry_in_force "2025-06-01"^^xsd:date .
+
+<https://driedsandwich.github.io/jp-law-ages/2027-01-01/law/325AC0000000147.json>
+  a dcat:Distribution ;
+  dcterms:source <https://laws.e-gov.go.jp/> ;
+  dcterms:license <https://creativecommons.org/licenses/by/4.0/> ;
+  dcterms:rights "出典：e-Gov 法令検索（https://laws.e-gov.go.jp/）の法令データ、公共データ利用規約（第1.0版）。条文から年齢の条件を取り出して加工したのは、この作品の作者です。"@ja, "データは CC BY 4.0（https://creativecommons.org/licenses/by/4.0/）。"@ja, "プログラムは MIT。"@ja ;
+  dcterms:description "法律の本則だけ。附則・別表・政令・省令・「成年」のように歳の字を使わない書き方は入っていない。"@ja ;
+  dcterms:title "JSON"@ja ;
+  dcat:downloadURL <https://driedsandwich.github.io/jp-law-ages/2027-01-01/law/325AC0000000147.json> ;
+  dcat:mediaType <https://www.iana.org/assignments/media-types/application/json> .
+
+<https://driedsandwich.github.io/jp-law-ages/2027-01-01/law/325AC0000000147.jsonld>
+  a dcat:Distribution ;
+  dcterms:source <https://laws.e-gov.go.jp/> ;
+  dcterms:license <https://creativecommons.org/licenses/by/4.0/> ;
+  dcterms:rights "出典：e-Gov 法令検索（https://laws.e-gov.go.jp/）の法令データ、公共データ利用規約（第1.0版）。条文から年齢の条件を取り出して加工したのは、この作品の作者です。"@ja, "データは CC BY 4.0（https://creativecommons.org/licenses/by/4.0/）。"@ja, "プログラムは MIT。"@ja ;
+  dcterms:description "法律の本則だけ。附則・別表・政令・省令・「成年」のように歳の字を使わない書き方は入っていない。"@ja ;
+  dcterms:title "JSON-LD"@ja ;
+  dcat:downloadURL <https://driedsandwich.github.io/jp-law-ages/2027-01-01/law/325AC0000000147.jsonld> ;
+  dcat:mediaType <https://www.iana.org/assignments/media-types/application/ld+json> .
+
+<https://driedsandwich.github.io/jp-law-ages/2027-01-01/law/325AC0000000147.ttl>
+  a dcat:Distribution ;
+  dcterms:source <https://laws.e-gov.go.jp/> ;
+  dcterms:license <https://creativecommons.org/licenses/by/4.0/> ;
+  dcterms:rights "出典：e-Gov 法令検索（https://laws.e-gov.go.jp/）の法令データ、公共データ利用規約（第1.0版）。条文から年齢の条件を取り出して加工したのは、この作品の作者です。"@ja, "データは CC BY 4.0（https://creativecommons.org/licenses/by/4.0/）。"@ja, "プログラムは MIT。"@ja ;
+  dcterms:description "法律の本則だけ。附則・別表・政令・省令・「成年」のように歳の字を使わない書き方は入っていない。"@ja ;
+  dcterms:title "Turtle"@ja ;
+  dcat:downloadURL <https://driedsandwich.github.io/jp-law-ages/2027-01-01/law/325AC0000000147.ttl> ;
+  dcat:mediaType <https://www.iana.org/assignments/media-types/text/turtle> .
+
+<https://driedsandwich.github.io/jp-law-ages/ns#relations>
+  a skos:ConceptScheme ;
+  skos:prefLabel "比べ方"@ja ;
+  skos:definition "比べ方は条文の文言の型による分類です。誕生日の前日に年齢に達するかなど、法的な当てはめはしていません。"@ja .
+
+<https://driedsandwich.github.io/jp-law-ages/ns#lessThan>
+  a skos:Concept ;
+  skos:prefLabel "未満・満たない"@ja ;
+  skos:notation "lessThan" ;
+  skos:inScheme <https://driedsandwich.github.io/jp-law-ages/ns#relations> .
+
+<https://driedsandwich.github.io/jp-law-ages/ns#atLeast>
+  a skos:Concept ;
+  skos:prefLabel "以上"@ja ;
+  skos:notation "atLeast" ;
+  skos:inScheme <https://driedsandwich.github.io/jp-law-ages/ns#relations> .
+
+<https://driedsandwich.github.io/jp-law-ages/ns#reached>
+  a skos:Concept ;
+  skos:prefLabel "達した・達するまで"@ja ;
+  skos:notation "reached" ;
+  skos:inScheme <https://driedsandwich.github.io/jp-law-ages/ns#relations> .
+
+<https://driedsandwich.github.io/jp-law-ages/ns#fiscalYearEndAfterReaching>
+  a skos:Concept ;
+  skos:prefLabel "達した日より後の最初の三月三十一日まで"@ja ;
+  skos:notation "fiscalYearEndAfterReaching" ;
+  skos:inScheme <https://driedsandwich.github.io/jp-law-ages/ns#relations> .
+
+<https://driedsandwich.github.io/jp-law-ages/ns#turning>
+  a skos:Concept ;
+  skos:prefLabel "その年のうちに達する"@ja ;
+  skos:notation "turning" ;
+  skos:inScheme <https://driedsandwich.github.io/jp-law-ages/ns#relations> .
+
+<https://driedsandwich.github.io/jp-law-ages/ns#atMost>
+  a skos:Concept ;
+  skos:prefLabel "以下"@ja ;
+  skos:notation "atMost" ;
+  skos:inScheme <https://driedsandwich.github.io/jp-law-ages/ns#relations> .
+
+<https://driedsandwich.github.io/jp-law-ages/ns#exact>
+  a skos:Concept ;
+  skos:prefLabel "ちょうど"@ja ;
+  skos:notation "exact" ;
+  skos:inScheme <https://driedsandwich.github.io/jp-law-ages/ns#relations> .
+
+<https://driedsandwich.github.io/jp-law-ages/ns#moreThan>
+  a skos:Concept ;
+  skos:prefLabel "超える"@ja ;
+  skos:notation "moreThan" ;
+  skos:inScheme <https://driedsandwich.github.io/jp-law-ages/ns#relations> .
+
+<https://driedsandwich.github.io/jp-law-ages/ns#upTo>
+  a skos:Concept ;
+  skos:prefLabel "まで"@ja ;
+  skos:notation "upTo" ;
+  skos:inScheme <https://driedsandwich.github.io/jp-law-ages/ns#relations> .
+
+<https://driedsandwich.github.io/jp-law-ages/ns#unclassified>
+  a skos:Concept ;
+  skos:prefLabel "決められない"@ja ;
+  skos:notation "unclassified" ;
+  skos:inScheme <https://driedsandwich.github.io/jp-law-ages/ns#relations> .
+
+<https://driedsandwich.github.io/jp-law-ages/2027-01-01/law/325AC0000000147#a3-p1-n1>
+  a ns:AgeCondition, oa:Annotation ;
+  schema:isPartOf <https://driedsandwich.github.io/jp-law-ages/2027-01-01/law/325AC0000000147#legislation> ;
+  schema:identifier 281 ;
+  schema:position 1 ;
+  ns:article "3" ;
+  ns:paragraph "1" ;
+  ns:inTable false ;
+  ns:years 18 ;
+  ns:months 0 ;
+  ns:fullAge false ;
+  ns:relation <https://driedsandwich.github.io/jp-law-ages/ns#lessThan> ;
+  ns:exceptionInSentence true ;
+  ns:aiWho "父又は母が認知した子" ;
+  ns:aiFor "届出による日本の国籍の取得の条件" ;
+  ns:checked "agreed" ;
+  ns:apiElement "MainProvision-Article_3-Paragraph_1" ;
+  ns:sourceAnchor "Mp-At_3-Pr_1" ;
+  dcterms:source <https://laws.e-gov.go.jp/law/325AC0000000147/20250601_504AC0000000068#Mp-At_3-Pr_1> ;
+  prov:wasDerivedFrom <https://laws.e-gov.go.jp/api/2/law_data/325AC0000000147_20250601_504AC0000000068?elm=MainProvision-Article_3-Paragraph_1> ;
+  schema:duration "P18Y"^^xsd:duration ;
+  oa:hasTarget [
+    a oa:SpecificResource ;
+    oa:hasSource [
+      a schema:CreativeWork ;
+      schema:text "父又は母が認知した子で十八歳未満のもの（日本国民であつた者を除く。）は、認知をした父又は母が子の出生の時に日本国民であつた場合において、その父又は母が現に日本国民であるとき、又はその死亡の時に日本国民であつたときは、法務大臣に届け出ることによつて、日本の国籍を取得することができる。"@ja ;
+      dcterms:source <https://laws.e-gov.go.jp/law/325AC0000000147/20250601_504AC0000000068#Mp-At_3-Pr_1>
+    ] ;
+    oa:hasSelector [
+      a oa:TextQuoteSelector ;
+      oa:exact "十八歳" ;
+      oa:prefix "父又は母が認知した子で" ;
+      oa:suffix "未満のもの（日本国民であつた者を除く。）は、認知"
+    ], [
+      a oa:TextPositionSelector ;
+      oa:start 11 ;
+      oa:end 14
+    ]
+  ] .
+
+<https://driedsandwich.github.io/jp-law-ages/2027-01-01/law/325AC0000000147#a5-p1-i2-n1>
+  a ns:AgeCondition, oa:Annotation ;
+  schema:isPartOf <https://driedsandwich.github.io/jp-law-ages/2027-01-01/law/325AC0000000147#legislation> ;
+  schema:identifier 282 ;
+  schema:position 1 ;
+  ns:article "5" ;
+  ns:paragraph "1" ;
+  ns:item "2" ;
+  ns:inTable false ;
+  ns:years 18 ;
+  ns:months 0 ;
+  ns:fullAge false ;
+  ns:relation <https://driedsandwich.github.io/jp-law-ages/ns#atLeast> ;
+  ns:exceptionInSentence false ;
+  ns:aiWho "外国人" ;
+  ns:aiFor "帰化許可に必要な年齢の下限" ;
+  ns:checked "agreed" ;
+  ns:apiElement "MainProvision-Article_5-Paragraph_1-Item_2" ;
+  ns:sourceAnchor "Mp-At_5-Pr_1-It_2" ;
+  ns:readWithParent ("who" "for") ;
+  dcterms:source <https://laws.e-gov.go.jp/law/325AC0000000147/20250601_504AC0000000068#Mp-At_5-Pr_1-It_2> ;
+  prov:wasDerivedFrom <https://laws.e-gov.go.jp/api/2/law_data/325AC0000000147_20250601_504AC0000000068?elm=MainProvision-Article_5-Paragraph_1-Item_2> ;
+  schema:duration "P18Y"^^xsd:duration ;
+  oa:hasTarget [
+    a oa:SpecificResource ;
+    oa:hasSource [
+      a schema:CreativeWork ;
+      schema:text "十八歳以上で本国法によつて行為能力を有すること。"@ja ;
+      dcterms:source <https://laws.e-gov.go.jp/law/325AC0000000147/20250601_504AC0000000068#Mp-At_5-Pr_1-It_2>
+    ] ;
+    oa:hasSelector [
+      a oa:TextQuoteSelector ;
+      oa:exact "十八歳" ;
+      oa:suffix "以上で本国法によつて行為能力を有すること。"
+    ], [
+      a oa:TextPositionSelector ;
+      oa:start 0 ;
+      oa:end 3
+    ]
+  ] .
+
+<https://driedsandwich.github.io/jp-law-ages/2027-01-01/law/325AC0000000147#a14-p1-n1>
+  a ns:AgeCondition, oa:Annotation ;
+  schema:isPartOf <https://driedsandwich.github.io/jp-law-ages/2027-01-01/law/325AC0000000147#legislation> ;
+  schema:identifier 283 ;
+  schema:position 1 ;
+  ns:article "14" ;
+  ns:paragraph "1" ;
+  ns:inTable false ;
+  ns:years 18 ;
+  ns:months 0 ;
+  ns:fullAge false ;
+  ns:relation <https://driedsandwich.github.io/jp-law-ages/ns#lessThan> ;
+  ns:exceptionInSentence false ;
+  ns:aiWho "外国の国籍を有する日本国民" ;
+  ns:aiFor "二十歳に達するまでに国籍を選択すべき条件" ;
+  ns:checked "agreed" ;
+  ns:apiElement "MainProvision-Article_14-Paragraph_1" ;
+  ns:sourceAnchor "Mp-At_14-Pr_1" ;
+  dcterms:source <https://laws.e-gov.go.jp/law/325AC0000000147/20250601_504AC0000000068#Mp-At_14-Pr_1> ;
+  prov:wasDerivedFrom <https://laws.e-gov.go.jp/api/2/law_data/325AC0000000147_20250601_504AC0000000068?elm=MainProvision-Article_14-Paragraph_1> ;
+  schema:duration "P18Y"^^xsd:duration ;
+  oa:hasTarget [
+    a oa:SpecificResource ;
+    oa:hasSource [
+      a schema:CreativeWork ;
+      schema:text "外国の国籍を有する日本国民は、外国及び日本の国籍を有することとなつた時が十八歳に達する以前であるときは二十歳に達するまでに、その時が十八歳に達した後であるときはその時から二年以内に、いずれかの国籍を選択しなければならない。"@ja ;
+      dcterms:source <https://laws.e-gov.go.jp/law/325AC0000000147/20250601_504AC0000000068#Mp-At_14-Pr_1>
+    ] ;
+    oa:hasSelector [
+      a oa:TextQuoteSelector ;
+      oa:exact "十八歳" ;
+      oa:prefix "民は、外国及び日本の国籍を有することとなつた時が" ;
+      oa:suffix "に達する以前であるときは二十歳に達するまでに、そ"
+    ], [
+      a oa:TextPositionSelector ;
+      oa:start 36 ;
+      oa:end 39
+    ]
+  ] .
+
+<https://driedsandwich.github.io/jp-law-ages/2027-01-01/law/325AC0000000147#a14-p1-n2>
+  a ns:AgeCondition, oa:Annotation ;
+  schema:isPartOf <https://driedsandwich.github.io/jp-law-ages/2027-01-01/law/325AC0000000147#legislation> ;
+  schema:identifier 284 ;
+  schema:position 2 ;
+  ns:article "14" ;
+  ns:paragraph "1" ;
+  ns:inTable false ;
+  ns:years 20 ;
+  ns:months 0 ;
+  ns:fullAge false ;
+  ns:relation <https://driedsandwich.github.io/jp-law-ages/ns#lessThan> ;
+  ns:exceptionInSentence false ;
+  ns:aiWho "外国の国籍を有する日本国民" ;
+  ns:aiFor "国籍の選択期限" ;
+  ns:checked "agreed" ;
+  ns:apiElement "MainProvision-Article_14-Paragraph_1" ;
+  ns:sourceAnchor "Mp-At_14-Pr_1" ;
+  dcterms:source <https://laws.e-gov.go.jp/law/325AC0000000147/20250601_504AC0000000068#Mp-At_14-Pr_1> ;
+  prov:wasDerivedFrom <https://laws.e-gov.go.jp/api/2/law_data/325AC0000000147_20250601_504AC0000000068?elm=MainProvision-Article_14-Paragraph_1> ;
+  schema:duration "P20Y"^^xsd:duration ;
+  oa:hasTarget [
+    a oa:SpecificResource ;
+    oa:hasSource [
+      a schema:CreativeWork ;
+      schema:text "外国の国籍を有する日本国民は、外国及び日本の国籍を有することとなつた時が十八歳に達する以前であるときは二十歳に達するまでに、その時が十八歳に達した後であるときはその時から二年以内に、いずれかの国籍を選択しなければならない。"@ja ;
+      dcterms:source <https://laws.e-gov.go.jp/law/325AC0000000147/20250601_504AC0000000068#Mp-At_14-Pr_1>
+    ] ;
+    oa:hasSelector [
+      a oa:TextQuoteSelector ;
+      oa:exact "二十歳" ;
+      oa:prefix "ることとなつた時が十八歳に達する以前であるときは" ;
+      oa:suffix "に達するまでに、その時が十八歳に達した後であると"
+    ], [
+      a oa:TextPositionSelector ;
+      oa:start 51 ;
+      oa:end 54
+    ]
+  ] .
+
+<https://driedsandwich.github.io/jp-law-ages/2027-01-01/law/325AC0000000147#a14-p1-n3>
+  a ns:AgeCondition, oa:Annotation ;
+  schema:isPartOf <https://driedsandwich.github.io/jp-law-ages/2027-01-01/law/325AC0000000147#legislation> ;
+  schema:identifier 285 ;
+  schema:position 3 ;
+  ns:article "14" ;
+  ns:paragraph "1" ;
+  ns:inTable false ;
+  ns:years 18 ;
+  ns:months 0 ;
+  ns:fullAge false ;
+  ns:relation <https://driedsandwich.github.io/jp-law-ages/ns#reached> ;
+  ns:exceptionInSentence false ;
+  ns:aiWho "外国の国籍を有する日本国民" ;
+  ns:aiFor "重国籍となつた時から二年以内に国籍を選択すべき条件" ;
+  ns:checked "decided" ;
+  ns:apiElement "MainProvision-Article_14-Paragraph_1" ;
+  ns:sourceAnchor "Mp-At_14-Pr_1" ;
+  dcterms:source <https://laws.e-gov.go.jp/law/325AC0000000147/20250601_504AC0000000068#Mp-At_14-Pr_1> ;
+  prov:wasDerivedFrom <https://laws.e-gov.go.jp/api/2/law_data/325AC0000000147_20250601_504AC0000000068?elm=MainProvision-Article_14-Paragraph_1> ;
+  skos:editorialNote "「達した後」＝達した時点を起点に使う"@ja ;
+  schema:duration "P18Y"^^xsd:duration ;
+  oa:hasTarget [
+    a oa:SpecificResource ;
+    oa:hasSource [
+      a schema:CreativeWork ;
+      schema:text "外国の国籍を有する日本国民は、外国及び日本の国籍を有することとなつた時が十八歳に達する以前であるときは二十歳に達するまでに、その時が十八歳に達した後であるときはその時から二年以内に、いずれかの国籍を選択しなければならない。"@ja ;
+      dcterms:source <https://laws.e-gov.go.jp/law/325AC0000000147/20250601_504AC0000000068#Mp-At_14-Pr_1>
+    ] ;
+    oa:hasSelector [
+      a oa:TextQuoteSelector ;
+      oa:exact "十八歳" ;
+      oa:prefix "る以前であるときは二十歳に達するまでに、その時が" ;
+      oa:suffix "に達した後であるときはその時から二年以内に、いず"
+    ], [
+      a oa:TextPositionSelector ;
+      oa:start 66 ;
+      oa:end 69
+    ]
+  ] .
+
+<https://driedsandwich.github.io/jp-law-ages/2027-01-01/law/325AC0000000147#a17-p1-n1>
+  a ns:AgeCondition, oa:Annotation ;
+  schema:isPartOf <https://driedsandwich.github.io/jp-law-ages/2027-01-01/law/325AC0000000147#legislation> ;
+  schema:identifier 286 ;
+  schema:position 1 ;
+  ns:article "17" ;
+  ns:paragraph "1" ;
+  ns:inTable false ;
+  ns:years 18 ;
+  ns:months 0 ;
+  ns:fullAge false ;
+  ns:relation <https://driedsandwich.github.io/jp-law-ages/ns#lessThan> ;
+  ns:exceptionInSentence false ;
+  ns:aiWho "日本の国籍を失つた者" ;
+  ns:aiFor "届出による日本の国籍の取得の条件" ;
+  ns:checked "agreed" ;
+  ns:apiElement "MainProvision-Article_17-Paragraph_1" ;
+  ns:sourceAnchor "Mp-At_17-Pr_1" ;
+  dcterms:source <https://laws.e-gov.go.jp/law/325AC0000000147/20250601_504AC0000000068#Mp-At_17-Pr_1> ;
+  prov:wasDerivedFrom <https://laws.e-gov.go.jp/api/2/law_data/325AC0000000147_20250601_504AC0000000068?elm=MainProvision-Article_17-Paragraph_1> ;
+  schema:duration "P18Y"^^xsd:duration ;
+  oa:hasTarget [
+    a oa:SpecificResource ;
+    oa:hasSource [
+      a schema:CreativeWork ;
+      schema:text "第十二条の規定により日本の国籍を失つた者で十八歳未満のものは、日本に住所を有するときは、法務大臣に届け出ることによつて、日本の国籍を取得することができる。"@ja ;
+      dcterms:source <https://laws.e-gov.go.jp/law/325AC0000000147/20250601_504AC0000000068#Mp-At_17-Pr_1>
+    ] ;
+    oa:hasSelector [
+      a oa:TextQuoteSelector ;
+      oa:exact "十八歳" ;
+      oa:prefix "第十二条の規定により日本の国籍を失つた者で" ;
+      oa:suffix "未満のものは、日本に住所を有するときは、法務大臣"
+    ], [
+      a oa:TextPositionSelector ;
+      oa:start 21 ;
+      oa:end 24
+    ]
+  ] .
+
+<https://driedsandwich.github.io/jp-law-ages/2027-01-01/law/325AC0000000147#a18-p1-n1>
+  a ns:AgeCondition, oa:Annotation ;
+  schema:isPartOf <https://driedsandwich.github.io/jp-law-ages/2027-01-01/law/325AC0000000147#legislation> ;
+  schema:identifier 287 ;
+  schema:position 1 ;
+  ns:article "18" ;
+  ns:paragraph "1" ;
+  ns:inTable false ;
+  ns:years 15 ;
+  ns:months 0 ;
+  ns:fullAge false ;
+  ns:relation <https://driedsandwich.github.io/jp-law-ages/ns#lessThan> ;
+  ns:exceptionInSentence false ;
+  ns:aiWho "国籍の取得、選択又は離脱をしようとする者" ;
+  ns:aiFor "法定代理人が代わつて届出、申請又は宣言をする条件" ;
+  ns:checked "agreed" ;
+  ns:apiElement "MainProvision-Article_18-Paragraph_1" ;
+  ns:sourceAnchor "Mp-At_18-Pr_1" ;
+  dcterms:source <https://laws.e-gov.go.jp/law/325AC0000000147/20250601_504AC0000000068#Mp-At_18-Pr_1> ;
+  prov:wasDerivedFrom <https://laws.e-gov.go.jp/api/2/law_data/325AC0000000147_20250601_504AC0000000068?elm=MainProvision-Article_18-Paragraph_1> ;
+  schema:duration "P15Y"^^xsd:duration ;
+  oa:hasTarget [
+    a oa:SpecificResource ;
+    oa:hasSource [
+      a schema:CreativeWork ;
+      schema:text "第三条第一項若しくは前条第一項の規定による国籍取得の届出、帰化の許可の申請、選択の宣言又は国籍離脱の届出は、国籍の取得、選択又は離脱をしようとする者が十五歳未満であるときは、法定代理人が代わつてする。"@ja ;
+      dcterms:source <https://laws.e-gov.go.jp/law/325AC0000000147/20250601_504AC0000000068#Mp-At_18-Pr_1>
+    ] ;
+    oa:hasSelector [
+      a oa:TextQuoteSelector ;
+      oa:exact "十五歳" ;
+      oa:prefix "出は、国籍の取得、選択又は離脱をしようとする者が" ;
+      oa:suffix "未満であるときは、法定代理人が代わつてする。"
+    ], [
+      a oa:TextPositionSelector ;
+      oa:start 75 ;
+      oa:end 78
+    ]
+  ] .
+

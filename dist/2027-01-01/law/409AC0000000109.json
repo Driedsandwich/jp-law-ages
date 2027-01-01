@@ -1,0 +1,56 @@
+{
+  "metadata": {
+    "reference_date": "2027-01-01",
+    "attribution": "出典：e-Gov 法令検索（https://laws.e-gov.go.jp/）の法令データ、公共データ利用規約（第1.0版）。条文から年齢の条件を取り出して加工したのは、この作品の作者です。",
+    "source_site": "https://laws.e-gov.go.jp/",
+    "data_license": "https://creativecommons.org/licenses/by/4.0/",
+    "data_notice": "データは CC BY 4.0（https://creativecommons.org/licenses/by/4.0/）。",
+    "scope": "法律の本則だけ。附則・別表・政令・省令・「成年」のように歳の字を使わない書き方は入っていない。",
+    "program_license": "https://opensource.org/license/mit",
+    "program_notice": "プログラムは MIT。"
+  },
+  "law": {
+    "law_id": "409AC0000000109",
+    "law": "財政構造改革の推進に関する特別措置法",
+    "law_num": "平成九年法律第百九号",
+    "in_force_since": "20210401",
+    "revision": "409AC0000000109_20210401_502AC0000000063",
+    "count": 1,
+    "url": "https://driedsandwich.github.io/jp-law-ages/2027-01-01/law/409AC0000000109"
+  },
+  "conditions": [
+    {
+      "no": 2156,
+      "law_id": "409AC0000000109",
+      "law": "財政構造改革の推進に関する特別措置法",
+      "law_num": "平成九年法律第百九号",
+      "in_force_since": "20210401",
+      "article": "10",
+      "paragraph": "1",
+      "item": "3",
+      "in_table": false,
+      "age": 65,
+      "months": 0,
+      "age_text": "六十五歳",
+      "full_age": false,
+      "relation": "atLeast",
+      "start": 9,
+      "end": 13,
+      "sentence": "事業所に使用される六十五歳以上の者に対する年金たる給付の在り方",
+      "role": "condition",
+      "exception_in_sentence": false,
+      "who": "事業所に使用される者",
+      "for": "年金たる給付の在り方の対象",
+      "checked": "agreed",
+      "source": "https://laws.e-gov.go.jp/law/409AC0000000109/20210401_502AC0000000063#Mp-Ch_2-Se_1-At_10-Pr_1-It_3",
+      "elm": "MainProvision-Article_10-Paragraph_1-Item_3",
+      "revision": "409AC0000000109_20210401_502AC0000000063",
+      "anchor": "Mp-Ch_2-Se_1-At_10-Pr_1-It_3",
+      "place_order": 1,
+      "fragment": "a10-p1-i3-n1",
+      "uri": "https://driedsandwich.github.io/jp-law-ages/2027-01-01/law/409AC0000000109#a10-p1-i3-n1",
+      "duration": "P65Y",
+      "api_url": "https://laws.e-gov.go.jp/api/2/law_data/409AC0000000109_20210401_502AC0000000063?elm=MainProvision-Article_10-Paragraph_1-Item_3"
+    }
+  ]
+}

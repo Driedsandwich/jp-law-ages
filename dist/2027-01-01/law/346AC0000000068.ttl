@@ -1,0 +1,607 @@
+@prefix schema: <https://schema.org/> .
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix dcat: <http://www.w3.org/ns/dcat#> .
+@prefix prov: <http://www.w3.org/ns/prov#> .
+@prefix oa: <http://www.w3.org/ns/oa#> .
+@prefix skos: <http://www.w3.org/2004/02/skos/core#> .
+@prefix eli: <http://data.europa.eu/eli/ontology#> .
+@prefix rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+@prefix sh: <http://www.w3.org/ns/shacl#> .
+@prefix ns: <https://driedsandwich.github.io/jp-law-ages/ns#> .
+
+<https://driedsandwich.github.io/jp-law-ages/2027-01-01/law/346AC0000000068>
+  a schema:WebPage ;
+  dcterms:source <https://laws.e-gov.go.jp/> ;
+  dcterms:license <https://creativecommons.org/licenses/by/4.0/> ;
+  dcterms:rights "出典：e-Gov 法令検索（https://laws.e-gov.go.jp/）の法令データ、公共データ利用規約（第1.0版）。条文から年齢の条件を取り出して加工したのは、この作品の作者です。"@ja, "データは CC BY 4.0（https://creativecommons.org/licenses/by/4.0/）。"@ja, "プログラムは MIT。"@ja ;
+  dcterms:description "法律の本則だけ。附則・別表・政令・省令・「成年」のように歳の字を使わない書き方は入っていない。"@ja ;
+  schema:name "高年齢者等の雇用の安定等に関する法律"@ja ;
+  schema:mainEntity <https://driedsandwich.github.io/jp-law-ages/2027-01-01/law/346AC0000000068#legislation> .
+
+<https://driedsandwich.github.io/jp-law-ages/2027-01-01/law/346AC0000000068#legislation>
+  a schema:Legislation ;
+  schema:legislationIdentifier "346AC0000000068" ;
+  schema:url <https://driedsandwich.github.io/jp-law-ages/2027-01-01/law/346AC0000000068> ;
+  schema:name "高年齢者等の雇用の安定等に関する法律"@ja ;
+  schema:identifier "昭和四十六年法律第六十八号" ;
+  schema:version "346AC0000000068_20221001_504AC0000000012" ;
+  eli:first_date_entry_in_force "2022-10-01"^^xsd:date .
+
+<https://driedsandwich.github.io/jp-law-ages/2027-01-01/law/346AC0000000068.json>
+  a dcat:Distribution ;
+  dcterms:source <https://laws.e-gov.go.jp/> ;
+  dcterms:license <https://creativecommons.org/licenses/by/4.0/> ;
+  dcterms:rights "出典：e-Gov 法令検索（https://laws.e-gov.go.jp/）の法令データ、公共データ利用規約（第1.0版）。条文から年齢の条件を取り出して加工したのは、この作品の作者です。"@ja, "データは CC BY 4.0（https://creativecommons.org/licenses/by/4.0/）。"@ja, "プログラムは MIT。"@ja ;
+  dcterms:description "法律の本則だけ。附則・別表・政令・省令・「成年」のように歳の字を使わない書き方は入っていない。"@ja ;
+  dcterms:title "JSON"@ja ;
+  dcat:downloadURL <https://driedsandwich.github.io/jp-law-ages/2027-01-01/law/346AC0000000068.json> ;
+  dcat:mediaType <https://www.iana.org/assignments/media-types/application/json> .
+
+<https://driedsandwich.github.io/jp-law-ages/2027-01-01/law/346AC0000000068.jsonld>
+  a dcat:Distribution ;
+  dcterms:source <https://laws.e-gov.go.jp/> ;
+  dcterms:license <https://creativecommons.org/licenses/by/4.0/> ;
+  dcterms:rights "出典：e-Gov 法令検索（https://laws.e-gov.go.jp/）の法令データ、公共データ利用規約（第1.0版）。条文から年齢の条件を取り出して加工したのは、この作品の作者です。"@ja, "データは CC BY 4.0（https://creativecommons.org/licenses/by/4.0/）。"@ja, "プログラムは MIT。"@ja ;
+  dcterms:description "法律の本則だけ。附則・別表・政令・省令・「成年」のように歳の字を使わない書き方は入っていない。"@ja ;
+  dcterms:title "JSON-LD"@ja ;
+  dcat:downloadURL <https://driedsandwich.github.io/jp-law-ages/2027-01-01/law/346AC0000000068.jsonld> ;
+  dcat:mediaType <https://www.iana.org/assignments/media-types/application/ld+json> .
+
+<https://driedsandwich.github.io/jp-law-ages/2027-01-01/law/346AC0000000068.ttl>
+  a dcat:Distribution ;
+  dcterms:source <https://laws.e-gov.go.jp/> ;
+  dcterms:license <https://creativecommons.org/licenses/by/4.0/> ;
+  dcterms:rights "出典：e-Gov 法令検索（https://laws.e-gov.go.jp/）の法令データ、公共データ利用規約（第1.0版）。条文から年齢の条件を取り出して加工したのは、この作品の作者です。"@ja, "データは CC BY 4.0（https://creativecommons.org/licenses/by/4.0/）。"@ja, "プログラムは MIT。"@ja ;
+  dcterms:description "法律の本則だけ。附則・別表・政令・省令・「成年」のように歳の字を使わない書き方は入っていない。"@ja ;
+  dcterms:title "Turtle"@ja ;
+  dcat:downloadURL <https://driedsandwich.github.io/jp-law-ages/2027-01-01/law/346AC0000000068.ttl> ;
+  dcat:mediaType <https://www.iana.org/assignments/media-types/text/turtle> .
+
+<https://driedsandwich.github.io/jp-law-ages/ns#relations>
+  a skos:ConceptScheme ;
+  skos:prefLabel "比べ方"@ja ;
+  skos:definition "比べ方は条文の文言の型による分類です。誕生日の前日に年齢に達するかなど、法的な当てはめはしていません。"@ja .
+
+<https://driedsandwich.github.io/jp-law-ages/ns#lessThan>
+  a skos:Concept ;
+  skos:prefLabel "未満・満たない"@ja ;
+  skos:notation "lessThan" ;
+  skos:inScheme <https://driedsandwich.github.io/jp-law-ages/ns#relations> .
+
+<https://driedsandwich.github.io/jp-law-ages/ns#atLeast>
+  a skos:Concept ;
+  skos:prefLabel "以上"@ja ;
+  skos:notation "atLeast" ;
+  skos:inScheme <https://driedsandwich.github.io/jp-law-ages/ns#relations> .
+
+<https://driedsandwich.github.io/jp-law-ages/ns#reached>
+  a skos:Concept ;
+  skos:prefLabel "達した・達するまで"@ja ;
+  skos:notation "reached" ;
+  skos:inScheme <https://driedsandwich.github.io/jp-law-ages/ns#relations> .
+
+<https://driedsandwich.github.io/jp-law-ages/ns#fiscalYearEndAfterReaching>
+  a skos:Concept ;
+  skos:prefLabel "達した日より後の最初の三月三十一日まで"@ja ;
+  skos:notation "fiscalYearEndAfterReaching" ;
+  skos:inScheme <https://driedsandwich.github.io/jp-law-ages/ns#relations> .
+
+<https://driedsandwich.github.io/jp-law-ages/ns#turning>
+  a skos:Concept ;
+  skos:prefLabel "その年のうちに達する"@ja ;
+  skos:notation "turning" ;
+  skos:inScheme <https://driedsandwich.github.io/jp-law-ages/ns#relations> .
+
+<https://driedsandwich.github.io/jp-law-ages/ns#atMost>
+  a skos:Concept ;
+  skos:prefLabel "以下"@ja ;
+  skos:notation "atMost" ;
+  skos:inScheme <https://driedsandwich.github.io/jp-law-ages/ns#relations> .
+
+<https://driedsandwich.github.io/jp-law-ages/ns#exact>
+  a skos:Concept ;
+  skos:prefLabel "ちょうど"@ja ;
+  skos:notation "exact" ;
+  skos:inScheme <https://driedsandwich.github.io/jp-law-ages/ns#relations> .
+
+<https://driedsandwich.github.io/jp-law-ages/ns#moreThan>
+  a skos:Concept ;
+  skos:prefLabel "超える"@ja ;
+  skos:notation "moreThan" ;
+  skos:inScheme <https://driedsandwich.github.io/jp-law-ages/ns#relations> .
+
+<https://driedsandwich.github.io/jp-law-ages/ns#upTo>
+  a skos:Concept ;
+  skos:prefLabel "まで"@ja ;
+  skos:notation "upTo" ;
+  skos:inScheme <https://driedsandwich.github.io/jp-law-ages/ns#relations> .
+
+<https://driedsandwich.github.io/jp-law-ages/ns#unclassified>
+  a skos:Concept ;
+  skos:prefLabel "決められない"@ja ;
+  skos:notation "unclassified" ;
+  skos:inScheme <https://driedsandwich.github.io/jp-law-ages/ns#relations> .
+
+<https://driedsandwich.github.io/jp-law-ages/2027-01-01/law/346AC0000000068#a8-p1-n1>
+  a ns:AgeCondition, oa:Annotation ;
+  schema:isPartOf <https://driedsandwich.github.io/jp-law-ages/2027-01-01/law/346AC0000000068#legislation> ;
+  schema:identifier 1890 ;
+  schema:position 1 ;
+  ns:article "8" ;
+  ns:paragraph "1" ;
+  ns:inTable false ;
+  ns:years 60 ;
+  ns:months 0 ;
+  ns:fullAge false ;
+  ns:relation <https://driedsandwich.github.io/jp-law-ages/ns#atLeast> ;
+  ns:exceptionInSentence false ;
+  ns:aiWho "その雇用する労働者" ;
+  ns:aiFor "定年の下限" ;
+  ns:checked "decided" ;
+  ns:apiElement "MainProvision-Article_8-Paragraph_1" ;
+  ns:sourceAnchor "Mp-Ch_2-At_8-Pr_1" ;
+  dcterms:source <https://laws.e-gov.go.jp/law/346AC0000000068/20221001_504AC0000000012#Mp-Ch_2-At_8-Pr_1> ;
+  prov:wasDerivedFrom <https://laws.e-gov.go.jp/api/2/law_data/346AC0000000068_20221001_504AC0000000012?elm=MainProvision-Article_8-Paragraph_1> ;
+  skos:editorialNote "「六十歳を下回ることができない」"@ja ;
+  schema:duration "P60Y"^^xsd:duration ;
+  oa:hasTarget [
+    a oa:SpecificResource ;
+    oa:hasSource [
+      a schema:CreativeWork ;
+      schema:text "事業主がその雇用する労働者の定年（以下単に「定年」という。）の定めをする場合には、当該定年は、六十歳を下回ることができない。"@ja ;
+      dcterms:source <https://laws.e-gov.go.jp/law/346AC0000000068/20221001_504AC0000000012#Mp-Ch_2-At_8-Pr_1>
+    ] ;
+    oa:hasSelector [
+      a oa:TextQuoteSelector ;
+      oa:exact "六十歳" ;
+      oa:prefix "年」という。）の定めをする場合には、当該定年は、" ;
+      oa:suffix "を下回ることができない。"
+    ], [
+      a oa:TextPositionSelector ;
+      oa:start 47 ;
+      oa:end 50
+    ]
+  ] .
+
+<https://driedsandwich.github.io/jp-law-ages/2027-01-01/law/346AC0000000068#a9-p1-n1>
+  a ns:AgeCondition, oa:Annotation ;
+  schema:isPartOf <https://driedsandwich.github.io/jp-law-ages/2027-01-01/law/346AC0000000068#legislation> ;
+  schema:identifier 1891 ;
+  schema:position 1 ;
+  ns:article "9" ;
+  ns:paragraph "1" ;
+  ns:inTable false ;
+  ns:years 65 ;
+  ns:months 0 ;
+  ns:fullAge false ;
+  ns:relation <https://driedsandwich.github.io/jp-law-ages/ns#lessThan> ;
+  ns:exceptionInSentence false ;
+  ns:aiWho "定年" ;
+  ns:aiFor "高年齢者雇用確保措置を講じる義務の対象" ;
+  ns:checked "agreed" ;
+  ns:apiElement "MainProvision-Article_9-Paragraph_1" ;
+  ns:sourceAnchor "Mp-Ch_2-At_9-Pr_1" ;
+  dcterms:source <https://laws.e-gov.go.jp/law/346AC0000000068/20221001_504AC0000000012#Mp-Ch_2-At_9-Pr_1> ;
+  prov:wasDerivedFrom <https://laws.e-gov.go.jp/api/2/law_data/346AC0000000068_20221001_504AC0000000012?elm=MainProvision-Article_9-Paragraph_1> ;
+  schema:duration "P65Y"^^xsd:duration ;
+  oa:hasTarget [
+    a oa:SpecificResource ;
+    oa:hasSource [
+      a schema:CreativeWork ;
+      schema:text "定年（六十五歳未満のものに限る。以下この条において同じ。）の定めをしている事業主は、その雇用する高年齢者の六十五歳までの安定した雇用を確保するため、次の各号に掲げる措置（以下「高年齢者雇用確保措置」という。）のいずれかを講じなければならない。"@ja ;
+      dcterms:source <https://laws.e-gov.go.jp/law/346AC0000000068/20221001_504AC0000000012#Mp-Ch_2-At_9-Pr_1>
+    ] ;
+    oa:hasSelector [
+      a oa:TextQuoteSelector ;
+      oa:exact "六十五歳" ;
+      oa:prefix "定年（" ;
+      oa:suffix "未満のものに限る。以下この条において同じ。）の定"
+    ], [
+      a oa:TextPositionSelector ;
+      oa:start 3 ;
+      oa:end 7
+    ]
+  ] .
+
+<https://driedsandwich.github.io/jp-law-ages/2027-01-01/law/346AC0000000068#a9-p1-n2>
+  a ns:AgeCondition, oa:Annotation ;
+  schema:isPartOf <https://driedsandwich.github.io/jp-law-ages/2027-01-01/law/346AC0000000068#legislation> ;
+  schema:identifier 1892 ;
+  schema:position 2 ;
+  ns:article "9" ;
+  ns:paragraph "1" ;
+  ns:inTable false ;
+  ns:years 65 ;
+  ns:months 0 ;
+  ns:fullAge false ;
+  ns:relation <https://driedsandwich.github.io/jp-law-ages/ns#upTo> ;
+  ns:exceptionInSentence false ;
+  ns:aiWho "その雇用する高年齢者" ;
+  ns:aiFor "安定した雇用を確保する年齢の上限" ;
+  ns:checked "agreed" ;
+  ns:apiElement "MainProvision-Article_9-Paragraph_1" ;
+  ns:sourceAnchor "Mp-Ch_2-At_9-Pr_1" ;
+  dcterms:source <https://laws.e-gov.go.jp/law/346AC0000000068/20221001_504AC0000000012#Mp-Ch_2-At_9-Pr_1> ;
+  prov:wasDerivedFrom <https://laws.e-gov.go.jp/api/2/law_data/346AC0000000068_20221001_504AC0000000012?elm=MainProvision-Article_9-Paragraph_1> ;
+  schema:duration "P65Y"^^xsd:duration ;
+  oa:hasTarget [
+    a oa:SpecificResource ;
+    oa:hasSource [
+      a schema:CreativeWork ;
+      schema:text "定年（六十五歳未満のものに限る。以下この条において同じ。）の定めをしている事業主は、その雇用する高年齢者の六十五歳までの安定した雇用を確保するため、次の各号に掲げる措置（以下「高年齢者雇用確保措置」という。）のいずれかを講じなければならない。"@ja ;
+      dcterms:source <https://laws.e-gov.go.jp/law/346AC0000000068/20221001_504AC0000000012#Mp-Ch_2-At_9-Pr_1>
+    ] ;
+    oa:hasSelector [
+      a oa:TextQuoteSelector ;
+      oa:exact "六十五歳" ;
+      oa:prefix "の定めをしている事業主は、その雇用する高年齢者の" ;
+      oa:suffix "までの安定した雇用を確保するため、次の各号に掲げ"
+    ], [
+      a oa:TextPositionSelector ;
+      oa:start 53 ;
+      oa:end 57
+    ]
+  ] .
+
+<https://driedsandwich.github.io/jp-law-ages/2027-01-01/law/346AC0000000068#a10_2-p1-n1>
+  a ns:AgeCondition, oa:Annotation ;
+  schema:isPartOf <https://driedsandwich.github.io/jp-law-ages/2027-01-01/law/346AC0000000068#legislation> ;
+  schema:identifier 1893 ;
+  schema:position 1 ;
+  ns:article "10_2" ;
+  ns:paragraph "1" ;
+  ns:inTable false ;
+  ns:years 65 ;
+  ns:months 0 ;
+  ns:fullAge false ;
+  ns:relation <https://driedsandwich.github.io/jp-law-ages/ns#atLeast> ;
+  ns:exceptionInSentence true ;
+  ns:aiWho "定年" ;
+  ns:aiFor "安定した雇用の確保に努める事業主の範囲" ;
+  ns:checked "agreed" ;
+  ns:apiElement "MainProvision-Article_10_2-Paragraph_1" ;
+  ns:sourceAnchor "Mp-Ch_2-At_10_2-Pr_1" ;
+  dcterms:source <https://laws.e-gov.go.jp/law/346AC0000000068/20221001_504AC0000000012#Mp-Ch_2-At_10_2-Pr_1> ;
+  prov:wasDerivedFrom <https://laws.e-gov.go.jp/api/2/law_data/346AC0000000068_20221001_504AC0000000012?elm=MainProvision-Article_10_2-Paragraph_1> ;
+  schema:duration "P65Y"^^xsd:duration ;
+  oa:hasTarget [
+    a oa:SpecificResource ;
+    oa:hasSource [
+      a schema:CreativeWork ;
+      schema:text "定年（六十五歳以上七十歳未満のものに限る。以下この条において同じ。）の定めをしている事業主又は継続雇用制度（高年齢者を七十歳以上まで引き続いて雇用する制度を除く。以下この項において同じ。）を導入している事業主は、その雇用する高年齢者（第九条第二項の契約に基づき、当該事業主と当該契約を締結した特殊関係事業主に現に雇用されている者を含み、厚生労働省令で定める者を除く。以下この条において同じ。）について、次に掲げる措置を講ずることにより、六十五歳から七十歳までの安定した雇用を確保するよう努めなければならない。"@ja ;
+      dcterms:source <https://laws.e-gov.go.jp/law/346AC0000000068/20221001_504AC0000000012#Mp-Ch_2-At_10_2-Pr_1>
+    ] ;
+    oa:hasSelector [
+      a oa:TextQuoteSelector ;
+      oa:exact "六十五歳" ;
+      oa:prefix "定年（" ;
+      oa:suffix "以上七十歳未満のものに限る。以下この条において同"
+    ], [
+      a oa:TextPositionSelector ;
+      oa:start 3 ;
+      oa:end 7
+    ]
+  ] .
+
+<https://driedsandwich.github.io/jp-law-ages/2027-01-01/law/346AC0000000068#a10_2-p1-n2>
+  a ns:AgeCondition, oa:Annotation ;
+  schema:isPartOf <https://driedsandwich.github.io/jp-law-ages/2027-01-01/law/346AC0000000068#legislation> ;
+  schema:identifier 1894 ;
+  schema:position 2 ;
+  ns:article "10_2" ;
+  ns:paragraph "1" ;
+  ns:inTable false ;
+  ns:years 70 ;
+  ns:months 0 ;
+  ns:fullAge false ;
+  ns:relation <https://driedsandwich.github.io/jp-law-ages/ns#lessThan> ;
+  ns:exceptionInSentence true ;
+  ns:aiWho "定年" ;
+  ns:aiFor "安定した雇用の確保に努める事業主の範囲" ;
+  ns:checked "agreed" ;
+  ns:apiElement "MainProvision-Article_10_2-Paragraph_1" ;
+  ns:sourceAnchor "Mp-Ch_2-At_10_2-Pr_1" ;
+  dcterms:source <https://laws.e-gov.go.jp/law/346AC0000000068/20221001_504AC0000000012#Mp-Ch_2-At_10_2-Pr_1> ;
+  prov:wasDerivedFrom <https://laws.e-gov.go.jp/api/2/law_data/346AC0000000068_20221001_504AC0000000012?elm=MainProvision-Article_10_2-Paragraph_1> ;
+  schema:duration "P70Y"^^xsd:duration ;
+  oa:hasTarget [
+    a oa:SpecificResource ;
+    oa:hasSource [
+      a schema:CreativeWork ;
+      schema:text "定年（六十五歳以上七十歳未満のものに限る。以下この条において同じ。）の定めをしている事業主又は継続雇用制度（高年齢者を七十歳以上まで引き続いて雇用する制度を除く。以下この項において同じ。）を導入している事業主は、その雇用する高年齢者（第九条第二項の契約に基づき、当該事業主と当該契約を締結した特殊関係事業主に現に雇用されている者を含み、厚生労働省令で定める者を除く。以下この条において同じ。）について、次に掲げる措置を講ずることにより、六十五歳から七十歳までの安定した雇用を確保するよう努めなければならない。"@ja ;
+      dcterms:source <https://laws.e-gov.go.jp/law/346AC0000000068/20221001_504AC0000000012#Mp-Ch_2-At_10_2-Pr_1>
+    ] ;
+    oa:hasSelector [
+      a oa:TextQuoteSelector ;
+      oa:exact "七十歳" ;
+      oa:prefix "定年（六十五歳以上" ;
+      oa:suffix "未満のものに限る。以下この条において同じ。）の定"
+    ], [
+      a oa:TextPositionSelector ;
+      oa:start 9 ;
+      oa:end 12
+    ]
+  ] .
+
+<https://driedsandwich.github.io/jp-law-ages/2027-01-01/law/346AC0000000068#a10_2-p1-n3>
+  a ns:AgeCondition, oa:Annotation ;
+  schema:isPartOf <https://driedsandwich.github.io/jp-law-ages/2027-01-01/law/346AC0000000068#legislation> ;
+  schema:identifier 1895 ;
+  schema:position 3 ;
+  ns:article "10_2" ;
+  ns:paragraph "1" ;
+  ns:inTable false ;
+  ns:years 70 ;
+  ns:months 0 ;
+  ns:fullAge false ;
+  ns:relation <https://driedsandwich.github.io/jp-law-ages/ns#atLeast> ;
+  ns:exceptionInSentence true ;
+  ns:aiWho "高年齢者" ;
+  ns:aiFor "対象から除かれる継続雇用制度" ;
+  ns:checked "agreed" ;
+  ns:apiElement "MainProvision-Article_10_2-Paragraph_1" ;
+  ns:sourceAnchor "Mp-Ch_2-At_10_2-Pr_1" ;
+  dcterms:source <https://laws.e-gov.go.jp/law/346AC0000000068/20221001_504AC0000000012#Mp-Ch_2-At_10_2-Pr_1> ;
+  prov:wasDerivedFrom <https://laws.e-gov.go.jp/api/2/law_data/346AC0000000068_20221001_504AC0000000012?elm=MainProvision-Article_10_2-Paragraph_1> ;
+  schema:duration "P70Y"^^xsd:duration ;
+  oa:hasTarget [
+    a oa:SpecificResource ;
+    oa:hasSource [
+      a schema:CreativeWork ;
+      schema:text "定年（六十五歳以上七十歳未満のものに限る。以下この条において同じ。）の定めをしている事業主又は継続雇用制度（高年齢者を七十歳以上まで引き続いて雇用する制度を除く。以下この項において同じ。）を導入している事業主は、その雇用する高年齢者（第九条第二項の契約に基づき、当該事業主と当該契約を締結した特殊関係事業主に現に雇用されている者を含み、厚生労働省令で定める者を除く。以下この条において同じ。）について、次に掲げる措置を講ずることにより、六十五歳から七十歳までの安定した雇用を確保するよう努めなければならない。"@ja ;
+      dcterms:source <https://laws.e-gov.go.jp/law/346AC0000000068/20221001_504AC0000000012#Mp-Ch_2-At_10_2-Pr_1>
+    ] ;
+    oa:hasSelector [
+      a oa:TextQuoteSelector ;
+      oa:exact "七十歳" ;
+      oa:prefix "定めをしている事業主又は継続雇用制度（高年齢者を" ;
+      oa:suffix "以上まで引き続いて雇用する制度を除く。以下この項"
+    ], [
+      a oa:TextPositionSelector ;
+      oa:start 59 ;
+      oa:end 62
+    ]
+  ] .
+
+<https://driedsandwich.github.io/jp-law-ages/2027-01-01/law/346AC0000000068#a10_2-p1-n4>
+  a ns:AgeCondition, oa:Annotation ;
+  schema:isPartOf <https://driedsandwich.github.io/jp-law-ages/2027-01-01/law/346AC0000000068#legislation> ;
+  schema:identifier 1896 ;
+  schema:position 4 ;
+  ns:article "10_2" ;
+  ns:paragraph "1" ;
+  ns:inTable false ;
+  ns:years 65 ;
+  ns:months 0 ;
+  ns:fullAge false ;
+  ns:relation <https://driedsandwich.github.io/jp-law-ages/ns#atLeast> ;
+  ns:exceptionInSentence true ;
+  ns:aiWho "その雇用する高年齢者" ;
+  ns:aiFor "安定した雇用の確保に努める年齢の下限" ;
+  ns:checked "agreed" ;
+  ns:apiElement "MainProvision-Article_10_2-Paragraph_1" ;
+  ns:sourceAnchor "Mp-Ch_2-At_10_2-Pr_1" ;
+  dcterms:source <https://laws.e-gov.go.jp/law/346AC0000000068/20221001_504AC0000000012#Mp-Ch_2-At_10_2-Pr_1> ;
+  prov:wasDerivedFrom <https://laws.e-gov.go.jp/api/2/law_data/346AC0000000068_20221001_504AC0000000012?elm=MainProvision-Article_10_2-Paragraph_1> ;
+  schema:duration "P65Y"^^xsd:duration ;
+  oa:hasTarget [
+    a oa:SpecificResource ;
+    oa:hasSource [
+      a schema:CreativeWork ;
+      schema:text "定年（六十五歳以上七十歳未満のものに限る。以下この条において同じ。）の定めをしている事業主又は継続雇用制度（高年齢者を七十歳以上まで引き続いて雇用する制度を除く。以下この項において同じ。）を導入している事業主は、その雇用する高年齢者（第九条第二項の契約に基づき、当該事業主と当該契約を締結した特殊関係事業主に現に雇用されている者を含み、厚生労働省令で定める者を除く。以下この条において同じ。）について、次に掲げる措置を講ずることにより、六十五歳から七十歳までの安定した雇用を確保するよう努めなければならない。"@ja ;
+      dcterms:source <https://laws.e-gov.go.jp/law/346AC0000000068/20221001_504AC0000000012#Mp-Ch_2-At_10_2-Pr_1>
+    ] ;
+    oa:hasSelector [
+      a oa:TextQuoteSelector ;
+      oa:exact "六十五歳" ;
+      oa:prefix "。）について、次に掲げる措置を講ずることにより、" ;
+      oa:suffix "から七十歳までの安定した雇用を確保するよう努めな"
+    ], [
+      a oa:TextPositionSelector ;
+      oa:start 218 ;
+      oa:end 222
+    ]
+  ] .
+
+<https://driedsandwich.github.io/jp-law-ages/2027-01-01/law/346AC0000000068#a10_2-p1-n5>
+  a ns:AgeCondition, oa:Annotation ;
+  schema:isPartOf <https://driedsandwich.github.io/jp-law-ages/2027-01-01/law/346AC0000000068#legislation> ;
+  schema:identifier 1897 ;
+  schema:position 5 ;
+  ns:article "10_2" ;
+  ns:paragraph "1" ;
+  ns:inTable false ;
+  ns:years 70 ;
+  ns:months 0 ;
+  ns:fullAge false ;
+  ns:relation <https://driedsandwich.github.io/jp-law-ages/ns#upTo> ;
+  ns:exceptionInSentence true ;
+  ns:aiWho "その雇用する高年齢者" ;
+  ns:aiFor "安定した雇用の確保に努める年齢の上限" ;
+  ns:checked "agreed" ;
+  ns:apiElement "MainProvision-Article_10_2-Paragraph_1" ;
+  ns:sourceAnchor "Mp-Ch_2-At_10_2-Pr_1" ;
+  dcterms:source <https://laws.e-gov.go.jp/law/346AC0000000068/20221001_504AC0000000012#Mp-Ch_2-At_10_2-Pr_1> ;
+  prov:wasDerivedFrom <https://laws.e-gov.go.jp/api/2/law_data/346AC0000000068_20221001_504AC0000000012?elm=MainProvision-Article_10_2-Paragraph_1> ;
+  schema:duration "P70Y"^^xsd:duration ;
+  oa:hasTarget [
+    a oa:SpecificResource ;
+    oa:hasSource [
+      a schema:CreativeWork ;
+      schema:text "定年（六十五歳以上七十歳未満のものに限る。以下この条において同じ。）の定めをしている事業主又は継続雇用制度（高年齢者を七十歳以上まで引き続いて雇用する制度を除く。以下この項において同じ。）を導入している事業主は、その雇用する高年齢者（第九条第二項の契約に基づき、当該事業主と当該契約を締結した特殊関係事業主に現に雇用されている者を含み、厚生労働省令で定める者を除く。以下この条において同じ。）について、次に掲げる措置を講ずることにより、六十五歳から七十歳までの安定した雇用を確保するよう努めなければならない。"@ja ;
+      dcterms:source <https://laws.e-gov.go.jp/law/346AC0000000068/20221001_504AC0000000012#Mp-Ch_2-At_10_2-Pr_1>
+    ] ;
+    oa:hasSelector [
+      a oa:TextQuoteSelector ;
+      oa:exact "七十歳" ;
+      oa:prefix "、次に掲げる措置を講ずることにより、六十五歳から" ;
+      oa:suffix "までの安定した雇用を確保するよう努めなければなら"
+    ], [
+      a oa:TextPositionSelector ;
+      oa:start 224 ;
+      oa:end 227
+    ]
+  ] .
+
+<https://driedsandwich.github.io/jp-law-ages/2027-01-01/law/346AC0000000068#a10_2-p1-n7>
+  a ns:AgeCondition, oa:Annotation ;
+  schema:isPartOf <https://driedsandwich.github.io/jp-law-ages/2027-01-01/law/346AC0000000068#legislation> ;
+  schema:identifier 1899 ;
+  schema:position 7 ;
+  ns:article "10_2" ;
+  ns:paragraph "1" ;
+  ns:inTable false ;
+  ns:years 70 ;
+  ns:months 0 ;
+  ns:fullAge false ;
+  ns:relation <https://driedsandwich.github.io/jp-law-ages/ns#upTo> ;
+  ns:exceptionInSentence true ;
+  ns:aiWho "その雇用する高年齢者" ;
+  ns:aiFor "創業支援等措置により就業を確保する年齢の上限" ;
+  ns:checked "agreed" ;
+  ns:apiElement "MainProvision-Article_10_2-Paragraph_1" ;
+  ns:sourceAnchor "Mp-Ch_2-At_10_2-Pr_1" ;
+  dcterms:source <https://laws.e-gov.go.jp/law/346AC0000000068/20221001_504AC0000000012#Mp-Ch_2-At_10_2-Pr_1> ;
+  prov:wasDerivedFrom <https://laws.e-gov.go.jp/api/2/law_data/346AC0000000068_20221001_504AC0000000012?elm=MainProvision-Article_10_2-Paragraph_1> ;
+  schema:duration "P70Y"^^xsd:duration ;
+  oa:hasTarget [
+    a oa:SpecificResource ;
+    oa:hasSource [
+      a schema:CreativeWork ;
+      schema:text "ただし、当該事業主が、労働者の過半数で組織する労働組合がある場合においてはその労働組合の、労働者の過半数で組織する労働組合がない場合においては労働者の過半数を代表する者の同意を厚生労働省令で定めるところにより得た創業支援等措置を講ずることにより、その雇用する高年齢者について、定年後等（定年後又は継続雇用制度の対象となる年齢の上限に達した後をいう。以下この条において同じ。）又は第二号の六十五歳以上継続雇用制度の対象となる年齢の上限に達した後七十歳までの間の就業を確保する場合は、この限りでない。"@ja ;
+      dcterms:source <https://laws.e-gov.go.jp/law/346AC0000000068/20221001_504AC0000000012#Mp-Ch_2-At_10_2-Pr_1>
+    ] ;
+    oa:hasSelector [
+      a oa:TextQuoteSelector ;
+      oa:exact "七十歳" ;
+      oa:prefix "以上継続雇用制度の対象となる年齢の上限に達した後" ;
+      oa:suffix "までの間の就業を確保する場合は、この限りでない。"
+    ], [
+      a oa:TextPositionSelector ;
+      oa:start 221 ;
+      oa:end 224
+    ]
+  ] .
+
+<https://driedsandwich.github.io/jp-law-ages/2027-01-01/law/346AC0000000068#a10_3-p1-n1>
+  a ns:AgeCondition, oa:Annotation ;
+  schema:isPartOf <https://driedsandwich.github.io/jp-law-ages/2027-01-01/law/346AC0000000068#legislation> ;
+  schema:identifier 1903 ;
+  schema:position 1 ;
+  ns:article "10_3" ;
+  ns:paragraph "1" ;
+  ns:inTable false ;
+  ns:years 65 ;
+  ns:months 0 ;
+  ns:fullAge false ;
+  ns:relation <https://driedsandwich.github.io/jp-law-ages/ns#atLeast> ;
+  ns:exceptionInSentence false ;
+  ns:aiWho "高年齢者" ;
+  ns:aiFor "指導及び助言の目的となる雇用確保の年齢の下限" ;
+  ns:checked "agreed" ;
+  ns:apiElement "MainProvision-Article_10_3-Paragraph_1" ;
+  ns:sourceAnchor "Mp-Ch_2-At_10_3-Pr_1" ;
+  dcterms:source <https://laws.e-gov.go.jp/law/346AC0000000068/20221001_504AC0000000012#Mp-Ch_2-At_10_3-Pr_1> ;
+  prov:wasDerivedFrom <https://laws.e-gov.go.jp/api/2/law_data/346AC0000000068_20221001_504AC0000000012?elm=MainProvision-Article_10_3-Paragraph_1> ;
+  schema:duration "P65Y"^^xsd:duration ;
+  oa:hasTarget [
+    a oa:SpecificResource ;
+    oa:hasSource [
+      a schema:CreativeWork ;
+      schema:text "厚生労働大臣は、高年齢者等職業安定対策基本方針に照らして、高年齢者の六十五歳から七十歳までの安定した雇用の確保その他就業機会の確保のため必要があると認めるときは、事業主に対し、高年齢者就業確保措置の実施について必要な指導及び助言をすることができる。"@ja ;
+      dcterms:source <https://laws.e-gov.go.jp/law/346AC0000000068/20221001_504AC0000000012#Mp-Ch_2-At_10_3-Pr_1>
+    ] ;
+    oa:hasSelector [
+      a oa:TextQuoteSelector ;
+      oa:exact "六十五歳" ;
+      oa:prefix "齢者等職業安定対策基本方針に照らして、高年齢者の" ;
+      oa:suffix "から七十歳までの安定した雇用の確保その他就業機会"
+    ], [
+      a oa:TextPositionSelector ;
+      oa:start 34 ;
+      oa:end 38
+    ]
+  ] .
+
+<https://driedsandwich.github.io/jp-law-ages/2027-01-01/law/346AC0000000068#a10_3-p1-n2>
+  a ns:AgeCondition, oa:Annotation ;
+  schema:isPartOf <https://driedsandwich.github.io/jp-law-ages/2027-01-01/law/346AC0000000068#legislation> ;
+  schema:identifier 1904 ;
+  schema:position 2 ;
+  ns:article "10_3" ;
+  ns:paragraph "1" ;
+  ns:inTable false ;
+  ns:years 70 ;
+  ns:months 0 ;
+  ns:fullAge false ;
+  ns:relation <https://driedsandwich.github.io/jp-law-ages/ns#upTo> ;
+  ns:exceptionInSentence false ;
+  ns:aiWho "高年齢者" ;
+  ns:aiFor "指導及び助言の目的となる雇用確保の年齢の上限" ;
+  ns:checked "agreed" ;
+  ns:apiElement "MainProvision-Article_10_3-Paragraph_1" ;
+  ns:sourceAnchor "Mp-Ch_2-At_10_3-Pr_1" ;
+  dcterms:source <https://laws.e-gov.go.jp/law/346AC0000000068/20221001_504AC0000000012#Mp-Ch_2-At_10_3-Pr_1> ;
+  prov:wasDerivedFrom <https://laws.e-gov.go.jp/api/2/law_data/346AC0000000068_20221001_504AC0000000012?elm=MainProvision-Article_10_3-Paragraph_1> ;
+  schema:duration "P70Y"^^xsd:duration ;
+  oa:hasTarget [
+    a oa:SpecificResource ;
+    oa:hasSource [
+      a schema:CreativeWork ;
+      schema:text "厚生労働大臣は、高年齢者等職業安定対策基本方針に照らして、高年齢者の六十五歳から七十歳までの安定した雇用の確保その他就業機会の確保のため必要があると認めるときは、事業主に対し、高年齢者就業確保措置の実施について必要な指導及び助言をすることができる。"@ja ;
+      dcterms:source <https://laws.e-gov.go.jp/law/346AC0000000068/20221001_504AC0000000012#Mp-Ch_2-At_10_3-Pr_1>
+    ] ;
+    oa:hasSelector [
+      a oa:TextQuoteSelector ;
+      oa:exact "七十歳" ;
+      oa:prefix "定対策基本方針に照らして、高年齢者の六十五歳から" ;
+      oa:suffix "までの安定した雇用の確保その他就業機会の確保のた"
+    ], [
+      a oa:TextPositionSelector ;
+      oa:start 40 ;
+      oa:end 43
+    ]
+  ] .
+
+<https://driedsandwich.github.io/jp-law-ages/2027-01-01/law/346AC0000000068#a20-p1-n1>
+  a ns:AgeCondition, oa:Annotation ;
+  schema:isPartOf <https://driedsandwich.github.io/jp-law-ages/2027-01-01/law/346AC0000000068#legislation> ;
+  schema:identifier 1905 ;
+  schema:position 1 ;
+  ns:article "20" ;
+  ns:paragraph "1" ;
+  ns:inTable false ;
+  ns:years 65 ;
+  ns:months 0 ;
+  ns:fullAge false ;
+  ns:relation <https://driedsandwich.github.io/jp-law-ages/ns#atMost> ;
+  ns:exceptionInSentence false ;
+  ns:aiWho "求職者" ;
+  ns:aiFor "募集・採用で下回ることを条件とする年齢の上限" ;
+  ns:checked "agreed" ;
+  ns:apiElement "MainProvision-Article_20-Paragraph_1" ;
+  ns:sourceAnchor "Mp-Ch_3-Se_2-At_20-Pr_1" ;
+  dcterms:source <https://laws.e-gov.go.jp/law/346AC0000000068/20221001_504AC0000000012#Mp-Ch_3-Se_2-At_20-Pr_1> ;
+  prov:wasDerivedFrom <https://laws.e-gov.go.jp/api/2/law_data/346AC0000000068_20221001_504AC0000000012?elm=MainProvision-Article_20-Paragraph_1> ;
+  schema:duration "P65Y"^^xsd:duration ;
+  oa:hasTarget [
+    a oa:SpecificResource ;
+    oa:hasSource [
+      a schema:CreativeWork ;
+      schema:text "事業主は、労働者の募集及び採用をする場合において、やむを得ない理由により一定の年齢（六十五歳以下のものに限る。）を下回ることを条件とするときは、求職者に対し、厚生労働省令で定める方法により、当該理由を示さなければならない。"@ja ;
+      dcterms:source <https://laws.e-gov.go.jp/law/346AC0000000068/20221001_504AC0000000012#Mp-Ch_3-Se_2-At_20-Pr_1>
+    ] ;
+    oa:hasSelector [
+      a oa:TextQuoteSelector ;
+      oa:exact "六十五歳" ;
+      oa:prefix "場合において、やむを得ない理由により一定の年齢（" ;
+      oa:suffix "以下のものに限る。）を下回ることを条件とするとき"
+    ], [
+      a oa:TextPositionSelector ;
+      oa:start 42 ;
+      oa:end 46
+    ]
+  ] .
+

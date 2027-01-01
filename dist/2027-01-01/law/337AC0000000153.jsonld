@@ -1,0 +1,1772 @@
+{
+  "@context": {
+    "schema": "https://schema.org/",
+    "dcterms": "http://purl.org/dc/terms/",
+    "dcat": "http://www.w3.org/ns/dcat#",
+    "prov": "http://www.w3.org/ns/prov#",
+    "oa": "http://www.w3.org/ns/oa#",
+    "skos": "http://www.w3.org/2004/02/skos/core#",
+    "eli": "http://data.europa.eu/eli/ontology#",
+    "rdf": "http://www.w3.org/1999/02/22-rdf-syntax-ns#",
+    "rdfs": "http://www.w3.org/2000/01/rdf-schema#",
+    "xsd": "http://www.w3.org/2001/XMLSchema#",
+    "sh": "http://www.w3.org/ns/shacl#",
+    "ns": "https://driedsandwich.github.io/jp-law-ages/ns#"
+  },
+  "@graph": [
+    {
+      "@id": "https://driedsandwich.github.io/jp-law-ages/2027-01-01/law/337AC0000000153",
+      "@type": "schema:WebPage",
+      "dcterms:source": {
+        "@id": "https://laws.e-gov.go.jp/"
+      },
+      "dcterms:license": {
+        "@id": "https://creativecommons.org/licenses/by/4.0/"
+      },
+      "dcterms:rights": [
+        {
+          "@value": "出典：e-Gov 法令検索（https://laws.e-gov.go.jp/）の法令データ、公共データ利用規約（第1.0版）。条文から年齢の条件を取り出して加工したのは、この作品の作者です。",
+          "@language": "ja"
+        },
+        {
+          "@value": "データは CC BY 4.0（https://creativecommons.org/licenses/by/4.0/）。",
+          "@language": "ja"
+        },
+        {
+          "@value": "プログラムは MIT。",
+          "@language": "ja"
+        }
+      ],
+      "dcterms:description": {
+        "@value": "法律の本則だけ。附則・別表・政令・省令・「成年」のように歳の字を使わない書き方は入っていない。",
+        "@language": "ja"
+      },
+      "schema:name": {
+        "@value": "地方公務員等共済組合法の長期給付等に関する施行法",
+        "@language": "ja"
+      },
+      "schema:mainEntity": {
+        "@id": "https://driedsandwich.github.io/jp-law-ages/2027-01-01/law/337AC0000000153#legislation"
+      }
+    },
+    {
+      "@id": "https://driedsandwich.github.io/jp-law-ages/2027-01-01/law/337AC0000000153#legislation",
+      "@type": "schema:Legislation",
+      "schema:legislationIdentifier": "337AC0000000153",
+      "schema:url": {
+        "@id": "https://driedsandwich.github.io/jp-law-ages/2027-01-01/law/337AC0000000153"
+      },
+      "schema:name": {
+        "@value": "地方公務員等共済組合法の長期給付等に関する施行法",
+        "@language": "ja"
+      },
+      "schema:identifier": "昭和三十七年法律第百五十三号",
+      "schema:version": "337AC0000000153_20170801_424AC0000000062",
+      "eli:first_date_entry_in_force": {
+        "@value": "2017-08-01",
+        "@type": "xsd:date"
+      }
+    },
+    {
+      "@id": "https://driedsandwich.github.io/jp-law-ages/2027-01-01/law/337AC0000000153.json",
+      "@type": "dcat:Distribution",
+      "dcterms:source": {
+        "@id": "https://laws.e-gov.go.jp/"
+      },
+      "dcterms:license": {
+        "@id": "https://creativecommons.org/licenses/by/4.0/"
+      },
+      "dcterms:rights": [
+        {
+          "@value": "出典：e-Gov 法令検索（https://laws.e-gov.go.jp/）の法令データ、公共データ利用規約（第1.0版）。条文から年齢の条件を取り出して加工したのは、この作品の作者です。",
+          "@language": "ja"
+        },
+        {
+          "@value": "データは CC BY 4.0（https://creativecommons.org/licenses/by/4.0/）。",
+          "@language": "ja"
+        },
+        {
+          "@value": "プログラムは MIT。",
+          "@language": "ja"
+        }
+      ],
+      "dcterms:description": {
+        "@value": "法律の本則だけ。附則・別表・政令・省令・「成年」のように歳の字を使わない書き方は入っていない。",
+        "@language": "ja"
+      },
+      "dcterms:title": {
+        "@value": "JSON",
+        "@language": "ja"
+      },
+      "dcat:downloadURL": {
+        "@id": "https://driedsandwich.github.io/jp-law-ages/2027-01-01/law/337AC0000000153.json"
+      },
+      "dcat:mediaType": {
+        "@id": "https://www.iana.org/assignments/media-types/application/json"
+      }
+    },
+    {
+      "@id": "https://driedsandwich.github.io/jp-law-ages/2027-01-01/law/337AC0000000153.jsonld",
+      "@type": "dcat:Distribution",
+      "dcterms:source": {
+        "@id": "https://laws.e-gov.go.jp/"
+      },
+      "dcterms:license": {
+        "@id": "https://creativecommons.org/licenses/by/4.0/"
+      },
+      "dcterms:rights": [
+        {
+          "@value": "出典：e-Gov 法令検索（https://laws.e-gov.go.jp/）の法令データ、公共データ利用規約（第1.0版）。条文から年齢の条件を取り出して加工したのは、この作品の作者です。",
+          "@language": "ja"
+        },
+        {
+          "@value": "データは CC BY 4.0（https://creativecommons.org/licenses/by/4.0/）。",
+          "@language": "ja"
+        },
+        {
+          "@value": "プログラムは MIT。",
+          "@language": "ja"
+        }
+      ],
+      "dcterms:description": {
+        "@value": "法律の本則だけ。附則・別表・政令・省令・「成年」のように歳の字を使わない書き方は入っていない。",
+        "@language": "ja"
+      },
+      "dcterms:title": {
+        "@value": "JSON-LD",
+        "@language": "ja"
+      },
+      "dcat:downloadURL": {
+        "@id": "https://driedsandwich.github.io/jp-law-ages/2027-01-01/law/337AC0000000153.jsonld"
+      },
+      "dcat:mediaType": {
+        "@id": "https://www.iana.org/assignments/media-types/application/ld+json"
+      }
+    },
+    {
+      "@id": "https://driedsandwich.github.io/jp-law-ages/2027-01-01/law/337AC0000000153.ttl",
+      "@type": "dcat:Distribution",
+      "dcterms:source": {
+        "@id": "https://laws.e-gov.go.jp/"
+      },
+      "dcterms:license": {
+        "@id": "https://creativecommons.org/licenses/by/4.0/"
+      },
+      "dcterms:rights": [
+        {
+          "@value": "出典：e-Gov 法令検索（https://laws.e-gov.go.jp/）の法令データ、公共データ利用規約（第1.0版）。条文から年齢の条件を取り出して加工したのは、この作品の作者です。",
+          "@language": "ja"
+        },
+        {
+          "@value": "データは CC BY 4.0（https://creativecommons.org/licenses/by/4.0/）。",
+          "@language": "ja"
+        },
+        {
+          "@value": "プログラムは MIT。",
+          "@language": "ja"
+        }
+      ],
+      "dcterms:description": {
+        "@value": "法律の本則だけ。附則・別表・政令・省令・「成年」のように歳の字を使わない書き方は入っていない。",
+        "@language": "ja"
+      },
+      "dcterms:title": {
+        "@value": "Turtle",
+        "@language": "ja"
+      },
+      "dcat:downloadURL": {
+        "@id": "https://driedsandwich.github.io/jp-law-ages/2027-01-01/law/337AC0000000153.ttl"
+      },
+      "dcat:mediaType": {
+        "@id": "https://www.iana.org/assignments/media-types/text/turtle"
+      }
+    },
+    {
+      "@id": "https://driedsandwich.github.io/jp-law-ages/ns#relations",
+      "@type": "skos:ConceptScheme",
+      "skos:prefLabel": {
+        "@value": "比べ方",
+        "@language": "ja"
+      },
+      "skos:definition": {
+        "@value": "比べ方は条文の文言の型による分類です。誕生日の前日に年齢に達するかなど、法的な当てはめはしていません。",
+        "@language": "ja"
+      }
+    },
+    {
+      "@id": "https://driedsandwich.github.io/jp-law-ages/ns#lessThan",
+      "@type": "skos:Concept",
+      "skos:prefLabel": {
+        "@value": "未満・満たない",
+        "@language": "ja"
+      },
+      "skos:notation": "lessThan",
+      "skos:inScheme": {
+        "@id": "https://driedsandwich.github.io/jp-law-ages/ns#relations"
+      }
+    },
+    {
+      "@id": "https://driedsandwich.github.io/jp-law-ages/ns#atLeast",
+      "@type": "skos:Concept",
+      "skos:prefLabel": {
+        "@value": "以上",
+        "@language": "ja"
+      },
+      "skos:notation": "atLeast",
+      "skos:inScheme": {
+        "@id": "https://driedsandwich.github.io/jp-law-ages/ns#relations"
+      }
+    },
+    {
+      "@id": "https://driedsandwich.github.io/jp-law-ages/ns#reached",
+      "@type": "skos:Concept",
+      "skos:prefLabel": {
+        "@value": "達した・達するまで",
+        "@language": "ja"
+      },
+      "skos:notation": "reached",
+      "skos:inScheme": {
+        "@id": "https://driedsandwich.github.io/jp-law-ages/ns#relations"
+      }
+    },
+    {
+      "@id": "https://driedsandwich.github.io/jp-law-ages/ns#fiscalYearEndAfterReaching",
+      "@type": "skos:Concept",
+      "skos:prefLabel": {
+        "@value": "達した日より後の最初の三月三十一日まで",
+        "@language": "ja"
+      },
+      "skos:notation": "fiscalYearEndAfterReaching",
+      "skos:inScheme": {
+        "@id": "https://driedsandwich.github.io/jp-law-ages/ns#relations"
+      }
+    },
+    {
+      "@id": "https://driedsandwich.github.io/jp-law-ages/ns#turning",
+      "@type": "skos:Concept",
+      "skos:prefLabel": {
+        "@value": "その年のうちに達する",
+        "@language": "ja"
+      },
+      "skos:notation": "turning",
+      "skos:inScheme": {
+        "@id": "https://driedsandwich.github.io/jp-law-ages/ns#relations"
+      }
+    },
+    {
+      "@id": "https://driedsandwich.github.io/jp-law-ages/ns#atMost",
+      "@type": "skos:Concept",
+      "skos:prefLabel": {
+        "@value": "以下",
+        "@language": "ja"
+      },
+      "skos:notation": "atMost",
+      "skos:inScheme": {
+        "@id": "https://driedsandwich.github.io/jp-law-ages/ns#relations"
+      }
+    },
+    {
+      "@id": "https://driedsandwich.github.io/jp-law-ages/ns#exact",
+      "@type": "skos:Concept",
+      "skos:prefLabel": {
+        "@value": "ちょうど",
+        "@language": "ja"
+      },
+      "skos:notation": "exact",
+      "skos:inScheme": {
+        "@id": "https://driedsandwich.github.io/jp-law-ages/ns#relations"
+      }
+    },
+    {
+      "@id": "https://driedsandwich.github.io/jp-law-ages/ns#moreThan",
+      "@type": "skos:Concept",
+      "skos:prefLabel": {
+        "@value": "超える",
+        "@language": "ja"
+      },
+      "skos:notation": "moreThan",
+      "skos:inScheme": {
+        "@id": "https://driedsandwich.github.io/jp-law-ages/ns#relations"
+      }
+    },
+    {
+      "@id": "https://driedsandwich.github.io/jp-law-ages/ns#upTo",
+      "@type": "skos:Concept",
+      "skos:prefLabel": {
+        "@value": "まで",
+        "@language": "ja"
+      },
+      "skos:notation": "upTo",
+      "skos:inScheme": {
+        "@id": "https://driedsandwich.github.io/jp-law-ages/ns#relations"
+      }
+    },
+    {
+      "@id": "https://driedsandwich.github.io/jp-law-ages/ns#unclassified",
+      "@type": "skos:Concept",
+      "skos:prefLabel": {
+        "@value": "決められない",
+        "@language": "ja"
+      },
+      "skos:notation": "unclassified",
+      "skos:inScheme": {
+        "@id": "https://driedsandwich.github.io/jp-law-ages/ns#relations"
+      }
+    },
+    {
+      "@id": "https://driedsandwich.github.io/jp-law-ages/2027-01-01/law/337AC0000000153#a10-p2-n1",
+      "@type": [
+        "ns:AgeCondition",
+        "oa:Annotation"
+      ],
+      "schema:isPartOf": {
+        "@id": "https://driedsandwich.github.io/jp-law-ages/2027-01-01/law/337AC0000000153#legislation"
+      },
+      "schema:identifier": 900,
+      "schema:position": 1,
+      "ns:article": "10",
+      "ns:paragraph": "2",
+      "ns:inTable": false,
+      "ns:years": 40,
+      "ns:months": 0,
+      "ns:fullAge": false,
+      "ns:relation": {
+        "@id": "https://driedsandwich.github.io/jp-law-ages/ns#atLeast"
+      },
+      "ns:exceptionInSentence": true,
+      "ns:aiWho": "その者",
+      "ns:aiFor": "十五年以上を要する組合員期間の算入範囲",
+      "ns:checked": "agreed",
+      "ns:apiElement": "MainProvision-Article_10-Paragraph_2",
+      "ns:sourceAnchor": "Mp-Ch_2-Se_2-Ss_1-At_10-Pr_2",
+      "dcterms:source": {
+        "@id": "https://laws.e-gov.go.jp/law/337AC0000000153/20170801_424AC0000000062#Mp-Ch_2-Se_2-Ss_1-At_10-Pr_2"
+      },
+      "prov:wasDerivedFrom": {
+        "@id": "https://laws.e-gov.go.jp/api/2/law_data/337AC0000000153_20170801_424AC0000000062?elm=MainProvision-Article_10-Paragraph_2"
+      },
+      "schema:duration": {
+        "@value": "P40Y",
+        "@type": "xsd:duration"
+      },
+      "oa:hasTarget": {
+        "@type": "oa:SpecificResource",
+        "oa:hasSource": {
+          "@type": "schema:CreativeWork",
+          "schema:text": {
+            "@value": "組合員期間が二十年未満の更新組合員（前二条又は前項の規定の適用を受ける者を除く。）のうち、学校給食に関する単純な労務その他の地方公共団体の事務に相当するものとして政令で定める特定の事務に従事していた者（地方公共団体の財政上の理由その他政令で定める理由により職員となることなく当該特定の事務に従事し、かつ、その者の当該特定の事務に係る勤務の形態が政令で定める要件に該当していた者に限る。以下この項において「特定事務従事者」という。）であつたもので引き続いて職員となつたもの又は更新組合員以外の者（組合員期間が二十年未満である者に限る。）のうち、施行日の前日において特定事務従事者であつたもので同日後引き続き職員となり、昭和四十二年度以後における地方公務員等共済組合法の年金の額の改定等に関する法律等の一部を改正する法律（昭和五十年法律第八十号。以下この項及び次項において「昭和五十年法律第八十号」という。）の施行の日まで引き続いて職員であつたもの（これらの者のうち、職員となつた際のその者の職務が当該特定の事務と同様の内容であつたものに限るものとし、当該職員となつた日が昭和五十年法律第八十号の施行の日の前日までの日であつた者に限る。）が当該施行の日から昭和五十八年十一月三十日までの間に退職した場合において、その者の四十歳以上の組合員期間が十五年以上であり、かつ、組合員期間にその者の当該職員であつた期間に引き続く当該特定事務従事者であつた期間から十二月を控除した期間を算入するとしたならば、その期間が二十年以上となるときは、その者は、新法第九十九条第一項第四号の規定の適用については組合員期間等が二十五年以上である者であるものと、新法附則第二十六条第一項、第二項及び第十二項の規定の適用については組合員期間等が二十五年以上であり、かつ、組合員期間が二十年以上である者であるものとみなす。",
+            "@language": "ja"
+          },
+          "dcterms:source": {
+            "@id": "https://laws.e-gov.go.jp/law/337AC0000000153/20170801_424AC0000000062#Mp-Ch_2-Se_2-Ss_1-At_10-Pr_2"
+          }
+        },
+        "oa:hasSelector": [
+          {
+            "@type": "oa:TextQuoteSelector",
+            "oa:exact": "四十歳",
+            "oa:prefix": "月三十日までの間に退職した場合において、その者の",
+            "oa:suffix": "以上の組合員期間が十五年以上であり、かつ、組合員"
+          },
+          {
+            "@type": "oa:TextPositionSelector",
+            "oa:start": 558,
+            "oa:end": 561
+          }
+        ]
+      }
+    },
+    {
+      "@id": "https://driedsandwich.github.io/jp-law-ages/2027-01-01/law/337AC0000000153#a10-p3-n1",
+      "@type": [
+        "ns:AgeCondition",
+        "oa:Annotation"
+      ],
+      "schema:isPartOf": {
+        "@id": "https://driedsandwich.github.io/jp-law-ages/2027-01-01/law/337AC0000000153#legislation"
+      },
+      "schema:identifier": 901,
+      "schema:position": 1,
+      "ns:article": "10",
+      "ns:paragraph": "3",
+      "ns:inTable": false,
+      "ns:years": 40,
+      "ns:months": 0,
+      "ns:fullAge": false,
+      "ns:relation": {
+        "@id": "https://driedsandwich.github.io/jp-law-ages/ns#atLeast"
+      },
+      "ns:exceptionInSentence": true,
+      "ns:aiWho": "その者",
+      "ns:aiFor": "十五年以上を要する組合員期間の算入範囲",
+      "ns:checked": "agreed",
+      "ns:apiElement": "MainProvision-Article_10-Paragraph_3",
+      "ns:sourceAnchor": "Mp-Ch_2-Se_2-Ss_1-At_10-Pr_3",
+      "dcterms:source": {
+        "@id": "https://laws.e-gov.go.jp/law/337AC0000000153/20170801_424AC0000000062#Mp-Ch_2-Se_2-Ss_1-At_10-Pr_3"
+      },
+      "prov:wasDerivedFrom": {
+        "@id": "https://laws.e-gov.go.jp/api/2/law_data/337AC0000000153_20170801_424AC0000000062?elm=MainProvision-Article_10-Paragraph_3"
+      },
+      "schema:duration": {
+        "@value": "P40Y",
+        "@type": "xsd:duration"
+      },
+      "oa:hasTarget": {
+        "@type": "oa:SpecificResource",
+        "oa:hasSource": {
+          "@type": "schema:CreativeWork",
+          "schema:text": {
+            "@value": "組合員期間が二十年未満の更新組合員（前二条又は前二項の規定の適用を受ける者を除く。）のうち、地方公共団体の財政上の理由その他政令で定める理由により職員以外の地方公務員として地方公共団体の事務のうち学校給食に関する単純な労務その他の政令で定める特定の事務に従事していた者（以下この項において「特定事務従事地方公務員」という。）であつたもので引き続いて職員となつたもの又は更新組合員以外の者（組合員期間が二十年未満である者に限る。）のうち、昭和五十年法律第八十号の施行の日前において特定事務従事地方公務員であつたもので引き続き職員となり、昭和五十四年法律第七十三号附則第一条第一項第一号に定める日まで引き続いて職員であつたもの（これらの者のうち、職員となつた際のその者の職務が当該特定の事務と同様の内容であつた者に限るものとし、当該職員となつた日が昭和五十年法律第八十号の施行の日の前日までの日であつた者に限る。）が同項第一号に定める日から昭和六十五年十一月十九日までの間に退職した場合において、その者の四十歳以上の組合員期間が十五年以上であり、かつ、組合員期間にその者の当該職員であつた期間に引き続く当該特定事務従事地方公務員であつた期間から十二月を控除した期間を算入するとしたならば、その期間が二十年以上となるときは、その者は、新法第九十九条第一項第四号の規定の適用については組合員期間等が二十五年以上である者であるものと、新法附則第二十六条第一項、第二項及び第十二項の規定の適用については組合員期間等が二十五年以上であり、かつ、組合員期間が二十年以上である者であるものとみなす。",
+            "@language": "ja"
+          },
+          "dcterms:source": {
+            "@id": "https://laws.e-gov.go.jp/law/337AC0000000153/20170801_424AC0000000062#Mp-Ch_2-Se_2-Ss_1-At_10-Pr_3"
+          }
+        },
+        "oa:hasSelector": [
+          {
+            "@type": "oa:TextQuoteSelector",
+            "oa:exact": "四十歳",
+            "oa:prefix": "月十九日までの間に退職した場合において、その者の",
+            "oa:suffix": "以上の組合員期間が十五年以上であり、かつ、組合員"
+          },
+          {
+            "@type": "oa:TextPositionSelector",
+            "oa:start": 450,
+            "oa:end": 453
+          }
+        ]
+      }
+    },
+    {
+      "@id": "https://driedsandwich.github.io/jp-law-ages/2027-01-01/law/337AC0000000153#a13-p1-i2-n1",
+      "@type": [
+        "ns:AgeCondition",
+        "oa:Annotation"
+      ],
+      "schema:isPartOf": {
+        "@id": "https://driedsandwich.github.io/jp-law-ages/2027-01-01/law/337AC0000000153#legislation"
+      },
+      "schema:identifier": 902,
+      "schema:position": 1,
+      "ns:article": "13",
+      "ns:paragraph": "1",
+      "ns:item": "2",
+      "ns:inTable": false,
+      "ns:years": 65,
+      "ns:months": 0,
+      "ns:fullAge": false,
+      "ns:relation": {
+        "@id": "https://driedsandwich.github.io/jp-law-ages/ns#lessThan"
+      },
+      "ns:exceptionInSentence": true,
+      "ns:aiWho": "更新組合員",
+      "ns:aiFor": "退職共済年金の額から所定の額を除く期間",
+      "ns:checked": "agreed",
+      "ns:apiElement": "MainProvision-Article_13-Paragraph_1-Item_2",
+      "ns:sourceAnchor": "Mp-Ch_2-Se_2-Ss_2-At_13-Pr_1-It_2",
+      "ns:readWithParent": {
+        "@list": [
+          "who"
+        ]
+      },
+      "dcterms:source": {
+        "@id": "https://laws.e-gov.go.jp/law/337AC0000000153/20170801_424AC0000000062#Mp-Ch_2-Se_2-Ss_2-At_13-Pr_1-It_2"
+      },
+      "prov:wasDerivedFrom": {
+        "@id": "https://laws.e-gov.go.jp/api/2/law_data/337AC0000000153_20170801_424AC0000000062?elm=MainProvision-Article_13-Paragraph_1-Item_2"
+      },
+      "schema:duration": {
+        "@value": "P65Y",
+        "@type": "xsd:duration"
+      },
+      "oa:hasTarget": {
+        "@type": "oa:SpecificResource",
+        "oa:hasSource": {
+          "@type": "schema:CreativeWork",
+          "schema:text": {
+            "@value": "退職共済年金の額（新法第八十条第一項（新法附則第二十条の二第三項、新法附則第二十条の三第二項若しくは第五項、新法附則第二十五条の二第三項、新法附則第二十五条の三第三項若しくは第六項、新法附則第二十五条の四第三項若しくは第六項、新法附則第二十五条の六第七項若しくは第九項又は新法附則第二十六条第六項において準用する場合を含む。）に規定する加給年金額を除き、六十五歳に達するまでは、新法附則第二十条の二第二項第一号（新法附則第二十条の三第一項及び第四項、新法附則第二十五条の二第二項、新法附則第二十五条の三第二項及び第五項並びに新法附則第二十五条の四第二項及び第五項においてその例による場合を含む。次項において同じ。）の規定により算定した額若しくは新法附則第二十五条の六第一項に規定する繰上げ調整額又は新法附則第二十六条第五項においてその例によるものとされた同号に規定する金額に係る同項の規定による減額後の額を除く。）を組合員期間の月数で除して得た額の百分の四十五に相当する額に共済控除期間等の期間の月数を乗じて得た額",
+            "@language": "ja"
+          },
+          "dcterms:source": {
+            "@id": "https://laws.e-gov.go.jp/law/337AC0000000153/20170801_424AC0000000062#Mp-Ch_2-Se_2-Ss_2-At_13-Pr_1-It_2"
+          }
+        },
+        "oa:hasSelector": [
+          {
+            "@type": "oa:TextQuoteSelector",
+            "oa:exact": "六十五歳",
+            "oa:prefix": "用する場合を含む。）に規定する加給年金額を除き、",
+            "oa:suffix": "に達するまでは、新法附則第二十条の二第二項第一号"
+          },
+          {
+            "@type": "oa:TextPositionSelector",
+            "oa:start": 177,
+            "oa:end": 181
+          }
+        ]
+      }
+    },
+    {
+      "@id": "https://driedsandwich.github.io/jp-law-ages/2027-01-01/law/337AC0000000153#a13_2-p5-n1",
+      "@type": [
+        "ns:AgeCondition",
+        "oa:Annotation"
+      ],
+      "schema:isPartOf": {
+        "@id": "https://driedsandwich.github.io/jp-law-ages/2027-01-01/law/337AC0000000153#legislation"
+      },
+      "schema:identifier": 903,
+      "schema:position": 1,
+      "ns:article": "13_2",
+      "ns:paragraph": "5",
+      "ns:inTable": false,
+      "ns:years": 65,
+      "ns:months": 0,
+      "ns:fullAge": false,
+      "ns:relation": {
+        "@id": "https://driedsandwich.github.io/jp-law-ages/ns#atLeast"
+      },
+      "ns:exceptionInSentence": false,
+      "ns:aiWho": "退職共済年金の受給権者",
+      "ns:aiFor": "退職共済年金の額の算定に含める遺族共済年金の条件",
+      "ns:checked": "agreed",
+      "ns:apiElement": "MainProvision-Article_13_2-Paragraph_5",
+      "ns:sourceAnchor": "Mp-Ch_2-Se_2-Ss_2-At_13_2-Pr_5",
+      "dcterms:source": {
+        "@id": "https://laws.e-gov.go.jp/law/337AC0000000153/20170801_424AC0000000062#Mp-Ch_2-Se_2-Ss_2-At_13_2-Pr_5"
+      },
+      "prov:wasDerivedFrom": {
+        "@id": "https://laws.e-gov.go.jp/api/2/law_data/337AC0000000153_20170801_424AC0000000062?elm=MainProvision-Article_13_2-Paragraph_5"
+      },
+      "schema:duration": {
+        "@value": "P65Y",
+        "@type": "xsd:duration"
+      },
+      "oa:hasTarget": {
+        "@type": "oa:SpecificResource",
+        "oa:hasSource": {
+          "@type": "schema:CreativeWork",
+          "schema:text": {
+            "@value": "退職共済年金の受給権者（追加費用対象期間を有する更新組合員に限る。）が、遺族共済年金（その者が六十五歳に達しているものに限る。）その他の政令で定める年金である給付の支給を受けることができるときは、退職共済年金の額は、前各項の規定にかかわらず、当該退職共済年金の額及び当該支給を受けることができる政令で定めるものの額の総額を基礎として、これらの規定に準じて政令で定めるところにより算定した額とする。",
+            "@language": "ja"
+          },
+          "dcterms:source": {
+            "@id": "https://laws.e-gov.go.jp/law/337AC0000000153/20170801_424AC0000000062#Mp-Ch_2-Se_2-Ss_2-At_13_2-Pr_5"
+          }
+        },
+        "oa:hasSelector": [
+          {
+            "@type": "oa:TextQuoteSelector",
+            "oa:exact": "六十五歳",
+            "oa:prefix": "る更新組合員に限る。）が、遺族共済年金（その者が",
+            "oa:suffix": "に達しているものに限る。）その他の政令で定める年"
+          },
+          {
+            "@type": "oa:TextPositionSelector",
+            "oa:start": 47,
+            "oa:end": 51
+          }
+        ]
+      }
+    },
+    {
+      "@id": "https://driedsandwich.github.io/jp-law-ages/2027-01-01/law/337AC0000000153#a16-p1-n1",
+      "@type": [
+        "ns:AgeCondition",
+        "oa:Annotation"
+      ],
+      "schema:isPartOf": {
+        "@id": "https://driedsandwich.github.io/jp-law-ages/2027-01-01/law/337AC0000000153#legislation"
+      },
+      "schema:identifier": 904,
+      "schema:position": 1,
+      "ns:article": "16",
+      "ns:paragraph": "1",
+      "ns:inTable": false,
+      "ns:years": 60,
+      "ns:months": 0,
+      "ns:fullAge": false,
+      "ns:relation": {
+        "@id": "https://driedsandwich.github.io/jp-law-ages/ns#lessThan"
+      },
+      "ns:exceptionInSentence": false,
+      "ns:aiWho": "更新組合員",
+      "ns:aiFor": "新法附則第十九条第一号を読み替える退職の条件",
+      "ns:checked": "agreed",
+      "ns:apiElement": "MainProvision-Article_16-Paragraph_1",
+      "ns:sourceAnchor": "Mp-Ch_2-Se_2-Ss_3-At_16-Pr_1",
+      "dcterms:source": {
+        "@id": "https://laws.e-gov.go.jp/law/337AC0000000153/20170801_424AC0000000062#Mp-Ch_2-Se_2-Ss_3-At_16-Pr_1"
+      },
+      "prov:wasDerivedFrom": {
+        "@id": "https://laws.e-gov.go.jp/api/2/law_data/337AC0000000153_20170801_424AC0000000062?elm=MainProvision-Article_16-Paragraph_1"
+      },
+      "schema:duration": {
+        "@value": "P60Y",
+        "@type": "xsd:duration"
+      },
+      "oa:hasTarget": {
+        "@type": "oa:SpecificResource",
+        "oa:hasSource": {
+          "@type": "schema:CreativeWork",
+          "schema:text": {
+            "@value": "次の各号のいずれかに該当する更新組合員（組合員期間が二十年以上である者に限る。）が六十歳に達する前に退職した場合における新法附則第十九条の規定の適用については、同条第一号中「六十歳以上である」とあるのは、「退職している」とする。",
+            "@language": "ja"
+          },
+          "dcterms:source": {
+            "@id": "https://laws.e-gov.go.jp/law/337AC0000000153/20170801_424AC0000000062#Mp-Ch_2-Se_2-Ss_3-At_16-Pr_1"
+          }
+        },
+        "oa:hasSelector": [
+          {
+            "@type": "oa:TextQuoteSelector",
+            "oa:exact": "六十歳",
+            "oa:prefix": "合員（組合員期間が二十年以上である者に限る。）が",
+            "oa:suffix": "に達する前に退職した場合における新法附則第十九条"
+          },
+          {
+            "@type": "oa:TextPositionSelector",
+            "oa:start": 41,
+            "oa:end": 44
+          }
+        ]
+      }
+    },
+    {
+      "@id": "https://driedsandwich.github.io/jp-law-ages/2027-01-01/law/337AC0000000153#a17-p1-n1",
+      "@type": [
+        "ns:AgeCondition",
+        "oa:Annotation"
+      ],
+      "schema:isPartOf": {
+        "@id": "https://driedsandwich.github.io/jp-law-ages/2027-01-01/law/337AC0000000153#legislation"
+      },
+      "schema:identifier": 906,
+      "schema:position": 1,
+      "ns:article": "17",
+      "ns:paragraph": "1",
+      "ns:inTable": false,
+      "ns:years": 60,
+      "ns:months": 0,
+      "ns:fullAge": false,
+      "ns:relation": {
+        "@id": "https://driedsandwich.github.io/jp-law-ages/ns#lessThan"
+      },
+      "ns:exceptionInSentence": false,
+      "ns:aiWho": "その者",
+      "ns:aiFor": "退職共済年金の支給停止要件",
+      "ns:checked": "agreed",
+      "ns:apiElement": "MainProvision-Article_17-Paragraph_1",
+      "ns:sourceAnchor": "Mp-Ch_2-Se_2-Ss_3-At_17-Pr_1",
+      "dcterms:source": {
+        "@id": "https://laws.e-gov.go.jp/law/337AC0000000153/20170801_424AC0000000062#Mp-Ch_2-Se_2-Ss_3-At_17-Pr_1"
+      },
+      "prov:wasDerivedFrom": {
+        "@id": "https://laws.e-gov.go.jp/api/2/law_data/337AC0000000153_20170801_424AC0000000062?elm=MainProvision-Article_17-Paragraph_1"
+      },
+      "schema:duration": {
+        "@value": "P60Y",
+        "@type": "xsd:duration"
+      },
+      "oa:hasTarget": {
+        "@type": "oa:SpecificResource",
+        "oa:hasSource": {
+          "@type": "schema:CreativeWork",
+          "schema:text": {
+            "@value": "前条に規定する更新組合員に支給する退職共済年金で新法附則第十九条の規定によるものは、その者が六十歳（新法附則第二十五条第一項、第二項又は第三項の規定に規定する者であるときは、それぞれ新法附則別表第二、新法附則別表第三又は新法附則別表第四の上欄に掲げる者の区分に応じ、これらの表の中欄に掲げる年齢。以下この条において同じ。）未満であるときは、六十歳未満である間、その支給を停止する。",
+            "@language": "ja"
+          },
+          "dcterms:source": {
+            "@id": "https://laws.e-gov.go.jp/law/337AC0000000153/20170801_424AC0000000062#Mp-Ch_2-Se_2-Ss_3-At_17-Pr_1"
+          }
+        },
+        "oa:hasSelector": [
+          {
+            "@type": "oa:TextQuoteSelector",
+            "oa:exact": "六十歳",
+            "oa:prefix": "金で新法附則第十九条の規定によるものは、その者が",
+            "oa:suffix": "（新法附則第二十五条第一項、第二項又は第三項の規"
+          },
+          {
+            "@type": "oa:TextPositionSelector",
+            "oa:start": 46,
+            "oa:end": 49
+          }
+        ]
+      }
+    },
+    {
+      "@id": "https://driedsandwich.github.io/jp-law-ages/2027-01-01/law/337AC0000000153#a17-p1-n2",
+      "@type": [
+        "ns:AgeCondition",
+        "oa:Annotation"
+      ],
+      "schema:isPartOf": {
+        "@id": "https://driedsandwich.github.io/jp-law-ages/2027-01-01/law/337AC0000000153#legislation"
+      },
+      "schema:identifier": 907,
+      "schema:position": 2,
+      "ns:article": "17",
+      "ns:paragraph": "1",
+      "ns:inTable": false,
+      "ns:years": 60,
+      "ns:months": 0,
+      "ns:fullAge": false,
+      "ns:relation": {
+        "@id": "https://driedsandwich.github.io/jp-law-ages/ns#lessThan"
+      },
+      "ns:exceptionInSentence": false,
+      "ns:aiWho": "その者",
+      "ns:aiFor": "退職共済年金の支給停止期間",
+      "ns:checked": "agreed",
+      "ns:apiElement": "MainProvision-Article_17-Paragraph_1",
+      "ns:sourceAnchor": "Mp-Ch_2-Se_2-Ss_3-At_17-Pr_1",
+      "dcterms:source": {
+        "@id": "https://laws.e-gov.go.jp/law/337AC0000000153/20170801_424AC0000000062#Mp-Ch_2-Se_2-Ss_3-At_17-Pr_1"
+      },
+      "prov:wasDerivedFrom": {
+        "@id": "https://laws.e-gov.go.jp/api/2/law_data/337AC0000000153_20170801_424AC0000000062?elm=MainProvision-Article_17-Paragraph_1"
+      },
+      "schema:duration": {
+        "@value": "P60Y",
+        "@type": "xsd:duration"
+      },
+      "oa:hasTarget": {
+        "@type": "oa:SpecificResource",
+        "oa:hasSource": {
+          "@type": "schema:CreativeWork",
+          "schema:text": {
+            "@value": "前条に規定する更新組合員に支給する退職共済年金で新法附則第十九条の規定によるものは、その者が六十歳（新法附則第二十五条第一項、第二項又は第三項の規定に規定する者であるときは、それぞれ新法附則別表第二、新法附則別表第三又は新法附則別表第四の上欄に掲げる者の区分に応じ、これらの表の中欄に掲げる年齢。以下この条において同じ。）未満であるときは、六十歳未満である間、その支給を停止する。",
+            "@language": "ja"
+          },
+          "dcterms:source": {
+            "@id": "https://laws.e-gov.go.jp/law/337AC0000000153/20170801_424AC0000000062#Mp-Ch_2-Se_2-Ss_3-At_17-Pr_1"
+          }
+        },
+        "oa:hasSelector": [
+          {
+            "@type": "oa:TextQuoteSelector",
+            "oa:exact": "六十歳",
+            "oa:prefix": "齢。以下この条において同じ。）未満であるときは、",
+            "oa:suffix": "未満である間、その支給を停止する。"
+          },
+          {
+            "@type": "oa:TextPositionSelector",
+            "oa:start": 170,
+            "oa:end": 173
+          }
+        ]
+      }
+    },
+    {
+      "@id": "https://driedsandwich.github.io/jp-law-ages/2027-01-01/law/337AC0000000153#a19-p1-n1",
+      "@type": [
+        "ns:AgeCondition",
+        "oa:Annotation"
+      ],
+      "schema:isPartOf": {
+        "@id": "https://driedsandwich.github.io/jp-law-ages/2027-01-01/law/337AC0000000153#legislation"
+      },
+      "schema:identifier": 908,
+      "schema:position": 1,
+      "ns:article": "19",
+      "ns:paragraph": "1",
+      "ns:inTable": false,
+      "ns:years": 50,
+      "ns:months": 0,
+      "ns:fullAge": false,
+      "ns:relation": {
+        "@id": "https://driedsandwich.github.io/jp-law-ages/ns#reached"
+      },
+      "ns:exceptionInSentence": true,
+      "ns:aiWho": "更新組合員",
+      "ns:aiFor": "旧市町村共済法に係る金額の支給開始日",
+      "ns:checked": "agreed",
+      "ns:apiElement": "MainProvision-Article_19-Paragraph_1",
+      "ns:sourceAnchor": "Mp-Ch_2-Se_2-Ss_3-At_19-Pr_1",
+      "dcterms:source": {
+        "@id": "https://laws.e-gov.go.jp/law/337AC0000000153/20170801_424AC0000000062#Mp-Ch_2-Se_2-Ss_3-At_19-Pr_1"
+      },
+      "prov:wasDerivedFrom": {
+        "@id": "https://laws.e-gov.go.jp/api/2/law_data/337AC0000000153_20170801_424AC0000000062?elm=MainProvision-Article_19-Paragraph_1"
+      },
+      "schema:duration": {
+        "@value": "P50Y",
+        "@type": "xsd:duration"
+      },
+      "oa:hasTarget": {
+        "@type": "oa:SpecificResource",
+        "oa:hasSource": {
+          "@type": "schema:CreativeWork",
+          "schema:text": {
+            "@value": "第十六条第二号に規定する更新組合員に支給する退職共済年金で新法附則第十九条の規定によるものの額のうち、当該年金の額（新法附則第二十条の二第三項、新法附則第二十条の三第二項及び第五項、新法附則第二十五条の二第三項、新法附則第二十五条の三第三項及び第六項、新法附則第二十五条の四第三項及び第六項並びに新法附則第二十五条の六第七項及び第九項において準用する新法第八十条第一項の規定による加給年金額を除く。）に第七条第一項第二号の期間の月数を当該年金の額の算定の基礎となつた組合員期間の月数で除して得た割合を乗じて得た金額については、第十七条の規定にかかわらず、旧市町村共済法に係るものにあつては五十歳に達した日以後当該金額を支給し、共済条例に係るものにあつては同法第四十一条第一項ただし書の規定に相当する共済条例の規定の例により当該規定に定める年齢に達した日以後当該金額を支給する。",
+            "@language": "ja"
+          },
+          "dcterms:source": {
+            "@id": "https://laws.e-gov.go.jp/law/337AC0000000153/20170801_424AC0000000062#Mp-Ch_2-Se_2-Ss_3-At_19-Pr_1"
+          }
+        },
+        "oa:hasSelector": [
+          {
+            "@type": "oa:TextQuoteSelector",
+            "oa:exact": "五十歳",
+            "oa:prefix": "にかかわらず、旧市町村共済法に係るものにあつては",
+            "oa:suffix": "に達した日以後当該金額を支給し、共済条例に係るも"
+          },
+          {
+            "@type": "oa:TextPositionSelector",
+            "oa:start": 294,
+            "oa:end": 297
+          }
+        ]
+      }
+    },
+    {
+      "@id": "https://driedsandwich.github.io/jp-law-ages/2027-01-01/law/337AC0000000153#a27_2-p5-n1",
+      "@type": [
+        "ns:AgeCondition",
+        "oa:Annotation"
+      ],
+      "schema:isPartOf": {
+        "@id": "https://driedsandwich.github.io/jp-law-ages/2027-01-01/law/337AC0000000153#legislation"
+      },
+      "schema:identifier": 909,
+      "schema:position": 1,
+      "ns:article": "27_2",
+      "ns:paragraph": "5",
+      "ns:inTable": false,
+      "ns:years": 65,
+      "ns:months": 0,
+      "ns:fullAge": false,
+      "ns:relation": {
+        "@id": "https://driedsandwich.github.io/jp-law-ages/ns#atLeast"
+      },
+      "ns:exceptionInSentence": false,
+      "ns:aiWho": "遺族共済年金の受給権者",
+      "ns:aiFor": "遺族共済年金の額の算定に含める退職共済年金の条件",
+      "ns:checked": "agreed",
+      "ns:apiElement": "MainProvision-Article_27_2-Paragraph_5",
+      "ns:sourceAnchor": "Mp-Ch_2-Se_4-Ss_2-At_27_2-Pr_5",
+      "dcterms:source": {
+        "@id": "https://laws.e-gov.go.jp/law/337AC0000000153/20170801_424AC0000000062#Mp-Ch_2-Se_4-Ss_2-At_27_2-Pr_5"
+      },
+      "prov:wasDerivedFrom": {
+        "@id": "https://laws.e-gov.go.jp/api/2/law_data/337AC0000000153_20170801_424AC0000000062?elm=MainProvision-Article_27_2-Paragraph_5"
+      },
+      "schema:duration": {
+        "@value": "P65Y",
+        "@type": "xsd:duration"
+      },
+      "oa:hasTarget": {
+        "@type": "oa:SpecificResource",
+        "oa:hasSource": {
+          "@type": "schema:CreativeWork",
+          "schema:text": {
+            "@value": "遺族共済年金の受給権者（追加費用対象期間を有する者の遺族である者に限る。）が、退職共済年金（その者が六十五歳に達しているものに限る。）その他の政令で定める年金である給付の支給を受けることができるときは、遺族共済年金の額は、前各項の規定にかかわらず、当該遺族共済年金の額及び当該支給を受けることができる政令で定めるものの額の総額を基礎として、これらの規定に準じて政令で定めるところにより算定した額とする。",
+            "@language": "ja"
+          },
+          "dcterms:source": {
+            "@id": "https://laws.e-gov.go.jp/law/337AC0000000153/20170801_424AC0000000062#Mp-Ch_2-Se_4-Ss_2-At_27_2-Pr_5"
+          }
+        },
+        "oa:hasSelector": [
+          {
+            "@type": "oa:TextQuoteSelector",
+            "oa:exact": "六十五歳",
+            "oa:prefix": "遺族である者に限る。）が、退職共済年金（その者が",
+            "oa:suffix": "に達しているものに限る。）その他の政令で定める年"
+          },
+          {
+            "@type": "oa:TextPositionSelector",
+            "oa:start": 50,
+            "oa:end": 54
+          }
+        ]
+      }
+    },
+    {
+      "@id": "https://driedsandwich.github.io/jp-law-ages/2027-01-01/law/337AC0000000153#a49-p1-n1",
+      "@type": [
+        "ns:AgeCondition",
+        "oa:Annotation"
+      ],
+      "schema:isPartOf": {
+        "@id": "https://driedsandwich.github.io/jp-law-ages/2027-01-01/law/337AC0000000153#legislation"
+      },
+      "schema:identifier": 910,
+      "schema:position": 1,
+      "ns:article": "49",
+      "ns:paragraph": "1",
+      "ns:inTable": false,
+      "ns:years": 60,
+      "ns:months": 0,
+      "ns:fullAge": false,
+      "ns:relation": {
+        "@id": "https://driedsandwich.github.io/jp-law-ages/ns#lessThan"
+      },
+      "ns:exceptionInSentence": false,
+      "ns:aiWho": "更新組合員",
+      "ns:aiFor": "新法附則第十九条第一号を読み替える退職の条件",
+      "ns:checked": "agreed",
+      "ns:apiElement": "MainProvision-Article_49-Paragraph_1",
+      "ns:sourceAnchor": "Mp-Ch_7-Se_1-At_49-Pr_1",
+      "dcterms:source": {
+        "@id": "https://laws.e-gov.go.jp/law/337AC0000000153/20170801_424AC0000000062#Mp-Ch_7-Se_1-At_49-Pr_1"
+      },
+      "prov:wasDerivedFrom": {
+        "@id": "https://laws.e-gov.go.jp/api/2/law_data/337AC0000000153_20170801_424AC0000000062?elm=MainProvision-Article_49-Paragraph_1"
+      },
+      "schema:duration": {
+        "@value": "P60Y",
+        "@type": "xsd:duration"
+      },
+      "oa:hasTarget": {
+        "@type": "oa:SpecificResource",
+        "oa:hasSource": {
+          "@type": "schema:CreativeWork",
+          "schema:text": {
+            "@value": "第七条第一項第一号の期間のうち、第四十七条の規定により地方公共団体の長であつた期間に算入され、又は地方公共団体の長であつた期間とみなされた期間が知事等としての退隠料の最短年金年限の年数の十二分の四に相当する年月数以上である更新組合員（組合員期間が二十年以上であり、かつ、当該組合員期間のうち地方公共団体の長である期間が十二年以上である者に限る。）が六十歳に達する前に退職した場合における新法附則第十九条の規定の適用については、同条第一号中「六十歳以上である」とあるのは、「退職している」とする。",
+            "@language": "ja"
+          },
+          "dcterms:source": {
+            "@id": "https://laws.e-gov.go.jp/law/337AC0000000153/20170801_424AC0000000062#Mp-Ch_7-Se_1-At_49-Pr_1"
+          }
+        },
+        "oa:hasSelector": [
+          {
+            "@type": "oa:TextQuoteSelector",
+            "oa:exact": "六十歳",
+            "oa:prefix": "体の長である期間が十二年以上である者に限る。）が",
+            "oa:suffix": "に達する前に退職した場合における新法附則第十九条"
+          },
+          {
+            "@type": "oa:TextPositionSelector",
+            "oa:start": 174,
+            "oa:end": 177
+          }
+        ]
+      }
+    },
+    {
+      "@id": "https://driedsandwich.github.io/jp-law-ages/2027-01-01/law/337AC0000000153#a50-p1-n1",
+      "@type": [
+        "ns:AgeCondition",
+        "oa:Annotation"
+      ],
+      "schema:isPartOf": {
+        "@id": "https://driedsandwich.github.io/jp-law-ages/2027-01-01/law/337AC0000000153#legislation"
+      },
+      "schema:identifier": 912,
+      "schema:position": 1,
+      "ns:article": "50",
+      "ns:paragraph": "1",
+      "ns:inTable": false,
+      "ns:years": 60,
+      "ns:months": 0,
+      "ns:fullAge": false,
+      "ns:relation": {
+        "@id": "https://driedsandwich.github.io/jp-law-ages/ns#lessThan"
+      },
+      "ns:exceptionInSentence": false,
+      "ns:aiWho": "その者",
+      "ns:aiFor": "退職共済年金の支給停止要件",
+      "ns:checked": "agreed",
+      "ns:apiElement": "MainProvision-Article_50-Paragraph_1",
+      "ns:sourceAnchor": "Mp-Ch_7-Se_1-At_50-Pr_1",
+      "dcterms:source": {
+        "@id": "https://laws.e-gov.go.jp/law/337AC0000000153/20170801_424AC0000000062#Mp-Ch_7-Se_1-At_50-Pr_1"
+      },
+      "prov:wasDerivedFrom": {
+        "@id": "https://laws.e-gov.go.jp/api/2/law_data/337AC0000000153_20170801_424AC0000000062?elm=MainProvision-Article_50-Paragraph_1"
+      },
+      "schema:duration": {
+        "@value": "P60Y",
+        "@type": "xsd:duration"
+      },
+      "oa:hasTarget": {
+        "@type": "oa:SpecificResource",
+        "oa:hasSource": {
+          "@type": "schema:CreativeWork",
+          "schema:text": {
+            "@value": "前条に規定する更新組合員に支給する退職共済年金で新法附則第十九条の規定によるものは、その者が六十歳（新法附則第二十五条第一項又は第二項の規定に規定する者であるときは、それぞれ新法附則別表第二又は新法附則別表第三の上欄に掲げる者の区分に応じ、それぞれ同表の中欄に掲げる年齢。以下この条において同じ。）未満であるときは、六十歳未満である間、その支給を停止する。",
+            "@language": "ja"
+          },
+          "dcterms:source": {
+            "@id": "https://laws.e-gov.go.jp/law/337AC0000000153/20170801_424AC0000000062#Mp-Ch_7-Se_1-At_50-Pr_1"
+          }
+        },
+        "oa:hasSelector": [
+          {
+            "@type": "oa:TextQuoteSelector",
+            "oa:exact": "六十歳",
+            "oa:prefix": "金で新法附則第十九条の規定によるものは、その者が",
+            "oa:suffix": "（新法附則第二十五条第一項又は第二項の規定に規定"
+          },
+          {
+            "@type": "oa:TextPositionSelector",
+            "oa:start": 46,
+            "oa:end": 49
+          }
+        ]
+      }
+    },
+    {
+      "@id": "https://driedsandwich.github.io/jp-law-ages/2027-01-01/law/337AC0000000153#a50-p1-n2",
+      "@type": [
+        "ns:AgeCondition",
+        "oa:Annotation"
+      ],
+      "schema:isPartOf": {
+        "@id": "https://driedsandwich.github.io/jp-law-ages/2027-01-01/law/337AC0000000153#legislation"
+      },
+      "schema:identifier": 913,
+      "schema:position": 2,
+      "ns:article": "50",
+      "ns:paragraph": "1",
+      "ns:inTable": false,
+      "ns:years": 60,
+      "ns:months": 0,
+      "ns:fullAge": false,
+      "ns:relation": {
+        "@id": "https://driedsandwich.github.io/jp-law-ages/ns#lessThan"
+      },
+      "ns:exceptionInSentence": false,
+      "ns:aiWho": "その者",
+      "ns:aiFor": "退職共済年金の支給停止期間",
+      "ns:checked": "agreed",
+      "ns:apiElement": "MainProvision-Article_50-Paragraph_1",
+      "ns:sourceAnchor": "Mp-Ch_7-Se_1-At_50-Pr_1",
+      "dcterms:source": {
+        "@id": "https://laws.e-gov.go.jp/law/337AC0000000153/20170801_424AC0000000062#Mp-Ch_7-Se_1-At_50-Pr_1"
+      },
+      "prov:wasDerivedFrom": {
+        "@id": "https://laws.e-gov.go.jp/api/2/law_data/337AC0000000153_20170801_424AC0000000062?elm=MainProvision-Article_50-Paragraph_1"
+      },
+      "schema:duration": {
+        "@value": "P60Y",
+        "@type": "xsd:duration"
+      },
+      "oa:hasTarget": {
+        "@type": "oa:SpecificResource",
+        "oa:hasSource": {
+          "@type": "schema:CreativeWork",
+          "schema:text": {
+            "@value": "前条に規定する更新組合員に支給する退職共済年金で新法附則第十九条の規定によるものは、その者が六十歳（新法附則第二十五条第一項又は第二項の規定に規定する者であるときは、それぞれ新法附則別表第二又は新法附則別表第三の上欄に掲げる者の区分に応じ、それぞれ同表の中欄に掲げる年齢。以下この条において同じ。）未満であるときは、六十歳未満である間、その支給を停止する。",
+            "@language": "ja"
+          },
+          "dcterms:source": {
+            "@id": "https://laws.e-gov.go.jp/law/337AC0000000153/20170801_424AC0000000062#Mp-Ch_7-Se_1-At_50-Pr_1"
+          }
+        },
+        "oa:hasSelector": [
+          {
+            "@type": "oa:TextQuoteSelector",
+            "oa:exact": "六十歳",
+            "oa:prefix": "齢。以下この条において同じ。）未満であるときは、",
+            "oa:suffix": "未満である間、その支給を停止する。"
+          },
+          {
+            "@type": "oa:TextPositionSelector",
+            "oa:start": 158,
+            "oa:end": 161
+          }
+        ]
+      }
+    },
+    {
+      "@id": "https://driedsandwich.github.io/jp-law-ages/2027-01-01/law/337AC0000000153#a56-p1-n1",
+      "@type": [
+        "ns:AgeCondition",
+        "oa:Annotation"
+      ],
+      "schema:isPartOf": {
+        "@id": "https://driedsandwich.github.io/jp-law-ages/2027-01-01/law/337AC0000000153#legislation"
+      },
+      "schema:identifier": 914,
+      "schema:position": 1,
+      "ns:article": "56",
+      "ns:paragraph": "1",
+      "ns:inTable": false,
+      "ns:years": 60,
+      "ns:months": 0,
+      "ns:fullAge": false,
+      "ns:relation": {
+        "@id": "https://driedsandwich.github.io/jp-law-ages/ns#lessThan"
+      },
+      "ns:exceptionInSentence": false,
+      "ns:aiWho": "更新組合員",
+      "ns:aiFor": "新法附則第十九条第一号を読み替える退職の条件",
+      "ns:checked": "agreed",
+      "ns:apiElement": "MainProvision-Article_56-Paragraph_1",
+      "ns:sourceAnchor": "Mp-Ch_7-Se_2-At_56-Pr_1",
+      "dcterms:source": {
+        "@id": "https://laws.e-gov.go.jp/law/337AC0000000153/20170801_424AC0000000062#Mp-Ch_7-Se_2-At_56-Pr_1"
+      },
+      "prov:wasDerivedFrom": {
+        "@id": "https://laws.e-gov.go.jp/api/2/law_data/337AC0000000153_20170801_424AC0000000062?elm=MainProvision-Article_56-Paragraph_1"
+      },
+      "schema:duration": {
+        "@value": "P60Y",
+        "@type": "xsd:duration"
+      },
+      "oa:hasTarget": {
+        "@type": "oa:SpecificResource",
+        "oa:hasSource": {
+          "@type": "schema:CreativeWork",
+          "schema:text": {
+            "@value": "第七条第一項第一号の期間のうち、第五十四条の規定により警察職員であつた期間に算入された期間が四年以上である更新組合員（組合員期間が二十年以上である者に限る。）が六十歳に達する前に退職した場合における新法附則第十九条の規定の適用については、同条第一号中「六十歳以上である」とあるのは、「退職している」とする。",
+            "@language": "ja"
+          },
+          "dcterms:source": {
+            "@id": "https://laws.e-gov.go.jp/law/337AC0000000153/20170801_424AC0000000062#Mp-Ch_7-Se_2-At_56-Pr_1"
+          }
+        },
+        "oa:hasSelector": [
+          {
+            "@type": "oa:TextQuoteSelector",
+            "oa:exact": "六十歳",
+            "oa:prefix": "合員（組合員期間が二十年以上である者に限る。）が",
+            "oa:suffix": "に達する前に退職した場合における新法附則第十九条"
+          },
+          {
+            "@type": "oa:TextPositionSelector",
+            "oa:start": 80,
+            "oa:end": 83
+          }
+        ]
+      }
+    },
+    {
+      "@id": "https://driedsandwich.github.io/jp-law-ages/2027-01-01/law/337AC0000000153#a57-p1-n1",
+      "@type": [
+        "ns:AgeCondition",
+        "oa:Annotation"
+      ],
+      "schema:isPartOf": {
+        "@id": "https://driedsandwich.github.io/jp-law-ages/2027-01-01/law/337AC0000000153#legislation"
+      },
+      "schema:identifier": 916,
+      "schema:position": 1,
+      "ns:article": "57",
+      "ns:paragraph": "1",
+      "ns:inTable": false,
+      "ns:years": 60,
+      "ns:months": 0,
+      "ns:fullAge": false,
+      "ns:relation": {
+        "@id": "https://driedsandwich.github.io/jp-law-ages/ns#lessThan"
+      },
+      "ns:exceptionInSentence": false,
+      "ns:aiWho": "その者",
+      "ns:aiFor": "退職共済年金の支給停止要件",
+      "ns:checked": "agreed",
+      "ns:apiElement": "MainProvision-Article_57-Paragraph_1",
+      "ns:sourceAnchor": "Mp-Ch_7-Se_2-At_57-Pr_1",
+      "dcterms:source": {
+        "@id": "https://laws.e-gov.go.jp/law/337AC0000000153/20170801_424AC0000000062#Mp-Ch_7-Se_2-At_57-Pr_1"
+      },
+      "prov:wasDerivedFrom": {
+        "@id": "https://laws.e-gov.go.jp/api/2/law_data/337AC0000000153_20170801_424AC0000000062?elm=MainProvision-Article_57-Paragraph_1"
+      },
+      "schema:duration": {
+        "@value": "P60Y",
+        "@type": "xsd:duration"
+      },
+      "oa:hasTarget": {
+        "@type": "oa:SpecificResource",
+        "oa:hasSource": {
+          "@type": "schema:CreativeWork",
+          "schema:text": {
+            "@value": "前条に規定する更新組合員に支給する退職共済年金で新法附則第十九条の規定によるものは、その者が六十歳（新法附則第二十五条第三項の規定に規定する者であるときは、新法附則別表第四の上欄に掲げる者の区分に応じ、同表の中欄に掲げる年齢。以下この条において同じ。）未満であるときは、六十歳未満である間、その支給を停止する。",
+            "@language": "ja"
+          },
+          "dcterms:source": {
+            "@id": "https://laws.e-gov.go.jp/law/337AC0000000153/20170801_424AC0000000062#Mp-Ch_7-Se_2-At_57-Pr_1"
+          }
+        },
+        "oa:hasSelector": [
+          {
+            "@type": "oa:TextQuoteSelector",
+            "oa:exact": "六十歳",
+            "oa:prefix": "金で新法附則第十九条の規定によるものは、その者が",
+            "oa:suffix": "（新法附則第二十五条第三項の規定に規定する者であ"
+          },
+          {
+            "@type": "oa:TextPositionSelector",
+            "oa:start": 46,
+            "oa:end": 49
+          }
+        ]
+      }
+    },
+    {
+      "@id": "https://driedsandwich.github.io/jp-law-ages/2027-01-01/law/337AC0000000153#a57-p1-n2",
+      "@type": [
+        "ns:AgeCondition",
+        "oa:Annotation"
+      ],
+      "schema:isPartOf": {
+        "@id": "https://driedsandwich.github.io/jp-law-ages/2027-01-01/law/337AC0000000153#legislation"
+      },
+      "schema:identifier": 917,
+      "schema:position": 2,
+      "ns:article": "57",
+      "ns:paragraph": "1",
+      "ns:inTable": false,
+      "ns:years": 60,
+      "ns:months": 0,
+      "ns:fullAge": false,
+      "ns:relation": {
+        "@id": "https://driedsandwich.github.io/jp-law-ages/ns#lessThan"
+      },
+      "ns:exceptionInSentence": false,
+      "ns:aiWho": "その者",
+      "ns:aiFor": "退職共済年金の支給停止期間",
+      "ns:checked": "agreed",
+      "ns:apiElement": "MainProvision-Article_57-Paragraph_1",
+      "ns:sourceAnchor": "Mp-Ch_7-Se_2-At_57-Pr_1",
+      "dcterms:source": {
+        "@id": "https://laws.e-gov.go.jp/law/337AC0000000153/20170801_424AC0000000062#Mp-Ch_7-Se_2-At_57-Pr_1"
+      },
+      "prov:wasDerivedFrom": {
+        "@id": "https://laws.e-gov.go.jp/api/2/law_data/337AC0000000153_20170801_424AC0000000062?elm=MainProvision-Article_57-Paragraph_1"
+      },
+      "schema:duration": {
+        "@value": "P60Y",
+        "@type": "xsd:duration"
+      },
+      "oa:hasTarget": {
+        "@type": "oa:SpecificResource",
+        "oa:hasSource": {
+          "@type": "schema:CreativeWork",
+          "schema:text": {
+            "@value": "前条に規定する更新組合員に支給する退職共済年金で新法附則第十九条の規定によるものは、その者が六十歳（新法附則第二十五条第三項の規定に規定する者であるときは、新法附則別表第四の上欄に掲げる者の区分に応じ、同表の中欄に掲げる年齢。以下この条において同じ。）未満であるときは、六十歳未満である間、その支給を停止する。",
+            "@language": "ja"
+          },
+          "dcterms:source": {
+            "@id": "https://laws.e-gov.go.jp/law/337AC0000000153/20170801_424AC0000000062#Mp-Ch_7-Se_2-At_57-Pr_1"
+          }
+        },
+        "oa:hasSelector": [
+          {
+            "@type": "oa:TextQuoteSelector",
+            "oa:exact": "六十歳",
+            "oa:prefix": "齢。以下この条において同じ。）未満であるときは、",
+            "oa:suffix": "未満である間、その支給を停止する。"
+          },
+          {
+            "@type": "oa:TextPositionSelector",
+            "oa:start": 135,
+            "oa:end": 138
+          }
+        ]
+      }
+    },
+    {
+      "@id": "https://driedsandwich.github.io/jp-law-ages/2027-01-01/law/337AC0000000153#a58-p1-n1",
+      "@type": [
+        "ns:AgeCondition",
+        "oa:Annotation"
+      ],
+      "schema:isPartOf": {
+        "@id": "https://driedsandwich.github.io/jp-law-ages/2027-01-01/law/337AC0000000153#legislation"
+      },
+      "schema:identifier": 918,
+      "schema:position": 1,
+      "ns:article": "58",
+      "ns:paragraph": "1",
+      "ns:inTable": false,
+      "ns:years": 45,
+      "ns:months": 0,
+      "ns:fullAge": false,
+      "ns:relation": {
+        "@id": "https://driedsandwich.github.io/jp-law-ages/ns#reached"
+      },
+      "ns:exceptionInSentence": true,
+      "ns:aiWho": "更新組合員",
+      "ns:aiFor": "当該金額の百分の五十の支給開始日",
+      "ns:checked": "agreed",
+      "ns:apiElement": "MainProvision-Article_58-Paragraph_1",
+      "ns:sourceAnchor": "Mp-Ch_7-Se_2-At_58-Pr_1",
+      "dcterms:source": {
+        "@id": "https://laws.e-gov.go.jp/law/337AC0000000153/20170801_424AC0000000062#Mp-Ch_7-Se_2-At_58-Pr_1"
+      },
+      "prov:wasDerivedFrom": {
+        "@id": "https://laws.e-gov.go.jp/api/2/law_data/337AC0000000153_20170801_424AC0000000062?elm=MainProvision-Article_58-Paragraph_1"
+      },
+      "schema:duration": {
+        "@value": "P45Y",
+        "@type": "xsd:duration"
+      },
+      "oa:hasTarget": {
+        "@type": "oa:SpecificResource",
+        "oa:hasSource": {
+          "@type": "schema:CreativeWork",
+          "schema:text": {
+            "@value": "第五十六条に規定する更新組合員に支給する退職共済年金で新法附則第十九条の規定によるものの額のうち、当該年金の額（新法附則第二十条の二第三項、新法附則第二十条の三第二項及び第五項、新法附則第二十五条の二第三項、新法附則第二十五条の三第三項及び第六項、新法附則第二十五条の四第三項及び第六項並びに新法附則第二十五条の六第七項及び第九項において準用する新法第八十条第一項の規定による加給年金額を除く。）に第七条第一項第一号の期間（第五十四条の規定により警察職員であつた期間に算入された期間に限る。）の月数を当該年金の額の算定の基礎となつた組合員期間の月数で除して得た割合を乗じて得た金額については、前条の規定にかかわらず、当該金額のうち、四十五歳に達した日以後五十歳に達するまではその百分の五十に相当する金額、五十歳に達した日以後五十五歳に達するまではその百分の七十に相当する金額、五十五歳に達した日以後はその百分の百に相当する金額をそれぞれ支給する。",
+            "@language": "ja"
+          },
+          "dcterms:source": {
+            "@id": "https://laws.e-gov.go.jp/law/337AC0000000153/20170801_424AC0000000062#Mp-Ch_7-Se_2-At_58-Pr_1"
+          }
+        },
+        "oa:hasSelector": [
+          {
+            "@type": "oa:TextQuoteSelector",
+            "oa:exact": "四十五歳",
+            "oa:prefix": "いては、前条の規定にかかわらず、当該金額のうち、",
+            "oa:suffix": "に達した日以後五十歳に達するまではその百分の五十"
+          },
+          {
+            "@type": "oa:TextPositionSelector",
+            "oa:start": 316,
+            "oa:end": 320
+          }
+        ]
+      }
+    },
+    {
+      "@id": "https://driedsandwich.github.io/jp-law-ages/2027-01-01/law/337AC0000000153#a58-p1-n2",
+      "@type": [
+        "ns:AgeCondition",
+        "oa:Annotation"
+      ],
+      "schema:isPartOf": {
+        "@id": "https://driedsandwich.github.io/jp-law-ages/2027-01-01/law/337AC0000000153#legislation"
+      },
+      "schema:identifier": 919,
+      "schema:position": 2,
+      "ns:article": "58",
+      "ns:paragraph": "1",
+      "ns:inTable": false,
+      "ns:years": 50,
+      "ns:months": 0,
+      "ns:fullAge": false,
+      "ns:relation": {
+        "@id": "https://driedsandwich.github.io/jp-law-ages/ns#lessThan"
+      },
+      "ns:exceptionInSentence": true,
+      "ns:aiWho": "更新組合員",
+      "ns:aiFor": "当該金額の百分の五十の支給期限",
+      "ns:checked": "agreed",
+      "ns:apiElement": "MainProvision-Article_58-Paragraph_1",
+      "ns:sourceAnchor": "Mp-Ch_7-Se_2-At_58-Pr_1",
+      "dcterms:source": {
+        "@id": "https://laws.e-gov.go.jp/law/337AC0000000153/20170801_424AC0000000062#Mp-Ch_7-Se_2-At_58-Pr_1"
+      },
+      "prov:wasDerivedFrom": {
+        "@id": "https://laws.e-gov.go.jp/api/2/law_data/337AC0000000153_20170801_424AC0000000062?elm=MainProvision-Article_58-Paragraph_1"
+      },
+      "schema:duration": {
+        "@value": "P50Y",
+        "@type": "xsd:duration"
+      },
+      "oa:hasTarget": {
+        "@type": "oa:SpecificResource",
+        "oa:hasSource": {
+          "@type": "schema:CreativeWork",
+          "schema:text": {
+            "@value": "第五十六条に規定する更新組合員に支給する退職共済年金で新法附則第十九条の規定によるものの額のうち、当該年金の額（新法附則第二十条の二第三項、新法附則第二十条の三第二項及び第五項、新法附則第二十五条の二第三項、新法附則第二十五条の三第三項及び第六項、新法附則第二十五条の四第三項及び第六項並びに新法附則第二十五条の六第七項及び第九項において準用する新法第八十条第一項の規定による加給年金額を除く。）に第七条第一項第一号の期間（第五十四条の規定により警察職員であつた期間に算入された期間に限る。）の月数を当該年金の額の算定の基礎となつた組合員期間の月数で除して得た割合を乗じて得た金額については、前条の規定にかかわらず、当該金額のうち、四十五歳に達した日以後五十歳に達するまではその百分の五十に相当する金額、五十歳に達した日以後五十五歳に達するまではその百分の七十に相当する金額、五十五歳に達した日以後はその百分の百に相当する金額をそれぞれ支給する。",
+            "@language": "ja"
+          },
+          "dcterms:source": {
+            "@id": "https://laws.e-gov.go.jp/law/337AC0000000153/20170801_424AC0000000062#Mp-Ch_7-Se_2-At_58-Pr_1"
+          }
+        },
+        "oa:hasSelector": [
+          {
+            "@type": "oa:TextQuoteSelector",
+            "oa:exact": "五十歳",
+            "oa:prefix": "かわらず、当該金額のうち、四十五歳に達した日以後",
+            "oa:suffix": "に達するまではその百分の五十に相当する金額、五十"
+          },
+          {
+            "@type": "oa:TextPositionSelector",
+            "oa:start": 327,
+            "oa:end": 330
+          }
+        ]
+      }
+    },
+    {
+      "@id": "https://driedsandwich.github.io/jp-law-ages/2027-01-01/law/337AC0000000153#a58-p1-n3",
+      "@type": [
+        "ns:AgeCondition",
+        "oa:Annotation"
+      ],
+      "schema:isPartOf": {
+        "@id": "https://driedsandwich.github.io/jp-law-ages/2027-01-01/law/337AC0000000153#legislation"
+      },
+      "schema:identifier": 920,
+      "schema:position": 3,
+      "ns:article": "58",
+      "ns:paragraph": "1",
+      "ns:inTable": false,
+      "ns:years": 50,
+      "ns:months": 0,
+      "ns:fullAge": false,
+      "ns:relation": {
+        "@id": "https://driedsandwich.github.io/jp-law-ages/ns#reached"
+      },
+      "ns:exceptionInSentence": true,
+      "ns:aiWho": "更新組合員",
+      "ns:aiFor": "当該金額の百分の七十の支給開始日",
+      "ns:checked": "agreed",
+      "ns:apiElement": "MainProvision-Article_58-Paragraph_1",
+      "ns:sourceAnchor": "Mp-Ch_7-Se_2-At_58-Pr_1",
+      "dcterms:source": {
+        "@id": "https://laws.e-gov.go.jp/law/337AC0000000153/20170801_424AC0000000062#Mp-Ch_7-Se_2-At_58-Pr_1"
+      },
+      "prov:wasDerivedFrom": {
+        "@id": "https://laws.e-gov.go.jp/api/2/law_data/337AC0000000153_20170801_424AC0000000062?elm=MainProvision-Article_58-Paragraph_1"
+      },
+      "schema:duration": {
+        "@value": "P50Y",
+        "@type": "xsd:duration"
+      },
+      "oa:hasTarget": {
+        "@type": "oa:SpecificResource",
+        "oa:hasSource": {
+          "@type": "schema:CreativeWork",
+          "schema:text": {
+            "@value": "第五十六条に規定する更新組合員に支給する退職共済年金で新法附則第十九条の規定によるものの額のうち、当該年金の額（新法附則第二十条の二第三項、新法附則第二十条の三第二項及び第五項、新法附則第二十五条の二第三項、新法附則第二十五条の三第三項及び第六項、新法附則第二十五条の四第三項及び第六項並びに新法附則第二十五条の六第七項及び第九項において準用する新法第八十条第一項の規定による加給年金額を除く。）に第七条第一項第一号の期間（第五十四条の規定により警察職員であつた期間に算入された期間に限る。）の月数を当該年金の額の算定の基礎となつた組合員期間の月数で除して得た割合を乗じて得た金額については、前条の規定にかかわらず、当該金額のうち、四十五歳に達した日以後五十歳に達するまではその百分の五十に相当する金額、五十歳に達した日以後五十五歳に達するまではその百分の七十に相当する金額、五十五歳に達した日以後はその百分の百に相当する金額をそれぞれ支給する。",
+            "@language": "ja"
+          },
+          "dcterms:source": {
+            "@id": "https://laws.e-gov.go.jp/law/337AC0000000153/20170801_424AC0000000062#Mp-Ch_7-Se_2-At_58-Pr_1"
+          }
+        },
+        "oa:hasSelector": [
+          {
+            "@type": "oa:TextQuoteSelector",
+            "oa:exact": "五十歳",
+            "oa:prefix": "十歳に達するまではその百分の五十に相当する金額、",
+            "oa:suffix": "に達した日以後五十五歳に達するまではその百分の七"
+          },
+          {
+            "@type": "oa:TextPositionSelector",
+            "oa:start": 352,
+            "oa:end": 355
+          }
+        ]
+      }
+    },
+    {
+      "@id": "https://driedsandwich.github.io/jp-law-ages/2027-01-01/law/337AC0000000153#a58-p1-n4",
+      "@type": [
+        "ns:AgeCondition",
+        "oa:Annotation"
+      ],
+      "schema:isPartOf": {
+        "@id": "https://driedsandwich.github.io/jp-law-ages/2027-01-01/law/337AC0000000153#legislation"
+      },
+      "schema:identifier": 921,
+      "schema:position": 4,
+      "ns:article": "58",
+      "ns:paragraph": "1",
+      "ns:inTable": false,
+      "ns:years": 55,
+      "ns:months": 0,
+      "ns:fullAge": false,
+      "ns:relation": {
+        "@id": "https://driedsandwich.github.io/jp-law-ages/ns#lessThan"
+      },
+      "ns:exceptionInSentence": true,
+      "ns:aiWho": "更新組合員",
+      "ns:aiFor": "当該金額の百分の七十の支給期限",
+      "ns:checked": "agreed",
+      "ns:apiElement": "MainProvision-Article_58-Paragraph_1",
+      "ns:sourceAnchor": "Mp-Ch_7-Se_2-At_58-Pr_1",
+      "dcterms:source": {
+        "@id": "https://laws.e-gov.go.jp/law/337AC0000000153/20170801_424AC0000000062#Mp-Ch_7-Se_2-At_58-Pr_1"
+      },
+      "prov:wasDerivedFrom": {
+        "@id": "https://laws.e-gov.go.jp/api/2/law_data/337AC0000000153_20170801_424AC0000000062?elm=MainProvision-Article_58-Paragraph_1"
+      },
+      "schema:duration": {
+        "@value": "P55Y",
+        "@type": "xsd:duration"
+      },
+      "oa:hasTarget": {
+        "@type": "oa:SpecificResource",
+        "oa:hasSource": {
+          "@type": "schema:CreativeWork",
+          "schema:text": {
+            "@value": "第五十六条に規定する更新組合員に支給する退職共済年金で新法附則第十九条の規定によるものの額のうち、当該年金の額（新法附則第二十条の二第三項、新法附則第二十条の三第二項及び第五項、新法附則第二十五条の二第三項、新法附則第二十五条の三第三項及び第六項、新法附則第二十五条の四第三項及び第六項並びに新法附則第二十五条の六第七項及び第九項において準用する新法第八十条第一項の規定による加給年金額を除く。）に第七条第一項第一号の期間（第五十四条の規定により警察職員であつた期間に算入された期間に限る。）の月数を当該年金の額の算定の基礎となつた組合員期間の月数で除して得た割合を乗じて得た金額については、前条の規定にかかわらず、当該金額のうち、四十五歳に達した日以後五十歳に達するまではその百分の五十に相当する金額、五十歳に達した日以後五十五歳に達するまではその百分の七十に相当する金額、五十五歳に達した日以後はその百分の百に相当する金額をそれぞれ支給する。",
+            "@language": "ja"
+          },
+          "dcterms:source": {
+            "@id": "https://laws.e-gov.go.jp/law/337AC0000000153/20170801_424AC0000000062#Mp-Ch_7-Se_2-At_58-Pr_1"
+          }
+        },
+        "oa:hasSelector": [
+          {
+            "@type": "oa:TextQuoteSelector",
+            "oa:exact": "五十五歳",
+            "oa:prefix": "の百分の五十に相当する金額、五十歳に達した日以後",
+            "oa:suffix": "に達するまではその百分の七十に相当する金額、五十"
+          },
+          {
+            "@type": "oa:TextPositionSelector",
+            "oa:start": 362,
+            "oa:end": 366
+          }
+        ]
+      }
+    },
+    {
+      "@id": "https://driedsandwich.github.io/jp-law-ages/2027-01-01/law/337AC0000000153#a58-p1-n5",
+      "@type": [
+        "ns:AgeCondition",
+        "oa:Annotation"
+      ],
+      "schema:isPartOf": {
+        "@id": "https://driedsandwich.github.io/jp-law-ages/2027-01-01/law/337AC0000000153#legislation"
+      },
+      "schema:identifier": 922,
+      "schema:position": 5,
+      "ns:article": "58",
+      "ns:paragraph": "1",
+      "ns:inTable": false,
+      "ns:years": 55,
+      "ns:months": 0,
+      "ns:fullAge": false,
+      "ns:relation": {
+        "@id": "https://driedsandwich.github.io/jp-law-ages/ns#reached"
+      },
+      "ns:exceptionInSentence": true,
+      "ns:aiWho": "更新組合員",
+      "ns:aiFor": "当該金額の百分の百の支給開始日",
+      "ns:checked": "agreed",
+      "ns:apiElement": "MainProvision-Article_58-Paragraph_1",
+      "ns:sourceAnchor": "Mp-Ch_7-Se_2-At_58-Pr_1",
+      "dcterms:source": {
+        "@id": "https://laws.e-gov.go.jp/law/337AC0000000153/20170801_424AC0000000062#Mp-Ch_7-Se_2-At_58-Pr_1"
+      },
+      "prov:wasDerivedFrom": {
+        "@id": "https://laws.e-gov.go.jp/api/2/law_data/337AC0000000153_20170801_424AC0000000062?elm=MainProvision-Article_58-Paragraph_1"
+      },
+      "schema:duration": {
+        "@value": "P55Y",
+        "@type": "xsd:duration"
+      },
+      "oa:hasTarget": {
+        "@type": "oa:SpecificResource",
+        "oa:hasSource": {
+          "@type": "schema:CreativeWork",
+          "schema:text": {
+            "@value": "第五十六条に規定する更新組合員に支給する退職共済年金で新法附則第十九条の規定によるものの額のうち、当該年金の額（新法附則第二十条の二第三項、新法附則第二十条の三第二項及び第五項、新法附則第二十五条の二第三項、新法附則第二十五条の三第三項及び第六項、新法附則第二十五条の四第三項及び第六項並びに新法附則第二十五条の六第七項及び第九項において準用する新法第八十条第一項の規定による加給年金額を除く。）に第七条第一項第一号の期間（第五十四条の規定により警察職員であつた期間に算入された期間に限る。）の月数を当該年金の額の算定の基礎となつた組合員期間の月数で除して得た割合を乗じて得た金額については、前条の規定にかかわらず、当該金額のうち、四十五歳に達した日以後五十歳に達するまではその百分の五十に相当する金額、五十歳に達した日以後五十五歳に達するまではその百分の七十に相当する金額、五十五歳に達した日以後はその百分の百に相当する金額をそれぞれ支給する。",
+            "@language": "ja"
+          },
+          "dcterms:source": {
+            "@id": "https://laws.e-gov.go.jp/law/337AC0000000153/20170801_424AC0000000062#Mp-Ch_7-Se_2-At_58-Pr_1"
+          }
+        },
+        "oa:hasSelector": [
+          {
+            "@type": "oa:TextQuoteSelector",
+            "oa:exact": "五十五歳",
+            "oa:prefix": "五歳に達するまではその百分の七十に相当する金額、",
+            "oa:suffix": "に達した日以後はその百分の百に相当する金額をそれ"
+          },
+          {
+            "@type": "oa:TextPositionSelector",
+            "oa:start": 388,
+            "oa:end": 392
+          }
+        ]
+      }
+    },
+    {
+      "@id": "https://driedsandwich.github.io/jp-law-ages/2027-01-01/law/337AC0000000153#a63-p1-n1",
+      "@type": [
+        "ns:AgeCondition",
+        "oa:Annotation"
+      ],
+      "schema:isPartOf": {
+        "@id": "https://driedsandwich.github.io/jp-law-ages/2027-01-01/law/337AC0000000153#legislation"
+      },
+      "schema:identifier": 923,
+      "schema:position": 1,
+      "ns:article": "63",
+      "ns:paragraph": "1",
+      "ns:inTable": false,
+      "ns:years": 60,
+      "ns:months": 0,
+      "ns:fullAge": false,
+      "ns:relation": {
+        "@id": "https://driedsandwich.github.io/jp-law-ages/ns#lessThan"
+      },
+      "ns:exceptionInSentence": false,
+      "ns:aiWho": "更新組合員",
+      "ns:aiFor": "新法附則第十九条の適用における読替え",
+      "ns:checked": "agreed",
+      "ns:apiElement": "MainProvision-Article_63-Paragraph_1",
+      "ns:sourceAnchor": "Mp-Ch_7-Se_3-At_63-Pr_1",
+      "dcterms:source": {
+        "@id": "https://laws.e-gov.go.jp/law/337AC0000000153/20170801_424AC0000000062#Mp-Ch_7-Se_3-At_63-Pr_1"
+      },
+      "prov:wasDerivedFrom": {
+        "@id": "https://laws.e-gov.go.jp/api/2/law_data/337AC0000000153_20170801_424AC0000000062?elm=MainProvision-Article_63-Paragraph_1"
+      },
+      "schema:duration": {
+        "@value": "P60Y",
+        "@type": "xsd:duration"
+      },
+      "oa:hasTarget": {
+        "@type": "oa:SpecificResource",
+        "oa:hasSource": {
+          "@type": "schema:CreativeWork",
+          "schema:text": {
+            "@value": "第七条第一項第一号の期間のうち、第六十一条の規定により消防組合員であつた期間に算入され、又は消防組合員であつた期間とみなされた期間がその期間に係る退隠料の最短年金年限の年数の十二分の四に相当する年月数以上である更新組合員（組合員期間が二十年以上である者に限る。）が六十歳に達する前に退職した場合における新法附則第十九条の規定の適用については、同条第一号中「六十歳以上である」とあるのは、「退職している」とする。",
+            "@language": "ja"
+          },
+          "dcterms:source": {
+            "@id": "https://laws.e-gov.go.jp/law/337AC0000000153/20170801_424AC0000000062#Mp-Ch_7-Se_3-At_63-Pr_1"
+          }
+        },
+        "oa:hasSelector": [
+          {
+            "@type": "oa:TextQuoteSelector",
+            "oa:exact": "六十歳",
+            "oa:prefix": "合員（組合員期間が二十年以上である者に限る。）が",
+            "oa:suffix": "に達する前に退職した場合における新法附則第十九条"
+          },
+          {
+            "@type": "oa:TextPositionSelector",
+            "oa:start": 132,
+            "oa:end": 135
+          }
+        ]
+      }
+    },
+    {
+      "@id": "https://driedsandwich.github.io/jp-law-ages/2027-01-01/law/337AC0000000153#a64-p1-n1",
+      "@type": [
+        "ns:AgeCondition",
+        "oa:Annotation"
+      ],
+      "schema:isPartOf": {
+        "@id": "https://driedsandwich.github.io/jp-law-ages/2027-01-01/law/337AC0000000153#legislation"
+      },
+      "schema:identifier": 925,
+      "schema:position": 1,
+      "ns:article": "64",
+      "ns:paragraph": "1",
+      "ns:inTable": false,
+      "ns:years": 60,
+      "ns:months": 0,
+      "ns:fullAge": false,
+      "ns:relation": {
+        "@id": "https://driedsandwich.github.io/jp-law-ages/ns#lessThan"
+      },
+      "ns:exceptionInSentence": false,
+      "ns:aiWho": "その者",
+      "ns:aiFor": "退職共済年金の支給停止",
+      "ns:checked": "agreed",
+      "ns:apiElement": "MainProvision-Article_64-Paragraph_1",
+      "ns:sourceAnchor": "Mp-Ch_7-Se_3-At_64-Pr_1",
+      "dcterms:source": {
+        "@id": "https://laws.e-gov.go.jp/law/337AC0000000153/20170801_424AC0000000062#Mp-Ch_7-Se_3-At_64-Pr_1"
+      },
+      "prov:wasDerivedFrom": {
+        "@id": "https://laws.e-gov.go.jp/api/2/law_data/337AC0000000153_20170801_424AC0000000062?elm=MainProvision-Article_64-Paragraph_1"
+      },
+      "schema:duration": {
+        "@value": "P60Y",
+        "@type": "xsd:duration"
+      },
+      "oa:hasTarget": {
+        "@type": "oa:SpecificResource",
+        "oa:hasSource": {
+          "@type": "schema:CreativeWork",
+          "schema:text": {
+            "@value": "前条に規定する更新組合員に支給する退職共済年金で新法附則第十九条の規定によるものは、その者が六十歳（新法附則第二十五条第三項の規定に規定する者であるときは、新法附則別表第四の上欄に掲げる者の区分に応じ、同表の中欄に掲げる年齢。以下この条において同じ。）未満であるときは、六十歳未満である間、その支給を停止する。",
+            "@language": "ja"
+          },
+          "dcterms:source": {
+            "@id": "https://laws.e-gov.go.jp/law/337AC0000000153/20170801_424AC0000000062#Mp-Ch_7-Se_3-At_64-Pr_1"
+          }
+        },
+        "oa:hasSelector": [
+          {
+            "@type": "oa:TextQuoteSelector",
+            "oa:exact": "六十歳",
+            "oa:prefix": "金で新法附則第十九条の規定によるものは、その者が",
+            "oa:suffix": "（新法附則第二十五条第三項の規定に規定する者であ"
+          },
+          {
+            "@type": "oa:TextPositionSelector",
+            "oa:start": 46,
+            "oa:end": 49
+          }
+        ]
+      }
+    },
+    {
+      "@id": "https://driedsandwich.github.io/jp-law-ages/2027-01-01/law/337AC0000000153#a64-p1-n2",
+      "@type": [
+        "ns:AgeCondition",
+        "oa:Annotation"
+      ],
+      "schema:isPartOf": {
+        "@id": "https://driedsandwich.github.io/jp-law-ages/2027-01-01/law/337AC0000000153#legislation"
+      },
+      "schema:identifier": 926,
+      "schema:position": 2,
+      "ns:article": "64",
+      "ns:paragraph": "1",
+      "ns:inTable": false,
+      "ns:years": 60,
+      "ns:months": 0,
+      "ns:fullAge": false,
+      "ns:relation": {
+        "@id": "https://driedsandwich.github.io/jp-law-ages/ns#lessThan"
+      },
+      "ns:exceptionInSentence": false,
+      "ns:aiWho": "その者",
+      "ns:aiFor": "退職共済年金の支給停止期間",
+      "ns:checked": "agreed",
+      "ns:apiElement": "MainProvision-Article_64-Paragraph_1",
+      "ns:sourceAnchor": "Mp-Ch_7-Se_3-At_64-Pr_1",
+      "dcterms:source": {
+        "@id": "https://laws.e-gov.go.jp/law/337AC0000000153/20170801_424AC0000000062#Mp-Ch_7-Se_3-At_64-Pr_1"
+      },
+      "prov:wasDerivedFrom": {
+        "@id": "https://laws.e-gov.go.jp/api/2/law_data/337AC0000000153_20170801_424AC0000000062?elm=MainProvision-Article_64-Paragraph_1"
+      },
+      "schema:duration": {
+        "@value": "P60Y",
+        "@type": "xsd:duration"
+      },
+      "oa:hasTarget": {
+        "@type": "oa:SpecificResource",
+        "oa:hasSource": {
+          "@type": "schema:CreativeWork",
+          "schema:text": {
+            "@value": "前条に規定する更新組合員に支給する退職共済年金で新法附則第十九条の規定によるものは、その者が六十歳（新法附則第二十五条第三項の規定に規定する者であるときは、新法附則別表第四の上欄に掲げる者の区分に応じ、同表の中欄に掲げる年齢。以下この条において同じ。）未満であるときは、六十歳未満である間、その支給を停止する。",
+            "@language": "ja"
+          },
+          "dcterms:source": {
+            "@id": "https://laws.e-gov.go.jp/law/337AC0000000153/20170801_424AC0000000062#Mp-Ch_7-Se_3-At_64-Pr_1"
+          }
+        },
+        "oa:hasSelector": [
+          {
+            "@type": "oa:TextQuoteSelector",
+            "oa:exact": "六十歳",
+            "oa:prefix": "齢。以下この条において同じ。）未満であるときは、",
+            "oa:suffix": "未満である間、その支給を停止する。"
+          },
+          {
+            "@type": "oa:TextPositionSelector",
+            "oa:start": 135,
+            "oa:end": 138
+          }
+        ]
+      }
+    }
+  ]
+}

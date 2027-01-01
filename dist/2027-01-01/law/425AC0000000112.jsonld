@@ -1,0 +1,447 @@
+{
+  "@context": {
+    "schema": "https://schema.org/",
+    "dcterms": "http://purl.org/dc/terms/",
+    "dcat": "http://www.w3.org/ns/dcat#",
+    "prov": "http://www.w3.org/ns/prov#",
+    "oa": "http://www.w3.org/ns/oa#",
+    "skos": "http://www.w3.org/2004/02/skos/core#",
+    "eli": "http://data.europa.eu/eli/ontology#",
+    "rdf": "http://www.w3.org/1999/02/22-rdf-syntax-ns#",
+    "rdfs": "http://www.w3.org/2000/01/rdf-schema#",
+    "xsd": "http://www.w3.org/2001/XMLSchema#",
+    "sh": "http://www.w3.org/ns/shacl#",
+    "ns": "https://driedsandwich.github.io/jp-law-ages/ns#"
+  },
+  "@graph": [
+    {
+      "@id": "https://driedsandwich.github.io/jp-law-ages/2027-01-01/law/425AC0000000112",
+      "@type": "schema:WebPage",
+      "dcterms:source": {
+        "@id": "https://laws.e-gov.go.jp/"
+      },
+      "dcterms:license": {
+        "@id": "https://creativecommons.org/licenses/by/4.0/"
+      },
+      "dcterms:rights": [
+        {
+          "@value": "出典：e-Gov 法令検索（https://laws.e-gov.go.jp/）の法令データ、公共データ利用規約（第1.0版）。条文から年齢の条件を取り出して加工したのは、この作品の作者です。",
+          "@language": "ja"
+        },
+        {
+          "@value": "データは CC BY 4.0（https://creativecommons.org/licenses/by/4.0/）。",
+          "@language": "ja"
+        },
+        {
+          "@value": "プログラムは MIT。",
+          "@language": "ja"
+        }
+      ],
+      "dcterms:description": {
+        "@value": "法律の本則だけ。附則・別表・政令・省令・「成年」のように歳の字を使わない書き方は入っていない。",
+        "@language": "ja"
+      },
+      "schema:name": {
+        "@value": "持続可能な社会保障制度の確立を図るための改革の推進に関する法律",
+        "@language": "ja"
+      },
+      "schema:mainEntity": {
+        "@id": "https://driedsandwich.github.io/jp-law-ages/2027-01-01/law/425AC0000000112#legislation"
+      }
+    },
+    {
+      "@id": "https://driedsandwich.github.io/jp-law-ages/2027-01-01/law/425AC0000000112#legislation",
+      "@type": "schema:Legislation",
+      "schema:legislationIdentifier": "425AC0000000112",
+      "schema:url": {
+        "@id": "https://driedsandwich.github.io/jp-law-ages/2027-01-01/law/425AC0000000112"
+      },
+      "schema:name": {
+        "@value": "持続可能な社会保障制度の確立を図るための改革の推進に関する法律",
+        "@language": "ja"
+      },
+      "schema:identifier": "平成二十五年法律第百十二号",
+      "schema:version": "425AC0000000112_20210901_503AC0000000036",
+      "eli:first_date_entry_in_force": {
+        "@value": "2021-09-01",
+        "@type": "xsd:date"
+      }
+    },
+    {
+      "@id": "https://driedsandwich.github.io/jp-law-ages/2027-01-01/law/425AC0000000112.json",
+      "@type": "dcat:Distribution",
+      "dcterms:source": {
+        "@id": "https://laws.e-gov.go.jp/"
+      },
+      "dcterms:license": {
+        "@id": "https://creativecommons.org/licenses/by/4.0/"
+      },
+      "dcterms:rights": [
+        {
+          "@value": "出典：e-Gov 法令検索（https://laws.e-gov.go.jp/）の法令データ、公共データ利用規約（第1.0版）。条文から年齢の条件を取り出して加工したのは、この作品の作者です。",
+          "@language": "ja"
+        },
+        {
+          "@value": "データは CC BY 4.0（https://creativecommons.org/licenses/by/4.0/）。",
+          "@language": "ja"
+        },
+        {
+          "@value": "プログラムは MIT。",
+          "@language": "ja"
+        }
+      ],
+      "dcterms:description": {
+        "@value": "法律の本則だけ。附則・別表・政令・省令・「成年」のように歳の字を使わない書き方は入っていない。",
+        "@language": "ja"
+      },
+      "dcterms:title": {
+        "@value": "JSON",
+        "@language": "ja"
+      },
+      "dcat:downloadURL": {
+        "@id": "https://driedsandwich.github.io/jp-law-ages/2027-01-01/law/425AC0000000112.json"
+      },
+      "dcat:mediaType": {
+        "@id": "https://www.iana.org/assignments/media-types/application/json"
+      }
+    },
+    {
+      "@id": "https://driedsandwich.github.io/jp-law-ages/2027-01-01/law/425AC0000000112.jsonld",
+      "@type": "dcat:Distribution",
+      "dcterms:source": {
+        "@id": "https://laws.e-gov.go.jp/"
+      },
+      "dcterms:license": {
+        "@id": "https://creativecommons.org/licenses/by/4.0/"
+      },
+      "dcterms:rights": [
+        {
+          "@value": "出典：e-Gov 法令検索（https://laws.e-gov.go.jp/）の法令データ、公共データ利用規約（第1.0版）。条文から年齢の条件を取り出して加工したのは、この作品の作者です。",
+          "@language": "ja"
+        },
+        {
+          "@value": "データは CC BY 4.0（https://creativecommons.org/licenses/by/4.0/）。",
+          "@language": "ja"
+        },
+        {
+          "@value": "プログラムは MIT。",
+          "@language": "ja"
+        }
+      ],
+      "dcterms:description": {
+        "@value": "法律の本則だけ。附則・別表・政令・省令・「成年」のように歳の字を使わない書き方は入っていない。",
+        "@language": "ja"
+      },
+      "dcterms:title": {
+        "@value": "JSON-LD",
+        "@language": "ja"
+      },
+      "dcat:downloadURL": {
+        "@id": "https://driedsandwich.github.io/jp-law-ages/2027-01-01/law/425AC0000000112.jsonld"
+      },
+      "dcat:mediaType": {
+        "@id": "https://www.iana.org/assignments/media-types/application/ld+json"
+      }
+    },
+    {
+      "@id": "https://driedsandwich.github.io/jp-law-ages/2027-01-01/law/425AC0000000112.ttl",
+      "@type": "dcat:Distribution",
+      "dcterms:source": {
+        "@id": "https://laws.e-gov.go.jp/"
+      },
+      "dcterms:license": {
+        "@id": "https://creativecommons.org/licenses/by/4.0/"
+      },
+      "dcterms:rights": [
+        {
+          "@value": "出典：e-Gov 法令検索（https://laws.e-gov.go.jp/）の法令データ、公共データ利用規約（第1.0版）。条文から年齢の条件を取り出して加工したのは、この作品の作者です。",
+          "@language": "ja"
+        },
+        {
+          "@value": "データは CC BY 4.0（https://creativecommons.org/licenses/by/4.0/）。",
+          "@language": "ja"
+        },
+        {
+          "@value": "プログラムは MIT。",
+          "@language": "ja"
+        }
+      ],
+      "dcterms:description": {
+        "@value": "法律の本則だけ。附則・別表・政令・省令・「成年」のように歳の字を使わない書き方は入っていない。",
+        "@language": "ja"
+      },
+      "dcterms:title": {
+        "@value": "Turtle",
+        "@language": "ja"
+      },
+      "dcat:downloadURL": {
+        "@id": "https://driedsandwich.github.io/jp-law-ages/2027-01-01/law/425AC0000000112.ttl"
+      },
+      "dcat:mediaType": {
+        "@id": "https://www.iana.org/assignments/media-types/text/turtle"
+      }
+    },
+    {
+      "@id": "https://driedsandwich.github.io/jp-law-ages/ns#relations",
+      "@type": "skos:ConceptScheme",
+      "skos:prefLabel": {
+        "@value": "比べ方",
+        "@language": "ja"
+      },
+      "skos:definition": {
+        "@value": "比べ方は条文の文言の型による分類です。誕生日の前日に年齢に達するかなど、法的な当てはめはしていません。",
+        "@language": "ja"
+      }
+    },
+    {
+      "@id": "https://driedsandwich.github.io/jp-law-ages/ns#lessThan",
+      "@type": "skos:Concept",
+      "skos:prefLabel": {
+        "@value": "未満・満たない",
+        "@language": "ja"
+      },
+      "skos:notation": "lessThan",
+      "skos:inScheme": {
+        "@id": "https://driedsandwich.github.io/jp-law-ages/ns#relations"
+      }
+    },
+    {
+      "@id": "https://driedsandwich.github.io/jp-law-ages/ns#atLeast",
+      "@type": "skos:Concept",
+      "skos:prefLabel": {
+        "@value": "以上",
+        "@language": "ja"
+      },
+      "skos:notation": "atLeast",
+      "skos:inScheme": {
+        "@id": "https://driedsandwich.github.io/jp-law-ages/ns#relations"
+      }
+    },
+    {
+      "@id": "https://driedsandwich.github.io/jp-law-ages/ns#reached",
+      "@type": "skos:Concept",
+      "skos:prefLabel": {
+        "@value": "達した・達するまで",
+        "@language": "ja"
+      },
+      "skos:notation": "reached",
+      "skos:inScheme": {
+        "@id": "https://driedsandwich.github.io/jp-law-ages/ns#relations"
+      }
+    },
+    {
+      "@id": "https://driedsandwich.github.io/jp-law-ages/ns#fiscalYearEndAfterReaching",
+      "@type": "skos:Concept",
+      "skos:prefLabel": {
+        "@value": "達した日より後の最初の三月三十一日まで",
+        "@language": "ja"
+      },
+      "skos:notation": "fiscalYearEndAfterReaching",
+      "skos:inScheme": {
+        "@id": "https://driedsandwich.github.io/jp-law-ages/ns#relations"
+      }
+    },
+    {
+      "@id": "https://driedsandwich.github.io/jp-law-ages/ns#turning",
+      "@type": "skos:Concept",
+      "skos:prefLabel": {
+        "@value": "その年のうちに達する",
+        "@language": "ja"
+      },
+      "skos:notation": "turning",
+      "skos:inScheme": {
+        "@id": "https://driedsandwich.github.io/jp-law-ages/ns#relations"
+      }
+    },
+    {
+      "@id": "https://driedsandwich.github.io/jp-law-ages/ns#atMost",
+      "@type": "skos:Concept",
+      "skos:prefLabel": {
+        "@value": "以下",
+        "@language": "ja"
+      },
+      "skos:notation": "atMost",
+      "skos:inScheme": {
+        "@id": "https://driedsandwich.github.io/jp-law-ages/ns#relations"
+      }
+    },
+    {
+      "@id": "https://driedsandwich.github.io/jp-law-ages/ns#exact",
+      "@type": "skos:Concept",
+      "skos:prefLabel": {
+        "@value": "ちょうど",
+        "@language": "ja"
+      },
+      "skos:notation": "exact",
+      "skos:inScheme": {
+        "@id": "https://driedsandwich.github.io/jp-law-ages/ns#relations"
+      }
+    },
+    {
+      "@id": "https://driedsandwich.github.io/jp-law-ages/ns#moreThan",
+      "@type": "skos:Concept",
+      "skos:prefLabel": {
+        "@value": "超える",
+        "@language": "ja"
+      },
+      "skos:notation": "moreThan",
+      "skos:inScheme": {
+        "@id": "https://driedsandwich.github.io/jp-law-ages/ns#relations"
+      }
+    },
+    {
+      "@id": "https://driedsandwich.github.io/jp-law-ages/ns#upTo",
+      "@type": "skos:Concept",
+      "skos:prefLabel": {
+        "@value": "まで",
+        "@language": "ja"
+      },
+      "skos:notation": "upTo",
+      "skos:inScheme": {
+        "@id": "https://driedsandwich.github.io/jp-law-ages/ns#relations"
+      }
+    },
+    {
+      "@id": "https://driedsandwich.github.io/jp-law-ages/ns#unclassified",
+      "@type": "skos:Concept",
+      "skos:prefLabel": {
+        "@value": "決められない",
+        "@language": "ja"
+      },
+      "skos:notation": "unclassified",
+      "skos:inScheme": {
+        "@id": "https://driedsandwich.github.io/jp-law-ages/ns#relations"
+      }
+    },
+    {
+      "@id": "https://driedsandwich.github.io/jp-law-ages/2027-01-01/law/425AC0000000112#a4-p7-i3-s1-n1",
+      "@type": [
+        "ns:AgeCondition",
+        "oa:Annotation"
+      ],
+      "schema:isPartOf": {
+        "@id": "https://driedsandwich.github.io/jp-law-ages/2027-01-01/law/425AC0000000112#legislation"
+      },
+      "schema:identifier": 2575,
+      "schema:position": 1,
+      "ns:article": "4",
+      "ns:paragraph": "7",
+      "ns:item": "3",
+      "ns:subitem1": "1",
+      "ns:inTable": false,
+      "ns:years": 70,
+      "ns:months": 0,
+      "ns:fullAge": false,
+      "ns:relation": {
+        "@id": "https://driedsandwich.github.io/jp-law-ages/ns#atLeast"
+      },
+      "ns:exceptionInSentence": false,
+      "ns:aiWho": "者",
+      "ns:aiFor": "一部負担金の取扱いの対象年齢の下限",
+      "ns:checked": "agreed",
+      "ns:apiElement": "MainProvision-Article_4-Paragraph_7-Item_3",
+      "ns:sourceAnchor": "Mp-Ch_2-At_4-Pr_7-It_3",
+      "dcterms:source": {
+        "@id": "https://laws.e-gov.go.jp/law/425AC0000000112/20210901_503AC0000000036#Mp-Ch_2-At_4-Pr_7-It_3"
+      },
+      "prov:wasDerivedFrom": {
+        "@id": "https://laws.e-gov.go.jp/api/2/law_data/425AC0000000112_20210901_503AC0000000036?elm=MainProvision-Article_4-Paragraph_7-Item_3"
+      },
+      "schema:duration": {
+        "@value": "P70Y",
+        "@type": "xsd:duration"
+      },
+      "oa:hasTarget": {
+        "@type": "oa:SpecificResource",
+        "oa:hasSource": {
+          "@type": "schema:CreativeWork",
+          "schema:text": {
+            "@value": "低所得者の負担に配慮しつつ行う七十歳から七十四歳までの者の一部負担金の取扱い及びこれと併せた負担能力に応じた負担を求める観点からの高額療養費の見直し",
+            "@language": "ja"
+          },
+          "dcterms:source": {
+            "@id": "https://laws.e-gov.go.jp/law/425AC0000000112/20210901_503AC0000000036#Mp-Ch_2-At_4-Pr_7-It_3"
+          }
+        },
+        "oa:hasSelector": [
+          {
+            "@type": "oa:TextQuoteSelector",
+            "oa:exact": "七十歳",
+            "oa:prefix": "低所得者の負担に配慮しつつ行う",
+            "oa:suffix": "から七十四歳までの者の一部負担金の取扱い及びこれ"
+          },
+          {
+            "@type": "oa:TextPositionSelector",
+            "oa:start": 15,
+            "oa:end": 18
+          }
+        ]
+      }
+    },
+    {
+      "@id": "https://driedsandwich.github.io/jp-law-ages/2027-01-01/law/425AC0000000112#a4-p7-i3-s1-n2",
+      "@type": [
+        "ns:AgeCondition",
+        "oa:Annotation"
+      ],
+      "schema:isPartOf": {
+        "@id": "https://driedsandwich.github.io/jp-law-ages/2027-01-01/law/425AC0000000112#legislation"
+      },
+      "schema:identifier": 2576,
+      "schema:position": 2,
+      "ns:article": "4",
+      "ns:paragraph": "7",
+      "ns:item": "3",
+      "ns:subitem1": "1",
+      "ns:inTable": false,
+      "ns:years": 74,
+      "ns:months": 0,
+      "ns:fullAge": false,
+      "ns:relation": {
+        "@id": "https://driedsandwich.github.io/jp-law-ages/ns#upTo"
+      },
+      "ns:exceptionInSentence": false,
+      "ns:aiWho": "者",
+      "ns:aiFor": "一部負担金の取扱いの対象年齢の上限",
+      "ns:checked": "agreed",
+      "ns:apiElement": "MainProvision-Article_4-Paragraph_7-Item_3",
+      "ns:sourceAnchor": "Mp-Ch_2-At_4-Pr_7-It_3",
+      "dcterms:source": {
+        "@id": "https://laws.e-gov.go.jp/law/425AC0000000112/20210901_503AC0000000036#Mp-Ch_2-At_4-Pr_7-It_3"
+      },
+      "prov:wasDerivedFrom": {
+        "@id": "https://laws.e-gov.go.jp/api/2/law_data/425AC0000000112_20210901_503AC0000000036?elm=MainProvision-Article_4-Paragraph_7-Item_3"
+      },
+      "schema:duration": {
+        "@value": "P74Y",
+        "@type": "xsd:duration"
+      },
+      "oa:hasTarget": {
+        "@type": "oa:SpecificResource",
+        "oa:hasSource": {
+          "@type": "schema:CreativeWork",
+          "schema:text": {
+            "@value": "低所得者の負担に配慮しつつ行う七十歳から七十四歳までの者の一部負担金の取扱い及びこれと併せた負担能力に応じた負担を求める観点からの高額療養費の見直し",
+            "@language": "ja"
+          },
+          "dcterms:source": {
+            "@id": "https://laws.e-gov.go.jp/law/425AC0000000112/20210901_503AC0000000036#Mp-Ch_2-At_4-Pr_7-It_3"
+          }
+        },
+        "oa:hasSelector": [
+          {
+            "@type": "oa:TextQuoteSelector",
+            "oa:exact": "七十四歳",
+            "oa:prefix": "低所得者の負担に配慮しつつ行う七十歳から",
+            "oa:suffix": "までの者の一部負担金の取扱い及びこれと併せた負担"
+          },
+          {
+            "@type": "oa:TextPositionSelector",
+            "oa:start": 20,
+            "oa:end": 24
+          }
+        ]
+      }
+    }
+  ]
+}

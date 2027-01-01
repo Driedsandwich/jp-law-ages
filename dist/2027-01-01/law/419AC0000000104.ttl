@@ -1,0 +1,1036 @@
+@prefix schema: <https://schema.org/> .
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix dcat: <http://www.w3.org/ns/dcat#> .
+@prefix prov: <http://www.w3.org/ns/prov#> .
+@prefix oa: <http://www.w3.org/ns/oa#> .
+@prefix skos: <http://www.w3.org/2004/02/skos/core#> .
+@prefix eli: <http://data.europa.eu/eli/ontology#> .
+@prefix rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+@prefix sh: <http://www.w3.org/ns/shacl#> .
+@prefix ns: <https://driedsandwich.github.io/jp-law-ages/ns#> .
+
+<https://driedsandwich.github.io/jp-law-ages/2027-01-01/law/419AC0000000104>
+  a schema:WebPage ;
+  dcterms:source <https://laws.e-gov.go.jp/> ;
+  dcterms:license <https://creativecommons.org/licenses/by/4.0/> ;
+  dcterms:rights "出典：e-Gov 法令検索（https://laws.e-gov.go.jp/）の法令データ、公共データ利用規約（第1.0版）。条文から年齢の条件を取り出して加工したのは、この作品の作者です。"@ja, "データは CC BY 4.0（https://creativecommons.org/licenses/by/4.0/）。"@ja, "プログラムは MIT。"@ja ;
+  dcterms:description "法律の本則だけ。附則・別表・政令・省令・「成年」のように歳の字を使わない書き方は入っていない。"@ja ;
+  schema:name "社会保障協定の実施に伴う厚生年金保険法等の特例等に関する法律"@ja ;
+  schema:mainEntity <https://driedsandwich.github.io/jp-law-ages/2027-01-01/law/419AC0000000104#legislation> .
+
+<https://driedsandwich.github.io/jp-law-ages/2027-01-01/law/419AC0000000104#legislation>
+  a schema:Legislation ;
+  schema:legislationIdentifier "419AC0000000104" ;
+  schema:url <https://driedsandwich.github.io/jp-law-ages/2027-01-01/law/419AC0000000104> ;
+  schema:name "社会保障協定の実施に伴う厚生年金保険法等の特例等に関する法律"@ja ;
+  schema:identifier "平成十九年法律第百四号" ;
+  schema:version "419AC0000000104_20261001_507AC0000000074" ;
+  eli:first_date_entry_in_force "2026-10-01"^^xsd:date .
+
+<https://driedsandwich.github.io/jp-law-ages/2027-01-01/law/419AC0000000104.json>
+  a dcat:Distribution ;
+  dcterms:source <https://laws.e-gov.go.jp/> ;
+  dcterms:license <https://creativecommons.org/licenses/by/4.0/> ;
+  dcterms:rights "出典：e-Gov 法令検索（https://laws.e-gov.go.jp/）の法令データ、公共データ利用規約（第1.0版）。条文から年齢の条件を取り出して加工したのは、この作品の作者です。"@ja, "データは CC BY 4.0（https://creativecommons.org/licenses/by/4.0/）。"@ja, "プログラムは MIT。"@ja ;
+  dcterms:description "法律の本則だけ。附則・別表・政令・省令・「成年」のように歳の字を使わない書き方は入っていない。"@ja ;
+  dcterms:title "JSON"@ja ;
+  dcat:downloadURL <https://driedsandwich.github.io/jp-law-ages/2027-01-01/law/419AC0000000104.json> ;
+  dcat:mediaType <https://www.iana.org/assignments/media-types/application/json> .
+
+<https://driedsandwich.github.io/jp-law-ages/2027-01-01/law/419AC0000000104.jsonld>
+  a dcat:Distribution ;
+  dcterms:source <https://laws.e-gov.go.jp/> ;
+  dcterms:license <https://creativecommons.org/licenses/by/4.0/> ;
+  dcterms:rights "出典：e-Gov 法令検索（https://laws.e-gov.go.jp/）の法令データ、公共データ利用規約（第1.0版）。条文から年齢の条件を取り出して加工したのは、この作品の作者です。"@ja, "データは CC BY 4.0（https://creativecommons.org/licenses/by/4.0/）。"@ja, "プログラムは MIT。"@ja ;
+  dcterms:description "法律の本則だけ。附則・別表・政令・省令・「成年」のように歳の字を使わない書き方は入っていない。"@ja ;
+  dcterms:title "JSON-LD"@ja ;
+  dcat:downloadURL <https://driedsandwich.github.io/jp-law-ages/2027-01-01/law/419AC0000000104.jsonld> ;
+  dcat:mediaType <https://www.iana.org/assignments/media-types/application/ld+json> .
+
+<https://driedsandwich.github.io/jp-law-ages/2027-01-01/law/419AC0000000104.ttl>
+  a dcat:Distribution ;
+  dcterms:source <https://laws.e-gov.go.jp/> ;
+  dcterms:license <https://creativecommons.org/licenses/by/4.0/> ;
+  dcterms:rights "出典：e-Gov 法令検索（https://laws.e-gov.go.jp/）の法令データ、公共データ利用規約（第1.0版）。条文から年齢の条件を取り出して加工したのは、この作品の作者です。"@ja, "データは CC BY 4.0（https://creativecommons.org/licenses/by/4.0/）。"@ja, "プログラムは MIT。"@ja ;
+  dcterms:description "法律の本則だけ。附則・別表・政令・省令・「成年」のように歳の字を使わない書き方は入っていない。"@ja ;
+  dcterms:title "Turtle"@ja ;
+  dcat:downloadURL <https://driedsandwich.github.io/jp-law-ages/2027-01-01/law/419AC0000000104.ttl> ;
+  dcat:mediaType <https://www.iana.org/assignments/media-types/text/turtle> .
+
+<https://driedsandwich.github.io/jp-law-ages/ns#relations>
+  a skos:ConceptScheme ;
+  skos:prefLabel "比べ方"@ja ;
+  skos:definition "比べ方は条文の文言の型による分類です。誕生日の前日に年齢に達するかなど、法的な当てはめはしていません。"@ja .
+
+<https://driedsandwich.github.io/jp-law-ages/ns#lessThan>
+  a skos:Concept ;
+  skos:prefLabel "未満・満たない"@ja ;
+  skos:notation "lessThan" ;
+  skos:inScheme <https://driedsandwich.github.io/jp-law-ages/ns#relations> .
+
+<https://driedsandwich.github.io/jp-law-ages/ns#atLeast>
+  a skos:Concept ;
+  skos:prefLabel "以上"@ja ;
+  skos:notation "atLeast" ;
+  skos:inScheme <https://driedsandwich.github.io/jp-law-ages/ns#relations> .
+
+<https://driedsandwich.github.io/jp-law-ages/ns#reached>
+  a skos:Concept ;
+  skos:prefLabel "達した・達するまで"@ja ;
+  skos:notation "reached" ;
+  skos:inScheme <https://driedsandwich.github.io/jp-law-ages/ns#relations> .
+
+<https://driedsandwich.github.io/jp-law-ages/ns#fiscalYearEndAfterReaching>
+  a skos:Concept ;
+  skos:prefLabel "達した日より後の最初の三月三十一日まで"@ja ;
+  skos:notation "fiscalYearEndAfterReaching" ;
+  skos:inScheme <https://driedsandwich.github.io/jp-law-ages/ns#relations> .
+
+<https://driedsandwich.github.io/jp-law-ages/ns#turning>
+  a skos:Concept ;
+  skos:prefLabel "その年のうちに達する"@ja ;
+  skos:notation "turning" ;
+  skos:inScheme <https://driedsandwich.github.io/jp-law-ages/ns#relations> .
+
+<https://driedsandwich.github.io/jp-law-ages/ns#atMost>
+  a skos:Concept ;
+  skos:prefLabel "以下"@ja ;
+  skos:notation "atMost" ;
+  skos:inScheme <https://driedsandwich.github.io/jp-law-ages/ns#relations> .
+
+<https://driedsandwich.github.io/jp-law-ages/ns#exact>
+  a skos:Concept ;
+  skos:prefLabel "ちょうど"@ja ;
+  skos:notation "exact" ;
+  skos:inScheme <https://driedsandwich.github.io/jp-law-ages/ns#relations> .
+
+<https://driedsandwich.github.io/jp-law-ages/ns#moreThan>
+  a skos:Concept ;
+  skos:prefLabel "超える"@ja ;
+  skos:notation "moreThan" ;
+  skos:inScheme <https://driedsandwich.github.io/jp-law-ages/ns#relations> .
+
+<https://driedsandwich.github.io/jp-law-ages/ns#upTo>
+  a skos:Concept ;
+  skos:prefLabel "まで"@ja ;
+  skos:notation "upTo" ;
+  skos:inScheme <https://driedsandwich.github.io/jp-law-ages/ns#relations> .
+
+<https://driedsandwich.github.io/jp-law-ages/ns#unclassified>
+  a skos:Concept ;
+  skos:prefLabel "決められない"@ja ;
+  skos:notation "unclassified" ;
+  skos:inScheme <https://driedsandwich.github.io/jp-law-ages/ns#relations> .
+
+<https://driedsandwich.github.io/jp-law-ages/2027-01-01/law/419AC0000000104#a8-p1-n1>
+  a ns:AgeCondition, oa:Annotation ;
+  schema:isPartOf <https://driedsandwich.github.io/jp-law-ages/2027-01-01/law/419AC0000000104#legislation> ;
+  schema:identifier 2329 ;
+  schema:position 1 ;
+  ns:article "8" ;
+  ns:paragraph "1" ;
+  ns:inTable false ;
+  ns:years 20 ;
+  ns:months 0 ;
+  ns:fullAge false ;
+  ns:relation <https://driedsandwich.github.io/jp-law-ages/ns#atLeast> ;
+  ns:exceptionInSentence false ;
+  ns:aiWho "相手国の国民その他政令で定める者" ;
+  ns:aiFor "国民年金法附則第五条第一項第三号の者とみなす条件" ;
+  ns:checked "agreed" ;
+  ns:apiElement "MainProvision-Article_8-Paragraph_1" ;
+  ns:sourceAnchor "Mp-Ch_6-Se_1-At_8-Pr_1" ;
+  dcterms:source <https://laws.e-gov.go.jp/law/419AC0000000104/20261001_507AC0000000074#Mp-Ch_6-Se_1-At_8-Pr_1> ;
+  prov:wasDerivedFrom <https://laws.e-gov.go.jp/api/2/law_data/419AC0000000104_20261001_507AC0000000074?elm=MainProvision-Article_8-Paragraph_1> ;
+  schema:duration "P20Y"^^xsd:duration ;
+  oa:hasTarget [
+    a oa:SpecificResource ;
+    oa:hasSource [
+      a schema:CreativeWork ;
+      schema:text "相手国の国民（当該相手国に係る社会保障協定に規定する国民をいう。次項において同じ。）その他政令で定める者（政令で定める社会保障協定に係るものに限る。）であって、当該相手国の領域内に通常居住する二十歳以上六十五歳未満のもののうち、その者の国民年金法第五条第一項に規定する保険料納付済期間（以下「保険料納付済期間」という。）の月数及び他の法令の規定により保険料納付済期間とみなされた期間であって政令で定めるものの月数並びに同条第四項に規定する保険料四分の三免除期間の月数、同条第五項に規定する保険料半額免除期間の月数及び同条第六項に規定する保険料四分の一免除期間の月数を合算した月数が当該政令で定める社会保障協定に定める数として政令で定めるもの以上であるものは、同法附則第五条の規定の適用については、同条第一項第三号に該当する者とみなす。"@ja ;
+      dcterms:source <https://laws.e-gov.go.jp/law/419AC0000000104/20261001_507AC0000000074#Mp-Ch_6-Se_1-At_8-Pr_1>
+    ] ;
+    oa:hasSelector [
+      a oa:TextQuoteSelector ;
+      oa:exact "二十歳" ;
+      oa:prefix "る。）であって、当該相手国の領域内に通常居住する" ;
+      oa:suffix "以上六十五歳未満のもののうち、その者の国民年金法"
+    ], [
+      a oa:TextPositionSelector ;
+      oa:start 96 ;
+      oa:end 99
+    ]
+  ] .
+
+<https://driedsandwich.github.io/jp-law-ages/2027-01-01/law/419AC0000000104#a8-p1-n2>
+  a ns:AgeCondition, oa:Annotation ;
+  schema:isPartOf <https://driedsandwich.github.io/jp-law-ages/2027-01-01/law/419AC0000000104#legislation> ;
+  schema:identifier 2330 ;
+  schema:position 2 ;
+  ns:article "8" ;
+  ns:paragraph "1" ;
+  ns:inTable false ;
+  ns:years 65 ;
+  ns:months 0 ;
+  ns:fullAge false ;
+  ns:relation <https://driedsandwich.github.io/jp-law-ages/ns#lessThan> ;
+  ns:exceptionInSentence false ;
+  ns:aiWho "相手国の国民その他政令で定める者" ;
+  ns:aiFor "国民年金法附則第五条第一項第三号の者とみなす条件" ;
+  ns:checked "agreed" ;
+  ns:apiElement "MainProvision-Article_8-Paragraph_1" ;
+  ns:sourceAnchor "Mp-Ch_6-Se_1-At_8-Pr_1" ;
+  dcterms:source <https://laws.e-gov.go.jp/law/419AC0000000104/20261001_507AC0000000074#Mp-Ch_6-Se_1-At_8-Pr_1> ;
+  prov:wasDerivedFrom <https://laws.e-gov.go.jp/api/2/law_data/419AC0000000104_20261001_507AC0000000074?elm=MainProvision-Article_8-Paragraph_1> ;
+  schema:duration "P65Y"^^xsd:duration ;
+  oa:hasTarget [
+    a oa:SpecificResource ;
+    oa:hasSource [
+      a schema:CreativeWork ;
+      schema:text "相手国の国民（当該相手国に係る社会保障協定に規定する国民をいう。次項において同じ。）その他政令で定める者（政令で定める社会保障協定に係るものに限る。）であって、当該相手国の領域内に通常居住する二十歳以上六十五歳未満のもののうち、その者の国民年金法第五条第一項に規定する保険料納付済期間（以下「保険料納付済期間」という。）の月数及び他の法令の規定により保険料納付済期間とみなされた期間であって政令で定めるものの月数並びに同条第四項に規定する保険料四分の三免除期間の月数、同条第五項に規定する保険料半額免除期間の月数及び同条第六項に規定する保険料四分の一免除期間の月数を合算した月数が当該政令で定める社会保障協定に定める数として政令で定めるもの以上であるものは、同法附則第五条の規定の適用については、同条第一項第三号に該当する者とみなす。"@ja ;
+      dcterms:source <https://laws.e-gov.go.jp/law/419AC0000000104/20261001_507AC0000000074#Mp-Ch_6-Se_1-At_8-Pr_1>
+    ] ;
+    oa:hasSelector [
+      a oa:TextQuoteSelector ;
+      oa:exact "六十五歳" ;
+      oa:prefix "って、当該相手国の領域内に通常居住する二十歳以上" ;
+      oa:suffix "未満のもののうち、その者の国民年金法第五条第一項"
+    ], [
+      a oa:TextPositionSelector ;
+      oa:start 101 ;
+      oa:end 105
+    ]
+  ] .
+
+<https://driedsandwich.github.io/jp-law-ages/2027-01-01/law/419AC0000000104#a8-p2-i4-n1>
+  a ns:AgeCondition, oa:Annotation ;
+  schema:isPartOf <https://driedsandwich.github.io/jp-law-ages/2027-01-01/law/419AC0000000104#legislation> ;
+  schema:identifier 2331 ;
+  schema:position 1 ;
+  ns:article "8" ;
+  ns:paragraph "2" ;
+  ns:item "4" ;
+  ns:inTable false ;
+  ns:years 60 ;
+  ns:months 0 ;
+  ns:fullAge false ;
+  ns:relation <https://driedsandwich.github.io/jp-law-ages/ns#lessThan> ;
+  ns:exceptionInSentence false ;
+  ns:aiWho "被扶養配偶者" ;
+  ns:aiFor "被扶養配偶者となったときの年齢条件" ;
+  ns:checked "agreed" ;
+  ns:apiElement "MainProvision-Article_8-Paragraph_2-Item_4" ;
+  ns:sourceAnchor "Mp-Ch_6-Se_1-At_8-Pr_2-It_4" ;
+  dcterms:source <https://laws.e-gov.go.jp/law/419AC0000000104/20261001_507AC0000000074#Mp-Ch_6-Se_1-At_8-Pr_2-It_4> ;
+  prov:wasDerivedFrom <https://laws.e-gov.go.jp/api/2/law_data/419AC0000000104_20261001_507AC0000000074?elm=MainProvision-Article_8-Paragraph_2-Item_4> ;
+  schema:duration "P60Y"^^xsd:duration ;
+  oa:hasTarget [
+    a oa:SpecificResource ;
+    oa:hasSource [
+      a schema:CreativeWork ;
+      schema:text "国民年金法第七条第一項第三号に規定する被扶養配偶者となったとき（六十歳未満であるときに限る。）。"@ja ;
+      dcterms:source <https://laws.e-gov.go.jp/law/419AC0000000104/20261001_507AC0000000074#Mp-Ch_6-Se_1-At_8-Pr_2-It_4>
+    ] ;
+    oa:hasSelector [
+      a oa:TextQuoteSelector ;
+      oa:exact "六十歳" ;
+      oa:prefix "第一項第三号に規定する被扶養配偶者となったとき（" ;
+      oa:suffix "未満であるときに限る。）。"
+    ], [
+      a oa:TextPositionSelector ;
+      oa:start 32 ;
+      oa:end 35
+    ]
+  ] .
+
+<https://driedsandwich.github.io/jp-law-ages/2027-01-01/law/419AC0000000104#a10-p4-n1>
+  a ns:AgeCondition, oa:Annotation ;
+  schema:isPartOf <https://driedsandwich.github.io/jp-law-ages/2027-01-01/law/419AC0000000104#legislation> ;
+  schema:identifier 2332 ;
+  schema:position 1 ;
+  ns:article "10" ;
+  ns:paragraph "4" ;
+  ns:inTable false ;
+  ns:years 65 ;
+  ns:months 0 ;
+  ns:fullAge false ;
+  ns:relation <https://driedsandwich.github.io/jp-law-ages/ns#reached> ;
+  ns:exceptionInSentence true ;
+  ns:aiWho "相手国期間を有する者" ;
+  ns:aiFor "読替えの対象となる相手国期間の起算月" ;
+  ns:checked "agreed" ;
+  ns:apiElement "MainProvision-Article_10-Paragraph_4" ;
+  ns:sourceAnchor "Mp-Ch_6-Se_2-Ss_1-At_10-Pr_4" ;
+  dcterms:source <https://laws.e-gov.go.jp/law/419AC0000000104/20261001_507AC0000000074#Mp-Ch_6-Se_2-Ss_1-At_10-Pr_4> ;
+  prov:wasDerivedFrom <https://laws.e-gov.go.jp/api/2/law_data/419AC0000000104_20261001_507AC0000000074?elm=MainProvision-Article_10-Paragraph_4> ;
+  schema:duration "P65Y"^^xsd:duration ;
+  oa:hasTarget [
+    a oa:SpecificResource ;
+    oa:hasSource [
+      a schema:CreativeWork ;
+      schema:text "六十五歳に達した日の属する月以後の相手国期間を有する者（同日以後の国民年金の被保険者期間を有する者を除く。）について、昭和六十年国民年金等改正法附則第十八条第一項の規定を適用する場合においては、同項中「同日以後の国民年金の被保険者期間」とあるのは「同日の属する月以後の相手国期間（社会保障協定の実施に伴う厚生年金保険法等の特例等に関する法律第二条第五号に掲げる相手国期間をいう。）」と、「同法」とあるのは「国民年金法」とする。"@ja ;
+      dcterms:source <https://laws.e-gov.go.jp/law/419AC0000000104/20261001_507AC0000000074#Mp-Ch_6-Se_2-Ss_1-At_10-Pr_4>
+    ] ;
+    oa:hasSelector [
+      a oa:TextQuoteSelector ;
+      oa:exact "六十五歳" ;
+      oa:suffix "に達した日の属する月以後の相手国期間を有する者（"
+    ], [
+      a oa:TextPositionSelector ;
+      oa:start 0 ;
+      oa:end 4
+    ]
+  ] .
+
+<https://driedsandwich.github.io/jp-law-ages/2027-01-01/law/419AC0000000104#a13-p2-i3-s1-t2-n1>
+  a ns:AgeCondition, oa:Annotation ;
+  schema:isPartOf <https://driedsandwich.github.io/jp-law-ages/2027-01-01/law/419AC0000000104#legislation> ;
+  schema:identifier 2333 ;
+  schema:position 1 ;
+  ns:article "13" ;
+  ns:paragraph "2" ;
+  ns:item "3" ;
+  ns:subitem1 "1" ;
+  ns:subitem2 "2" ;
+  ns:inTable false ;
+  ns:years 20 ;
+  ns:months 0 ;
+  ns:fullAge false ;
+  ns:relation <https://driedsandwich.github.io/jp-law-ages/ns#reached> ;
+  ns:exceptionInSentence true ;
+  ns:aiFor "除外する期間の末月を定める基準日" ;
+  ns:checked "agreed" ;
+  ns:apiElement "MainProvision-Article_13-Paragraph_2-Item_3" ;
+  ns:sourceAnchor "Mp-Ch_6-Se_2-Ss_2-At_13-Pr_2-It_3" ;
+  ns:readWithParent () ;
+  dcterms:source <https://laws.e-gov.go.jp/law/419AC0000000104/20261001_507AC0000000074#Mp-Ch_6-Se_2-Ss_2-At_13-Pr_2-It_3> ;
+  prov:wasDerivedFrom <https://laws.e-gov.go.jp/api/2/law_data/419AC0000000104_20261001_507AC0000000074?elm=MainProvision-Article_13-Paragraph_2-Item_3> ;
+  schema:duration "P20Y"^^xsd:duration ;
+  oa:hasTarget [
+    a oa:SpecificResource ;
+    oa:hasSource [
+      a schema:CreativeWork ;
+      schema:text "昭和三十六年四月一日以後の期間（（１）に掲げる期間並びに二十歳に達した日の属する月の前月までの期間、六十歳に達した日の属する月以後の期間及び当該特例による障害厚生年金の支給事由となった障害に係る障害認定日（二以上の障害を支給事由とする特例による障害厚生年金にあっては、厚生年金保険法第五十一条の規定の例による障害認定日）の属する月後の期間を除く。）"@ja ;
+      dcterms:source <https://laws.e-gov.go.jp/law/419AC0000000104/20261001_507AC0000000074#Mp-Ch_6-Se_2-Ss_2-At_13-Pr_2-It_3>
+    ] ;
+    oa:hasSelector [
+      a oa:TextQuoteSelector ;
+      oa:exact "二十歳" ;
+      oa:prefix "六年四月一日以後の期間（（１）に掲げる期間並びに" ;
+      oa:suffix "に達した日の属する月の前月までの期間、六十歳に達"
+    ], [
+      a oa:TextPositionSelector ;
+      oa:start 28 ;
+      oa:end 31
+    ]
+  ] .
+
+<https://driedsandwich.github.io/jp-law-ages/2027-01-01/law/419AC0000000104#a13-p2-i3-s1-t2-n2>
+  a ns:AgeCondition, oa:Annotation ;
+  schema:isPartOf <https://driedsandwich.github.io/jp-law-ages/2027-01-01/law/419AC0000000104#legislation> ;
+  schema:identifier 2334 ;
+  schema:position 2 ;
+  ns:article "13" ;
+  ns:paragraph "2" ;
+  ns:item "3" ;
+  ns:subitem1 "1" ;
+  ns:subitem2 "2" ;
+  ns:inTable false ;
+  ns:years 60 ;
+  ns:months 0 ;
+  ns:fullAge false ;
+  ns:relation <https://driedsandwich.github.io/jp-law-ages/ns#reached> ;
+  ns:exceptionInSentence true ;
+  ns:aiFor "除外する期間の初月を定める基準日" ;
+  ns:checked "agreed" ;
+  ns:apiElement "MainProvision-Article_13-Paragraph_2-Item_3" ;
+  ns:sourceAnchor "Mp-Ch_6-Se_2-Ss_2-At_13-Pr_2-It_3" ;
+  ns:readWithParent () ;
+  dcterms:source <https://laws.e-gov.go.jp/law/419AC0000000104/20261001_507AC0000000074#Mp-Ch_6-Se_2-Ss_2-At_13-Pr_2-It_3> ;
+  prov:wasDerivedFrom <https://laws.e-gov.go.jp/api/2/law_data/419AC0000000104_20261001_507AC0000000074?elm=MainProvision-Article_13-Paragraph_2-Item_3> ;
+  schema:duration "P60Y"^^xsd:duration ;
+  oa:hasTarget [
+    a oa:SpecificResource ;
+    oa:hasSource [
+      a schema:CreativeWork ;
+      schema:text "昭和三十六年四月一日以後の期間（（１）に掲げる期間並びに二十歳に達した日の属する月の前月までの期間、六十歳に達した日の属する月以後の期間及び当該特例による障害厚生年金の支給事由となった障害に係る障害認定日（二以上の障害を支給事由とする特例による障害厚生年金にあっては、厚生年金保険法第五十一条の規定の例による障害認定日）の属する月後の期間を除く。）"@ja ;
+      dcterms:source <https://laws.e-gov.go.jp/law/419AC0000000104/20261001_507AC0000000074#Mp-Ch_6-Se_2-Ss_2-At_13-Pr_2-It_3>
+    ] ;
+    oa:hasSelector [
+      a oa:TextQuoteSelector ;
+      oa:exact "六十歳" ;
+      oa:prefix "びに二十歳に達した日の属する月の前月までの期間、" ;
+      oa:suffix "に達した日の属する月以後の期間及び当該特例による"
+    ], [
+      a oa:TextPositionSelector ;
+      oa:start 50 ;
+      oa:end 53
+    ]
+  ] .
+
+<https://driedsandwich.github.io/jp-law-ages/2027-01-01/law/419AC0000000104#a15-p2-i1-s2-n1>
+  a ns:AgeCondition, oa:Annotation ;
+  schema:isPartOf <https://driedsandwich.github.io/jp-law-ages/2027-01-01/law/419AC0000000104#legislation> ;
+  schema:identifier 2335 ;
+  schema:position 1 ;
+  ns:article "15" ;
+  ns:paragraph "2" ;
+  ns:item "1" ;
+  ns:subitem1 "2" ;
+  ns:inTable false ;
+  ns:years 20 ;
+  ns:months 0 ;
+  ns:fullAge false ;
+  ns:relation <https://driedsandwich.github.io/jp-law-ages/ns#reached> ;
+  ns:exceptionInSentence true ;
+  ns:aiFor "除外する期間の末月を定める基準日" ;
+  ns:checked "agreed" ;
+  ns:apiElement "MainProvision-Article_15-Paragraph_2-Item_1" ;
+  ns:sourceAnchor "Mp-Ch_6-Se_2-Ss_2-At_15-Pr_2-It_1" ;
+  ns:readWithParent () ;
+  dcterms:source <https://laws.e-gov.go.jp/law/419AC0000000104/20261001_507AC0000000074#Mp-Ch_6-Se_2-Ss_2-At_15-Pr_2-It_1> ;
+  prov:wasDerivedFrom <https://laws.e-gov.go.jp/api/2/law_data/419AC0000000104_20261001_507AC0000000074?elm=MainProvision-Article_15-Paragraph_2-Item_1> ;
+  schema:duration "P20Y"^^xsd:duration ;
+  oa:hasTarget [
+    a oa:SpecificResource ;
+    oa:hasSource [
+      a schema:CreativeWork ;
+      schema:text "昭和三十六年四月一日以後の期間（イに掲げる期間並びに二十歳に達した日の属する月の前月までの期間、六十歳に達した日の属する月以後の期間及び当該特例による障害基礎年金の支給事由となった障害に係る障害認定日（国民年金法第三十条の三第一項の規定による障害基礎年金については同項に規定する基準傷病に係る障害認定日とし、同法第三十一条第一項の規定による障害基礎年金については併合されたそれぞれの障害に係る障害認定日（同法第三十条の三第一項に規定する障害については、同項に規定する基準傷病に係る障害認定日とする。）のうちいずれか遅い日とする。）の属する月後の期間を除く。）"@ja ;
+      dcterms:source <https://laws.e-gov.go.jp/law/419AC0000000104/20261001_507AC0000000074#Mp-Ch_6-Se_2-Ss_2-At_15-Pr_2-It_1>
+    ] ;
+    oa:hasSelector [
+      a oa:TextQuoteSelector ;
+      oa:exact "二十歳" ;
+      oa:prefix "三十六年四月一日以後の期間（イに掲げる期間並びに" ;
+      oa:suffix "に達した日の属する月の前月までの期間、六十歳に達"
+    ], [
+      a oa:TextPositionSelector ;
+      oa:start 26 ;
+      oa:end 29
+    ]
+  ] .
+
+<https://driedsandwich.github.io/jp-law-ages/2027-01-01/law/419AC0000000104#a15-p2-i1-s2-n2>
+  a ns:AgeCondition, oa:Annotation ;
+  schema:isPartOf <https://driedsandwich.github.io/jp-law-ages/2027-01-01/law/419AC0000000104#legislation> ;
+  schema:identifier 2336 ;
+  schema:position 2 ;
+  ns:article "15" ;
+  ns:paragraph "2" ;
+  ns:item "1" ;
+  ns:subitem1 "2" ;
+  ns:inTable false ;
+  ns:years 60 ;
+  ns:months 0 ;
+  ns:fullAge false ;
+  ns:relation <https://driedsandwich.github.io/jp-law-ages/ns#reached> ;
+  ns:exceptionInSentence true ;
+  ns:aiFor "除外する期間の初月を定める基準日" ;
+  ns:checked "agreed" ;
+  ns:apiElement "MainProvision-Article_15-Paragraph_2-Item_1" ;
+  ns:sourceAnchor "Mp-Ch_6-Se_2-Ss_2-At_15-Pr_2-It_1" ;
+  ns:readWithParent () ;
+  dcterms:source <https://laws.e-gov.go.jp/law/419AC0000000104/20261001_507AC0000000074#Mp-Ch_6-Se_2-Ss_2-At_15-Pr_2-It_1> ;
+  prov:wasDerivedFrom <https://laws.e-gov.go.jp/api/2/law_data/419AC0000000104_20261001_507AC0000000074?elm=MainProvision-Article_15-Paragraph_2-Item_1> ;
+  schema:duration "P60Y"^^xsd:duration ;
+  oa:hasTarget [
+    a oa:SpecificResource ;
+    oa:hasSource [
+      a schema:CreativeWork ;
+      schema:text "昭和三十六年四月一日以後の期間（イに掲げる期間並びに二十歳に達した日の属する月の前月までの期間、六十歳に達した日の属する月以後の期間及び当該特例による障害基礎年金の支給事由となった障害に係る障害認定日（国民年金法第三十条の三第一項の規定による障害基礎年金については同項に規定する基準傷病に係る障害認定日とし、同法第三十一条第一項の規定による障害基礎年金については併合されたそれぞれの障害に係る障害認定日（同法第三十条の三第一項に規定する障害については、同項に規定する基準傷病に係る障害認定日とする。）のうちいずれか遅い日とする。）の属する月後の期間を除く。）"@ja ;
+      dcterms:source <https://laws.e-gov.go.jp/law/419AC0000000104/20261001_507AC0000000074#Mp-Ch_6-Se_2-Ss_2-At_15-Pr_2-It_1>
+    ] ;
+    oa:hasSelector [
+      a oa:TextQuoteSelector ;
+      oa:exact "六十歳" ;
+      oa:prefix "びに二十歳に達した日の属する月の前月までの期間、" ;
+      oa:suffix "に達した日の属する月以後の期間及び当該特例による"
+    ], [
+      a oa:TextPositionSelector ;
+      oa:start 48 ;
+      oa:end 51
+    ]
+  ] .
+
+<https://driedsandwich.github.io/jp-law-ages/2027-01-01/law/419AC0000000104#a16-p2-i1-s1-n1>
+  a ns:AgeCondition, oa:Annotation ;
+  schema:isPartOf <https://driedsandwich.github.io/jp-law-ages/2027-01-01/law/419AC0000000104#legislation> ;
+  schema:identifier 2337 ;
+  schema:position 1 ;
+  ns:article "16" ;
+  ns:paragraph "2" ;
+  ns:item "1" ;
+  ns:subitem1 "1" ;
+  ns:inTable false ;
+  ns:years 65 ;
+  ns:months 0 ;
+  ns:fullAge false ;
+  ns:relation <https://driedsandwich.github.io/jp-law-ages/ns#reached> ;
+  ns:exceptionInSentence false ;
+  ns:aiWho "死亡に係る者" ;
+  ns:aiFor "合算する厚生年金保険の被保険者期間の起算月" ;
+  ns:checked "agreed" ;
+  ns:apiElement "MainProvision-Article_16-Paragraph_2-Item_1" ;
+  ns:sourceAnchor "Mp-Ch_6-Se_2-Ss_2-At_16-Pr_2-It_1" ;
+  dcterms:source <https://laws.e-gov.go.jp/law/419AC0000000104/20261001_507AC0000000074#Mp-Ch_6-Se_2-Ss_2-At_16-Pr_2-It_1> ;
+  prov:wasDerivedFrom <https://laws.e-gov.go.jp/api/2/law_data/419AC0000000104_20261001_507AC0000000074?elm=MainProvision-Article_16-Paragraph_2-Item_1> ;
+  schema:duration "P65Y"^^xsd:duration ;
+  oa:hasTarget [
+    a oa:SpecificResource ;
+    oa:hasSource [
+      a schema:CreativeWork ;
+      schema:text "特例による遺族基礎年金の支給事由となった死亡に係る者の保険料納付済期間及び保険料免除期間並びにその者が六十五歳に達した日の属する月以後の厚生年金保険の被保険者期間を合算したもの"@ja ;
+      dcterms:source <https://laws.e-gov.go.jp/law/419AC0000000104/20261001_507AC0000000074#Mp-Ch_6-Se_2-Ss_2-At_16-Pr_2-It_1>
+    ] ;
+    oa:hasSelector [
+      a oa:TextQuoteSelector ;
+      oa:exact "六十五歳" ;
+      oa:prefix "保険料納付済期間及び保険料免除期間並びにその者が" ;
+      oa:suffix "に達した日の属する月以後の厚生年金保険の被保険者"
+    ], [
+      a oa:TextPositionSelector ;
+      oa:start 51 ;
+      oa:end 55
+    ]
+  ] .
+
+<https://driedsandwich.github.io/jp-law-ages/2027-01-01/law/419AC0000000104#a16-p2-i1-s2-n1>
+  a ns:AgeCondition, oa:Annotation ;
+  schema:isPartOf <https://driedsandwich.github.io/jp-law-ages/2027-01-01/law/419AC0000000104#legislation> ;
+  schema:identifier 2338 ;
+  schema:position 1 ;
+  ns:article "16" ;
+  ns:paragraph "2" ;
+  ns:item "1" ;
+  ns:subitem1 "2" ;
+  ns:inTable false ;
+  ns:years 20 ;
+  ns:months 0 ;
+  ns:fullAge false ;
+  ns:relation <https://driedsandwich.github.io/jp-law-ages/ns#reached> ;
+  ns:exceptionInSentence true ;
+  ns:aiWho "死亡に係る者" ;
+  ns:aiFor "除外する期間の末月を定める基準日" ;
+  ns:checked "agreed" ;
+  ns:apiElement "MainProvision-Article_16-Paragraph_2-Item_1" ;
+  ns:sourceAnchor "Mp-Ch_6-Se_2-Ss_2-At_16-Pr_2-It_1" ;
+  dcterms:source <https://laws.e-gov.go.jp/law/419AC0000000104/20261001_507AC0000000074#Mp-Ch_6-Se_2-Ss_2-At_16-Pr_2-It_1> ;
+  prov:wasDerivedFrom <https://laws.e-gov.go.jp/api/2/law_data/419AC0000000104_20261001_507AC0000000074?elm=MainProvision-Article_16-Paragraph_2-Item_1> ;
+  schema:duration "P20Y"^^xsd:duration ;
+  oa:hasTarget [
+    a oa:SpecificResource ;
+    oa:hasSource [
+      a schema:CreativeWork ;
+      schema:text "昭和三十六年四月一日から当該特例による遺族基礎年金の支給事由となった死亡に係る者の死亡した日の翌日の属する月の前月までの期間（イに掲げる期間並びに二十歳に達した日の属する月の前月までの期間及び六十歳に達した日の属する月以後の期間を除く。）"@ja ;
+      dcterms:source <https://laws.e-gov.go.jp/law/419AC0000000104/20261001_507AC0000000074#Mp-Ch_6-Se_2-Ss_2-At_16-Pr_2-It_1>
+    ] ;
+    oa:hasSelector [
+      a oa:TextQuoteSelector ;
+      oa:exact "二十歳" ;
+      oa:prefix "の属する月の前月までの期間（イに掲げる期間並びに" ;
+      oa:suffix "に達した日の属する月の前月までの期間及び六十歳に"
+    ], [
+      a oa:TextPositionSelector ;
+      oa:start 73 ;
+      oa:end 76
+    ]
+  ] .
+
+<https://driedsandwich.github.io/jp-law-ages/2027-01-01/law/419AC0000000104#a16-p2-i1-s2-n2>
+  a ns:AgeCondition, oa:Annotation ;
+  schema:isPartOf <https://driedsandwich.github.io/jp-law-ages/2027-01-01/law/419AC0000000104#legislation> ;
+  schema:identifier 2339 ;
+  schema:position 2 ;
+  ns:article "16" ;
+  ns:paragraph "2" ;
+  ns:item "1" ;
+  ns:subitem1 "2" ;
+  ns:inTable false ;
+  ns:years 60 ;
+  ns:months 0 ;
+  ns:fullAge false ;
+  ns:relation <https://driedsandwich.github.io/jp-law-ages/ns#reached> ;
+  ns:exceptionInSentence true ;
+  ns:aiWho "死亡に係る者" ;
+  ns:aiFor "除外する期間の初月を定める基準日" ;
+  ns:checked "agreed" ;
+  ns:apiElement "MainProvision-Article_16-Paragraph_2-Item_1" ;
+  ns:sourceAnchor "Mp-Ch_6-Se_2-Ss_2-At_16-Pr_2-It_1" ;
+  dcterms:source <https://laws.e-gov.go.jp/law/419AC0000000104/20261001_507AC0000000074#Mp-Ch_6-Se_2-Ss_2-At_16-Pr_2-It_1> ;
+  prov:wasDerivedFrom <https://laws.e-gov.go.jp/api/2/law_data/419AC0000000104_20261001_507AC0000000074?elm=MainProvision-Article_16-Paragraph_2-Item_1> ;
+  schema:duration "P60Y"^^xsd:duration ;
+  oa:hasTarget [
+    a oa:SpecificResource ;
+    oa:hasSource [
+      a schema:CreativeWork ;
+      schema:text "昭和三十六年四月一日から当該特例による遺族基礎年金の支給事由となった死亡に係る者の死亡した日の翌日の属する月の前月までの期間（イに掲げる期間並びに二十歳に達した日の属する月の前月までの期間及び六十歳に達した日の属する月以後の期間を除く。）"@ja ;
+      dcterms:source <https://laws.e-gov.go.jp/law/419AC0000000104/20261001_507AC0000000074#Mp-Ch_6-Se_2-Ss_2-At_16-Pr_2-It_1>
+    ] ;
+    oa:hasSelector [
+      a oa:TextQuoteSelector ;
+      oa:exact "六十歳" ;
+      oa:prefix "に二十歳に達した日の属する月の前月までの期間及び" ;
+      oa:suffix "に達した日の属する月以後の期間を除く。）"
+    ], [
+      a oa:TextPositionSelector ;
+      oa:start 96 ;
+      oa:end 99
+    ]
+  ] .
+
+<https://driedsandwich.github.io/jp-law-ages/2027-01-01/law/419AC0000000104#a18-p1-n1>
+  a ns:AgeCondition, oa:Annotation ;
+  schema:isPartOf <https://driedsandwich.github.io/jp-law-ages/2027-01-01/law/419AC0000000104#legislation> ;
+  schema:identifier 2340 ;
+  schema:position 1 ;
+  ns:article "18" ;
+  ns:paragraph "1" ;
+  ns:inTable false ;
+  ns:years 65 ;
+  ns:months 0 ;
+  ns:fullAge false ;
+  ns:relation <https://driedsandwich.github.io/jp-law-ages/ns#moreThan> ;
+  ns:exceptionInSentence false ;
+  ns:aiWho "老齢基礎年金を受ける権利を取得したもの" ;
+  ns:aiFor "国民年金法第二十八条の読替え適用の対象" ;
+  ns:checked "agreed" ;
+  ns:apiElement "MainProvision-Article_18-Paragraph_1" ;
+  ns:sourceAnchor "Mp-Ch_6-Se_3-At_18-Pr_1" ;
+  dcterms:source <https://laws.e-gov.go.jp/law/419AC0000000104/20261001_507AC0000000074#Mp-Ch_6-Se_3-At_18-Pr_1> ;
+  prov:wasDerivedFrom <https://laws.e-gov.go.jp/api/2/law_data/419AC0000000104_20261001_507AC0000000074?elm=MainProvision-Article_18-Paragraph_1> ;
+  schema:duration "P65Y"^^xsd:duration ;
+  oa:hasTarget [
+    a oa:SpecificResource ;
+    oa:hasSource [
+      a schema:CreativeWork ;
+      schema:text "社会保障協定の効力発生の日（二以上の相手国期間を有する者にあっては、それぞれの相手国期間に係る社会保障協定に応じ当該社会保障協定の効力発生の日をいうものとする。以下「発効日」という。）において、六十五歳を超える者であって第十条第一項の規定により老齢基礎年金を受ける権利を取得したものに対する国民年金法第二十八条の規定の適用については、同条第一項中「六十六歳に達する」とあるのは「その受給権を取得した日から起算して一年を経過した日（以下この条において「一年経過日」という。）」と、「六十五歳に達した」とあるのは「当該老齢基礎年金の受給権を取得した」と、「六十六歳に達した日」とあるのは「一年経過日」と、同条第二項中「六十六歳に達した日」とあるのは「一年経過日」と、「七十五歳に達する日」とあるのは「老齢基礎年金の受給権を取得した日から起算して十年を経過した日（次号において「十年経過日」という。）」と、「七十五歳に達した日」とあるのは「十年経過日」と、同条第五項中「七十歳に達した日」とあるのは「その受給権を取得した日から起算して五年を経過した日」と、「八十歳に達した日」とあるのは「当該老齢基礎年金の受給権を取得した日から起算して十五年を経過した日」と、「六十五歳に達した日」とあるのは「当該老齢基礎年金の受給権を取得した日」とする。"@ja ;
+      dcterms:source <https://laws.e-gov.go.jp/law/419AC0000000104/20261001_507AC0000000074#Mp-Ch_6-Se_3-At_18-Pr_1>
+    ] ;
+    oa:hasSelector [
+      a oa:TextQuoteSelector ;
+      oa:exact "六十五歳" ;
+      oa:prefix "うものとする。以下「発効日」という。）において、" ;
+      oa:suffix "を超える者であって第十条第一項の規定により老齢基"
+    ], [
+      a oa:TextPositionSelector ;
+      oa:start 97 ;
+      oa:end 101
+    ]
+  ] .
+
+<https://driedsandwich.github.io/jp-law-ages/2027-01-01/law/419AC0000000104#a18-p2-i2-n1>
+  a ns:AgeCondition, oa:Annotation ;
+  schema:isPartOf <https://driedsandwich.github.io/jp-law-ages/2027-01-01/law/419AC0000000104#legislation> ;
+  schema:identifier 2353 ;
+  schema:position 1 ;
+  ns:article "18" ;
+  ns:paragraph "2" ;
+  ns:item "2" ;
+  ns:inTable false ;
+  ns:years 65 ;
+  ns:months 0 ;
+  ns:fullAge false ;
+  ns:relation <https://driedsandwich.github.io/jp-law-ages/ns#moreThan> ;
+  ns:exceptionInSentence false ;
+  ns:aiWho "老齢基礎年金の受給権を有しないもの" ;
+  ns:aiFor "老齢基礎年金等の支給に関する特例の対象" ;
+  ns:checked "agreed" ;
+  ns:apiElement "MainProvision-Article_18-Paragraph_2-Item_2" ;
+  ns:sourceAnchor "Mp-Ch_6-Se_3-At_18-Pr_2-It_2" ;
+  ns:readWithParent ("for") ;
+  dcterms:source <https://laws.e-gov.go.jp/law/419AC0000000104/20261001_507AC0000000074#Mp-Ch_6-Se_3-At_18-Pr_2-It_2> ;
+  prov:wasDerivedFrom <https://laws.e-gov.go.jp/api/2/law_data/419AC0000000104_20261001_507AC0000000074?elm=MainProvision-Article_18-Paragraph_2-Item_2> ;
+  schema:duration "P65Y"^^xsd:duration ;
+  oa:hasTarget [
+    a oa:SpecificResource ;
+    oa:hasSource [
+      a schema:CreativeWork ;
+      schema:text "発効日において、相手国期間を有し、かつ、六十五歳を超える者であって老齢基礎年金の受給権を有しないもの"@ja ;
+      dcterms:source <https://laws.e-gov.go.jp/law/419AC0000000104/20261001_507AC0000000074#Mp-Ch_6-Se_3-At_18-Pr_2-It_2>
+    ] ;
+    oa:hasSelector [
+      a oa:TextQuoteSelector ;
+      oa:exact "六十五歳" ;
+      oa:prefix "発効日において、相手国期間を有し、かつ、" ;
+      oa:suffix "を超える者であって老齢基礎年金の受給権を有しない"
+    ], [
+      a oa:TextPositionSelector ;
+      oa:start 20 ;
+      oa:end 24
+    ]
+  ] .
+
+<https://driedsandwich.github.io/jp-law-ages/2027-01-01/law/419AC0000000104#a20-p1-i2-n1>
+  a ns:AgeCondition, oa:Annotation ;
+  schema:isPartOf <https://driedsandwich.github.io/jp-law-ages/2027-01-01/law/419AC0000000104#legislation> ;
+  schema:identifier 2354 ;
+  schema:position 1 ;
+  ns:article "20" ;
+  ns:paragraph "1" ;
+  ns:item "2" ;
+  ns:inTable false ;
+  ns:years 60 ;
+  ns:months 0 ;
+  ns:fullAge false ;
+  ns:relation <https://driedsandwich.github.io/jp-law-ages/ns#atLeast> ;
+  ns:exceptionInSentence false ;
+  ns:aiWho "国民年金の被保険者であった者" ;
+  ns:aiFor "配偶者又は子への遺族基礎年金の支給要件" ;
+  ns:checked "agreed" ;
+  ns:apiElement "MainProvision-Article_20-Paragraph_1-Item_2" ;
+  ns:sourceAnchor "Mp-Ch_6-Se_3-At_20-Pr_1-It_2" ;
+  ns:readWithParent ("for") ;
+  dcterms:source <https://laws.e-gov.go.jp/law/419AC0000000104/20261001_507AC0000000074#Mp-Ch_6-Se_3-At_20-Pr_1-It_2> ;
+  prov:wasDerivedFrom <https://laws.e-gov.go.jp/api/2/law_data/419AC0000000104_20261001_507AC0000000074?elm=MainProvision-Article_20-Paragraph_1-Item_2> ;
+  schema:duration "P60Y"^^xsd:duration ;
+  oa:hasTarget [
+    a oa:SpecificResource ;
+    oa:hasSource [
+      a schema:CreativeWork ;
+      schema:text "国民年金の被保険者であった者であって、日本国内に住所を有し、かつ、六十歳以上六十五歳未満であるものであるとき。"@ja ;
+      dcterms:source <https://laws.e-gov.go.jp/law/419AC0000000104/20261001_507AC0000000074#Mp-Ch_6-Se_3-At_20-Pr_1-It_2>
+    ] ;
+    oa:hasSelector [
+      a oa:TextQuoteSelector ;
+      oa:exact "六十歳" ;
+      oa:prefix "であった者であって、日本国内に住所を有し、かつ、" ;
+      oa:suffix "以上六十五歳未満であるものであるとき。"
+    ], [
+      a oa:TextPositionSelector ;
+      oa:start 33 ;
+      oa:end 36
+    ]
+  ] .
+
+<https://driedsandwich.github.io/jp-law-ages/2027-01-01/law/419AC0000000104#a20-p1-i2-n2>
+  a ns:AgeCondition, oa:Annotation ;
+  schema:isPartOf <https://driedsandwich.github.io/jp-law-ages/2027-01-01/law/419AC0000000104#legislation> ;
+  schema:identifier 2355 ;
+  schema:position 2 ;
+  ns:article "20" ;
+  ns:paragraph "1" ;
+  ns:item "2" ;
+  ns:inTable false ;
+  ns:years 65 ;
+  ns:months 0 ;
+  ns:fullAge false ;
+  ns:relation <https://driedsandwich.github.io/jp-law-ages/ns#lessThan> ;
+  ns:exceptionInSentence false ;
+  ns:aiWho "国民年金の被保険者であった者" ;
+  ns:aiFor "配偶者又は子への遺族基礎年金の支給要件" ;
+  ns:checked "agreed" ;
+  ns:apiElement "MainProvision-Article_20-Paragraph_1-Item_2" ;
+  ns:sourceAnchor "Mp-Ch_6-Se_3-At_20-Pr_1-It_2" ;
+  ns:readWithParent ("for") ;
+  dcterms:source <https://laws.e-gov.go.jp/law/419AC0000000104/20261001_507AC0000000074#Mp-Ch_6-Se_3-At_20-Pr_1-It_2> ;
+  prov:wasDerivedFrom <https://laws.e-gov.go.jp/api/2/law_data/419AC0000000104_20261001_507AC0000000074?elm=MainProvision-Article_20-Paragraph_1-Item_2> ;
+  schema:duration "P65Y"^^xsd:duration ;
+  oa:hasTarget [
+    a oa:SpecificResource ;
+    oa:hasSource [
+      a schema:CreativeWork ;
+      schema:text "国民年金の被保険者であった者であって、日本国内に住所を有し、かつ、六十歳以上六十五歳未満であるものであるとき。"@ja ;
+      dcterms:source <https://laws.e-gov.go.jp/law/419AC0000000104/20261001_507AC0000000074#Mp-Ch_6-Se_3-At_20-Pr_1-It_2>
+    ] ;
+    oa:hasSelector [
+      a oa:TextQuoteSelector ;
+      oa:exact "六十五歳" ;
+      oa:prefix "であって、日本国内に住所を有し、かつ、六十歳以上" ;
+      oa:suffix "未満であるものであるとき。"
+    ], [
+      a oa:TextPositionSelector ;
+      oa:start 38 ;
+      oa:end 42
+    ]
+  ] .
+
+<https://driedsandwich.github.io/jp-law-ages/2027-01-01/law/419AC0000000104#a31-p5-n1>
+  a ns:AgeCondition, oa:Annotation ;
+  schema:isPartOf <https://driedsandwich.github.io/jp-law-ages/2027-01-01/law/419AC0000000104#legislation> ;
+  schema:identifier 2356 ;
+  schema:position 1 ;
+  ns:article "31" ;
+  ns:paragraph "5" ;
+  ns:inTable false ;
+  ns:years 65 ;
+  ns:months 0 ;
+  ns:fullAge false ;
+  ns:relation <https://driedsandwich.github.io/jp-law-ages/ns#reached> ;
+  ns:exceptionInSentence false ;
+  ns:aiWho "老齢厚生年金の加給の受給権を有する者" ;
+  ns:aiFor "老齢厚生年金の加給の計算の基礎と額の改定" ;
+  ns:checked "agreed" ;
+  ns:apiElement "MainProvision-Article_31-Paragraph_5" ;
+  ns:sourceAnchor "Mp-Ch_7-Se_2-Ss_2-At_31-Pr_5" ;
+  dcterms:source <https://laws.e-gov.go.jp/law/419AC0000000104/20261001_507AC0000000074#Mp-Ch_7-Se_2-Ss_2-At_31-Pr_5> ;
+  prov:wasDerivedFrom <https://laws.e-gov.go.jp/api/2/law_data/419AC0000000104_20261001_507AC0000000074?elm=MainProvision-Article_31-Paragraph_5> ;
+  schema:duration "P65Y"^^xsd:duration ;
+  oa:hasTarget [
+    a oa:SpecificResource ;
+    oa:hasSource [
+      a schema:CreativeWork ;
+      schema:text "厚生年金保険法附則第十三条の四第三項の規定による老齢厚生年金の受給権を有し、かつ、同条第七項の規定により読み替えられた同法第四十四条第一項の規定及び第二十七条の規定により支給する老齢厚生年金の加給の受給権を有する者が六十五歳に達したときは、その者の六十五歳に達した日の属する月前における厚生年金保険の被保険者であった期間を当該老齢厚生年金の加給の額の計算の基礎とするものとし、六十五歳に達した日の属する月の翌月から、当該老齢厚生年金の加給の額を改定する。"@ja ;
+      dcterms:source <https://laws.e-gov.go.jp/law/419AC0000000104/20261001_507AC0000000074#Mp-Ch_7-Se_2-Ss_2-At_31-Pr_5>
+    ] ;
+    oa:hasSelector [
+      a oa:TextQuoteSelector ;
+      oa:exact "六十五歳" ;
+      oa:prefix "り支給する老齢厚生年金の加給の受給権を有する者が" ;
+      oa:suffix "に達したときは、その者の六十五歳に達した日の属す"
+    ], [
+      a oa:TextPositionSelector ;
+      oa:start 108 ;
+      oa:end 112
+    ]
+  ] .
+
+<https://driedsandwich.github.io/jp-law-ages/2027-01-01/law/419AC0000000104#a31-p5-n2>
+  a ns:AgeCondition, oa:Annotation ;
+  schema:isPartOf <https://driedsandwich.github.io/jp-law-ages/2027-01-01/law/419AC0000000104#legislation> ;
+  schema:identifier 2357 ;
+  schema:position 2 ;
+  ns:article "31" ;
+  ns:paragraph "5" ;
+  ns:inTable false ;
+  ns:years 65 ;
+  ns:months 0 ;
+  ns:fullAge false ;
+  ns:relation <https://driedsandwich.github.io/jp-law-ages/ns#reached> ;
+  ns:exceptionInSentence false ;
+  ns:aiWho "その者" ;
+  ns:aiFor "加給額の計算の基礎となる被保険者期間の区切り" ;
+  ns:checked "agreed" ;
+  ns:apiElement "MainProvision-Article_31-Paragraph_5" ;
+  ns:sourceAnchor "Mp-Ch_7-Se_2-Ss_2-At_31-Pr_5" ;
+  dcterms:source <https://laws.e-gov.go.jp/law/419AC0000000104/20261001_507AC0000000074#Mp-Ch_7-Se_2-Ss_2-At_31-Pr_5> ;
+  prov:wasDerivedFrom <https://laws.e-gov.go.jp/api/2/law_data/419AC0000000104_20261001_507AC0000000074?elm=MainProvision-Article_31-Paragraph_5> ;
+  schema:duration "P65Y"^^xsd:duration ;
+  oa:hasTarget [
+    a oa:SpecificResource ;
+    oa:hasSource [
+      a schema:CreativeWork ;
+      schema:text "厚生年金保険法附則第十三条の四第三項の規定による老齢厚生年金の受給権を有し、かつ、同条第七項の規定により読み替えられた同法第四十四条第一項の規定及び第二十七条の規定により支給する老齢厚生年金の加給の受給権を有する者が六十五歳に達したときは、その者の六十五歳に達した日の属する月前における厚生年金保険の被保険者であった期間を当該老齢厚生年金の加給の額の計算の基礎とするものとし、六十五歳に達した日の属する月の翌月から、当該老齢厚生年金の加給の額を改定する。"@ja ;
+      dcterms:source <https://laws.e-gov.go.jp/law/419AC0000000104/20261001_507AC0000000074#Mp-Ch_7-Se_2-Ss_2-At_31-Pr_5>
+    ] ;
+    oa:hasSelector [
+      a oa:TextQuoteSelector ;
+      oa:exact "六十五歳" ;
+      oa:prefix "給権を有する者が六十五歳に達したときは、その者の" ;
+      oa:suffix "に達した日の属する月前における厚生年金保険の被保"
+    ], [
+      a oa:TextPositionSelector ;
+      oa:start 124 ;
+      oa:end 128
+    ]
+  ] .
+
+<https://driedsandwich.github.io/jp-law-ages/2027-01-01/law/419AC0000000104#a31-p5-n3>
+  a ns:AgeCondition, oa:Annotation ;
+  schema:isPartOf <https://driedsandwich.github.io/jp-law-ages/2027-01-01/law/419AC0000000104#legislation> ;
+  schema:identifier 2358 ;
+  schema:position 3 ;
+  ns:article "31" ;
+  ns:paragraph "5" ;
+  ns:inTable false ;
+  ns:years 65 ;
+  ns:months 0 ;
+  ns:fullAge false ;
+  ns:relation <https://driedsandwich.github.io/jp-law-ages/ns#reached> ;
+  ns:exceptionInSentence false ;
+  ns:aiWho "その者" ;
+  ns:aiFor "老齢厚生年金の加給額を改定する月" ;
+  ns:checked "agreed" ;
+  ns:apiElement "MainProvision-Article_31-Paragraph_5" ;
+  ns:sourceAnchor "Mp-Ch_7-Se_2-Ss_2-At_31-Pr_5" ;
+  dcterms:source <https://laws.e-gov.go.jp/law/419AC0000000104/20261001_507AC0000000074#Mp-Ch_7-Se_2-Ss_2-At_31-Pr_5> ;
+  prov:wasDerivedFrom <https://laws.e-gov.go.jp/api/2/law_data/419AC0000000104_20261001_507AC0000000074?elm=MainProvision-Article_31-Paragraph_5> ;
+  schema:duration "P65Y"^^xsd:duration ;
+  oa:hasTarget [
+    a oa:SpecificResource ;
+    oa:hasSource [
+      a schema:CreativeWork ;
+      schema:text "厚生年金保険法附則第十三条の四第三項の規定による老齢厚生年金の受給権を有し、かつ、同条第七項の規定により読み替えられた同法第四十四条第一項の規定及び第二十七条の規定により支給する老齢厚生年金の加給の受給権を有する者が六十五歳に達したときは、その者の六十五歳に達した日の属する月前における厚生年金保険の被保険者であった期間を当該老齢厚生年金の加給の額の計算の基礎とするものとし、六十五歳に達した日の属する月の翌月から、当該老齢厚生年金の加給の額を改定する。"@ja ;
+      dcterms:source <https://laws.e-gov.go.jp/law/419AC0000000104/20261001_507AC0000000074#Mp-Ch_7-Se_2-Ss_2-At_31-Pr_5>
+    ] ;
+    oa:hasSelector [
+      a oa:TextQuoteSelector ;
+      oa:exact "六十五歳" ;
+      oa:prefix "齢厚生年金の加給の額の計算の基礎とするものとし、" ;
+      oa:suffix "に達した日の属する月の翌月から、当該老齢厚生年金"
+    ], [
+      a oa:TextPositionSelector ;
+      oa:start 188 ;
+      oa:end 192
+    ]
+  ] .
+
+<https://driedsandwich.github.io/jp-law-ages/2027-01-01/law/419AC0000000104#a32-p2-i1-s2-n1>
+  a ns:AgeCondition, oa:Annotation ;
+  schema:isPartOf <https://driedsandwich.github.io/jp-law-ages/2027-01-01/law/419AC0000000104#legislation> ;
+  schema:identifier 2359 ;
+  schema:position 1 ;
+  ns:article "32" ;
+  ns:paragraph "2" ;
+  ns:item "1" ;
+  ns:subitem1 "2" ;
+  ns:inTable false ;
+  ns:years 20 ;
+  ns:months 0 ;
+  ns:fullAge false ;
+  ns:relation <https://driedsandwich.github.io/jp-law-ages/ns#reached> ;
+  ns:exceptionInSentence true ;
+  ns:aiFor "除外する期間の末月" ;
+  ns:checked "agreed" ;
+  ns:apiElement "MainProvision-Article_32-Paragraph_2-Item_1" ;
+  ns:sourceAnchor "Mp-Ch_7-Se_2-Ss_2-At_32-Pr_2-It_1" ;
+  ns:readWithParent () ;
+  dcterms:source <https://laws.e-gov.go.jp/law/419AC0000000104/20261001_507AC0000000074#Mp-Ch_7-Se_2-Ss_2-At_32-Pr_2-It_1> ;
+  prov:wasDerivedFrom <https://laws.e-gov.go.jp/api/2/law_data/419AC0000000104_20261001_507AC0000000074?elm=MainProvision-Article_32-Paragraph_2-Item_1> ;
+  schema:duration "P20Y"^^xsd:duration ;
+  oa:hasTarget [
+    a oa:SpecificResource ;
+    oa:hasSource [
+      a schema:CreativeWork ;
+      schema:text "昭和三十六年四月一日以後の期間（イに掲げる期間並びに二十歳に達した日の属する月の前月までの期間、六十歳に達した日の属する月以後の期間及び当該特例による障害厚生年金の支給事由となった障害に係る障害認定日（二以上の障害を支給事由とする障害厚生年金にあっては、厚生年金保険法第五十一条の規定の例による障害認定日）の属する月後の期間を除く。）"@ja ;
+      dcterms:source <https://laws.e-gov.go.jp/law/419AC0000000104/20261001_507AC0000000074#Mp-Ch_7-Se_2-Ss_2-At_32-Pr_2-It_1>
+    ] ;
+    oa:hasSelector [
+      a oa:TextQuoteSelector ;
+      oa:exact "二十歳" ;
+      oa:prefix "三十六年四月一日以後の期間（イに掲げる期間並びに" ;
+      oa:suffix "に達した日の属する月の前月までの期間、六十歳に達"
+    ], [
+      a oa:TextPositionSelector ;
+      oa:start 26 ;
+      oa:end 29
+    ]
+  ] .
+
+<https://driedsandwich.github.io/jp-law-ages/2027-01-01/law/419AC0000000104#a32-p2-i1-s2-n2>
+  a ns:AgeCondition, oa:Annotation ;
+  schema:isPartOf <https://driedsandwich.github.io/jp-law-ages/2027-01-01/law/419AC0000000104#legislation> ;
+  schema:identifier 2360 ;
+  schema:position 2 ;
+  ns:article "32" ;
+  ns:paragraph "2" ;
+  ns:item "1" ;
+  ns:subitem1 "2" ;
+  ns:inTable false ;
+  ns:years 60 ;
+  ns:months 0 ;
+  ns:fullAge false ;
+  ns:relation <https://driedsandwich.github.io/jp-law-ages/ns#reached> ;
+  ns:exceptionInSentence true ;
+  ns:aiFor "除外する期間の開始月" ;
+  ns:checked "agreed" ;
+  ns:apiElement "MainProvision-Article_32-Paragraph_2-Item_1" ;
+  ns:sourceAnchor "Mp-Ch_7-Se_2-Ss_2-At_32-Pr_2-It_1" ;
+  ns:readWithParent () ;
+  dcterms:source <https://laws.e-gov.go.jp/law/419AC0000000104/20261001_507AC0000000074#Mp-Ch_7-Se_2-Ss_2-At_32-Pr_2-It_1> ;
+  prov:wasDerivedFrom <https://laws.e-gov.go.jp/api/2/law_data/419AC0000000104_20261001_507AC0000000074?elm=MainProvision-Article_32-Paragraph_2-Item_1> ;
+  schema:duration "P60Y"^^xsd:duration ;
+  oa:hasTarget [
+    a oa:SpecificResource ;
+    oa:hasSource [
+      a schema:CreativeWork ;
+      schema:text "昭和三十六年四月一日以後の期間（イに掲げる期間並びに二十歳に達した日の属する月の前月までの期間、六十歳に達した日の属する月以後の期間及び当該特例による障害厚生年金の支給事由となった障害に係る障害認定日（二以上の障害を支給事由とする障害厚生年金にあっては、厚生年金保険法第五十一条の規定の例による障害認定日）の属する月後の期間を除く。）"@ja ;
+      dcterms:source <https://laws.e-gov.go.jp/law/419AC0000000104/20261001_507AC0000000074#Mp-Ch_7-Se_2-Ss_2-At_32-Pr_2-It_1>
+    ] ;
+    oa:hasSelector [
+      a oa:TextQuoteSelector ;
+      oa:exact "六十歳" ;
+      oa:prefix "びに二十歳に達した日の属する月の前月までの期間、" ;
+      oa:suffix "に達した日の属する月以後の期間及び当該特例による"
+    ], [
+      a oa:TextPositionSelector ;
+      oa:start 48 ;
+      oa:end 51
+    ]
+  ] .
+
+<https://driedsandwich.github.io/jp-law-ages/2027-01-01/law/419AC0000000104#a33-p2-i1-s2-n1>
+  a ns:AgeCondition, oa:Annotation ;
+  schema:isPartOf <https://driedsandwich.github.io/jp-law-ages/2027-01-01/law/419AC0000000104#legislation> ;
+  schema:identifier 2361 ;
+  schema:position 1 ;
+  ns:article "33" ;
+  ns:paragraph "2" ;
+  ns:item "1" ;
+  ns:subitem1 "2" ;
+  ns:inTable false ;
+  ns:years 20 ;
+  ns:months 0 ;
+  ns:fullAge false ;
+  ns:relation <https://driedsandwich.github.io/jp-law-ages/ns#reached> ;
+  ns:exceptionInSentence true ;
+  ns:aiWho "死亡に係る者" ;
+  ns:aiFor "除外する期間の末月" ;
+  ns:checked "agreed" ;
+  ns:apiElement "MainProvision-Article_33-Paragraph_2-Item_1" ;
+  ns:sourceAnchor "Mp-Ch_7-Se_2-Ss_2-At_33-Pr_2-It_1" ;
+  dcterms:source <https://laws.e-gov.go.jp/law/419AC0000000104/20261001_507AC0000000074#Mp-Ch_7-Se_2-Ss_2-At_33-Pr_2-It_1> ;
+  prov:wasDerivedFrom <https://laws.e-gov.go.jp/api/2/law_data/419AC0000000104_20261001_507AC0000000074?elm=MainProvision-Article_33-Paragraph_2-Item_1> ;
+  schema:duration "P20Y"^^xsd:duration ;
+  oa:hasTarget [
+    a oa:SpecificResource ;
+    oa:hasSource [
+      a schema:CreativeWork ;
+      schema:text "昭和三十六年四月一日から当該特例による遺族厚生年金の支給事由となった死亡に係る者の死亡した日の翌日の属する月の前月までの期間（イに掲げる期間並びに二十歳に達した日の属する月の前月までの期間及び六十歳に達した日の属する月以後の期間を除く。）"@ja ;
+      dcterms:source <https://laws.e-gov.go.jp/law/419AC0000000104/20261001_507AC0000000074#Mp-Ch_7-Se_2-Ss_2-At_33-Pr_2-It_1>
+    ] ;
+    oa:hasSelector [
+      a oa:TextQuoteSelector ;
+      oa:exact "二十歳" ;
+      oa:prefix "の属する月の前月までの期間（イに掲げる期間並びに" ;
+      oa:suffix "に達した日の属する月の前月までの期間及び六十歳に"
+    ], [
+      a oa:TextPositionSelector ;
+      oa:start 73 ;
+      oa:end 76
+    ]
+  ] .
+
+<https://driedsandwich.github.io/jp-law-ages/2027-01-01/law/419AC0000000104#a33-p2-i1-s2-n2>
+  a ns:AgeCondition, oa:Annotation ;
+  schema:isPartOf <https://driedsandwich.github.io/jp-law-ages/2027-01-01/law/419AC0000000104#legislation> ;
+  schema:identifier 2362 ;
+  schema:position 2 ;
+  ns:article "33" ;
+  ns:paragraph "2" ;
+  ns:item "1" ;
+  ns:subitem1 "2" ;
+  ns:inTable false ;
+  ns:years 60 ;
+  ns:months 0 ;
+  ns:fullAge false ;
+  ns:relation <https://driedsandwich.github.io/jp-law-ages/ns#reached> ;
+  ns:exceptionInSentence true ;
+  ns:aiWho "死亡に係る者" ;
+  ns:aiFor "除外する期間の開始月" ;
+  ns:checked "agreed" ;
+  ns:apiElement "MainProvision-Article_33-Paragraph_2-Item_1" ;
+  ns:sourceAnchor "Mp-Ch_7-Se_2-Ss_2-At_33-Pr_2-It_1" ;
+  dcterms:source <https://laws.e-gov.go.jp/law/419AC0000000104/20261001_507AC0000000074#Mp-Ch_7-Se_2-Ss_2-At_33-Pr_2-It_1> ;
+  prov:wasDerivedFrom <https://laws.e-gov.go.jp/api/2/law_data/419AC0000000104_20261001_507AC0000000074?elm=MainProvision-Article_33-Paragraph_2-Item_1> ;
+  schema:duration "P60Y"^^xsd:duration ;
+  oa:hasTarget [
+    a oa:SpecificResource ;
+    oa:hasSource [
+      a schema:CreativeWork ;
+      schema:text "昭和三十六年四月一日から当該特例による遺族厚生年金の支給事由となった死亡に係る者の死亡した日の翌日の属する月の前月までの期間（イに掲げる期間並びに二十歳に達した日の属する月の前月までの期間及び六十歳に達した日の属する月以後の期間を除く。）"@ja ;
+      dcterms:source <https://laws.e-gov.go.jp/law/419AC0000000104/20261001_507AC0000000074#Mp-Ch_7-Se_2-Ss_2-At_33-Pr_2-It_1>
+    ] ;
+    oa:hasSelector [
+      a oa:TextQuoteSelector ;
+      oa:exact "六十歳" ;
+      oa:prefix "に二十歳に達した日の属する月の前月までの期間及び" ;
+      oa:suffix "に達した日の属する月以後の期間を除く。）"
+    ], [
+      a oa:TextPositionSelector ;
+      oa:start 96 ;
+      oa:end 99
+    ]
+  ] .
+

@@ -1,0 +1,737 @@
+@prefix schema: <https://schema.org/> .
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix dcat: <http://www.w3.org/ns/dcat#> .
+@prefix prov: <http://www.w3.org/ns/prov#> .
+@prefix oa: <http://www.w3.org/ns/oa#> .
+@prefix skos: <http://www.w3.org/2004/02/skos/core#> .
+@prefix eli: <http://data.europa.eu/eli/ontology#> .
+@prefix rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+@prefix sh: <http://www.w3.org/ns/shacl#> .
+@prefix ns: <https://driedsandwich.github.io/jp-law-ages/ns#> .
+
+<https://driedsandwich.github.io/jp-law-ages/2027-01-01/law/326CO0000000319>
+  a schema:WebPage ;
+  dcterms:source <https://laws.e-gov.go.jp/> ;
+  dcterms:license <https://creativecommons.org/licenses/by/4.0/> ;
+  dcterms:rights "出典：e-Gov 法令検索（https://laws.e-gov.go.jp/）の法令データ、公共データ利用規約（第1.0版）。条文から年齢の条件を取り出して加工したのは、この作品の作者です。"@ja, "データは CC BY 4.0（https://creativecommons.org/licenses/by/4.0/）。"@ja, "プログラムは MIT。"@ja ;
+  dcterms:description "法律の本則だけ。附則・別表・政令・省令・「成年」のように歳の字を使わない書き方は入っていない。"@ja ;
+  schema:name "出入国管理及び難民認定法"@ja ;
+  schema:mainEntity <https://driedsandwich.github.io/jp-law-ages/2027-01-01/law/326CO0000000319#legislation> .
+
+<https://driedsandwich.github.io/jp-law-ages/2027-01-01/law/326CO0000000319#legislation>
+  a schema:Legislation ;
+  schema:legislationIdentifier "326CO0000000319" ;
+  schema:url <https://driedsandwich.github.io/jp-law-ages/2027-01-01/law/326CO0000000319> ;
+  schema:name "出入国管理及び難民認定法"@ja ;
+  schema:identifier "昭和二十六年政令第三百十九号" ;
+  schema:version "326CO0000000319_20261218_508AC0000000098" ;
+  eli:first_date_entry_in_force "2026-12-18"^^xsd:date .
+
+<https://driedsandwich.github.io/jp-law-ages/2027-01-01/law/326CO0000000319.json>
+  a dcat:Distribution ;
+  dcterms:source <https://laws.e-gov.go.jp/> ;
+  dcterms:license <https://creativecommons.org/licenses/by/4.0/> ;
+  dcterms:rights "出典：e-Gov 法令検索（https://laws.e-gov.go.jp/）の法令データ、公共データ利用規約（第1.0版）。条文から年齢の条件を取り出して加工したのは、この作品の作者です。"@ja, "データは CC BY 4.0（https://creativecommons.org/licenses/by/4.0/）。"@ja, "プログラムは MIT。"@ja ;
+  dcterms:description "法律の本則だけ。附則・別表・政令・省令・「成年」のように歳の字を使わない書き方は入っていない。"@ja ;
+  dcterms:title "JSON"@ja ;
+  dcat:downloadURL <https://driedsandwich.github.io/jp-law-ages/2027-01-01/law/326CO0000000319.json> ;
+  dcat:mediaType <https://www.iana.org/assignments/media-types/application/json> .
+
+<https://driedsandwich.github.io/jp-law-ages/2027-01-01/law/326CO0000000319.jsonld>
+  a dcat:Distribution ;
+  dcterms:source <https://laws.e-gov.go.jp/> ;
+  dcterms:license <https://creativecommons.org/licenses/by/4.0/> ;
+  dcterms:rights "出典：e-Gov 法令検索（https://laws.e-gov.go.jp/）の法令データ、公共データ利用規約（第1.0版）。条文から年齢の条件を取り出して加工したのは、この作品の作者です。"@ja, "データは CC BY 4.0（https://creativecommons.org/licenses/by/4.0/）。"@ja, "プログラムは MIT。"@ja ;
+  dcterms:description "法律の本則だけ。附則・別表・政令・省令・「成年」のように歳の字を使わない書き方は入っていない。"@ja ;
+  dcterms:title "JSON-LD"@ja ;
+  dcat:downloadURL <https://driedsandwich.github.io/jp-law-ages/2027-01-01/law/326CO0000000319.jsonld> ;
+  dcat:mediaType <https://www.iana.org/assignments/media-types/application/ld+json> .
+
+<https://driedsandwich.github.io/jp-law-ages/2027-01-01/law/326CO0000000319.ttl>
+  a dcat:Distribution ;
+  dcterms:source <https://laws.e-gov.go.jp/> ;
+  dcterms:license <https://creativecommons.org/licenses/by/4.0/> ;
+  dcterms:rights "出典：e-Gov 法令検索（https://laws.e-gov.go.jp/）の法令データ、公共データ利用規約（第1.0版）。条文から年齢の条件を取り出して加工したのは、この作品の作者です。"@ja, "データは CC BY 4.0（https://creativecommons.org/licenses/by/4.0/）。"@ja, "プログラムは MIT。"@ja ;
+  dcterms:description "法律の本則だけ。附則・別表・政令・省令・「成年」のように歳の字を使わない書き方は入っていない。"@ja ;
+  dcterms:title "Turtle"@ja ;
+  dcat:downloadURL <https://driedsandwich.github.io/jp-law-ages/2027-01-01/law/326CO0000000319.ttl> ;
+  dcat:mediaType <https://www.iana.org/assignments/media-types/text/turtle> .
+
+<https://driedsandwich.github.io/jp-law-ages/ns#relations>
+  a skos:ConceptScheme ;
+  skos:prefLabel "比べ方"@ja ;
+  skos:definition "比べ方は条文の文言の型による分類です。誕生日の前日に年齢に達するかなど、法的な当てはめはしていません。"@ja .
+
+<https://driedsandwich.github.io/jp-law-ages/ns#lessThan>
+  a skos:Concept ;
+  skos:prefLabel "未満・満たない"@ja ;
+  skos:notation "lessThan" ;
+  skos:inScheme <https://driedsandwich.github.io/jp-law-ages/ns#relations> .
+
+<https://driedsandwich.github.io/jp-law-ages/ns#atLeast>
+  a skos:Concept ;
+  skos:prefLabel "以上"@ja ;
+  skos:notation "atLeast" ;
+  skos:inScheme <https://driedsandwich.github.io/jp-law-ages/ns#relations> .
+
+<https://driedsandwich.github.io/jp-law-ages/ns#reached>
+  a skos:Concept ;
+  skos:prefLabel "達した・達するまで"@ja ;
+  skos:notation "reached" ;
+  skos:inScheme <https://driedsandwich.github.io/jp-law-ages/ns#relations> .
+
+<https://driedsandwich.github.io/jp-law-ages/ns#fiscalYearEndAfterReaching>
+  a skos:Concept ;
+  skos:prefLabel "達した日より後の最初の三月三十一日まで"@ja ;
+  skos:notation "fiscalYearEndAfterReaching" ;
+  skos:inScheme <https://driedsandwich.github.io/jp-law-ages/ns#relations> .
+
+<https://driedsandwich.github.io/jp-law-ages/ns#turning>
+  a skos:Concept ;
+  skos:prefLabel "その年のうちに達する"@ja ;
+  skos:notation "turning" ;
+  skos:inScheme <https://driedsandwich.github.io/jp-law-ages/ns#relations> .
+
+<https://driedsandwich.github.io/jp-law-ages/ns#atMost>
+  a skos:Concept ;
+  skos:prefLabel "以下"@ja ;
+  skos:notation "atMost" ;
+  skos:inScheme <https://driedsandwich.github.io/jp-law-ages/ns#relations> .
+
+<https://driedsandwich.github.io/jp-law-ages/ns#exact>
+  a skos:Concept ;
+  skos:prefLabel "ちょうど"@ja ;
+  skos:notation "exact" ;
+  skos:inScheme <https://driedsandwich.github.io/jp-law-ages/ns#relations> .
+
+<https://driedsandwich.github.io/jp-law-ages/ns#moreThan>
+  a skos:Concept ;
+  skos:prefLabel "超える"@ja ;
+  skos:notation "moreThan" ;
+  skos:inScheme <https://driedsandwich.github.io/jp-law-ages/ns#relations> .
+
+<https://driedsandwich.github.io/jp-law-ages/ns#upTo>
+  a skos:Concept ;
+  skos:prefLabel "まで"@ja ;
+  skos:notation "upTo" ;
+  skos:inScheme <https://driedsandwich.github.io/jp-law-ages/ns#relations> .
+
+<https://driedsandwich.github.io/jp-law-ages/ns#unclassified>
+  a skos:Concept ;
+  skos:prefLabel "決められない"@ja ;
+  skos:notation "unclassified" ;
+  skos:inScheme <https://driedsandwich.github.io/jp-law-ages/ns#relations> .
+
+<https://driedsandwich.github.io/jp-law-ages/2027-01-01/law/326CO0000000319#a2-p1-i7-s2-n1>
+  a ns:AgeCondition, oa:Annotation ;
+  schema:isPartOf <https://driedsandwich.github.io/jp-law-ages/2027-01-01/law/326CO0000000319#legislation> ;
+  schema:identifier 411 ;
+  schema:position 1 ;
+  ns:article "2" ;
+  ns:paragraph "1" ;
+  ns:item "7" ;
+  ns:subitem1 "2" ;
+  ns:inTable false ;
+  ns:years 18 ;
+  ns:months 0 ;
+  ns:fullAge false ;
+  ns:relation <https://driedsandwich.github.io/jp-law-ages/ns#lessThan> ;
+  ns:exceptionInSentence false ;
+  ns:aiWho "者" ;
+  ns:aiFor "所定の目的で自己の支配下に置く行為の対象" ;
+  ns:checked "agreed" ;
+  ns:apiElement "MainProvision-Article_2-Paragraph_1-Item_7" ;
+  ns:sourceAnchor "Mp-Ch_1-At_2-Pr_1-It_7" ;
+  dcterms:source <https://laws.e-gov.go.jp/law/326CO0000000319/20261218_508AC0000000098#Mp-Ch_1-At_2-Pr_1-It_7> ;
+  prov:wasDerivedFrom <https://laws.e-gov.go.jp/api/2/law_data/326CO0000000319_20261218_508AC0000000098?elm=MainProvision-Article_2-Paragraph_1-Item_7> ;
+  schema:duration "P18Y"^^xsd:duration ;
+  oa:hasTarget [
+    a oa:SpecificResource ;
+    oa:hasSource [
+      a schema:CreativeWork ;
+      schema:text "イに掲げるもののほか、営利、わいせつ又は生命若しくは身体に対する加害の目的で、十八歳未満の者を自己の支配下に置くこと。"@ja ;
+      dcterms:source <https://laws.e-gov.go.jp/law/326CO0000000319/20261218_508AC0000000098#Mp-Ch_1-At_2-Pr_1-It_7>
+    ] ;
+    oa:hasSelector [
+      a oa:TextQuoteSelector ;
+      oa:exact "十八歳" ;
+      oa:prefix "いせつ又は生命若しくは身体に対する加害の目的で、" ;
+      oa:suffix "未満の者を自己の支配下に置くこと。"
+    ], [
+      a oa:TextPositionSelector ;
+      oa:start 39 ;
+      oa:end 42
+    ]
+  ] .
+
+<https://driedsandwich.github.io/jp-law-ages/2027-01-01/law/326CO0000000319#a2-p1-i7-s3-n1>
+  a ns:AgeCondition, oa:Annotation ;
+  schema:isPartOf <https://driedsandwich.github.io/jp-law-ages/2027-01-01/law/326CO0000000319#legislation> ;
+  schema:identifier 412 ;
+  schema:position 1 ;
+  ns:article "2" ;
+  ns:paragraph "1" ;
+  ns:item "7" ;
+  ns:subitem1 "3" ;
+  ns:inTable false ;
+  ns:years 18 ;
+  ns:months 0 ;
+  ns:fullAge false ;
+  ns:relation <https://driedsandwich.github.io/jp-law-ages/ns#lessThan> ;
+  ns:exceptionInSentence false ;
+  ns:aiWho "者" ;
+  ns:aiFor "引渡しに際し支配下に置かれること等を知っている対象" ;
+  ns:checked "agreed" ;
+  ns:apiElement "MainProvision-Article_2-Paragraph_1-Item_7" ;
+  ns:sourceAnchor "Mp-Ch_1-At_2-Pr_1-It_7" ;
+  dcterms:source <https://laws.e-gov.go.jp/law/326CO0000000319/20261218_508AC0000000098#Mp-Ch_1-At_2-Pr_1-It_7> ;
+  prov:wasDerivedFrom <https://laws.e-gov.go.jp/api/2/law_data/326CO0000000319_20261218_508AC0000000098?elm=MainProvision-Article_2-Paragraph_1-Item_7> ;
+  schema:duration "P18Y"^^xsd:duration ;
+  oa:hasTarget [
+    a oa:SpecificResource ;
+    oa:hasSource [
+      a schema:CreativeWork ;
+      schema:text "イに掲げるもののほか、十八歳未満の者が営利、わいせつ若しくは生命若しくは身体に対する加害の目的を有する者の支配下に置かれ、又はそのおそれがあることを知りながら、当該十八歳未満の者を引き渡すこと。"@ja ;
+      dcterms:source <https://laws.e-gov.go.jp/law/326CO0000000319/20261218_508AC0000000098#Mp-Ch_1-At_2-Pr_1-It_7>
+    ] ;
+    oa:hasSelector [
+      a oa:TextQuoteSelector ;
+      oa:exact "十八歳" ;
+      oa:prefix "イに掲げるもののほか、" ;
+      oa:suffix "未満の者が営利、わいせつ若しくは生命若しくは身体"
+    ], [
+      a oa:TextPositionSelector ;
+      oa:start 11 ;
+      oa:end 14
+    ]
+  ] .
+
+<https://driedsandwich.github.io/jp-law-ages/2027-01-01/law/326CO0000000319#a2-p1-i7-s3-n2>
+  a ns:AgeCondition, oa:Annotation ;
+  schema:isPartOf <https://driedsandwich.github.io/jp-law-ages/2027-01-01/law/326CO0000000319#legislation> ;
+  schema:identifier 413 ;
+  schema:position 2 ;
+  ns:article "2" ;
+  ns:paragraph "1" ;
+  ns:item "7" ;
+  ns:subitem1 "3" ;
+  ns:inTable false ;
+  ns:years 18 ;
+  ns:months 0 ;
+  ns:fullAge false ;
+  ns:relation <https://driedsandwich.github.io/jp-law-ages/ns#lessThan> ;
+  ns:exceptionInSentence false ;
+  ns:aiWho "者" ;
+  ns:aiFor "引き渡す対象" ;
+  ns:checked "agreed" ;
+  ns:apiElement "MainProvision-Article_2-Paragraph_1-Item_7" ;
+  ns:sourceAnchor "Mp-Ch_1-At_2-Pr_1-It_7" ;
+  dcterms:source <https://laws.e-gov.go.jp/law/326CO0000000319/20261218_508AC0000000098#Mp-Ch_1-At_2-Pr_1-It_7> ;
+  prov:wasDerivedFrom <https://laws.e-gov.go.jp/api/2/law_data/326CO0000000319_20261218_508AC0000000098?elm=MainProvision-Article_2-Paragraph_1-Item_7> ;
+  schema:duration "P18Y"^^xsd:duration ;
+  oa:hasTarget [
+    a oa:SpecificResource ;
+    oa:hasSource [
+      a schema:CreativeWork ;
+      schema:text "イに掲げるもののほか、十八歳未満の者が営利、わいせつ若しくは生命若しくは身体に対する加害の目的を有する者の支配下に置かれ、又はそのおそれがあることを知りながら、当該十八歳未満の者を引き渡すこと。"@ja ;
+      dcterms:source <https://laws.e-gov.go.jp/law/326CO0000000319/20261218_508AC0000000098#Mp-Ch_1-At_2-Pr_1-It_7>
+    ] ;
+    oa:hasSelector [
+      a oa:TextQuoteSelector ;
+      oa:exact "十八歳" ;
+      oa:prefix "かれ、又はそのおそれがあることを知りながら、当該" ;
+      oa:suffix "未満の者を引き渡すこと。"
+    ], [
+      a oa:TextPositionSelector ;
+      oa:start 82 ;
+      oa:end 85
+    ]
+  ] .
+
+<https://driedsandwich.github.io/jp-law-ages/2027-01-01/law/326CO0000000319#a6-p3-i2-n1>
+  a ns:AgeCondition, oa:Annotation ;
+  schema:isPartOf <https://driedsandwich.github.io/jp-law-ages/2027-01-01/law/326CO0000000319#legislation> ;
+  schema:identifier 414 ;
+  schema:position 1 ;
+  ns:article "6" ;
+  ns:paragraph "3" ;
+  ns:item "2" ;
+  ns:inTable false ;
+  ns:years 16 ;
+  ns:months 0 ;
+  ns:fullAge false ;
+  ns:relation <https://driedsandwich.github.io/jp-law-ages/ns#lessThan> ;
+  ns:exceptionInSentence false ;
+  ns:aiWho "者" ;
+  ns:aiFor "上陸の申請で個人識別情報の提供を要しないか" ;
+  ns:checked "agreed" ;
+  ns:apiElement "MainProvision-Article_6-Paragraph_3-Item_2" ;
+  ns:sourceAnchor "Mp-Ch_3-Se_1-At_6-Pr_3-It_2" ;
+  ns:readWithParent ("for") ;
+  dcterms:source <https://laws.e-gov.go.jp/law/326CO0000000319/20261218_508AC0000000098#Mp-Ch_3-Se_1-At_6-Pr_3-It_2> ;
+  prov:wasDerivedFrom <https://laws.e-gov.go.jp/api/2/law_data/326CO0000000319_20261218_508AC0000000098?elm=MainProvision-Article_6-Paragraph_3-Item_2> ;
+  schema:duration "P16Y"^^xsd:duration ;
+  oa:hasTarget [
+    a oa:SpecificResource ;
+    oa:hasSource [
+      a schema:CreativeWork ;
+      schema:text "十六歳に満たない者"@ja ;
+      dcterms:source <https://laws.e-gov.go.jp/law/326CO0000000319/20261218_508AC0000000098#Mp-Ch_3-Se_1-At_6-Pr_3-It_2>
+    ] ;
+    oa:hasSelector [
+      a oa:TextQuoteSelector ;
+      oa:exact "十六歳" ;
+      oa:suffix "に満たない者"
+    ], [
+      a oa:TextPositionSelector ;
+      oa:start 0 ;
+      oa:end 3
+    ]
+  ] .
+
+<https://driedsandwich.github.io/jp-law-ages/2027-01-01/law/326CO0000000319#a19_5-p1-i2-n1>
+  a ns:AgeCondition, oa:Annotation ;
+  schema:isPartOf <https://driedsandwich.github.io/jp-law-ages/2027-01-01/law/326CO0000000319#legislation> ;
+  schema:identifier 415 ;
+  schema:position 1 ;
+  ns:article "19_5" ;
+  ns:paragraph "1" ;
+  ns:item "2" ;
+  ns:inTable false ;
+  ns:years 18 ;
+  ns:months 0 ;
+  ns:fullAge false ;
+  ns:relation <https://driedsandwich.github.io/jp-law-ages/ns#lessThan> ;
+  ns:exceptionInSentence true ;
+  ns:aiWho "永住者" ;
+  ns:aiFor "在留カードの有効期間を定める区分" ;
+  ns:checked "agreed" ;
+  ns:apiElement "MainProvision-Article_19_5-Paragraph_1-Item_2" ;
+  ns:sourceAnchor "Mp-Ch_4-Se_1-Ss_2-At_19_5-Pr_1-It_2" ;
+  ns:readWithParent ("for") ;
+  dcterms:source <https://laws.e-gov.go.jp/law/326CO0000000319/20261218_508AC0000000098#Mp-Ch_4-Se_1-Ss_2-At_19_5-Pr_1-It_2> ;
+  prov:wasDerivedFrom <https://laws.e-gov.go.jp/api/2/law_data/326CO0000000319_20261218_508AC0000000098?elm=MainProvision-Article_19_5-Paragraph_1-Item_2> ;
+  schema:duration "P18Y"^^xsd:duration ;
+  oa:hasTarget [
+    a oa:SpecificResource ;
+    oa:hasSource [
+      a schema:CreativeWork ;
+      schema:text "永住者であつて、在留カードの交付の日に十八歳に満たない者（第十九条の十一第一項の規定による申請については、旧カードの有効期間の満了の日が十八歳の誕生日である者を除く。）"@ja ;
+      dcterms:source <https://laws.e-gov.go.jp/law/326CO0000000319/20261218_508AC0000000098#Mp-Ch_4-Se_1-Ss_2-At_19_5-Pr_1-It_2>
+    ] ;
+    oa:hasSelector [
+      a oa:TextQuoteSelector ;
+      oa:exact "十八歳" ;
+      oa:prefix "永住者であつて、在留カードの交付の日に" ;
+      oa:suffix "に満たない者（第十九条の十一第一項の規定による申"
+    ], [
+      a oa:TextPositionSelector ;
+      oa:start 19 ;
+      oa:end 22
+    ]
+  ] .
+
+<https://driedsandwich.github.io/jp-law-ages/2027-01-01/law/326CO0000000319#a19_5-p1-i2-n2>
+  a ns:AgeCondition, oa:Annotation ;
+  schema:isPartOf <https://driedsandwich.github.io/jp-law-ages/2027-01-01/law/326CO0000000319#legislation> ;
+  schema:identifier 416 ;
+  schema:position 2 ;
+  ns:article "19_5" ;
+  ns:paragraph "1" ;
+  ns:item "2" ;
+  ns:inTable false ;
+  ns:years 18 ;
+  ns:months 0 ;
+  ns:fullAge false ;
+  ns:relation <https://driedsandwich.github.io/jp-law-ages/ns#unclassified> ;
+  ns:exceptionInSentence true ;
+  ns:aiWho "永住者" ;
+  ns:aiFor "旧カードの満了日が誕生日なら申請について除外" ;
+  ns:checked "agreed" ;
+  ns:apiElement "MainProvision-Article_19_5-Paragraph_1-Item_2" ;
+  ns:sourceAnchor "Mp-Ch_4-Se_1-Ss_2-At_19_5-Pr_1-It_2" ;
+  dcterms:source <https://laws.e-gov.go.jp/law/326CO0000000319/20261218_508AC0000000098#Mp-Ch_4-Se_1-Ss_2-At_19_5-Pr_1-It_2> ;
+  prov:wasDerivedFrom <https://laws.e-gov.go.jp/api/2/law_data/326CO0000000319_20261218_508AC0000000098?elm=MainProvision-Article_19_5-Paragraph_1-Item_2> ;
+  schema:duration "P18Y"^^xsd:duration ;
+  oa:hasTarget [
+    a oa:SpecificResource ;
+    oa:hasSource [
+      a schema:CreativeWork ;
+      schema:text "永住者であつて、在留カードの交付の日に十八歳に満たない者（第十九条の十一第一項の規定による申請については、旧カードの有効期間の満了の日が十八歳の誕生日である者を除く。）"@ja ;
+      dcterms:source <https://laws.e-gov.go.jp/law/326CO0000000319/20261218_508AC0000000098#Mp-Ch_4-Se_1-Ss_2-At_19_5-Pr_1-It_2>
+    ] ;
+    oa:hasSelector [
+      a oa:TextQuoteSelector ;
+      oa:exact "十八歳" ;
+      oa:prefix "る申請については、旧カードの有効期間の満了の日が" ;
+      oa:suffix "の誕生日である者を除く。）"
+    ], [
+      a oa:TextPositionSelector ;
+      oa:start 68 ;
+      oa:end 71
+    ]
+  ] .
+
+<https://driedsandwich.github.io/jp-law-ages/2027-01-01/law/326CO0000000319#a19_15_3-p1-i2-n1>
+  a ns:AgeCondition, oa:Annotation ;
+  schema:isPartOf <https://driedsandwich.github.io/jp-law-ages/2027-01-01/law/326CO0000000319#legislation> ;
+  schema:identifier 417 ;
+  schema:position 1 ;
+  ns:article "19_15_3" ;
+  ns:paragraph "1" ;
+  ns:item "2" ;
+  ns:inTable false ;
+  ns:years 18 ;
+  ns:months 0 ;
+  ns:fullAge false ;
+  ns:relation <https://driedsandwich.github.io/jp-law-ages/ns#lessThan> ;
+  ns:exceptionInSentence true ;
+  ns:aiWho "永住者" ;
+  ns:aiFor "特定在留カードに係る者の条件" ;
+  ns:checked "agreed" ;
+  ns:apiElement "MainProvision-Article_19_15_3-Paragraph_1-Item_2" ;
+  ns:sourceAnchor "Mp-Ch_4-Se_1-Ss_2-At_19_15_3-Pr_1-It_2" ;
+  dcterms:source <https://laws.e-gov.go.jp/law/326CO0000000319/20261218_508AC0000000098#Mp-Ch_4-Se_1-Ss_2-At_19_15_3-Pr_1-It_2> ;
+  prov:wasDerivedFrom <https://laws.e-gov.go.jp/api/2/law_data/326CO0000000319_20261218_508AC0000000098?elm=MainProvision-Article_19_15_3-Paragraph_1-Item_2> ;
+  schema:duration "P18Y"^^xsd:duration ;
+  oa:hasTarget [
+    a oa:SpecificResource ;
+    oa:hasSource [
+      a schema:CreativeWork ;
+      schema:text "永住者であつて、前条第一項第一号に掲げる届出若しくは申請又は同条第二項に規定する届出の日に十八歳に満たない者（第十九条の十一第一項の規定による申請については、旧カードの有効期間の満了の日が十八歳の誕生日である者を除く。）に係る特定在留カード"@ja ;
+      dcterms:source <https://laws.e-gov.go.jp/law/326CO0000000319/20261218_508AC0000000098#Mp-Ch_4-Se_1-Ss_2-At_19_15_3-Pr_1-It_2>
+    ] ;
+    oa:hasSelector [
+      a oa:TextQuoteSelector ;
+      oa:exact "十八歳" ;
+      oa:prefix "出若しくは申請又は同条第二項に規定する届出の日に" ;
+      oa:suffix "に満たない者（第十九条の十一第一項の規定による申"
+    ], [
+      a oa:TextPositionSelector ;
+      oa:start 45 ;
+      oa:end 48
+    ]
+  ] .
+
+<https://driedsandwich.github.io/jp-law-ages/2027-01-01/law/326CO0000000319#a19_15_3-p1-i2-n2>
+  a ns:AgeCondition, oa:Annotation ;
+  schema:isPartOf <https://driedsandwich.github.io/jp-law-ages/2027-01-01/law/326CO0000000319#legislation> ;
+  schema:identifier 418 ;
+  schema:position 2 ;
+  ns:article "19_15_3" ;
+  ns:paragraph "1" ;
+  ns:item "2" ;
+  ns:inTable false ;
+  ns:years 18 ;
+  ns:months 0 ;
+  ns:fullAge false ;
+  ns:relation <https://driedsandwich.github.io/jp-law-ages/ns#unclassified> ;
+  ns:exceptionInSentence true ;
+  ns:aiWho "永住者" ;
+  ns:aiFor "旧カードの満了日が誕生日なら申請について除外" ;
+  ns:checked "agreed" ;
+  ns:apiElement "MainProvision-Article_19_15_3-Paragraph_1-Item_2" ;
+  ns:sourceAnchor "Mp-Ch_4-Se_1-Ss_2-At_19_15_3-Pr_1-It_2" ;
+  dcterms:source <https://laws.e-gov.go.jp/law/326CO0000000319/20261218_508AC0000000098#Mp-Ch_4-Se_1-Ss_2-At_19_15_3-Pr_1-It_2> ;
+  prov:wasDerivedFrom <https://laws.e-gov.go.jp/api/2/law_data/326CO0000000319_20261218_508AC0000000098?elm=MainProvision-Article_19_15_3-Paragraph_1-Item_2> ;
+  schema:duration "P18Y"^^xsd:duration ;
+  oa:hasTarget [
+    a oa:SpecificResource ;
+    oa:hasSource [
+      a schema:CreativeWork ;
+      schema:text "永住者であつて、前条第一項第一号に掲げる届出若しくは申請又は同条第二項に規定する届出の日に十八歳に満たない者（第十九条の十一第一項の規定による申請については、旧カードの有効期間の満了の日が十八歳の誕生日である者を除く。）に係る特定在留カード"@ja ;
+      dcterms:source <https://laws.e-gov.go.jp/law/326CO0000000319/20261218_508AC0000000098#Mp-Ch_4-Se_1-Ss_2-At_19_15_3-Pr_1-It_2>
+    ] ;
+    oa:hasSelector [
+      a oa:TextQuoteSelector ;
+      oa:exact "十八歳" ;
+      oa:prefix "る申請については、旧カードの有効期間の満了の日が" ;
+      oa:suffix "の誕生日である者を除く。）に係る特定在留カード"
+    ], [
+      a oa:TextPositionSelector ;
+      oa:start 94 ;
+      oa:end 97
+    ]
+  ] .
+
+<https://driedsandwich.github.io/jp-law-ages/2027-01-01/law/326CO0000000319#a23-p5-n1>
+  a ns:AgeCondition, oa:Annotation ;
+  schema:isPartOf <https://driedsandwich.github.io/jp-law-ages/2027-01-01/law/326CO0000000319#legislation> ;
+  schema:identifier 419 ;
+  schema:position 1 ;
+  ns:article "23" ;
+  ns:paragraph "5" ;
+  ns:inTable false ;
+  ns:years 16 ;
+  ns:months 0 ;
+  ns:fullAge false ;
+  ns:relation <https://driedsandwich.github.io/jp-law-ages/ns#lessThan> ;
+  ns:exceptionInSentence false ;
+  ns:aiWho "外国人" ;
+  ns:aiFor "旅券等を携帯することを要しない" ;
+  ns:checked "agreed" ;
+  ns:apiElement "MainProvision-Article_23-Paragraph_5" ;
+  ns:sourceAnchor "Mp-Ch_4-Se_3-At_23-Pr_5" ;
+  dcterms:source <https://laws.e-gov.go.jp/law/326CO0000000319/20261218_508AC0000000098#Mp-Ch_4-Se_3-At_23-Pr_5> ;
+  prov:wasDerivedFrom <https://laws.e-gov.go.jp/api/2/law_data/326CO0000000319_20261218_508AC0000000098?elm=MainProvision-Article_23-Paragraph_5> ;
+  schema:duration "P16Y"^^xsd:duration ;
+  oa:hasTarget [
+    a oa:SpecificResource ;
+    oa:hasSource [
+      a schema:CreativeWork ;
+      schema:text "十六歳に満たない外国人は、第一項本文及び第二項の規定にかかわらず、旅券等を携帯することを要しない。"@ja ;
+      dcterms:source <https://laws.e-gov.go.jp/law/326CO0000000319/20261218_508AC0000000098#Mp-Ch_4-Se_3-At_23-Pr_5>
+    ] ;
+    oa:hasSelector [
+      a oa:TextQuoteSelector ;
+      oa:exact "十六歳" ;
+      oa:suffix "に満たない外国人は、第一項本文及び第二項の規定に"
+    ], [
+      a oa:TextPositionSelector ;
+      oa:start 0 ;
+      oa:end 3
+    ]
+  ] .
+
+<https://driedsandwich.github.io/jp-law-ages/2027-01-01/law/326CO0000000319#a44_2-p5-n1>
+  a ns:AgeCondition, oa:Annotation ;
+  schema:isPartOf <https://driedsandwich.github.io/jp-law-ages/2027-01-01/law/326CO0000000319#legislation> ;
+  schema:identifier 420 ;
+  schema:position 1 ;
+  ns:article "44_2" ;
+  ns:paragraph "5" ;
+  ns:inTable false ;
+  ns:years 16 ;
+  ns:months 0 ;
+  ns:fullAge false ;
+  ns:relation <https://driedsandwich.github.io/jp-law-ages/ns#lessThan> ;
+  ns:exceptionInSentence true ;
+  ns:aiWho "被収容容疑者" ;
+  ns:aiFor "同居する所定の者が代わって請求できる" ;
+  ns:checked "agreed" ;
+  ns:apiElement "MainProvision-Article_44_2-Paragraph_5" ;
+  ns:sourceAnchor "Mp-Ch_5-Se_2-At_44_2-Pr_5" ;
+  dcterms:source <https://laws.e-gov.go.jp/law/326CO0000000319/20261218_508AC0000000098#Mp-Ch_5-Se_2-At_44_2-Pr_5> ;
+  prov:wasDerivedFrom <https://laws.e-gov.go.jp/api/2/law_data/326CO0000000319_20261218_508AC0000000098?elm=MainProvision-Article_44_2-Paragraph_5> ;
+  schema:duration "P16Y"^^xsd:duration ;
+  oa:hasTarget [
+    a oa:SpecificResource ;
+    oa:hasSource [
+      a schema:CreativeWork ;
+      schema:text "被収容容疑者が十六歳に満たない場合又は疾病その他の事由により自ら前項の請求をすることができない場合には、当該請求は、次の各号に掲げる者（十六歳に満たない者を除く。）であつて当該被収容容疑者と同居するものが、当該各号の順序により、当該被収容容疑者に代わつてすることができる。"@ja ;
+      dcterms:source <https://laws.e-gov.go.jp/law/326CO0000000319/20261218_508AC0000000098#Mp-Ch_5-Se_2-At_44_2-Pr_5>
+    ] ;
+    oa:hasSelector [
+      a oa:TextQuoteSelector ;
+      oa:exact "十六歳" ;
+      oa:prefix "被収容容疑者が" ;
+      oa:suffix "に満たない場合又は疾病その他の事由により自ら前項"
+    ], [
+      a oa:TextPositionSelector ;
+      oa:start 7 ;
+      oa:end 10
+    ]
+  ] .
+
+<https://driedsandwich.github.io/jp-law-ages/2027-01-01/law/326CO0000000319#a44_2-p5-n2>
+  a ns:AgeCondition, oa:Annotation ;
+  schema:isPartOf <https://driedsandwich.github.io/jp-law-ages/2027-01-01/law/326CO0000000319#legislation> ;
+  schema:identifier 421 ;
+  schema:position 2 ;
+  ns:article "44_2" ;
+  ns:paragraph "5" ;
+  ns:inTable false ;
+  ns:years 16 ;
+  ns:months 0 ;
+  ns:fullAge false ;
+  ns:relation <https://driedsandwich.github.io/jp-law-ages/ns#lessThan> ;
+  ns:exceptionInSentence true ;
+  ns:aiWho "次の各号に掲げる者" ;
+  ns:aiFor "代わって請求できる者から除く" ;
+  ns:checked "agreed" ;
+  ns:apiElement "MainProvision-Article_44_2-Paragraph_5" ;
+  ns:sourceAnchor "Mp-Ch_5-Se_2-At_44_2-Pr_5" ;
+  dcterms:source <https://laws.e-gov.go.jp/law/326CO0000000319/20261218_508AC0000000098#Mp-Ch_5-Se_2-At_44_2-Pr_5> ;
+  prov:wasDerivedFrom <https://laws.e-gov.go.jp/api/2/law_data/326CO0000000319_20261218_508AC0000000098?elm=MainProvision-Article_44_2-Paragraph_5> ;
+  schema:duration "P16Y"^^xsd:duration ;
+  oa:hasTarget [
+    a oa:SpecificResource ;
+    oa:hasSource [
+      a schema:CreativeWork ;
+      schema:text "被収容容疑者が十六歳に満たない場合又は疾病その他の事由により自ら前項の請求をすることができない場合には、当該請求は、次の各号に掲げる者（十六歳に満たない者を除く。）であつて当該被収容容疑者と同居するものが、当該各号の順序により、当該被収容容疑者に代わつてすることができる。"@ja ;
+      dcterms:source <https://laws.e-gov.go.jp/law/326CO0000000319/20261218_508AC0000000098#Mp-Ch_5-Se_2-At_44_2-Pr_5>
+    ] ;
+    oa:hasSelector [
+      a oa:TextQuoteSelector ;
+      oa:exact "十六歳" ;
+      oa:prefix "きない場合には、当該請求は、次の各号に掲げる者（" ;
+      oa:suffix "に満たない者を除く。）であつて当該被収容容疑者と"
+    ], [
+      a oa:TextPositionSelector ;
+      oa:start 68 ;
+      oa:end 71
+    ]
+  ] .
+
+<https://driedsandwich.github.io/jp-law-ages/2027-01-01/law/326CO0000000319#a61_8_3-p2-n1>
+  a ns:AgeCondition, oa:Annotation ;
+  schema:isPartOf <https://driedsandwich.github.io/jp-law-ages/2027-01-01/law/326CO0000000319#legislation> ;
+  schema:identifier 422 ;
+  schema:position 1 ;
+  ns:article "61_8_3" ;
+  ns:paragraph "2" ;
+  ns:inTable false ;
+  ns:years 16 ;
+  ns:months 0 ;
+  ns:fullAge false ;
+  ns:relation <https://driedsandwich.github.io/jp-law-ages/ns#lessThan> ;
+  ns:exceptionInSentence true ;
+  ns:aiWho "外国人" ;
+  ns:aiFor "同居する所定の者が代わって行為をしなければならない" ;
+  ns:checked "agreed" ;
+  ns:apiElement "MainProvision-Article_61_8_3-Paragraph_2" ;
+  ns:sourceAnchor "Mp-Ch_8-At_61_8_3-Pr_2" ;
+  dcterms:source <https://laws.e-gov.go.jp/law/326CO0000000319/20261218_508AC0000000098#Mp-Ch_8-At_61_8_3-Pr_2> ;
+  prov:wasDerivedFrom <https://laws.e-gov.go.jp/api/2/law_data/326CO0000000319_20261218_508AC0000000098?elm=MainProvision-Article_61_8_3-Paragraph_2> ;
+  schema:duration "P16Y"^^xsd:duration ;
+  oa:hasTarget [
+    a oa:SpecificResource ;
+    oa:hasSource [
+      a schema:CreativeWork ;
+      schema:text "外国人が十六歳に満たないとき、第十九条の十一第一項の規定による申請若しくは同条第三項において準用する第十九条の十第二項の規定により交付される在留カードの受領をする場合であつてその申請の日若しくは受領の日が十六歳の誕生日であるとき、又は疾病その他の事由により自ら前項第一号又は第二号に掲げる行為をすることができないときは、当該行為は、次の各号に掲げる者（十六歳に満たない者を除く。）であつて当該外国人と同居するものが、当該各号の順序により、当該外国人に代わつてしなければならない。"@ja ;
+      dcterms:source <https://laws.e-gov.go.jp/law/326CO0000000319/20261218_508AC0000000098#Mp-Ch_8-At_61_8_3-Pr_2>
+    ] ;
+    oa:hasSelector [
+      a oa:TextQuoteSelector ;
+      oa:exact "十六歳" ;
+      oa:prefix "外国人が" ;
+      oa:suffix "に満たないとき、第十九条の十一第一項の規定による"
+    ], [
+      a oa:TextPositionSelector ;
+      oa:start 4 ;
+      oa:end 7
+    ]
+  ] .
+
+<https://driedsandwich.github.io/jp-law-ages/2027-01-01/law/326CO0000000319#a61_8_3-p2-n2>
+  a ns:AgeCondition, oa:Annotation ;
+  schema:isPartOf <https://driedsandwich.github.io/jp-law-ages/2027-01-01/law/326CO0000000319#legislation> ;
+  schema:identifier 423 ;
+  schema:position 2 ;
+  ns:article "61_8_3" ;
+  ns:paragraph "2" ;
+  ns:inTable false ;
+  ns:years 16 ;
+  ns:months 0 ;
+  ns:fullAge false ;
+  ns:relation <https://driedsandwich.github.io/jp-law-ages/ns#unclassified> ;
+  ns:exceptionInSentence true ;
+  ns:aiWho "外国人" ;
+  ns:aiFor "申請日又は受領日が誕生日なら所定の者が代わって行う" ;
+  ns:checked "agreed" ;
+  ns:apiElement "MainProvision-Article_61_8_3-Paragraph_2" ;
+  ns:sourceAnchor "Mp-Ch_8-At_61_8_3-Pr_2" ;
+  dcterms:source <https://laws.e-gov.go.jp/law/326CO0000000319/20261218_508AC0000000098#Mp-Ch_8-At_61_8_3-Pr_2> ;
+  prov:wasDerivedFrom <https://laws.e-gov.go.jp/api/2/law_data/326CO0000000319_20261218_508AC0000000098?elm=MainProvision-Article_61_8_3-Paragraph_2> ;
+  schema:duration "P16Y"^^xsd:duration ;
+  oa:hasTarget [
+    a oa:SpecificResource ;
+    oa:hasSource [
+      a schema:CreativeWork ;
+      schema:text "外国人が十六歳に満たないとき、第十九条の十一第一項の規定による申請若しくは同条第三項において準用する第十九条の十第二項の規定により交付される在留カードの受領をする場合であつてその申請の日若しくは受領の日が十六歳の誕生日であるとき、又は疾病その他の事由により自ら前項第一号又は第二号に掲げる行為をすることができないときは、当該行為は、次の各号に掲げる者（十六歳に満たない者を除く。）であつて当該外国人と同居するものが、当該各号の順序により、当該外国人に代わつてしなければならない。"@ja ;
+      dcterms:source <https://laws.e-gov.go.jp/law/326CO0000000319/20261218_508AC0000000098#Mp-Ch_8-At_61_8_3-Pr_2>
+    ] ;
+    oa:hasSelector [
+      a oa:TextQuoteSelector ;
+      oa:exact "十六歳" ;
+      oa:prefix "をする場合であつてその申請の日若しくは受領の日が" ;
+      oa:suffix "の誕生日であるとき、又は疾病その他の事由により自"
+    ], [
+      a oa:TextPositionSelector ;
+      oa:start 102 ;
+      oa:end 105
+    ]
+  ] .
+
+<https://driedsandwich.github.io/jp-law-ages/2027-01-01/law/326CO0000000319#a61_8_3-p2-n3>
+  a ns:AgeCondition, oa:Annotation ;
+  schema:isPartOf <https://driedsandwich.github.io/jp-law-ages/2027-01-01/law/326CO0000000319#legislation> ;
+  schema:identifier 424 ;
+  schema:position 3 ;
+  ns:article "61_8_3" ;
+  ns:paragraph "2" ;
+  ns:inTable false ;
+  ns:years 16 ;
+  ns:months 0 ;
+  ns:fullAge false ;
+  ns:relation <https://driedsandwich.github.io/jp-law-ages/ns#lessThan> ;
+  ns:exceptionInSentence true ;
+  ns:aiWho "次の各号に掲げる者" ;
+  ns:aiFor "代わって行為をする者から除く" ;
+  ns:checked "agreed" ;
+  ns:apiElement "MainProvision-Article_61_8_3-Paragraph_2" ;
+  ns:sourceAnchor "Mp-Ch_8-At_61_8_3-Pr_2" ;
+  dcterms:source <https://laws.e-gov.go.jp/law/326CO0000000319/20261218_508AC0000000098#Mp-Ch_8-At_61_8_3-Pr_2> ;
+  prov:wasDerivedFrom <https://laws.e-gov.go.jp/api/2/law_data/326CO0000000319_20261218_508AC0000000098?elm=MainProvision-Article_61_8_3-Paragraph_2> ;
+  schema:duration "P16Y"^^xsd:duration ;
+  oa:hasTarget [
+    a oa:SpecificResource ;
+    oa:hasSource [
+      a schema:CreativeWork ;
+      schema:text "外国人が十六歳に満たないとき、第十九条の十一第一項の規定による申請若しくは同条第三項において準用する第十九条の十第二項の規定により交付される在留カードの受領をする場合であつてその申請の日若しくは受領の日が十六歳の誕生日であるとき、又は疾病その他の事由により自ら前項第一号又は第二号に掲げる行為をすることができないときは、当該行為は、次の各号に掲げる者（十六歳に満たない者を除く。）であつて当該外国人と同居するものが、当該各号の順序により、当該外国人に代わつてしなければならない。"@ja ;
+      dcterms:source <https://laws.e-gov.go.jp/law/326CO0000000319/20261218_508AC0000000098#Mp-Ch_8-At_61_8_3-Pr_2>
+    ] ;
+    oa:hasSelector [
+      a oa:TextQuoteSelector ;
+      oa:exact "十六歳" ;
+      oa:prefix "できないときは、当該行為は、次の各号に掲げる者（" ;
+      oa:suffix "に満たない者を除く。）であつて当該外国人と同居す"
+    ], [
+      a oa:TextPositionSelector ;
+      oa:start 176 ;
+      oa:end 179
+    ]
+  ] .
+
+<https://driedsandwich.github.io/jp-law-ages/2027-01-01/law/326CO0000000319#a61_8_3-p3-n1>
+  a ns:AgeCondition, oa:Annotation ;
+  schema:isPartOf <https://driedsandwich.github.io/jp-law-ages/2027-01-01/law/326CO0000000319#legislation> ;
+  schema:identifier 425 ;
+  schema:position 1 ;
+  ns:article "61_8_3" ;
+  ns:paragraph "3" ;
+  ns:inTable false ;
+  ns:years 16 ;
+  ns:months 0 ;
+  ns:fullAge false ;
+  ns:relation <https://driedsandwich.github.io/jp-law-ages/ns#lessThan> ;
+  ns:exceptionInSentence true ;
+  ns:aiWho "同項各号に掲げる者" ;
+  ns:aiFor "外国人の依頼により代わって行為をする者から除く" ;
+  ns:checked "agreed" ;
+  ns:apiElement "MainProvision-Article_61_8_3-Paragraph_3" ;
+  ns:sourceAnchor "Mp-Ch_8-At_61_8_3-Pr_3" ;
+  dcterms:source <https://laws.e-gov.go.jp/law/326CO0000000319/20261218_508AC0000000098#Mp-Ch_8-At_61_8_3-Pr_3> ;
+  prov:wasDerivedFrom <https://laws.e-gov.go.jp/api/2/law_data/326CO0000000319_20261218_508AC0000000098?elm=MainProvision-Article_61_8_3-Paragraph_3> ;
+  schema:duration "P16Y"^^xsd:duration ;
+  oa:hasTarget [
+    a oa:SpecificResource ;
+    oa:hasSource [
+      a schema:CreativeWork ;
+      schema:text "第一項第一号及び第二号に掲げる行為については、前項に規定する場合のほか、同項各号に掲げる者（十六歳に満たない者を除く。）であつて外国人と同居するものが当該外国人の依頼により当該外国人に代わつてする場合その他法務省令で定める場合には、第一項の規定にかかわらず、当該外国人が自ら出頭してこれを行うことを要しない。"@ja ;
+      dcterms:source <https://laws.e-gov.go.jp/law/326CO0000000319/20261218_508AC0000000098#Mp-Ch_8-At_61_8_3-Pr_3>
+    ] ;
+    oa:hasSelector [
+      a oa:TextQuoteSelector ;
+      oa:exact "十六歳" ;
+      oa:prefix "、前項に規定する場合のほか、同項各号に掲げる者（" ;
+      oa:suffix "に満たない者を除く。）であつて外国人と同居するも"
+    ], [
+      a oa:TextPositionSelector ;
+      oa:start 46 ;
+      oa:end 49
+    ]
+  ] .
+

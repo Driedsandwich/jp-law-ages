@@ -1,0 +1,380 @@
+{
+  "@context": {
+    "schema": "https://schema.org/",
+    "dcterms": "http://purl.org/dc/terms/",
+    "dcat": "http://www.w3.org/ns/dcat#",
+    "prov": "http://www.w3.org/ns/prov#",
+    "oa": "http://www.w3.org/ns/oa#",
+    "skos": "http://www.w3.org/2004/02/skos/core#",
+    "eli": "http://data.europa.eu/eli/ontology#",
+    "rdf": "http://www.w3.org/1999/02/22-rdf-syntax-ns#",
+    "rdfs": "http://www.w3.org/2000/01/rdf-schema#",
+    "xsd": "http://www.w3.org/2001/XMLSchema#",
+    "sh": "http://www.w3.org/ns/shacl#",
+    "ns": "https://driedsandwich.github.io/jp-law-ages/ns#"
+  },
+  "@graph": [
+    {
+      "@id": "https://driedsandwich.github.io/jp-law-ages/2027-01-01/law/425AC1000000066",
+      "@type": "schema:WebPage",
+      "dcterms:source": {
+        "@id": "https://laws.e-gov.go.jp/"
+      },
+      "dcterms:license": {
+        "@id": "https://creativecommons.org/licenses/by/4.0/"
+      },
+      "dcterms:rights": [
+        {
+          "@value": "出典：e-Gov 法令検索（https://laws.e-gov.go.jp/）の法令データ、公共データ利用規約（第1.0版）。条文から年齢の条件を取り出して加工したのは、この作品の作者です。",
+          "@language": "ja"
+        },
+        {
+          "@value": "データは CC BY 4.0（https://creativecommons.org/licenses/by/4.0/）。",
+          "@language": "ja"
+        },
+        {
+          "@value": "プログラムは MIT。",
+          "@language": "ja"
+        }
+      ],
+      "dcterms:description": {
+        "@value": "法律の本則だけ。附則・別表・政令・省令・「成年」のように歳の字を使わない書き方は入っていない。",
+        "@language": "ja"
+      },
+      "schema:name": {
+        "@value": "死刑再審無罪者に対し国民年金の給付等を行うための国民年金の保険料の納付の特例等に関する法律",
+        "@language": "ja"
+      },
+      "schema:mainEntity": {
+        "@id": "https://driedsandwich.github.io/jp-law-ages/2027-01-01/law/425AC1000000066#legislation"
+      }
+    },
+    {
+      "@id": "https://driedsandwich.github.io/jp-law-ages/2027-01-01/law/425AC1000000066#legislation",
+      "@type": "schema:Legislation",
+      "schema:legislationIdentifier": "425AC1000000066",
+      "schema:url": {
+        "@id": "https://driedsandwich.github.io/jp-law-ages/2027-01-01/law/425AC1000000066"
+      },
+      "schema:name": {
+        "@value": "死刑再審無罪者に対し国民年金の給付等を行うための国民年金の保険料の納付の特例等に関する法律",
+        "@language": "ja"
+      },
+      "schema:identifier": "平成二十五年法律第六十六号",
+      "schema:version": "425AC1000000066_20130924_000000000000000",
+      "eli:first_date_entry_in_force": {
+        "@value": "2013-09-24",
+        "@type": "xsd:date"
+      }
+    },
+    {
+      "@id": "https://driedsandwich.github.io/jp-law-ages/2027-01-01/law/425AC1000000066.json",
+      "@type": "dcat:Distribution",
+      "dcterms:source": {
+        "@id": "https://laws.e-gov.go.jp/"
+      },
+      "dcterms:license": {
+        "@id": "https://creativecommons.org/licenses/by/4.0/"
+      },
+      "dcterms:rights": [
+        {
+          "@value": "出典：e-Gov 法令検索（https://laws.e-gov.go.jp/）の法令データ、公共データ利用規約（第1.0版）。条文から年齢の条件を取り出して加工したのは、この作品の作者です。",
+          "@language": "ja"
+        },
+        {
+          "@value": "データは CC BY 4.0（https://creativecommons.org/licenses/by/4.0/）。",
+          "@language": "ja"
+        },
+        {
+          "@value": "プログラムは MIT。",
+          "@language": "ja"
+        }
+      ],
+      "dcterms:description": {
+        "@value": "法律の本則だけ。附則・別表・政令・省令・「成年」のように歳の字を使わない書き方は入っていない。",
+        "@language": "ja"
+      },
+      "dcterms:title": {
+        "@value": "JSON",
+        "@language": "ja"
+      },
+      "dcat:downloadURL": {
+        "@id": "https://driedsandwich.github.io/jp-law-ages/2027-01-01/law/425AC1000000066.json"
+      },
+      "dcat:mediaType": {
+        "@id": "https://www.iana.org/assignments/media-types/application/json"
+      }
+    },
+    {
+      "@id": "https://driedsandwich.github.io/jp-law-ages/2027-01-01/law/425AC1000000066.jsonld",
+      "@type": "dcat:Distribution",
+      "dcterms:source": {
+        "@id": "https://laws.e-gov.go.jp/"
+      },
+      "dcterms:license": {
+        "@id": "https://creativecommons.org/licenses/by/4.0/"
+      },
+      "dcterms:rights": [
+        {
+          "@value": "出典：e-Gov 法令検索（https://laws.e-gov.go.jp/）の法令データ、公共データ利用規約（第1.0版）。条文から年齢の条件を取り出して加工したのは、この作品の作者です。",
+          "@language": "ja"
+        },
+        {
+          "@value": "データは CC BY 4.0（https://creativecommons.org/licenses/by/4.0/）。",
+          "@language": "ja"
+        },
+        {
+          "@value": "プログラムは MIT。",
+          "@language": "ja"
+        }
+      ],
+      "dcterms:description": {
+        "@value": "法律の本則だけ。附則・別表・政令・省令・「成年」のように歳の字を使わない書き方は入っていない。",
+        "@language": "ja"
+      },
+      "dcterms:title": {
+        "@value": "JSON-LD",
+        "@language": "ja"
+      },
+      "dcat:downloadURL": {
+        "@id": "https://driedsandwich.github.io/jp-law-ages/2027-01-01/law/425AC1000000066.jsonld"
+      },
+      "dcat:mediaType": {
+        "@id": "https://www.iana.org/assignments/media-types/application/ld+json"
+      }
+    },
+    {
+      "@id": "https://driedsandwich.github.io/jp-law-ages/2027-01-01/law/425AC1000000066.ttl",
+      "@type": "dcat:Distribution",
+      "dcterms:source": {
+        "@id": "https://laws.e-gov.go.jp/"
+      },
+      "dcterms:license": {
+        "@id": "https://creativecommons.org/licenses/by/4.0/"
+      },
+      "dcterms:rights": [
+        {
+          "@value": "出典：e-Gov 法令検索（https://laws.e-gov.go.jp/）の法令データ、公共データ利用規約（第1.0版）。条文から年齢の条件を取り出して加工したのは、この作品の作者です。",
+          "@language": "ja"
+        },
+        {
+          "@value": "データは CC BY 4.0（https://creativecommons.org/licenses/by/4.0/）。",
+          "@language": "ja"
+        },
+        {
+          "@value": "プログラムは MIT。",
+          "@language": "ja"
+        }
+      ],
+      "dcterms:description": {
+        "@value": "法律の本則だけ。附則・別表・政令・省令・「成年」のように歳の字を使わない書き方は入っていない。",
+        "@language": "ja"
+      },
+      "dcterms:title": {
+        "@value": "Turtle",
+        "@language": "ja"
+      },
+      "dcat:downloadURL": {
+        "@id": "https://driedsandwich.github.io/jp-law-ages/2027-01-01/law/425AC1000000066.ttl"
+      },
+      "dcat:mediaType": {
+        "@id": "https://www.iana.org/assignments/media-types/text/turtle"
+      }
+    },
+    {
+      "@id": "https://driedsandwich.github.io/jp-law-ages/ns#relations",
+      "@type": "skos:ConceptScheme",
+      "skos:prefLabel": {
+        "@value": "比べ方",
+        "@language": "ja"
+      },
+      "skos:definition": {
+        "@value": "比べ方は条文の文言の型による分類です。誕生日の前日に年齢に達するかなど、法的な当てはめはしていません。",
+        "@language": "ja"
+      }
+    },
+    {
+      "@id": "https://driedsandwich.github.io/jp-law-ages/ns#lessThan",
+      "@type": "skos:Concept",
+      "skos:prefLabel": {
+        "@value": "未満・満たない",
+        "@language": "ja"
+      },
+      "skos:notation": "lessThan",
+      "skos:inScheme": {
+        "@id": "https://driedsandwich.github.io/jp-law-ages/ns#relations"
+      }
+    },
+    {
+      "@id": "https://driedsandwich.github.io/jp-law-ages/ns#atLeast",
+      "@type": "skos:Concept",
+      "skos:prefLabel": {
+        "@value": "以上",
+        "@language": "ja"
+      },
+      "skos:notation": "atLeast",
+      "skos:inScheme": {
+        "@id": "https://driedsandwich.github.io/jp-law-ages/ns#relations"
+      }
+    },
+    {
+      "@id": "https://driedsandwich.github.io/jp-law-ages/ns#reached",
+      "@type": "skos:Concept",
+      "skos:prefLabel": {
+        "@value": "達した・達するまで",
+        "@language": "ja"
+      },
+      "skos:notation": "reached",
+      "skos:inScheme": {
+        "@id": "https://driedsandwich.github.io/jp-law-ages/ns#relations"
+      }
+    },
+    {
+      "@id": "https://driedsandwich.github.io/jp-law-ages/ns#fiscalYearEndAfterReaching",
+      "@type": "skos:Concept",
+      "skos:prefLabel": {
+        "@value": "達した日より後の最初の三月三十一日まで",
+        "@language": "ja"
+      },
+      "skos:notation": "fiscalYearEndAfterReaching",
+      "skos:inScheme": {
+        "@id": "https://driedsandwich.github.io/jp-law-ages/ns#relations"
+      }
+    },
+    {
+      "@id": "https://driedsandwich.github.io/jp-law-ages/ns#turning",
+      "@type": "skos:Concept",
+      "skos:prefLabel": {
+        "@value": "その年のうちに達する",
+        "@language": "ja"
+      },
+      "skos:notation": "turning",
+      "skos:inScheme": {
+        "@id": "https://driedsandwich.github.io/jp-law-ages/ns#relations"
+      }
+    },
+    {
+      "@id": "https://driedsandwich.github.io/jp-law-ages/ns#atMost",
+      "@type": "skos:Concept",
+      "skos:prefLabel": {
+        "@value": "以下",
+        "@language": "ja"
+      },
+      "skos:notation": "atMost",
+      "skos:inScheme": {
+        "@id": "https://driedsandwich.github.io/jp-law-ages/ns#relations"
+      }
+    },
+    {
+      "@id": "https://driedsandwich.github.io/jp-law-ages/ns#exact",
+      "@type": "skos:Concept",
+      "skos:prefLabel": {
+        "@value": "ちょうど",
+        "@language": "ja"
+      },
+      "skos:notation": "exact",
+      "skos:inScheme": {
+        "@id": "https://driedsandwich.github.io/jp-law-ages/ns#relations"
+      }
+    },
+    {
+      "@id": "https://driedsandwich.github.io/jp-law-ages/ns#moreThan",
+      "@type": "skos:Concept",
+      "skos:prefLabel": {
+        "@value": "超える",
+        "@language": "ja"
+      },
+      "skos:notation": "moreThan",
+      "skos:inScheme": {
+        "@id": "https://driedsandwich.github.io/jp-law-ages/ns#relations"
+      }
+    },
+    {
+      "@id": "https://driedsandwich.github.io/jp-law-ages/ns#upTo",
+      "@type": "skos:Concept",
+      "skos:prefLabel": {
+        "@value": "まで",
+        "@language": "ja"
+      },
+      "skos:notation": "upTo",
+      "skos:inScheme": {
+        "@id": "https://driedsandwich.github.io/jp-law-ages/ns#relations"
+      }
+    },
+    {
+      "@id": "https://driedsandwich.github.io/jp-law-ages/ns#unclassified",
+      "@type": "skos:Concept",
+      "skos:prefLabel": {
+        "@value": "決められない",
+        "@language": "ja"
+      },
+      "skos:notation": "unclassified",
+      "skos:inScheme": {
+        "@id": "https://driedsandwich.github.io/jp-law-ages/ns#relations"
+      }
+    },
+    {
+      "@id": "https://driedsandwich.github.io/jp-law-ages/2027-01-01/law/425AC1000000066#a3-p1-n1",
+      "@type": [
+        "ns:AgeCondition",
+        "oa:Annotation"
+      ],
+      "schema:isPartOf": {
+        "@id": "https://driedsandwich.github.io/jp-law-ages/2027-01-01/law/425AC1000000066#legislation"
+      },
+      "schema:identifier": 2577,
+      "schema:position": 1,
+      "ns:article": "3",
+      "ns:paragraph": "1",
+      "ns:inTable": false,
+      "ns:years": 60,
+      "ns:months": 0,
+      "ns:fullAge": false,
+      "ns:relation": {
+        "@id": "https://driedsandwich.github.io/jp-law-ages/ns#reached"
+      },
+      "ns:exceptionInSentence": false,
+      "ns:aiWho": "死刑再審無罪者",
+      "ns:aiFor": "特別給付金の計算上、保険料が納付されたとみなす日",
+      "ns:checked": "agreed",
+      "ns:apiElement": "MainProvision-Article_3-Paragraph_1",
+      "ns:sourceAnchor": "Mp-At_3-Pr_1",
+      "dcterms:source": {
+        "@id": "https://laws.e-gov.go.jp/law/425AC1000000066/20130924_000000000000000#Mp-At_3-Pr_1"
+      },
+      "prov:wasDerivedFrom": {
+        "@id": "https://laws.e-gov.go.jp/api/2/law_data/425AC1000000066_20130924_000000000000000?elm=MainProvision-Article_3-Paragraph_1"
+      },
+      "schema:duration": {
+        "@value": "P60Y",
+        "@type": "xsd:duration"
+      },
+      "oa:hasTarget": {
+        "@type": "oa:SpecificResource",
+        "oa:hasSource": {
+          "@type": "schema:CreativeWork",
+          "schema:text": {
+            "@value": "国は、前条第一項の規定により保険料が納付された場合には、国民年金法の規定による老齢基礎年金その他政令で定める給付（以下この項において「老齢基礎年金等」という。）の支給を開始すべき年齢（以下この項において「支給開始年齢」という。）に達した日の属する月の翌月以後に死刑再審無罪者となった者に対し、当該者の請求により、六十歳に達した日に対象期間のうち旧被保険者期間又は新被保険者期間であるものに係る保険料が納付されたものとみなして計算された老齢基礎年金等が支給開始年齢に達した日の属する月の翌月から無罪判決確定日の属する月まで支給されたとした場合における当該老齢基礎年金等の額に相当する額（死刑再審無罪者が無罪判決確定日前に国民年金法その他の法律による政令で定める給付の支給を受けた場合にあっては、その額から既に支給された当該政令で定める給付の額を控除した額）として政令で定めるところにより計算した額の特別給付金を支給する。",
+            "@language": "ja"
+          },
+          "dcterms:source": {
+            "@id": "https://laws.e-gov.go.jp/law/425AC1000000066/20130924_000000000000000#Mp-At_3-Pr_1"
+          }
+        },
+        "oa:hasSelector": [
+          {
+            "@type": "oa:TextQuoteSelector",
+            "oa:exact": "六十歳",
+            "oa:prefix": "再審無罪者となった者に対し、当該者の請求により、",
+            "oa:suffix": "に達した日に対象期間のうち旧被保険者期間又は新被"
+          },
+          {
+            "@type": "oa:TextPositionSelector",
+            "oa:start": 156,
+            "oa:end": 159
+          }
+        ]
+      }
+    }
+  ]
+}

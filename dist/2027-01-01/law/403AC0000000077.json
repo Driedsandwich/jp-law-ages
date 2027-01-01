@@ -1,0 +1,55 @@
+{
+  "metadata": {
+    "reference_date": "2027-01-01",
+    "attribution": "出典：e-Gov 法令検索（https://laws.e-gov.go.jp/）の法令データ、公共データ利用規約（第1.0版）。条文から年齢の条件を取り出して加工したのは、この作品の作者です。",
+    "source_site": "https://laws.e-gov.go.jp/",
+    "data_license": "https://creativecommons.org/licenses/by/4.0/",
+    "data_notice": "データは CC BY 4.0（https://creativecommons.org/licenses/by/4.0/）。",
+    "scope": "法律の本則だけ。附則・別表・政令・省令・「成年」のように歳の字を使わない書き方は入っていない。",
+    "program_license": "https://opensource.org/license/mit",
+    "program_notice": "プログラムは MIT。"
+  },
+  "law": {
+    "law_id": "403AC0000000077",
+    "law": "暴力団員による不当な行為の防止等に関する法律",
+    "law_num": "平成三年法律第七十七号",
+    "in_force_since": "20261218",
+    "revision": "403AC0000000077_20261218_508AC0000000098",
+    "count": 1,
+    "url": "https://driedsandwich.github.io/jp-law-ages/2027-01-01/law/403AC0000000077"
+  },
+  "conditions": [
+    {
+      "no": 2132,
+      "law_id": "403AC0000000077",
+      "law": "暴力団員による不当な行為の防止等に関する法律",
+      "law_num": "平成三年法律第七十七号",
+      "in_force_since": "20261218",
+      "article": "16",
+      "paragraph": "1",
+      "in_table": false,
+      "age": 20,
+      "months": 0,
+      "age_text": "二十歳",
+      "full_age": false,
+      "relation": "lessThan",
+      "start": 11,
+      "end": 14,
+      "sentence": "指定暴力団員は、少年（二十歳未満の者をいう。以下同じ。）に対し指定暴力団等に加入することを強要し、若しくは勧誘し、又は少年が指定暴力団等から脱退することを妨害してはならない。",
+      "role": "condition",
+      "exception_in_sentence": false,
+      "who": "者",
+      "for": "加入の強要・勧誘や脱退の妨害が禁止される少年の範囲",
+      "checked": "agreed",
+      "source": "https://laws.e-gov.go.jp/law/403AC0000000077/20261218_508AC0000000098#Mp-Ch_4-Se_1-At_16-Pr_1",
+      "elm": "MainProvision-Article_16-Paragraph_1",
+      "revision": "403AC0000000077_20261218_508AC0000000098",
+      "anchor": "Mp-Ch_4-Se_1-At_16-Pr_1",
+      "place_order": 1,
+      "fragment": "a16-p1-n1",
+      "uri": "https://driedsandwich.github.io/jp-law-ages/2027-01-01/law/403AC0000000077#a16-p1-n1",
+      "duration": "P20Y",
+      "api_url": "https://laws.e-gov.go.jp/api/2/law_data/403AC0000000077_20261218_508AC0000000098?elm=MainProvision-Article_16-Paragraph_1"
+    }
+  ]
+}

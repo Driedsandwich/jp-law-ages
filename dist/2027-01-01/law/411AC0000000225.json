@@ -1,0 +1,56 @@
+{
+  "metadata": {
+    "reference_date": "2027-01-01",
+    "attribution": "出典：e-Gov 法令検索（https://laws.e-gov.go.jp/）の法令データ、公共データ利用規約（第1.0版）。条文から年齢の条件を取り出して加工したのは、この作品の作者です。",
+    "source_site": "https://laws.e-gov.go.jp/",
+    "data_license": "https://creativecommons.org/licenses/by/4.0/",
+    "data_notice": "データは CC BY 4.0（https://creativecommons.org/licenses/by/4.0/）。",
+    "scope": "法律の本則だけ。附則・別表・政令・省令・「成年」のように歳の字を使わない書き方は入っていない。",
+    "program_license": "https://opensource.org/license/mit",
+    "program_notice": "プログラムは MIT。"
+  },
+  "law": {
+    "law_id": "411AC0000000225",
+    "law": "民事再生法",
+    "law_num": "平成十一年法律第二百二十五号",
+    "in_force_since": "20260521",
+    "revision": "411AC0000000225_20260521_505AC0000000053",
+    "count": 1,
+    "url": "https://driedsandwich.github.io/jp-law-ages/2027-01-01/law/411AC0000000225"
+  },
+  "conditions": [
+    {
+      "no": 2193,
+      "law_id": "411AC0000000225",
+      "law": "民事再生法",
+      "law_num": "平成十一年法律第二百二十五号",
+      "in_force_since": "20260521",
+      "article": "199",
+      "paragraph": "2",
+      "item": "2",
+      "in_table": false,
+      "age": 70,
+      "months": 0,
+      "age_text": "七十歳",
+      "full_age": false,
+      "relation": "atMost",
+      "start": 75,
+      "end": 78,
+      "sentence": "住宅資金特別条項による変更後の最終の弁済期が約定最終弁済期から十年を超えず、かつ、住宅資金特別条項による変更後の最終の弁済期における再生債務者の年齢が七十歳を超えないものであること。",
+      "role": "condition",
+      "exception_in_sentence": false,
+      "who": "再生債務者",
+      "for": "変更後の最終の弁済期における年齢の上限",
+      "checked": "agreed",
+      "source": "https://laws.e-gov.go.jp/law/411AC0000000225/20260521_505AC0000000053#Mp-Ch_10-At_199-Pr_2-It_2",
+      "elm": "MainProvision-Article_199-Paragraph_2-Item_2",
+      "revision": "411AC0000000225_20260521_505AC0000000053",
+      "anchor": "Mp-Ch_10-At_199-Pr_2-It_2",
+      "place_order": 1,
+      "fragment": "a199-p2-i2-n1",
+      "uri": "https://driedsandwich.github.io/jp-law-ages/2027-01-01/law/411AC0000000225#a199-p2-i2-n1",
+      "duration": "P70Y",
+      "api_url": "https://laws.e-gov.go.jp/api/2/law_data/411AC0000000225_20260521_505AC0000000053?elm=MainProvision-Article_199-Paragraph_2-Item_2"
+    }
+  ]
+}

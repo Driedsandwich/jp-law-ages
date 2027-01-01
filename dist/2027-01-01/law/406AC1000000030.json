@@ -1,0 +1,55 @@
+{
+  "metadata": {
+    "reference_date": "2027-01-01",
+    "attribution": "出典：e-Gov 法令検索（https://laws.e-gov.go.jp/）の法令データ、公共データ利用規約（第1.0版）。条文から年齢の条件を取り出して加工したのは、この作品の作者です。",
+    "source_site": "https://laws.e-gov.go.jp/",
+    "data_license": "https://creativecommons.org/licenses/by/4.0/",
+    "data_notice": "データは CC BY 4.0（https://creativecommons.org/licenses/by/4.0/）。",
+    "scope": "法律の本則だけ。附則・別表・政令・省令・「成年」のように歳の字を使わない書き方は入っていない。",
+    "program_license": "https://opensource.org/license/mit",
+    "program_notice": "プログラムは MIT。"
+  },
+  "law": {
+    "law_id": "406AC1000000030",
+    "law": "中国残留邦人等の円滑な帰国の促進並びに永住帰国した中国残留邦人等及び特定配偶者の自立の支援に関する法律",
+    "law_num": "平成六年法律第三十号",
+    "in_force_since": "20151001",
+    "revision": "406AC1000000030_20151001_424AC0000000063",
+    "count": 1,
+    "url": "https://driedsandwich.github.io/jp-law-ages/2027-01-01/law/406AC1000000030"
+  },
+  "conditions": [
+    {
+      "no": 2151,
+      "law_id": "406AC1000000030",
+      "law": "中国残留邦人等の円滑な帰国の促進並びに永住帰国した中国残留邦人等及び特定配偶者の自立の支援に関する法律",
+      "law_num": "平成六年法律第三十号",
+      "in_force_since": "20151001",
+      "article": "13",
+      "paragraph": "2",
+      "in_table": false,
+      "age": 60,
+      "months": 0,
+      "age_text": "六十歳",
+      "full_age": false,
+      "relation": "atLeast",
+      "start": 21,
+      "end": 24,
+      "sentence": "前項に規定する永住帰国した中国残留邦人等（六十歳以上の者に限る。）であって昭和三十六年四月一日以後に初めて永住帰国したもの（以下「特定中国残留邦人等」という。）は、旧被保険者期間又は新被保険者期間（同項の規定により旧被保険者期間又は新被保険者期間とみなされた期間を含み、旧国民年金法第五条第三項に規定する保険料納付済期間、国民年金法第五条第一項に規定する保険料納付済期間その他の政令で定める期間を除く。第四項において同じ。）に係る保険料を納付することができる。",
+      "role": "condition",
+      "exception_in_sentence": true,
+      "who": "永住帰国した中国残留邦人等",
+      "for": "旧・新被保険者期間に係る保険料を納付できる者の範囲",
+      "checked": "agreed",
+      "source": "https://laws.e-gov.go.jp/law/406AC1000000030/20151001_424AC0000000063#Mp-At_13-Pr_2",
+      "elm": "MainProvision-Article_13-Paragraph_2",
+      "revision": "406AC1000000030_20151001_424AC0000000063",
+      "anchor": "Mp-At_13-Pr_2",
+      "place_order": 1,
+      "fragment": "a13-p2-n1",
+      "uri": "https://driedsandwich.github.io/jp-law-ages/2027-01-01/law/406AC1000000030#a13-p2-n1",
+      "duration": "P60Y",
+      "api_url": "https://laws.e-gov.go.jp/api/2/law_data/406AC1000000030_20151001_424AC0000000063?elm=MainProvision-Article_13-Paragraph_2"
+    }
+  ]
+}

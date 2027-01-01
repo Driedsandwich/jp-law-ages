@@ -1,0 +1,1120 @@
+{
+  "@context": {
+    "schema": "https://schema.org/",
+    "dcterms": "http://purl.org/dc/terms/",
+    "dcat": "http://www.w3.org/ns/dcat#",
+    "prov": "http://www.w3.org/ns/prov#",
+    "oa": "http://www.w3.org/ns/oa#",
+    "skos": "http://www.w3.org/2004/02/skos/core#",
+    "eli": "http://data.europa.eu/eli/ontology#",
+    "rdf": "http://www.w3.org/1999/02/22-rdf-syntax-ns#",
+    "rdfs": "http://www.w3.org/2000/01/rdf-schema#",
+    "xsd": "http://www.w3.org/2001/XMLSchema#",
+    "sh": "http://www.w3.org/ns/shacl#",
+    "ns": "https://driedsandwich.github.io/jp-law-ages/ns#"
+  },
+  "@graph": [
+    {
+      "@id": "https://driedsandwich.github.io/jp-law-ages/2027-01-01/law/326AC0000000191",
+      "@type": "schema:WebPage",
+      "dcterms:source": {
+        "@id": "https://laws.e-gov.go.jp/"
+      },
+      "dcterms:license": {
+        "@id": "https://creativecommons.org/licenses/by/4.0/"
+      },
+      "dcterms:rights": [
+        {
+          "@value": "出典：e-Gov 法令検索（https://laws.e-gov.go.jp/）の法令データ、公共データ利用規約（第1.0版）。条文から年齢の条件を取り出して加工したのは、この作品の作者です。",
+          "@language": "ja"
+        },
+        {
+          "@value": "データは CC BY 4.0（https://creativecommons.org/licenses/by/4.0/）。",
+          "@language": "ja"
+        },
+        {
+          "@value": "プログラムは MIT。",
+          "@language": "ja"
+        }
+      ],
+      "dcterms:description": {
+        "@value": "法律の本則だけ。附則・別表・政令・省令・「成年」のように歳の字を使わない書き方は入っていない。",
+        "@language": "ja"
+      },
+      "schema:name": {
+        "@value": "国家公務員災害補償法",
+        "@language": "ja"
+      },
+      "schema:mainEntity": {
+        "@id": "https://driedsandwich.github.io/jp-law-ages/2027-01-01/law/326AC0000000191#legislation"
+      }
+    },
+    {
+      "@id": "https://driedsandwich.github.io/jp-law-ages/2027-01-01/law/326AC0000000191#legislation",
+      "@type": "schema:Legislation",
+      "schema:legislationIdentifier": "326AC0000000191",
+      "schema:url": {
+        "@id": "https://driedsandwich.github.io/jp-law-ages/2027-01-01/law/326AC0000000191"
+      },
+      "schema:name": {
+        "@value": "国家公務員災害補償法",
+        "@language": "ja"
+      },
+      "schema:identifier": "昭和二十六年法律第百九十一号",
+      "schema:version": "326AC0000000191_20261118_508AC0000000082",
+      "eli:first_date_entry_in_force": {
+        "@value": "2026-11-18",
+        "@type": "xsd:date"
+      }
+    },
+    {
+      "@id": "https://driedsandwich.github.io/jp-law-ages/2027-01-01/law/326AC0000000191.json",
+      "@type": "dcat:Distribution",
+      "dcterms:source": {
+        "@id": "https://laws.e-gov.go.jp/"
+      },
+      "dcterms:license": {
+        "@id": "https://creativecommons.org/licenses/by/4.0/"
+      },
+      "dcterms:rights": [
+        {
+          "@value": "出典：e-Gov 法令検索（https://laws.e-gov.go.jp/）の法令データ、公共データ利用規約（第1.0版）。条文から年齢の条件を取り出して加工したのは、この作品の作者です。",
+          "@language": "ja"
+        },
+        {
+          "@value": "データは CC BY 4.0（https://creativecommons.org/licenses/by/4.0/）。",
+          "@language": "ja"
+        },
+        {
+          "@value": "プログラムは MIT。",
+          "@language": "ja"
+        }
+      ],
+      "dcterms:description": {
+        "@value": "法律の本則だけ。附則・別表・政令・省令・「成年」のように歳の字を使わない書き方は入っていない。",
+        "@language": "ja"
+      },
+      "dcterms:title": {
+        "@value": "JSON",
+        "@language": "ja"
+      },
+      "dcat:downloadURL": {
+        "@id": "https://driedsandwich.github.io/jp-law-ages/2027-01-01/law/326AC0000000191.json"
+      },
+      "dcat:mediaType": {
+        "@id": "https://www.iana.org/assignments/media-types/application/json"
+      }
+    },
+    {
+      "@id": "https://driedsandwich.github.io/jp-law-ages/2027-01-01/law/326AC0000000191.jsonld",
+      "@type": "dcat:Distribution",
+      "dcterms:source": {
+        "@id": "https://laws.e-gov.go.jp/"
+      },
+      "dcterms:license": {
+        "@id": "https://creativecommons.org/licenses/by/4.0/"
+      },
+      "dcterms:rights": [
+        {
+          "@value": "出典：e-Gov 法令検索（https://laws.e-gov.go.jp/）の法令データ、公共データ利用規約（第1.0版）。条文から年齢の条件を取り出して加工したのは、この作品の作者です。",
+          "@language": "ja"
+        },
+        {
+          "@value": "データは CC BY 4.0（https://creativecommons.org/licenses/by/4.0/）。",
+          "@language": "ja"
+        },
+        {
+          "@value": "プログラムは MIT。",
+          "@language": "ja"
+        }
+      ],
+      "dcterms:description": {
+        "@value": "法律の本則だけ。附則・別表・政令・省令・「成年」のように歳の字を使わない書き方は入っていない。",
+        "@language": "ja"
+      },
+      "dcterms:title": {
+        "@value": "JSON-LD",
+        "@language": "ja"
+      },
+      "dcat:downloadURL": {
+        "@id": "https://driedsandwich.github.io/jp-law-ages/2027-01-01/law/326AC0000000191.jsonld"
+      },
+      "dcat:mediaType": {
+        "@id": "https://www.iana.org/assignments/media-types/application/ld+json"
+      }
+    },
+    {
+      "@id": "https://driedsandwich.github.io/jp-law-ages/2027-01-01/law/326AC0000000191.ttl",
+      "@type": "dcat:Distribution",
+      "dcterms:source": {
+        "@id": "https://laws.e-gov.go.jp/"
+      },
+      "dcterms:license": {
+        "@id": "https://creativecommons.org/licenses/by/4.0/"
+      },
+      "dcterms:rights": [
+        {
+          "@value": "出典：e-Gov 法令検索（https://laws.e-gov.go.jp/）の法令データ、公共データ利用規約（第1.0版）。条文から年齢の条件を取り出して加工したのは、この作品の作者です。",
+          "@language": "ja"
+        },
+        {
+          "@value": "データは CC BY 4.0（https://creativecommons.org/licenses/by/4.0/）。",
+          "@language": "ja"
+        },
+        {
+          "@value": "プログラムは MIT。",
+          "@language": "ja"
+        }
+      ],
+      "dcterms:description": {
+        "@value": "法律の本則だけ。附則・別表・政令・省令・「成年」のように歳の字を使わない書き方は入っていない。",
+        "@language": "ja"
+      },
+      "dcterms:title": {
+        "@value": "Turtle",
+        "@language": "ja"
+      },
+      "dcat:downloadURL": {
+        "@id": "https://driedsandwich.github.io/jp-law-ages/2027-01-01/law/326AC0000000191.ttl"
+      },
+      "dcat:mediaType": {
+        "@id": "https://www.iana.org/assignments/media-types/text/turtle"
+      }
+    },
+    {
+      "@id": "https://driedsandwich.github.io/jp-law-ages/ns#relations",
+      "@type": "skos:ConceptScheme",
+      "skos:prefLabel": {
+        "@value": "比べ方",
+        "@language": "ja"
+      },
+      "skos:definition": {
+        "@value": "比べ方は条文の文言の型による分類です。誕生日の前日に年齢に達するかなど、法的な当てはめはしていません。",
+        "@language": "ja"
+      }
+    },
+    {
+      "@id": "https://driedsandwich.github.io/jp-law-ages/ns#lessThan",
+      "@type": "skos:Concept",
+      "skos:prefLabel": {
+        "@value": "未満・満たない",
+        "@language": "ja"
+      },
+      "skos:notation": "lessThan",
+      "skos:inScheme": {
+        "@id": "https://driedsandwich.github.io/jp-law-ages/ns#relations"
+      }
+    },
+    {
+      "@id": "https://driedsandwich.github.io/jp-law-ages/ns#atLeast",
+      "@type": "skos:Concept",
+      "skos:prefLabel": {
+        "@value": "以上",
+        "@language": "ja"
+      },
+      "skos:notation": "atLeast",
+      "skos:inScheme": {
+        "@id": "https://driedsandwich.github.io/jp-law-ages/ns#relations"
+      }
+    },
+    {
+      "@id": "https://driedsandwich.github.io/jp-law-ages/ns#reached",
+      "@type": "skos:Concept",
+      "skos:prefLabel": {
+        "@value": "達した・達するまで",
+        "@language": "ja"
+      },
+      "skos:notation": "reached",
+      "skos:inScheme": {
+        "@id": "https://driedsandwich.github.io/jp-law-ages/ns#relations"
+      }
+    },
+    {
+      "@id": "https://driedsandwich.github.io/jp-law-ages/ns#fiscalYearEndAfterReaching",
+      "@type": "skos:Concept",
+      "skos:prefLabel": {
+        "@value": "達した日より後の最初の三月三十一日まで",
+        "@language": "ja"
+      },
+      "skos:notation": "fiscalYearEndAfterReaching",
+      "skos:inScheme": {
+        "@id": "https://driedsandwich.github.io/jp-law-ages/ns#relations"
+      }
+    },
+    {
+      "@id": "https://driedsandwich.github.io/jp-law-ages/ns#turning",
+      "@type": "skos:Concept",
+      "skos:prefLabel": {
+        "@value": "その年のうちに達する",
+        "@language": "ja"
+      },
+      "skos:notation": "turning",
+      "skos:inScheme": {
+        "@id": "https://driedsandwich.github.io/jp-law-ages/ns#relations"
+      }
+    },
+    {
+      "@id": "https://driedsandwich.github.io/jp-law-ages/ns#atMost",
+      "@type": "skos:Concept",
+      "skos:prefLabel": {
+        "@value": "以下",
+        "@language": "ja"
+      },
+      "skos:notation": "atMost",
+      "skos:inScheme": {
+        "@id": "https://driedsandwich.github.io/jp-law-ages/ns#relations"
+      }
+    },
+    {
+      "@id": "https://driedsandwich.github.io/jp-law-ages/ns#exact",
+      "@type": "skos:Concept",
+      "skos:prefLabel": {
+        "@value": "ちょうど",
+        "@language": "ja"
+      },
+      "skos:notation": "exact",
+      "skos:inScheme": {
+        "@id": "https://driedsandwich.github.io/jp-law-ages/ns#relations"
+      }
+    },
+    {
+      "@id": "https://driedsandwich.github.io/jp-law-ages/ns#moreThan",
+      "@type": "skos:Concept",
+      "skos:prefLabel": {
+        "@value": "超える",
+        "@language": "ja"
+      },
+      "skos:notation": "moreThan",
+      "skos:inScheme": {
+        "@id": "https://driedsandwich.github.io/jp-law-ages/ns#relations"
+      }
+    },
+    {
+      "@id": "https://driedsandwich.github.io/jp-law-ages/ns#upTo",
+      "@type": "skos:Concept",
+      "skos:prefLabel": {
+        "@value": "まで",
+        "@language": "ja"
+      },
+      "skos:notation": "upTo",
+      "skos:inScheme": {
+        "@id": "https://driedsandwich.github.io/jp-law-ages/ns#relations"
+      }
+    },
+    {
+      "@id": "https://driedsandwich.github.io/jp-law-ages/ns#unclassified",
+      "@type": "skos:Concept",
+      "skos:prefLabel": {
+        "@value": "決められない",
+        "@language": "ja"
+      },
+      "skos:notation": "unclassified",
+      "skos:inScheme": {
+        "@id": "https://driedsandwich.github.io/jp-law-ages/ns#relations"
+      }
+    },
+    {
+      "@id": "https://driedsandwich.github.io/jp-law-ages/2027-01-01/law/326AC0000000191#a16-p1-i1-n1",
+      "@type": [
+        "ns:AgeCondition",
+        "oa:Annotation"
+      ],
+      "schema:isPartOf": {
+        "@id": "https://driedsandwich.github.io/jp-law-ages/2027-01-01/law/326AC0000000191#legislation"
+      },
+      "schema:identifier": 392,
+      "schema:position": 1,
+      "ns:article": "16",
+      "ns:paragraph": "1",
+      "ns:item": "1",
+      "ns:inTable": false,
+      "ns:years": 60,
+      "ns:months": 0,
+      "ns:fullAge": false,
+      "ns:relation": {
+        "@id": "https://driedsandwich.github.io/jp-law-ages/ns#atLeast"
+      },
+      "ns:exceptionInSentence": false,
+      "ns:aiWho": "夫、父母又は祖父母",
+      "ns:aiFor": "遺族補償年金を受けられる遺族の要件",
+      "ns:checked": "agreed",
+      "ns:apiElement": "MainProvision-Article_16-Paragraph_1-Item_1",
+      "ns:sourceAnchor": "Mp-Ch_2-At_16-Pr_1-It_1",
+      "ns:readWithParent": {
+        "@list": [
+          "for"
+        ]
+      },
+      "dcterms:source": {
+        "@id": "https://laws.e-gov.go.jp/law/326AC0000000191/20261118_508AC0000000082#Mp-Ch_2-At_16-Pr_1-It_1"
+      },
+      "prov:wasDerivedFrom": {
+        "@id": "https://laws.e-gov.go.jp/api/2/law_data/326AC0000000191_20261118_508AC0000000082?elm=MainProvision-Article_16-Paragraph_1-Item_1"
+      },
+      "schema:duration": {
+        "@value": "P60Y",
+        "@type": "xsd:duration"
+      },
+      "oa:hasTarget": {
+        "@type": "oa:SpecificResource",
+        "oa:hasSource": {
+          "@type": "schema:CreativeWork",
+          "schema:text": {
+            "@value": "夫（婚姻の届出をしていないが、事実上婚姻関係と同様の事情にあつた者を含む。以下同じ。）、父母又は祖父母については、六十歳以上であること。",
+            "@language": "ja"
+          },
+          "dcterms:source": {
+            "@id": "https://laws.e-gov.go.jp/law/326AC0000000191/20261118_508AC0000000082#Mp-Ch_2-At_16-Pr_1-It_1"
+          }
+        },
+        "oa:hasSelector": [
+          {
+            "@type": "oa:TextQuoteSelector",
+            "oa:exact": "六十歳",
+            "oa:prefix": "を含む。以下同じ。）、父母又は祖父母については、",
+            "oa:suffix": "以上であること。"
+          },
+          {
+            "@type": "oa:TextPositionSelector",
+            "oa:start": 57,
+            "oa:end": 60
+          }
+        ]
+      }
+    },
+    {
+      "@id": "https://driedsandwich.github.io/jp-law-ages/2027-01-01/law/326AC0000000191#a16-p1-i2-n1",
+      "@type": [
+        "ns:AgeCondition",
+        "oa:Annotation"
+      ],
+      "schema:isPartOf": {
+        "@id": "https://driedsandwich.github.io/jp-law-ages/2027-01-01/law/326AC0000000191#legislation"
+      },
+      "schema:identifier": 393,
+      "schema:position": 1,
+      "ns:article": "16",
+      "ns:paragraph": "1",
+      "ns:item": "2",
+      "ns:inTable": false,
+      "ns:years": 18,
+      "ns:months": 0,
+      "ns:fullAge": false,
+      "ns:relation": {
+        "@id": "https://driedsandwich.github.io/jp-law-ages/ns#fiscalYearEndAfterReaching"
+      },
+      "ns:exceptionInSentence": false,
+      "ns:aiWho": "子又は孫",
+      "ns:aiFor": "遺族補償年金を受けられる遺族の要件",
+      "ns:checked": "agreed",
+      "ns:apiElement": "MainProvision-Article_16-Paragraph_1-Item_2",
+      "ns:sourceAnchor": "Mp-Ch_2-At_16-Pr_1-It_2",
+      "ns:readWithParent": {
+        "@list": [
+          "for"
+        ]
+      },
+      "dcterms:source": {
+        "@id": "https://laws.e-gov.go.jp/law/326AC0000000191/20261118_508AC0000000082#Mp-Ch_2-At_16-Pr_1-It_2"
+      },
+      "prov:wasDerivedFrom": {
+        "@id": "https://laws.e-gov.go.jp/api/2/law_data/326AC0000000191_20261118_508AC0000000082?elm=MainProvision-Article_16-Paragraph_1-Item_2"
+      },
+      "schema:duration": {
+        "@value": "P18Y",
+        "@type": "xsd:duration"
+      },
+      "oa:hasTarget": {
+        "@type": "oa:SpecificResource",
+        "oa:hasSource": {
+          "@type": "schema:CreativeWork",
+          "schema:text": {
+            "@value": "子又は孫については、十八歳に達する日以後の最初の三月三十一日までの間にあること。",
+            "@language": "ja"
+          },
+          "dcterms:source": {
+            "@id": "https://laws.e-gov.go.jp/law/326AC0000000191/20261118_508AC0000000082#Mp-Ch_2-At_16-Pr_1-It_2"
+          }
+        },
+        "oa:hasSelector": [
+          {
+            "@type": "oa:TextQuoteSelector",
+            "oa:exact": "十八歳",
+            "oa:prefix": "子又は孫については、",
+            "oa:suffix": "に達する日以後の最初の三月三十一日までの間にある"
+          },
+          {
+            "@type": "oa:TextPositionSelector",
+            "oa:start": 10,
+            "oa:end": 13
+          }
+        ]
+      }
+    },
+    {
+      "@id": "https://driedsandwich.github.io/jp-law-ages/2027-01-01/law/326AC0000000191#a16-p1-i3-n1",
+      "@type": [
+        "ns:AgeCondition",
+        "oa:Annotation"
+      ],
+      "schema:isPartOf": {
+        "@id": "https://driedsandwich.github.io/jp-law-ages/2027-01-01/law/326AC0000000191#legislation"
+      },
+      "schema:identifier": 394,
+      "schema:position": 1,
+      "ns:article": "16",
+      "ns:paragraph": "1",
+      "ns:item": "3",
+      "ns:inTable": false,
+      "ns:years": 18,
+      "ns:months": 0,
+      "ns:fullAge": false,
+      "ns:relation": {
+        "@id": "https://driedsandwich.github.io/jp-law-ages/ns#fiscalYearEndAfterReaching"
+      },
+      "ns:exceptionInSentence": false,
+      "ns:aiWho": "兄弟姉妹",
+      "ns:aiFor": "遺族補償年金を受けられる遺族の要件",
+      "ns:checked": "agreed",
+      "ns:apiElement": "MainProvision-Article_16-Paragraph_1-Item_3",
+      "ns:sourceAnchor": "Mp-Ch_2-At_16-Pr_1-It_3",
+      "ns:readWithParent": {
+        "@list": [
+          "for"
+        ]
+      },
+      "dcterms:source": {
+        "@id": "https://laws.e-gov.go.jp/law/326AC0000000191/20261118_508AC0000000082#Mp-Ch_2-At_16-Pr_1-It_3"
+      },
+      "prov:wasDerivedFrom": {
+        "@id": "https://laws.e-gov.go.jp/api/2/law_data/326AC0000000191_20261118_508AC0000000082?elm=MainProvision-Article_16-Paragraph_1-Item_3"
+      },
+      "schema:duration": {
+        "@value": "P18Y",
+        "@type": "xsd:duration"
+      },
+      "oa:hasTarget": {
+        "@type": "oa:SpecificResource",
+        "oa:hasSource": {
+          "@type": "schema:CreativeWork",
+          "schema:text": {
+            "@value": "兄弟姉妹については、十八歳に達する日以後の最初の三月三十一日までの間にあること又は六十歳以上であること。",
+            "@language": "ja"
+          },
+          "dcterms:source": {
+            "@id": "https://laws.e-gov.go.jp/law/326AC0000000191/20261118_508AC0000000082#Mp-Ch_2-At_16-Pr_1-It_3"
+          }
+        },
+        "oa:hasSelector": [
+          {
+            "@type": "oa:TextQuoteSelector",
+            "oa:exact": "十八歳",
+            "oa:prefix": "兄弟姉妹については、",
+            "oa:suffix": "に達する日以後の最初の三月三十一日までの間にある"
+          },
+          {
+            "@type": "oa:TextPositionSelector",
+            "oa:start": 10,
+            "oa:end": 13
+          }
+        ]
+      }
+    },
+    {
+      "@id": "https://driedsandwich.github.io/jp-law-ages/2027-01-01/law/326AC0000000191#a16-p1-i3-n2",
+      "@type": [
+        "ns:AgeCondition",
+        "oa:Annotation"
+      ],
+      "schema:isPartOf": {
+        "@id": "https://driedsandwich.github.io/jp-law-ages/2027-01-01/law/326AC0000000191#legislation"
+      },
+      "schema:identifier": 395,
+      "schema:position": 2,
+      "ns:article": "16",
+      "ns:paragraph": "1",
+      "ns:item": "3",
+      "ns:inTable": false,
+      "ns:years": 60,
+      "ns:months": 0,
+      "ns:fullAge": false,
+      "ns:relation": {
+        "@id": "https://driedsandwich.github.io/jp-law-ages/ns#atLeast"
+      },
+      "ns:exceptionInSentence": false,
+      "ns:aiWho": "兄弟姉妹",
+      "ns:aiFor": "遺族補償年金を受けられる遺族の要件",
+      "ns:checked": "agreed",
+      "ns:apiElement": "MainProvision-Article_16-Paragraph_1-Item_3",
+      "ns:sourceAnchor": "Mp-Ch_2-At_16-Pr_1-It_3",
+      "ns:readWithParent": {
+        "@list": [
+          "for"
+        ]
+      },
+      "dcterms:source": {
+        "@id": "https://laws.e-gov.go.jp/law/326AC0000000191/20261118_508AC0000000082#Mp-Ch_2-At_16-Pr_1-It_3"
+      },
+      "prov:wasDerivedFrom": {
+        "@id": "https://laws.e-gov.go.jp/api/2/law_data/326AC0000000191_20261118_508AC0000000082?elm=MainProvision-Article_16-Paragraph_1-Item_3"
+      },
+      "schema:duration": {
+        "@value": "P60Y",
+        "@type": "xsd:duration"
+      },
+      "oa:hasTarget": {
+        "@type": "oa:SpecificResource",
+        "oa:hasSource": {
+          "@type": "schema:CreativeWork",
+          "schema:text": {
+            "@value": "兄弟姉妹については、十八歳に達する日以後の最初の三月三十一日までの間にあること又は六十歳以上であること。",
+            "@language": "ja"
+          },
+          "dcterms:source": {
+            "@id": "https://laws.e-gov.go.jp/law/326AC0000000191/20261118_508AC0000000082#Mp-Ch_2-At_16-Pr_1-It_3"
+          }
+        },
+        "oa:hasSelector": [
+          {
+            "@type": "oa:TextQuoteSelector",
+            "oa:exact": "六十歳",
+            "oa:prefix": "日以後の最初の三月三十一日までの間にあること又は",
+            "oa:suffix": "以上であること。"
+          },
+          {
+            "@type": "oa:TextPositionSelector",
+            "oa:start": 41,
+            "oa:end": 44
+          }
+        ]
+      }
+    },
+    {
+      "@id": "https://driedsandwich.github.io/jp-law-ages/2027-01-01/law/326AC0000000191#a17-p1-i1-n1",
+      "@type": [
+        "ns:AgeCondition",
+        "oa:Annotation"
+      ],
+      "schema:isPartOf": {
+        "@id": "https://driedsandwich.github.io/jp-law-ages/2027-01-01/law/326AC0000000191#legislation"
+      },
+      "schema:identifier": 396,
+      "schema:position": 1,
+      "ns:article": "17",
+      "ns:paragraph": "1",
+      "ns:item": "1",
+      "ns:inTable": false,
+      "ns:years": 55,
+      "ns:months": 0,
+      "ns:fullAge": false,
+      "ns:relation": {
+        "@id": "https://driedsandwich.github.io/jp-law-ages/ns#atLeast"
+      },
+      "ns:exceptionInSentence": false,
+      "ns:aiWho": "妻",
+      "ns:aiFor": "平均給与額に百七十五を乗じた額とする",
+      "ns:checked": "agreed",
+      "ns:apiElement": "MainProvision-Article_17-Paragraph_1-Item_1",
+      "ns:sourceAnchor": "Mp-Ch_2-At_17-Pr_1-It_1",
+      "dcterms:source": {
+        "@id": "https://laws.e-gov.go.jp/law/326AC0000000191/20261118_508AC0000000082#Mp-Ch_2-At_17-Pr_1-It_1"
+      },
+      "prov:wasDerivedFrom": {
+        "@id": "https://laws.e-gov.go.jp/api/2/law_data/326AC0000000191_20261118_508AC0000000082?elm=MainProvision-Article_17-Paragraph_1-Item_1"
+      },
+      "schema:duration": {
+        "@value": "P55Y",
+        "@type": "xsd:duration"
+      },
+      "oa:hasTarget": {
+        "@type": "oa:SpecificResource",
+        "oa:hasSource": {
+          "@type": "schema:CreativeWork",
+          "schema:text": {
+            "@value": "ただし、五十五歳以上の妻又は人事院規則で定める障害の状態にある妻にあつては、平均給与額に百七十五を乗じて得た額とする。",
+            "@language": "ja"
+          },
+          "dcterms:source": {
+            "@id": "https://laws.e-gov.go.jp/law/326AC0000000191/20261118_508AC0000000082#Mp-Ch_2-At_17-Pr_1-It_1"
+          }
+        },
+        "oa:hasSelector": [
+          {
+            "@type": "oa:TextQuoteSelector",
+            "oa:exact": "五十五歳",
+            "oa:prefix": "ただし、",
+            "oa:suffix": "以上の妻又は人事院規則で定める障害の状態にある妻"
+          },
+          {
+            "@type": "oa:TextPositionSelector",
+            "oa:start": 4,
+            "oa:end": 8
+          }
+        ]
+      }
+    },
+    {
+      "@id": "https://driedsandwich.github.io/jp-law-ages/2027-01-01/law/326AC0000000191#a17-p4-i1-n1",
+      "@type": [
+        "ns:AgeCondition",
+        "oa:Annotation"
+      ],
+      "schema:isPartOf": {
+        "@id": "https://driedsandwich.github.io/jp-law-ages/2027-01-01/law/326AC0000000191#legislation"
+      },
+      "schema:identifier": 397,
+      "schema:position": 1,
+      "ns:article": "17",
+      "ns:paragraph": "4",
+      "ns:item": "1",
+      "ns:inTable": false,
+      "ns:years": 55,
+      "ns:months": 0,
+      "ns:fullAge": false,
+      "ns:relation": {
+        "@id": "https://driedsandwich.github.io/jp-law-ages/ns#reached"
+      },
+      "ns:exceptionInSentence": true,
+      "ns:aiWho": "当該妻",
+      "ns:aiFor": "所定の障害状態を除き、到達月の翌月から年金額を改定する",
+      "ns:checked": "agreed",
+      "ns:apiElement": "MainProvision-Article_17-Paragraph_4-Item_1",
+      "ns:sourceAnchor": "Mp-Ch_2-At_17-Pr_4-It_1",
+      "ns:readWithParent": {
+        "@list": [
+          "who",
+          "for"
+        ]
+      },
+      "dcterms:source": {
+        "@id": "https://laws.e-gov.go.jp/law/326AC0000000191/20261118_508AC0000000082#Mp-Ch_2-At_17-Pr_4-It_1"
+      },
+      "prov:wasDerivedFrom": {
+        "@id": "https://laws.e-gov.go.jp/api/2/law_data/326AC0000000191_20261118_508AC0000000082?elm=MainProvision-Article_17-Paragraph_4-Item_1"
+      },
+      "schema:duration": {
+        "@value": "P55Y",
+        "@type": "xsd:duration"
+      },
+      "oa:hasTarget": {
+        "@type": "oa:SpecificResource",
+        "oa:hasSource": {
+          "@type": "schema:CreativeWork",
+          "schema:text": {
+            "@value": "五十五歳に達したとき（第一項第一号の人事院規則で定める障害の状態にあるときを除く。）。",
+            "@language": "ja"
+          },
+          "dcterms:source": {
+            "@id": "https://laws.e-gov.go.jp/law/326AC0000000191/20261118_508AC0000000082#Mp-Ch_2-At_17-Pr_4-It_1"
+          }
+        },
+        "oa:hasSelector": [
+          {
+            "@type": "oa:TextQuoteSelector",
+            "oa:exact": "五十五歳",
+            "oa:suffix": "に達したとき（第一項第一号の人事院規則で定める障"
+          },
+          {
+            "@type": "oa:TextPositionSelector",
+            "oa:start": 0,
+            "oa:end": 4
+          }
+        ]
+      }
+    },
+    {
+      "@id": "https://driedsandwich.github.io/jp-law-ages/2027-01-01/law/326AC0000000191#a17-p4-i2-n1",
+      "@type": [
+        "ns:AgeCondition",
+        "oa:Annotation"
+      ],
+      "schema:isPartOf": {
+        "@id": "https://driedsandwich.github.io/jp-law-ages/2027-01-01/law/326AC0000000191#legislation"
+      },
+      "schema:identifier": 398,
+      "schema:position": 1,
+      "ns:article": "17",
+      "ns:paragraph": "4",
+      "ns:item": "2",
+      "ns:inTable": false,
+      "ns:years": 55,
+      "ns:months": 0,
+      "ns:fullAge": false,
+      "ns:relation": {
+        "@id": "https://driedsandwich.github.io/jp-law-ages/ns#atLeast"
+      },
+      "ns:exceptionInSentence": true,
+      "ns:aiWho": "当該妻",
+      "ns:aiFor": "障害の状態になり又はなくなったときからの除外",
+      "ns:checked": "agreed",
+      "ns:apiElement": "MainProvision-Article_17-Paragraph_4-Item_2",
+      "ns:sourceAnchor": "Mp-Ch_2-At_17-Pr_4-It_2",
+      "ns:readWithParent": {
+        "@list": [
+          "who"
+        ]
+      },
+      "dcterms:source": {
+        "@id": "https://laws.e-gov.go.jp/law/326AC0000000191/20261118_508AC0000000082#Mp-Ch_2-At_17-Pr_4-It_2"
+      },
+      "prov:wasDerivedFrom": {
+        "@id": "https://laws.e-gov.go.jp/api/2/law_data/326AC0000000191_20261118_508AC0000000082?elm=MainProvision-Article_17-Paragraph_4-Item_2"
+      },
+      "schema:duration": {
+        "@value": "P55Y",
+        "@type": "xsd:duration"
+      },
+      "oa:hasTarget": {
+        "@type": "oa:SpecificResource",
+        "oa:hasSource": {
+          "@type": "schema:CreativeWork",
+          "schema:text": {
+            "@value": "第一項第一号の人事院規則で定める障害の状態になり、又はその事情がなくなつたとき（五十五歳以上であるときを除く。）。",
+            "@language": "ja"
+          },
+          "dcterms:source": {
+            "@id": "https://laws.e-gov.go.jp/law/326AC0000000191/20261118_508AC0000000082#Mp-Ch_2-At_17-Pr_4-It_2"
+          }
+        },
+        "oa:hasSelector": [
+          {
+            "@type": "oa:TextQuoteSelector",
+            "oa:exact": "五十五歳",
+            "oa:prefix": "障害の状態になり、又はその事情がなくなつたとき（",
+            "oa:suffix": "以上であるときを除く。）。"
+          },
+          {
+            "@type": "oa:TextPositionSelector",
+            "oa:start": 40,
+            "oa:end": 44
+          }
+        ]
+      }
+    },
+    {
+      "@id": "https://driedsandwich.github.io/jp-law-ages/2027-01-01/law/326AC0000000191#a17_2-p1-i5-n1",
+      "@type": [
+        "ns:AgeCondition",
+        "oa:Annotation"
+      ],
+      "schema:isPartOf": {
+        "@id": "https://driedsandwich.github.io/jp-law-ages/2027-01-01/law/326AC0000000191#legislation"
+      },
+      "schema:identifier": 399,
+      "schema:position": 1,
+      "ns:article": "17_2",
+      "ns:paragraph": "1",
+      "ns:item": "5",
+      "ns:inTable": false,
+      "ns:years": 18,
+      "ns:months": 0,
+      "ns:fullAge": false,
+      "ns:relation": {
+        "@id": "https://driedsandwich.github.io/jp-law-ages/ns#fiscalYearEndAfterReaching"
+      },
+      "ns:exceptionInSentence": true,
+      "ns:aiWho": "子、孫又は兄弟姉妹",
+      "ns:aiFor": "遺族補償年金を受ける権利の消滅時期",
+      "ns:checked": "agreed",
+      "ns:apiElement": "MainProvision-Article_17_2-Paragraph_1-Item_5",
+      "ns:sourceAnchor": "Mp-Ch_2-At_17_2-Pr_1-It_5",
+      "ns:readWithParent": {
+        "@list": [
+          "for"
+        ]
+      },
+      "dcterms:source": {
+        "@id": "https://laws.e-gov.go.jp/law/326AC0000000191/20261118_508AC0000000082#Mp-Ch_2-At_17_2-Pr_1-It_5"
+      },
+      "prov:wasDerivedFrom": {
+        "@id": "https://laws.e-gov.go.jp/api/2/law_data/326AC0000000191_20261118_508AC0000000082?elm=MainProvision-Article_17_2-Paragraph_1-Item_5"
+      },
+      "schema:duration": {
+        "@value": "P18Y",
+        "@type": "xsd:duration"
+      },
+      "oa:hasTarget": {
+        "@type": "oa:SpecificResource",
+        "oa:hasSource": {
+          "@type": "schema:CreativeWork",
+          "schema:text": {
+            "@value": "子、孫又は兄弟姉妹については、十八歳に達した日以後の最初の三月三十一日が終了したとき（職員の死亡の時から引き続き第十六条第一項第四号の人事院規則で定める障害の状態にあるときを除く。）。",
+            "@language": "ja"
+          },
+          "dcterms:source": {
+            "@id": "https://laws.e-gov.go.jp/law/326AC0000000191/20261118_508AC0000000082#Mp-Ch_2-At_17_2-Pr_1-It_5"
+          }
+        },
+        "oa:hasSelector": [
+          {
+            "@type": "oa:TextQuoteSelector",
+            "oa:exact": "十八歳",
+            "oa:prefix": "子、孫又は兄弟姉妹については、",
+            "oa:suffix": "に達した日以後の最初の三月三十一日が終了したとき"
+          },
+          {
+            "@type": "oa:TextPositionSelector",
+            "oa:start": 15,
+            "oa:end": 18
+          }
+        ]
+      }
+    },
+    {
+      "@id": "https://driedsandwich.github.io/jp-law-ages/2027-01-01/law/326AC0000000191#a17_2-p1-i6-n1",
+      "@type": [
+        "ns:AgeCondition",
+        "oa:Annotation"
+      ],
+      "schema:isPartOf": {
+        "@id": "https://driedsandwich.github.io/jp-law-ages/2027-01-01/law/326AC0000000191#legislation"
+      },
+      "schema:identifier": 400,
+      "schema:position": 1,
+      "ns:article": "17_2",
+      "ns:paragraph": "1",
+      "ns:item": "6",
+      "ns:inTable": false,
+      "ns:years": 60,
+      "ns:months": 0,
+      "ns:fullAge": false,
+      "ns:relation": {
+        "@id": "https://driedsandwich.github.io/jp-law-ages/ns#atLeast"
+      },
+      "ns:exceptionInSentence": true,
+      "ns:aiWho": "夫、父母又は祖父母",
+      "ns:aiFor": "障害の事情がなくなつたときからの除外",
+      "ns:checked": "agreed",
+      "ns:apiElement": "MainProvision-Article_17_2-Paragraph_1-Item_6",
+      "ns:sourceAnchor": "Mp-Ch_2-At_17_2-Pr_1-It_6",
+      "dcterms:source": {
+        "@id": "https://laws.e-gov.go.jp/law/326AC0000000191/20261118_508AC0000000082#Mp-Ch_2-At_17_2-Pr_1-It_6"
+      },
+      "prov:wasDerivedFrom": {
+        "@id": "https://laws.e-gov.go.jp/api/2/law_data/326AC0000000191_20261118_508AC0000000082?elm=MainProvision-Article_17_2-Paragraph_1-Item_6"
+      },
+      "schema:duration": {
+        "@value": "P60Y",
+        "@type": "xsd:duration"
+      },
+      "oa:hasTarget": {
+        "@type": "oa:SpecificResource",
+        "oa:hasSource": {
+          "@type": "schema:CreativeWork",
+          "schema:text": {
+            "@value": "第十六条第一項第四号の人事院規則で定める障害の状態にある夫、子、父母、孫、祖父母又は兄弟姉妹については、その事情がなくなつたとき（夫、父母又は祖父母については、職員の死亡の当時六十歳以上であつたとき、子又は孫については、十八歳に達する日以後の最初の三月三十一日までの間にあるとき、兄弟姉妹については、十八歳に達する日以後の最初の三月三十一日までの間にあるか又は職員の死亡の当時六十歳以上であつたときを除く。）。",
+            "@language": "ja"
+          },
+          "dcterms:source": {
+            "@id": "https://laws.e-gov.go.jp/law/326AC0000000191/20261118_508AC0000000082#Mp-Ch_2-At_17_2-Pr_1-It_6"
+          }
+        },
+        "oa:hasSelector": [
+          {
+            "@type": "oa:TextQuoteSelector",
+            "oa:exact": "六十歳",
+            "oa:prefix": "（夫、父母又は祖父母については、職員の死亡の当時",
+            "oa:suffix": "以上であつたとき、子又は孫については、十八歳に達"
+          },
+          {
+            "@type": "oa:TextPositionSelector",
+            "oa:start": 88,
+            "oa:end": 91
+          }
+        ]
+      }
+    },
+    {
+      "@id": "https://driedsandwich.github.io/jp-law-ages/2027-01-01/law/326AC0000000191#a17_2-p1-i6-n2",
+      "@type": [
+        "ns:AgeCondition",
+        "oa:Annotation"
+      ],
+      "schema:isPartOf": {
+        "@id": "https://driedsandwich.github.io/jp-law-ages/2027-01-01/law/326AC0000000191#legislation"
+      },
+      "schema:identifier": 401,
+      "schema:position": 2,
+      "ns:article": "17_2",
+      "ns:paragraph": "1",
+      "ns:item": "6",
+      "ns:inTable": false,
+      "ns:years": 18,
+      "ns:months": 0,
+      "ns:fullAge": false,
+      "ns:relation": {
+        "@id": "https://driedsandwich.github.io/jp-law-ages/ns#fiscalYearEndAfterReaching"
+      },
+      "ns:exceptionInSentence": true,
+      "ns:aiWho": "子又は孫",
+      "ns:aiFor": "障害の事情がなくなつたときからの除外",
+      "ns:checked": "agreed",
+      "ns:apiElement": "MainProvision-Article_17_2-Paragraph_1-Item_6",
+      "ns:sourceAnchor": "Mp-Ch_2-At_17_2-Pr_1-It_6",
+      "dcterms:source": {
+        "@id": "https://laws.e-gov.go.jp/law/326AC0000000191/20261118_508AC0000000082#Mp-Ch_2-At_17_2-Pr_1-It_6"
+      },
+      "prov:wasDerivedFrom": {
+        "@id": "https://laws.e-gov.go.jp/api/2/law_data/326AC0000000191_20261118_508AC0000000082?elm=MainProvision-Article_17_2-Paragraph_1-Item_6"
+      },
+      "schema:duration": {
+        "@value": "P18Y",
+        "@type": "xsd:duration"
+      },
+      "oa:hasTarget": {
+        "@type": "oa:SpecificResource",
+        "oa:hasSource": {
+          "@type": "schema:CreativeWork",
+          "schema:text": {
+            "@value": "第十六条第一項第四号の人事院規則で定める障害の状態にある夫、子、父母、孫、祖父母又は兄弟姉妹については、その事情がなくなつたとき（夫、父母又は祖父母については、職員の死亡の当時六十歳以上であつたとき、子又は孫については、十八歳に達する日以後の最初の三月三十一日までの間にあるとき、兄弟姉妹については、十八歳に達する日以後の最初の三月三十一日までの間にあるか又は職員の死亡の当時六十歳以上であつたときを除く。）。",
+            "@language": "ja"
+          },
+          "dcterms:source": {
+            "@id": "https://laws.e-gov.go.jp/law/326AC0000000191/20261118_508AC0000000082#Mp-Ch_2-At_17_2-Pr_1-It_6"
+          }
+        },
+        "oa:hasSelector": [
+          {
+            "@type": "oa:TextQuoteSelector",
+            "oa:exact": "十八歳",
+            "oa:prefix": "当時六十歳以上であつたとき、子又は孫については、",
+            "oa:suffix": "に達する日以後の最初の三月三十一日までの間にある"
+          },
+          {
+            "@type": "oa:TextPositionSelector",
+            "oa:start": 110,
+            "oa:end": 113
+          }
+        ]
+      }
+    },
+    {
+      "@id": "https://driedsandwich.github.io/jp-law-ages/2027-01-01/law/326AC0000000191#a17_2-p1-i6-n3",
+      "@type": [
+        "ns:AgeCondition",
+        "oa:Annotation"
+      ],
+      "schema:isPartOf": {
+        "@id": "https://driedsandwich.github.io/jp-law-ages/2027-01-01/law/326AC0000000191#legislation"
+      },
+      "schema:identifier": 402,
+      "schema:position": 3,
+      "ns:article": "17_2",
+      "ns:paragraph": "1",
+      "ns:item": "6",
+      "ns:inTable": false,
+      "ns:years": 18,
+      "ns:months": 0,
+      "ns:fullAge": false,
+      "ns:relation": {
+        "@id": "https://driedsandwich.github.io/jp-law-ages/ns#fiscalYearEndAfterReaching"
+      },
+      "ns:exceptionInSentence": true,
+      "ns:aiWho": "兄弟姉妹",
+      "ns:aiFor": "障害の事情がなくなつたときからの除外",
+      "ns:checked": "agreed",
+      "ns:apiElement": "MainProvision-Article_17_2-Paragraph_1-Item_6",
+      "ns:sourceAnchor": "Mp-Ch_2-At_17_2-Pr_1-It_6",
+      "dcterms:source": {
+        "@id": "https://laws.e-gov.go.jp/law/326AC0000000191/20261118_508AC0000000082#Mp-Ch_2-At_17_2-Pr_1-It_6"
+      },
+      "prov:wasDerivedFrom": {
+        "@id": "https://laws.e-gov.go.jp/api/2/law_data/326AC0000000191_20261118_508AC0000000082?elm=MainProvision-Article_17_2-Paragraph_1-Item_6"
+      },
+      "schema:duration": {
+        "@value": "P18Y",
+        "@type": "xsd:duration"
+      },
+      "oa:hasTarget": {
+        "@type": "oa:SpecificResource",
+        "oa:hasSource": {
+          "@type": "schema:CreativeWork",
+          "schema:text": {
+            "@value": "第十六条第一項第四号の人事院規則で定める障害の状態にある夫、子、父母、孫、祖父母又は兄弟姉妹については、その事情がなくなつたとき（夫、父母又は祖父母については、職員の死亡の当時六十歳以上であつたとき、子又は孫については、十八歳に達する日以後の最初の三月三十一日までの間にあるとき、兄弟姉妹については、十八歳に達する日以後の最初の三月三十一日までの間にあるか又は職員の死亡の当時六十歳以上であつたときを除く。）。",
+            "@language": "ja"
+          },
+          "dcterms:source": {
+            "@id": "https://laws.e-gov.go.jp/law/326AC0000000191/20261118_508AC0000000082#Mp-Ch_2-At_17_2-Pr_1-It_6"
+          }
+        },
+        "oa:hasSelector": [
+          {
+            "@type": "oa:TextQuoteSelector",
+            "oa:exact": "十八歳",
+            "oa:prefix": "三十一日までの間にあるとき、兄弟姉妹については、",
+            "oa:suffix": "に達する日以後の最初の三月三十一日までの間にある"
+          },
+          {
+            "@type": "oa:TextPositionSelector",
+            "oa:start": 150,
+            "oa:end": 153
+          }
+        ]
+      }
+    },
+    {
+      "@id": "https://driedsandwich.github.io/jp-law-ages/2027-01-01/law/326AC0000000191#a17_2-p1-i6-n4",
+      "@type": [
+        "ns:AgeCondition",
+        "oa:Annotation"
+      ],
+      "schema:isPartOf": {
+        "@id": "https://driedsandwich.github.io/jp-law-ages/2027-01-01/law/326AC0000000191#legislation"
+      },
+      "schema:identifier": 403,
+      "schema:position": 4,
+      "ns:article": "17_2",
+      "ns:paragraph": "1",
+      "ns:item": "6",
+      "ns:inTable": false,
+      "ns:years": 60,
+      "ns:months": 0,
+      "ns:fullAge": false,
+      "ns:relation": {
+        "@id": "https://driedsandwich.github.io/jp-law-ages/ns#atLeast"
+      },
+      "ns:exceptionInSentence": true,
+      "ns:aiWho": "兄弟姉妹",
+      "ns:aiFor": "障害の事情がなくなつたときからの除外",
+      "ns:checked": "agreed",
+      "ns:apiElement": "MainProvision-Article_17_2-Paragraph_1-Item_6",
+      "ns:sourceAnchor": "Mp-Ch_2-At_17_2-Pr_1-It_6",
+      "dcterms:source": {
+        "@id": "https://laws.e-gov.go.jp/law/326AC0000000191/20261118_508AC0000000082#Mp-Ch_2-At_17_2-Pr_1-It_6"
+      },
+      "prov:wasDerivedFrom": {
+        "@id": "https://laws.e-gov.go.jp/api/2/law_data/326AC0000000191_20261118_508AC0000000082?elm=MainProvision-Article_17_2-Paragraph_1-Item_6"
+      },
+      "schema:duration": {
+        "@value": "P60Y",
+        "@type": "xsd:duration"
+      },
+      "oa:hasTarget": {
+        "@type": "oa:SpecificResource",
+        "oa:hasSource": {
+          "@type": "schema:CreativeWork",
+          "schema:text": {
+            "@value": "第十六条第一項第四号の人事院規則で定める障害の状態にある夫、子、父母、孫、祖父母又は兄弟姉妹については、その事情がなくなつたとき（夫、父母又は祖父母については、職員の死亡の当時六十歳以上であつたとき、子又は孫については、十八歳に達する日以後の最初の三月三十一日までの間にあるとき、兄弟姉妹については、十八歳に達する日以後の最初の三月三十一日までの間にあるか又は職員の死亡の当時六十歳以上であつたときを除く。）。",
+            "@language": "ja"
+          },
+          "dcterms:source": {
+            "@id": "https://laws.e-gov.go.jp/law/326AC0000000191/20261118_508AC0000000082#Mp-Ch_2-At_17_2-Pr_1-It_6"
+          }
+        },
+        "oa:hasSelector": [
+          {
+            "@type": "oa:TextQuoteSelector",
+            "oa:exact": "六十歳",
+            "oa:prefix": "三月三十一日までの間にあるか又は職員の死亡の当時",
+            "oa:suffix": "以上であつたときを除く。）。"
+          },
+          {
+            "@type": "oa:TextPositionSelector",
+            "oa:start": 188,
+            "oa:end": 191
+          }
+        ]
+      }
+    }
+  ]
+}

@@ -1,0 +1,3246 @@
+{
+  "@context": {
+    "schema": "https://schema.org/",
+    "dcterms": "http://purl.org/dc/terms/",
+    "dcat": "http://www.w3.org/ns/dcat#",
+    "prov": "http://www.w3.org/ns/prov#",
+    "oa": "http://www.w3.org/ns/oa#",
+    "skos": "http://www.w3.org/2004/02/skos/core#",
+    "eli": "http://data.europa.eu/eli/ontology#",
+    "rdf": "http://www.w3.org/1999/02/22-rdf-syntax-ns#",
+    "rdfs": "http://www.w3.org/2000/01/rdf-schema#",
+    "xsd": "http://www.w3.org/2001/XMLSchema#",
+    "sh": "http://www.w3.org/ns/shacl#",
+    "ns": "https://driedsandwich.github.io/jp-law-ages/ns#"
+  },
+  "@graph": [
+    {
+      "@id": "https://driedsandwich.github.io/jp-law-ages/2027-01-01/law/329AC0000000115",
+      "@type": "schema:WebPage",
+      "dcterms:source": {
+        "@id": "https://laws.e-gov.go.jp/"
+      },
+      "dcterms:license": {
+        "@id": "https://creativecommons.org/licenses/by/4.0/"
+      },
+      "dcterms:rights": [
+        {
+          "@value": "出典：e-Gov 法令検索（https://laws.e-gov.go.jp/）の法令データ、公共データ利用規約（第1.0版）。条文から年齢の条件を取り出して加工したのは、この作品の作者です。",
+          "@language": "ja"
+        },
+        {
+          "@value": "データは CC BY 4.0（https://creativecommons.org/licenses/by/4.0/）。",
+          "@language": "ja"
+        },
+        {
+          "@value": "プログラムは MIT。",
+          "@language": "ja"
+        }
+      ],
+      "dcterms:description": {
+        "@value": "法律の本則だけ。附則・別表・政令・省令・「成年」のように歳の字を使わない書き方は入っていない。",
+        "@language": "ja"
+      },
+      "schema:name": {
+        "@value": "厚生年金保険法",
+        "@language": "ja"
+      },
+      "schema:mainEntity": {
+        "@id": "https://driedsandwich.github.io/jp-law-ages/2027-01-01/law/329AC0000000115#legislation"
+      }
+    },
+    {
+      "@id": "https://driedsandwich.github.io/jp-law-ages/2027-01-01/law/329AC0000000115#legislation",
+      "@type": "schema:Legislation",
+      "schema:legislationIdentifier": "329AC0000000115",
+      "schema:url": {
+        "@id": "https://driedsandwich.github.io/jp-law-ages/2027-01-01/law/329AC0000000115"
+      },
+      "schema:name": {
+        "@value": "厚生年金保険法",
+        "@language": "ja"
+      },
+      "schema:identifier": "昭和二十九年法律第百十五号",
+      "schema:version": "329AC0000000115_20261201_507AC0000000074",
+      "eli:first_date_entry_in_force": {
+        "@value": "2026-12-01",
+        "@type": "xsd:date"
+      }
+    },
+    {
+      "@id": "https://driedsandwich.github.io/jp-law-ages/2027-01-01/law/329AC0000000115.json",
+      "@type": "dcat:Distribution",
+      "dcterms:source": {
+        "@id": "https://laws.e-gov.go.jp/"
+      },
+      "dcterms:license": {
+        "@id": "https://creativecommons.org/licenses/by/4.0/"
+      },
+      "dcterms:rights": [
+        {
+          "@value": "出典：e-Gov 法令検索（https://laws.e-gov.go.jp/）の法令データ、公共データ利用規約（第1.0版）。条文から年齢の条件を取り出して加工したのは、この作品の作者です。",
+          "@language": "ja"
+        },
+        {
+          "@value": "データは CC BY 4.0（https://creativecommons.org/licenses/by/4.0/）。",
+          "@language": "ja"
+        },
+        {
+          "@value": "プログラムは MIT。",
+          "@language": "ja"
+        }
+      ],
+      "dcterms:description": {
+        "@value": "法律の本則だけ。附則・別表・政令・省令・「成年」のように歳の字を使わない書き方は入っていない。",
+        "@language": "ja"
+      },
+      "dcterms:title": {
+        "@value": "JSON",
+        "@language": "ja"
+      },
+      "dcat:downloadURL": {
+        "@id": "https://driedsandwich.github.io/jp-law-ages/2027-01-01/law/329AC0000000115.json"
+      },
+      "dcat:mediaType": {
+        "@id": "https://www.iana.org/assignments/media-types/application/json"
+      }
+    },
+    {
+      "@id": "https://driedsandwich.github.io/jp-law-ages/2027-01-01/law/329AC0000000115.jsonld",
+      "@type": "dcat:Distribution",
+      "dcterms:source": {
+        "@id": "https://laws.e-gov.go.jp/"
+      },
+      "dcterms:license": {
+        "@id": "https://creativecommons.org/licenses/by/4.0/"
+      },
+      "dcterms:rights": [
+        {
+          "@value": "出典：e-Gov 法令検索（https://laws.e-gov.go.jp/）の法令データ、公共データ利用規約（第1.0版）。条文から年齢の条件を取り出して加工したのは、この作品の作者です。",
+          "@language": "ja"
+        },
+        {
+          "@value": "データは CC BY 4.0（https://creativecommons.org/licenses/by/4.0/）。",
+          "@language": "ja"
+        },
+        {
+          "@value": "プログラムは MIT。",
+          "@language": "ja"
+        }
+      ],
+      "dcterms:description": {
+        "@value": "法律の本則だけ。附則・別表・政令・省令・「成年」のように歳の字を使わない書き方は入っていない。",
+        "@language": "ja"
+      },
+      "dcterms:title": {
+        "@value": "JSON-LD",
+        "@language": "ja"
+      },
+      "dcat:downloadURL": {
+        "@id": "https://driedsandwich.github.io/jp-law-ages/2027-01-01/law/329AC0000000115.jsonld"
+      },
+      "dcat:mediaType": {
+        "@id": "https://www.iana.org/assignments/media-types/application/ld+json"
+      }
+    },
+    {
+      "@id": "https://driedsandwich.github.io/jp-law-ages/2027-01-01/law/329AC0000000115.ttl",
+      "@type": "dcat:Distribution",
+      "dcterms:source": {
+        "@id": "https://laws.e-gov.go.jp/"
+      },
+      "dcterms:license": {
+        "@id": "https://creativecommons.org/licenses/by/4.0/"
+      },
+      "dcterms:rights": [
+        {
+          "@value": "出典：e-Gov 法令検索（https://laws.e-gov.go.jp/）の法令データ、公共データ利用規約（第1.0版）。条文から年齢の条件を取り出して加工したのは、この作品の作者です。",
+          "@language": "ja"
+        },
+        {
+          "@value": "データは CC BY 4.0（https://creativecommons.org/licenses/by/4.0/）。",
+          "@language": "ja"
+        },
+        {
+          "@value": "プログラムは MIT。",
+          "@language": "ja"
+        }
+      ],
+      "dcterms:description": {
+        "@value": "法律の本則だけ。附則・別表・政令・省令・「成年」のように歳の字を使わない書き方は入っていない。",
+        "@language": "ja"
+      },
+      "dcterms:title": {
+        "@value": "Turtle",
+        "@language": "ja"
+      },
+      "dcat:downloadURL": {
+        "@id": "https://driedsandwich.github.io/jp-law-ages/2027-01-01/law/329AC0000000115.ttl"
+      },
+      "dcat:mediaType": {
+        "@id": "https://www.iana.org/assignments/media-types/text/turtle"
+      }
+    },
+    {
+      "@id": "https://driedsandwich.github.io/jp-law-ages/ns#relations",
+      "@type": "skos:ConceptScheme",
+      "skos:prefLabel": {
+        "@value": "比べ方",
+        "@language": "ja"
+      },
+      "skos:definition": {
+        "@value": "比べ方は条文の文言の型による分類です。誕生日の前日に年齢に達するかなど、法的な当てはめはしていません。",
+        "@language": "ja"
+      }
+    },
+    {
+      "@id": "https://driedsandwich.github.io/jp-law-ages/ns#lessThan",
+      "@type": "skos:Concept",
+      "skos:prefLabel": {
+        "@value": "未満・満たない",
+        "@language": "ja"
+      },
+      "skos:notation": "lessThan",
+      "skos:inScheme": {
+        "@id": "https://driedsandwich.github.io/jp-law-ages/ns#relations"
+      }
+    },
+    {
+      "@id": "https://driedsandwich.github.io/jp-law-ages/ns#atLeast",
+      "@type": "skos:Concept",
+      "skos:prefLabel": {
+        "@value": "以上",
+        "@language": "ja"
+      },
+      "skos:notation": "atLeast",
+      "skos:inScheme": {
+        "@id": "https://driedsandwich.github.io/jp-law-ages/ns#relations"
+      }
+    },
+    {
+      "@id": "https://driedsandwich.github.io/jp-law-ages/ns#reached",
+      "@type": "skos:Concept",
+      "skos:prefLabel": {
+        "@value": "達した・達するまで",
+        "@language": "ja"
+      },
+      "skos:notation": "reached",
+      "skos:inScheme": {
+        "@id": "https://driedsandwich.github.io/jp-law-ages/ns#relations"
+      }
+    },
+    {
+      "@id": "https://driedsandwich.github.io/jp-law-ages/ns#fiscalYearEndAfterReaching",
+      "@type": "skos:Concept",
+      "skos:prefLabel": {
+        "@value": "達した日より後の最初の三月三十一日まで",
+        "@language": "ja"
+      },
+      "skos:notation": "fiscalYearEndAfterReaching",
+      "skos:inScheme": {
+        "@id": "https://driedsandwich.github.io/jp-law-ages/ns#relations"
+      }
+    },
+    {
+      "@id": "https://driedsandwich.github.io/jp-law-ages/ns#turning",
+      "@type": "skos:Concept",
+      "skos:prefLabel": {
+        "@value": "その年のうちに達する",
+        "@language": "ja"
+      },
+      "skos:notation": "turning",
+      "skos:inScheme": {
+        "@id": "https://driedsandwich.github.io/jp-law-ages/ns#relations"
+      }
+    },
+    {
+      "@id": "https://driedsandwich.github.io/jp-law-ages/ns#atMost",
+      "@type": "skos:Concept",
+      "skos:prefLabel": {
+        "@value": "以下",
+        "@language": "ja"
+      },
+      "skos:notation": "atMost",
+      "skos:inScheme": {
+        "@id": "https://driedsandwich.github.io/jp-law-ages/ns#relations"
+      }
+    },
+    {
+      "@id": "https://driedsandwich.github.io/jp-law-ages/ns#exact",
+      "@type": "skos:Concept",
+      "skos:prefLabel": {
+        "@value": "ちょうど",
+        "@language": "ja"
+      },
+      "skos:notation": "exact",
+      "skos:inScheme": {
+        "@id": "https://driedsandwich.github.io/jp-law-ages/ns#relations"
+      }
+    },
+    {
+      "@id": "https://driedsandwich.github.io/jp-law-ages/ns#moreThan",
+      "@type": "skos:Concept",
+      "skos:prefLabel": {
+        "@value": "超える",
+        "@language": "ja"
+      },
+      "skos:notation": "moreThan",
+      "skos:inScheme": {
+        "@id": "https://driedsandwich.github.io/jp-law-ages/ns#relations"
+      }
+    },
+    {
+      "@id": "https://driedsandwich.github.io/jp-law-ages/ns#upTo",
+      "@type": "skos:Concept",
+      "skos:prefLabel": {
+        "@value": "まで",
+        "@language": "ja"
+      },
+      "skos:notation": "upTo",
+      "skos:inScheme": {
+        "@id": "https://driedsandwich.github.io/jp-law-ages/ns#relations"
+      }
+    },
+    {
+      "@id": "https://driedsandwich.github.io/jp-law-ages/ns#unclassified",
+      "@type": "skos:Concept",
+      "skos:prefLabel": {
+        "@value": "決められない",
+        "@language": "ja"
+      },
+      "skos:notation": "unclassified",
+      "skos:inScheme": {
+        "@id": "https://driedsandwich.github.io/jp-law-ages/ns#relations"
+      }
+    },
+    {
+      "@id": "https://driedsandwich.github.io/jp-law-ages/2027-01-01/law/329AC0000000115#a9-p1-n1",
+      "@type": [
+        "ns:AgeCondition",
+        "oa:Annotation"
+      ],
+      "schema:isPartOf": {
+        "@id": "https://driedsandwich.github.io/jp-law-ages/2027-01-01/law/329AC0000000115#legislation"
+      },
+      "schema:identifier": 466,
+      "schema:position": 1,
+      "ns:article": "9",
+      "ns:paragraph": "1",
+      "ns:inTable": false,
+      "ns:years": 70,
+      "ns:months": 0,
+      "ns:fullAge": false,
+      "ns:relation": {
+        "@id": "https://driedsandwich.github.io/jp-law-ages/ns#lessThan"
+      },
+      "ns:exceptionInSentence": false,
+      "ns:aiWho": "適用事業所に使用される者",
+      "ns:aiFor": "厚生年金保険の被保険者とする",
+      "ns:checked": "agreed",
+      "ns:apiElement": "MainProvision-Article_9-Paragraph_1",
+      "ns:sourceAnchor": "Mp-Ch_2-Se_1-At_9-Pr_1",
+      "dcterms:source": {
+        "@id": "https://laws.e-gov.go.jp/law/329AC0000000115/20261201_507AC0000000074#Mp-Ch_2-Se_1-At_9-Pr_1"
+      },
+      "prov:wasDerivedFrom": {
+        "@id": "https://laws.e-gov.go.jp/api/2/law_data/329AC0000000115_20261201_507AC0000000074?elm=MainProvision-Article_9-Paragraph_1"
+      },
+      "schema:duration": {
+        "@value": "P70Y",
+        "@type": "xsd:duration"
+      },
+      "oa:hasTarget": {
+        "@type": "oa:SpecificResource",
+        "oa:hasSource": {
+          "@type": "schema:CreativeWork",
+          "schema:text": {
+            "@value": "適用事業所に使用される七十歳未満の者は、厚生年金保険の被保険者とする。",
+            "@language": "ja"
+          },
+          "dcterms:source": {
+            "@id": "https://laws.e-gov.go.jp/law/329AC0000000115/20261201_507AC0000000074#Mp-Ch_2-Se_1-At_9-Pr_1"
+          }
+        },
+        "oa:hasSelector": [
+          {
+            "@type": "oa:TextQuoteSelector",
+            "oa:exact": "七十歳",
+            "oa:prefix": "適用事業所に使用される",
+            "oa:suffix": "未満の者は、厚生年金保険の被保険者とする。"
+          },
+          {
+            "@type": "oa:TextPositionSelector",
+            "oa:start": 11,
+            "oa:end": 14
+          }
+        ]
+      }
+    },
+    {
+      "@id": "https://driedsandwich.github.io/jp-law-ages/2027-01-01/law/329AC0000000115#a10-p1-n1",
+      "@type": [
+        "ns:AgeCondition",
+        "oa:Annotation"
+      ],
+      "schema:isPartOf": {
+        "@id": "https://driedsandwich.github.io/jp-law-ages/2027-01-01/law/329AC0000000115#legislation"
+      },
+      "schema:identifier": 467,
+      "schema:position": 1,
+      "ns:article": "10",
+      "ns:paragraph": "1",
+      "ns:inTable": false,
+      "ns:years": 70,
+      "ns:months": 0,
+      "ns:fullAge": false,
+      "ns:relation": {
+        "@id": "https://driedsandwich.github.io/jp-law-ages/ns#lessThan"
+      },
+      "ns:exceptionInSentence": false,
+      "ns:aiWho": "者",
+      "ns:aiFor": "認可を受けて厚生年金保険の被保険者となることができる",
+      "ns:checked": "agreed",
+      "ns:apiElement": "MainProvision-Article_10-Paragraph_1",
+      "ns:sourceAnchor": "Mp-Ch_2-Se_1-At_10-Pr_1",
+      "dcterms:source": {
+        "@id": "https://laws.e-gov.go.jp/law/329AC0000000115/20261201_507AC0000000074#Mp-Ch_2-Se_1-At_10-Pr_1"
+      },
+      "prov:wasDerivedFrom": {
+        "@id": "https://laws.e-gov.go.jp/api/2/law_data/329AC0000000115_20261201_507AC0000000074?elm=MainProvision-Article_10-Paragraph_1"
+      },
+      "schema:duration": {
+        "@value": "P70Y",
+        "@type": "xsd:duration"
+      },
+      "oa:hasTarget": {
+        "@type": "oa:SpecificResource",
+        "oa:hasSource": {
+          "@type": "schema:CreativeWork",
+          "schema:text": {
+            "@value": "適用事業所以外の事業所に使用される七十歳未満の者は、厚生労働大臣の認可を受けて、厚生年金保険の被保険者となることができる。",
+            "@language": "ja"
+          },
+          "dcterms:source": {
+            "@id": "https://laws.e-gov.go.jp/law/329AC0000000115/20261201_507AC0000000074#Mp-Ch_2-Se_1-At_10-Pr_1"
+          }
+        },
+        "oa:hasSelector": [
+          {
+            "@type": "oa:TextQuoteSelector",
+            "oa:exact": "七十歳",
+            "oa:prefix": "適用事業所以外の事業所に使用される",
+            "oa:suffix": "未満の者は、厚生労働大臣の認可を受けて、厚生年金"
+          },
+          {
+            "@type": "oa:TextPositionSelector",
+            "oa:start": 17,
+            "oa:end": 20
+          }
+        ]
+      }
+    },
+    {
+      "@id": "https://driedsandwich.github.io/jp-law-ages/2027-01-01/law/329AC0000000115#a14-p1-i5-n1",
+      "@type": [
+        "ns:AgeCondition",
+        "oa:Annotation"
+      ],
+      "schema:isPartOf": {
+        "@id": "https://driedsandwich.github.io/jp-law-ages/2027-01-01/law/329AC0000000115#legislation"
+      },
+      "schema:identifier": 468,
+      "schema:position": 1,
+      "ns:article": "14",
+      "ns:paragraph": "1",
+      "ns:item": "5",
+      "ns:inTable": false,
+      "ns:years": 70,
+      "ns:months": 0,
+      "ns:fullAge": false,
+      "ns:relation": {
+        "@id": "https://driedsandwich.github.io/jp-law-ages/ns#reached"
+      },
+      "ns:exceptionInSentence": false,
+      "ns:aiWho": "被保険者",
+      "ns:aiFor": "七十歳に達した日に被保険者資格を喪失する",
+      "ns:checked": "agreed",
+      "ns:apiElement": "MainProvision-Article_14-Paragraph_1-Item_5",
+      "ns:sourceAnchor": "Mp-Ch_2-Se_1-At_14-Pr_1-It_5",
+      "ns:readWithParent": {
+        "@list": [
+          "who",
+          "for"
+        ]
+      },
+      "dcterms:source": {
+        "@id": "https://laws.e-gov.go.jp/law/329AC0000000115/20261201_507AC0000000074#Mp-Ch_2-Se_1-At_14-Pr_1-It_5"
+      },
+      "prov:wasDerivedFrom": {
+        "@id": "https://laws.e-gov.go.jp/api/2/law_data/329AC0000000115_20261201_507AC0000000074?elm=MainProvision-Article_14-Paragraph_1-Item_5"
+      },
+      "schema:duration": {
+        "@value": "P70Y",
+        "@type": "xsd:duration"
+      },
+      "oa:hasTarget": {
+        "@type": "oa:SpecificResource",
+        "oa:hasSource": {
+          "@type": "schema:CreativeWork",
+          "schema:text": {
+            "@value": "七十歳に達したとき。",
+            "@language": "ja"
+          },
+          "dcterms:source": {
+            "@id": "https://laws.e-gov.go.jp/law/329AC0000000115/20261201_507AC0000000074#Mp-Ch_2-Se_1-At_14-Pr_1-It_5"
+          }
+        },
+        "oa:hasSelector": [
+          {
+            "@type": "oa:TextQuoteSelector",
+            "oa:exact": "七十歳",
+            "oa:suffix": "に達したとき。"
+          },
+          {
+            "@type": "oa:TextPositionSelector",
+            "oa:start": 0,
+            "oa:end": 3
+          }
+        ]
+      }
+    },
+    {
+      "@id": "https://driedsandwich.github.io/jp-law-ages/2027-01-01/law/329AC0000000115#a23_2-p1-n1",
+      "@type": [
+        "ns:AgeCondition",
+        "oa:Annotation"
+      ],
+      "schema:isPartOf": {
+        "@id": "https://driedsandwich.github.io/jp-law-ages/2027-01-01/law/329AC0000000115#legislation"
+      },
+      "schema:identifier": 469,
+      "schema:position": 1,
+      "ns:article": "23_2",
+      "ns:paragraph": "1",
+      "ns:inTable": false,
+      "ns:years": 3,
+      "ns:months": 0,
+      "ns:fullAge": false,
+      "ns:relation": {
+        "@id": "https://driedsandwich.github.io/jp-law-ages/ns#lessThan"
+      },
+      "ns:exceptionInSentence": true,
+      "ns:aiWho": "子",
+      "ns:aiFor": "育児休業等終了後の申出による標準報酬月額の改定",
+      "ns:checked": "agreed",
+      "ns:apiElement": "MainProvision-Article_23_2-Paragraph_1",
+      "ns:sourceAnchor": "Mp-Ch_2-Se_3-At_23_2-Pr_1",
+      "dcterms:source": {
+        "@id": "https://laws.e-gov.go.jp/law/329AC0000000115/20261201_507AC0000000074#Mp-Ch_2-Se_3-At_23_2-Pr_1"
+      },
+      "prov:wasDerivedFrom": {
+        "@id": "https://laws.e-gov.go.jp/api/2/law_data/329AC0000000115_20261201_507AC0000000074?elm=MainProvision-Article_23_2-Paragraph_1"
+      },
+      "schema:duration": {
+        "@value": "P3Y",
+        "@type": "xsd:duration"
+      },
+      "oa:hasTarget": {
+        "@type": "oa:SpecificResource",
+        "oa:hasSource": {
+          "@type": "schema:CreativeWork",
+          "schema:text": {
+            "@value": "実施機関は、育児休業、介護休業等育児又は家族介護を行う労働者の福祉に関する法律（平成三年法律第七十六号。以下この項において「育児・介護休業法」という。）第二条第一号に規定する育児休業若しくは育児・介護休業法第二十三条第二項の育児休業に関する制度に準ずる措置若しくは育児・介護休業法第二十四条第一項（第二号に係る部分に限る。）の規定により同項第二号に規定する育児休業に関する制度に準じて講ずる措置による休業、国会職員の育児休業等に関する法律（平成三年法律第百八号）第三条第一項の規定による育児休業、国家公務員の育児休業等に関する法律（平成三年法律第百九号）第三条第一項（同法第二十七条第一項及び裁判所職員臨時措置法（昭和二十六年法律第二百九十九号）（第七号に係る部分に限る。）において準用する場合を含む。）の規定による育児休業、地方公務員の育児休業等に関する法律（平成三年法律第百十号）第二条第一項の規定による育児休業又は裁判官の育児休業に関する法律（平成三年法律第百十一号）第二条第一項の規定による育児休業（以下「育児休業等」という。）を終了した被保険者が、当該育児休業等を終了した日（以下この条において「育児休業等終了日」という。）において育児・介護休業法第二条第一号に規定する子その他これに類する者として政令で定めるもの（第二十六条において「子」という。）であつて、当該育児休業等に係る三歳に満たないものを養育する場合において、その使用される事業所の事業主を経由して主務省令で定めるところにより実施機関に申出をしたときは、第二十一条の規定にかかわらず、育児休業等終了日の翌日が属する月以後三月間（育児休業等終了日の翌日において使用される事業所で継続して使用された期間に限るものとし、かつ、報酬支払の基礎となつた日数が十七日未満である月があるときは、その月を除く。）に受けた報酬の総額をその期間の月数で除して得た額を報酬月額として、標準報酬月額を改定する。",
+            "@language": "ja"
+          },
+          "dcterms:source": {
+            "@id": "https://laws.e-gov.go.jp/law/329AC0000000115/20261201_507AC0000000074#Mp-Ch_2-Se_3-At_23_2-Pr_1"
+          }
+        },
+        "oa:hasSelector": [
+          {
+            "@type": "oa:TextQuoteSelector",
+            "oa:exact": "三歳",
+            "oa:prefix": "て「子」という。）であつて、当該育児休業等に係る",
+            "oa:suffix": "に満たないものを養育する場合において、その使用さ"
+          },
+          {
+            "@type": "oa:TextPositionSelector",
+            "oa:start": 595,
+            "oa:end": 597
+          }
+        ]
+      }
+    },
+    {
+      "@id": "https://driedsandwich.github.io/jp-law-ages/2027-01-01/law/329AC0000000115#a26-p1-n1",
+      "@type": [
+        "ns:AgeCondition",
+        "oa:Annotation"
+      ],
+      "schema:isPartOf": {
+        "@id": "https://driedsandwich.github.io/jp-law-ages/2027-01-01/law/329AC0000000115#legislation"
+      },
+      "schema:identifier": 470,
+      "schema:position": 1,
+      "ns:article": "26",
+      "ns:paragraph": "1",
+      "ns:inTable": false,
+      "ns:years": 3,
+      "ns:months": 0,
+      "ns:fullAge": false,
+      "ns:relation": {
+        "@id": "https://driedsandwich.github.io/jp-law-ages/ns#lessThan"
+      },
+      "ns:exceptionInSentence": false,
+      "ns:aiWho": "子",
+      "ns:aiFor": "従前標準報酬月額を標準報酬月額とみなす措置の対象",
+      "ns:checked": "agreed",
+      "ns:apiElement": "MainProvision-Article_26-Paragraph_1",
+      "ns:sourceAnchor": "Mp-Ch_2-Se_3-At_26-Pr_1",
+      "dcterms:source": {
+        "@id": "https://laws.e-gov.go.jp/law/329AC0000000115/20261201_507AC0000000074#Mp-Ch_2-Se_3-At_26-Pr_1"
+      },
+      "prov:wasDerivedFrom": {
+        "@id": "https://laws.e-gov.go.jp/api/2/law_data/329AC0000000115_20261201_507AC0000000074?elm=MainProvision-Article_26-Paragraph_1"
+      },
+      "schema:duration": {
+        "@value": "P3Y",
+        "@type": "xsd:duration"
+      },
+      "oa:hasTarget": {
+        "@type": "oa:SpecificResource",
+        "oa:hasSource": {
+          "@type": "schema:CreativeWork",
+          "schema:text": {
+            "@value": "三歳に満たない子を養育し、又は養育していた被保険者又は被保険者であつた者が、主務省令で定めるところにより実施機関に申出（被保険者にあつては、その使用される事業所の事業主を経由して行うものとする。）をしたときは、当該子を養育することとなつた日（厚生労働省令で定める事実が生じた日にあつては、その日）の属する月から次の各号のいずれかに該当するに至つた日の翌日の属する月の前月までの各月のうち、その標準報酬月額が当該子を養育することとなつた日の属する月の前月（当該月において被保険者でない場合にあつては、当該月前一年以内における被保険者であつた月のうち直近の月。以下この条において「基準月」という。）の標準報酬月額（この項の規定により当該子以外の子に係る基準月の標準報酬月額が標準報酬月額とみなされている場合にあつては、当該みなされた基準月の標準報酬月額。以下この項において「従前標準報酬月額」という。）を下回る月（当該申出が行われた日の属する月前の月にあつては、当該申出が行われた日の属する月の前月までの二年間のうちにあるものに限る。）については、従前標準報酬月額を当該下回る月の第四十三条第一項に規定する平均標準報酬額の計算の基礎となる標準報酬月額とみなす。",
+            "@language": "ja"
+          },
+          "dcterms:source": {
+            "@id": "https://laws.e-gov.go.jp/law/329AC0000000115/20261201_507AC0000000074#Mp-Ch_2-Se_3-At_26-Pr_1"
+          }
+        },
+        "oa:hasSelector": [
+          {
+            "@type": "oa:TextQuoteSelector",
+            "oa:exact": "三歳",
+            "oa:suffix": "に満たない子を養育し、又は養育していた被保険者又"
+          },
+          {
+            "@type": "oa:TextPositionSelector",
+            "oa:start": 0,
+            "oa:end": 2
+          }
+        ]
+      }
+    },
+    {
+      "@id": "https://driedsandwich.github.io/jp-law-ages/2027-01-01/law/329AC0000000115#a26-p1-i1-n1",
+      "@type": [
+        "ns:AgeCondition",
+        "oa:Annotation"
+      ],
+      "schema:isPartOf": {
+        "@id": "https://driedsandwich.github.io/jp-law-ages/2027-01-01/law/329AC0000000115#legislation"
+      },
+      "schema:identifier": 471,
+      "schema:position": 1,
+      "ns:article": "26",
+      "ns:paragraph": "1",
+      "ns:item": "1",
+      "ns:inTable": false,
+      "ns:years": 3,
+      "ns:months": 0,
+      "ns:fullAge": false,
+      "ns:relation": {
+        "@id": "https://driedsandwich.github.io/jp-law-ages/ns#reached"
+      },
+      "ns:exceptionInSentence": false,
+      "ns:aiWho": "当該子",
+      "ns:aiFor": "標準報酬月額の特例の適用期間の終期",
+      "ns:checked": "agreed",
+      "ns:apiElement": "MainProvision-Article_26-Paragraph_1-Item_1",
+      "ns:sourceAnchor": "Mp-Ch_2-Se_3-At_26-Pr_1-It_1",
+      "ns:readWithParent": {
+        "@list": [
+          "for"
+        ]
+      },
+      "dcterms:source": {
+        "@id": "https://laws.e-gov.go.jp/law/329AC0000000115/20261201_507AC0000000074#Mp-Ch_2-Se_3-At_26-Pr_1-It_1"
+      },
+      "prov:wasDerivedFrom": {
+        "@id": "https://laws.e-gov.go.jp/api/2/law_data/329AC0000000115_20261201_507AC0000000074?elm=MainProvision-Article_26-Paragraph_1-Item_1"
+      },
+      "schema:duration": {
+        "@value": "P3Y",
+        "@type": "xsd:duration"
+      },
+      "oa:hasTarget": {
+        "@type": "oa:SpecificResource",
+        "oa:hasSource": {
+          "@type": "schema:CreativeWork",
+          "schema:text": {
+            "@value": "当該子が三歳に達したとき。",
+            "@language": "ja"
+          },
+          "dcterms:source": {
+            "@id": "https://laws.e-gov.go.jp/law/329AC0000000115/20261201_507AC0000000074#Mp-Ch_2-Se_3-At_26-Pr_1-It_1"
+          }
+        },
+        "oa:hasSelector": [
+          {
+            "@type": "oa:TextQuoteSelector",
+            "oa:exact": "三歳",
+            "oa:prefix": "当該子が",
+            "oa:suffix": "に達したとき。"
+          },
+          {
+            "@type": "oa:TextPositionSelector",
+            "oa:start": 4,
+            "oa:end": 6
+          }
+        ]
+      }
+    },
+    {
+      "@id": "https://driedsandwich.github.io/jp-law-ages/2027-01-01/law/329AC0000000115#a27-p1-n1",
+      "@type": [
+        "ns:AgeCondition",
+        "oa:Annotation"
+      ],
+      "schema:isPartOf": {
+        "@id": "https://driedsandwich.github.io/jp-law-ages/2027-01-01/law/329AC0000000115#legislation"
+      },
+      "schema:identifier": 472,
+      "schema:position": 1,
+      "ns:article": "27",
+      "ns:paragraph": "1",
+      "ns:inTable": false,
+      "ns:years": 70,
+      "ns:months": 0,
+      "ns:fullAge": false,
+      "ns:relation": {
+        "@id": "https://driedsandwich.github.io/jp-law-ages/ns#atLeast"
+      },
+      "ns:exceptionInSentence": false,
+      "ns:aiWho": "被保険者であつた者",
+      "ns:aiFor": "所定の要件に該当する者を届出の対象に含める",
+      "ns:checked": "agreed",
+      "ns:apiElement": "MainProvision-Article_27-Paragraph_1",
+      "ns:sourceAnchor": "Mp-Ch_2-Se_4-At_27-Pr_1",
+      "dcterms:source": {
+        "@id": "https://laws.e-gov.go.jp/law/329AC0000000115/20261201_507AC0000000074#Mp-Ch_2-Se_4-At_27-Pr_1"
+      },
+      "prov:wasDerivedFrom": {
+        "@id": "https://laws.e-gov.go.jp/api/2/law_data/329AC0000000115_20261201_507AC0000000074?elm=MainProvision-Article_27-Paragraph_1"
+      },
+      "schema:duration": {
+        "@value": "P70Y",
+        "@type": "xsd:duration"
+      },
+      "oa:hasTarget": {
+        "@type": "oa:SpecificResource",
+        "oa:hasSource": {
+          "@type": "schema:CreativeWork",
+          "schema:text": {
+            "@value": "適用事業所の事業主又は第十条第二項の同意をした事業主（第百条第一項及び第四項、第百二条第二項並びに第百三条を除き、以下単に「事業主」という。）は、厚生労働省令で定めるところにより、被保険者（被保険者であつた七十歳以上の者であつて当該適用事業所に使用されるものとして厚生労働省令で定める要件に該当するもの（以下「七十歳以上の使用される者」という。）を含む。）の資格の取得及び喪失（七十歳以上の使用される者にあつては、厚生労働省令で定める要件に該当するに至つた日及び当該要件に該当しなくなつた日）並びに報酬月額及び賞与額に関する事項を厚生労働大臣に届け出なければならない。",
+            "@language": "ja"
+          },
+          "dcterms:source": {
+            "@id": "https://laws.e-gov.go.jp/law/329AC0000000115/20261201_507AC0000000074#Mp-Ch_2-Se_4-At_27-Pr_1"
+          }
+        },
+        "oa:hasSelector": [
+          {
+            "@type": "oa:TextQuoteSelector",
+            "oa:exact": "七十歳",
+            "oa:prefix": "で定めるところにより、被保険者（被保険者であつた",
+            "oa:suffix": "以上の者であつて当該適用事業所に使用されるものと"
+          },
+          {
+            "@type": "oa:TextPositionSelector",
+            "oa:start": 103,
+            "oa:end": 106
+          }
+        ]
+      }
+    },
+    {
+      "@id": "https://driedsandwich.github.io/jp-law-ages/2027-01-01/law/329AC0000000115#a27-p1-n2",
+      "@type": [
+        "ns:AgeCondition",
+        "oa:Annotation"
+      ],
+      "schema:isPartOf": {
+        "@id": "https://driedsandwich.github.io/jp-law-ages/2027-01-01/law/329AC0000000115#legislation"
+      },
+      "schema:identifier": 473,
+      "schema:position": 2,
+      "ns:article": "27",
+      "ns:paragraph": "1",
+      "ns:inTable": false,
+      "ns:years": 70,
+      "ns:months": 0,
+      "ns:fullAge": false,
+      "ns:relation": {
+        "@id": "https://driedsandwich.github.io/jp-law-ages/ns#atLeast"
+      },
+      "ns:exceptionInSentence": false,
+      "ns:aiWho": "使用される者",
+      "ns:aiFor": "七十歳以上の使用される者の定義",
+      "ns:checked": "agreed",
+      "ns:apiElement": "MainProvision-Article_27-Paragraph_1",
+      "ns:sourceAnchor": "Mp-Ch_2-Se_4-At_27-Pr_1",
+      "dcterms:source": {
+        "@id": "https://laws.e-gov.go.jp/law/329AC0000000115/20261201_507AC0000000074#Mp-Ch_2-Se_4-At_27-Pr_1"
+      },
+      "prov:wasDerivedFrom": {
+        "@id": "https://laws.e-gov.go.jp/api/2/law_data/329AC0000000115_20261201_507AC0000000074?elm=MainProvision-Article_27-Paragraph_1"
+      },
+      "schema:duration": {
+        "@value": "P70Y",
+        "@type": "xsd:duration"
+      },
+      "oa:hasTarget": {
+        "@type": "oa:SpecificResource",
+        "oa:hasSource": {
+          "@type": "schema:CreativeWork",
+          "schema:text": {
+            "@value": "適用事業所の事業主又は第十条第二項の同意をした事業主（第百条第一項及び第四項、第百二条第二項並びに第百三条を除き、以下単に「事業主」という。）は、厚生労働省令で定めるところにより、被保険者（被保険者であつた七十歳以上の者であつて当該適用事業所に使用されるものとして厚生労働省令で定める要件に該当するもの（以下「七十歳以上の使用される者」という。）を含む。）の資格の取得及び喪失（七十歳以上の使用される者にあつては、厚生労働省令で定める要件に該当するに至つた日及び当該要件に該当しなくなつた日）並びに報酬月額及び賞与額に関する事項を厚生労働大臣に届け出なければならない。",
+            "@language": "ja"
+          },
+          "dcterms:source": {
+            "@id": "https://laws.e-gov.go.jp/law/329AC0000000115/20261201_507AC0000000074#Mp-Ch_2-Se_4-At_27-Pr_1"
+          }
+        },
+        "oa:hasSelector": [
+          {
+            "@type": "oa:TextQuoteSelector",
+            "oa:exact": "七十歳",
+            "oa:prefix": "て厚生労働省令で定める要件に該当するもの（以下「",
+            "oa:suffix": "以上の使用される者」という。）を含む。）の資格の"
+          },
+          {
+            "@type": "oa:TextPositionSelector",
+            "oa:start": 155,
+            "oa:end": 158
+          }
+        ]
+      }
+    },
+    {
+      "@id": "https://driedsandwich.github.io/jp-law-ages/2027-01-01/law/329AC0000000115#a27-p1-n3",
+      "@type": [
+        "ns:AgeCondition",
+        "oa:Annotation"
+      ],
+      "schema:isPartOf": {
+        "@id": "https://driedsandwich.github.io/jp-law-ages/2027-01-01/law/329AC0000000115#legislation"
+      },
+      "schema:identifier": 474,
+      "schema:position": 3,
+      "ns:article": "27",
+      "ns:paragraph": "1",
+      "ns:inTable": false,
+      "ns:years": 70,
+      "ns:months": 0,
+      "ns:fullAge": false,
+      "ns:relation": {
+        "@id": "https://driedsandwich.github.io/jp-law-ages/ns#atLeast"
+      },
+      "ns:exceptionInSentence": false,
+      "ns:aiWho": "使用される者",
+      "ns:aiFor": "所定の要件に該当した日と該当しなくなった日を届け出る",
+      "ns:checked": "agreed",
+      "ns:apiElement": "MainProvision-Article_27-Paragraph_1",
+      "ns:sourceAnchor": "Mp-Ch_2-Se_4-At_27-Pr_1",
+      "dcterms:source": {
+        "@id": "https://laws.e-gov.go.jp/law/329AC0000000115/20261201_507AC0000000074#Mp-Ch_2-Se_4-At_27-Pr_1"
+      },
+      "prov:wasDerivedFrom": {
+        "@id": "https://laws.e-gov.go.jp/api/2/law_data/329AC0000000115_20261201_507AC0000000074?elm=MainProvision-Article_27-Paragraph_1"
+      },
+      "schema:duration": {
+        "@value": "P70Y",
+        "@type": "xsd:duration"
+      },
+      "oa:hasTarget": {
+        "@type": "oa:SpecificResource",
+        "oa:hasSource": {
+          "@type": "schema:CreativeWork",
+          "schema:text": {
+            "@value": "適用事業所の事業主又は第十条第二項の同意をした事業主（第百条第一項及び第四項、第百二条第二項並びに第百三条を除き、以下単に「事業主」という。）は、厚生労働省令で定めるところにより、被保険者（被保険者であつた七十歳以上の者であつて当該適用事業所に使用されるものとして厚生労働省令で定める要件に該当するもの（以下「七十歳以上の使用される者」という。）を含む。）の資格の取得及び喪失（七十歳以上の使用される者にあつては、厚生労働省令で定める要件に該当するに至つた日及び当該要件に該当しなくなつた日）並びに報酬月額及び賞与額に関する事項を厚生労働大臣に届け出なければならない。",
+            "@language": "ja"
+          },
+          "dcterms:source": {
+            "@id": "https://laws.e-gov.go.jp/law/329AC0000000115/20261201_507AC0000000074#Mp-Ch_2-Se_4-At_27-Pr_1"
+          }
+        },
+        "oa:hasSelector": [
+          {
+            "@type": "oa:TextQuoteSelector",
+            "oa:exact": "七十歳",
+            "oa:prefix": "る者」という。）を含む。）の資格の取得及び喪失（",
+            "oa:suffix": "以上の使用される者にあつては、厚生労働省令で定め"
+          },
+          {
+            "@type": "oa:TextPositionSelector",
+            "oa:start": 189,
+            "oa:end": 192
+          }
+        ]
+      }
+    },
+    {
+      "@id": "https://driedsandwich.github.io/jp-law-ages/2027-01-01/law/329AC0000000115#a42-p1-i1-n1",
+      "@type": [
+        "ns:AgeCondition",
+        "oa:Annotation"
+      ],
+      "schema:isPartOf": {
+        "@id": "https://driedsandwich.github.io/jp-law-ages/2027-01-01/law/329AC0000000115#legislation"
+      },
+      "schema:identifier": 475,
+      "schema:position": 1,
+      "ns:article": "42",
+      "ns:paragraph": "1",
+      "ns:item": "1",
+      "ns:inTable": false,
+      "ns:years": 65,
+      "ns:months": 0,
+      "ns:fullAge": false,
+      "ns:relation": {
+        "@id": "https://driedsandwich.github.io/jp-law-ages/ns#atLeast"
+      },
+      "ns:exceptionInSentence": false,
+      "ns:aiWho": "被保険者期間を有する者",
+      "ns:aiFor": "老齢厚生年金の支給要件",
+      "ns:checked": "agreed",
+      "ns:apiElement": "MainProvision-Article_42-Paragraph_1-Item_1",
+      "ns:sourceAnchor": "Mp-Ch_3-Se_2-At_42-Pr_1-It_1",
+      "ns:readWithParent": {
+        "@list": [
+          "who",
+          "for"
+        ]
+      },
+      "dcterms:source": {
+        "@id": "https://laws.e-gov.go.jp/law/329AC0000000115/20261201_507AC0000000074#Mp-Ch_3-Se_2-At_42-Pr_1-It_1"
+      },
+      "prov:wasDerivedFrom": {
+        "@id": "https://laws.e-gov.go.jp/api/2/law_data/329AC0000000115_20261201_507AC0000000074?elm=MainProvision-Article_42-Paragraph_1-Item_1"
+      },
+      "schema:duration": {
+        "@value": "P65Y",
+        "@type": "xsd:duration"
+      },
+      "oa:hasTarget": {
+        "@type": "oa:SpecificResource",
+        "oa:hasSource": {
+          "@type": "schema:CreativeWork",
+          "schema:text": {
+            "@value": "六十五歳以上であること。",
+            "@language": "ja"
+          },
+          "dcterms:source": {
+            "@id": "https://laws.e-gov.go.jp/law/329AC0000000115/20261201_507AC0000000074#Mp-Ch_3-Se_2-At_42-Pr_1-It_1"
+          }
+        },
+        "oa:hasSelector": [
+          {
+            "@type": "oa:TextQuoteSelector",
+            "oa:exact": "六十五歳",
+            "oa:suffix": "以上であること。"
+          },
+          {
+            "@type": "oa:TextPositionSelector",
+            "oa:start": 0,
+            "oa:end": 4
+          }
+        ]
+      }
+    },
+    {
+      "@id": "https://driedsandwich.github.io/jp-law-ages/2027-01-01/law/329AC0000000115#a43_3-p1-n1",
+      "@type": [
+        "ns:AgeCondition",
+        "oa:Annotation"
+      ],
+      "schema:isPartOf": {
+        "@id": "https://driedsandwich.github.io/jp-law-ages/2027-01-01/law/329AC0000000115#legislation"
+      },
+      "schema:identifier": 476,
+      "schema:position": 1,
+      "ns:article": "43_3",
+      "ns:paragraph": "1",
+      "ns:inTable": false,
+      "ns:years": 65,
+      "ns:months": 0,
+      "ns:fullAge": false,
+      "ns:relation": {
+        "@id": "https://driedsandwich.github.io/jp-law-ages/ns#reached"
+      },
+      "ns:exceptionInSentence": false,
+      "ns:aiWho": "受給権者",
+      "ns:aiFor": "基準年度以後再評価率を適用する基準年度",
+      "ns:checked": "agreed",
+      "ns:apiElement": "MainProvision-Article_43_3-Paragraph_1",
+      "ns:sourceAnchor": "Mp-Ch_3-Se_2-At_43_3-Pr_1",
+      "dcterms:source": {
+        "@id": "https://laws.e-gov.go.jp/law/329AC0000000115/20261201_507AC0000000074#Mp-Ch_3-Se_2-At_43_3-Pr_1"
+      },
+      "prov:wasDerivedFrom": {
+        "@id": "https://laws.e-gov.go.jp/api/2/law_data/329AC0000000115_20261201_507AC0000000074?elm=MainProvision-Article_43_3-Paragraph_1"
+      },
+      "schema:duration": {
+        "@value": "P65Y",
+        "@type": "xsd:duration"
+      },
+      "oa:hasTarget": {
+        "@type": "oa:SpecificResource",
+        "oa:hasSource": {
+          "@type": "schema:CreativeWork",
+          "schema:text": {
+            "@value": "受給権者が六十五歳に達した日の属する年度の初日の属する年の三年後の年の四月一日の属する年度（第四十三条の五において「基準年度」という。）以後において適用される再評価率（以下「基準年度以後再評価率」という。）の改定については、前条の規定にかかわらず、物価変動率（物価変動率が名目手取り賃金変動率を上回るときは、名目手取り賃金変動率）を基準とする。",
+            "@language": "ja"
+          },
+          "dcterms:source": {
+            "@id": "https://laws.e-gov.go.jp/law/329AC0000000115/20261201_507AC0000000074#Mp-Ch_3-Se_2-At_43_3-Pr_1"
+          }
+        },
+        "oa:hasSelector": [
+          {
+            "@type": "oa:TextQuoteSelector",
+            "oa:exact": "六十五歳",
+            "oa:prefix": "受給権者が",
+            "oa:suffix": "に達した日の属する年度の初日の属する年の三年後の"
+          },
+          {
+            "@type": "oa:TextPositionSelector",
+            "oa:start": 5,
+            "oa:end": 9
+          }
+        ]
+      }
+    },
+    {
+      "@id": "https://driedsandwich.github.io/jp-law-ages/2027-01-01/law/329AC0000000115#a44-p1-n1",
+      "@type": [
+        "ns:AgeCondition",
+        "oa:Annotation"
+      ],
+      "schema:isPartOf": {
+        "@id": "https://driedsandwich.github.io/jp-law-ages/2027-01-01/law/329AC0000000115#legislation"
+      },
+      "schema:identifier": 477,
+      "schema:position": 1,
+      "ns:article": "44",
+      "ns:paragraph": "1",
+      "ns:inTable": false,
+      "ns:years": 65,
+      "ns:months": 0,
+      "ns:fullAge": false,
+      "ns:relation": {
+        "@id": "https://driedsandwich.github.io/jp-law-ages/ns#lessThan"
+      },
+      "ns:exceptionInSentence": false,
+      "ns:aiWho": "配偶者",
+      "ns:aiFor": "老齢厚生年金に加給年金額を加算する配偶者の要件",
+      "ns:checked": "agreed",
+      "ns:apiElement": "MainProvision-Article_44-Paragraph_1",
+      "ns:sourceAnchor": "Mp-Ch_3-Se_2-At_44-Pr_1",
+      "dcterms:source": {
+        "@id": "https://laws.e-gov.go.jp/law/329AC0000000115/20261201_507AC0000000074#Mp-Ch_3-Se_2-At_44-Pr_1"
+      },
+      "prov:wasDerivedFrom": {
+        "@id": "https://laws.e-gov.go.jp/api/2/law_data/329AC0000000115_20261201_507AC0000000074?elm=MainProvision-Article_44-Paragraph_1"
+      },
+      "schema:duration": {
+        "@value": "P65Y",
+        "@type": "xsd:duration"
+      },
+      "oa:hasTarget": {
+        "@type": "oa:SpecificResource",
+        "oa:hasSource": {
+          "@type": "schema:CreativeWork",
+          "schema:text": {
+            "@value": "老齢厚生年金（その年金額の計算の基礎となる被保険者期間の月数が二百四十以上であるものに限る。）の額は、受給権者がその権利を取得した当時（その権利を取得した当時、当該老齢厚生年金の額の計算の基礎となる被保険者期間の月数が二百四十未満であつたときは、第四十三条第二項又は第三項の規定により当該月数が二百四十以上となるに至つた当時。第三項において同じ。）その者によつて生計を維持していたその者の六十五歳未満の配偶者又は子（十八歳に達する日以後の最初の三月三十一日までの間にある子及び二十歳未満で第四十七条第二項に規定する障害等級（以下この条において単に「障害等級」という。）の一級若しくは二級に該当する障害の状態にある子に限る。）があるときは、第四十三条の規定にかかわらず、同条に定める額に加給年金額を加算した額とする。",
+            "@language": "ja"
+          },
+          "dcterms:source": {
+            "@id": "https://laws.e-gov.go.jp/law/329AC0000000115/20261201_507AC0000000074#Mp-Ch_3-Se_2-At_44-Pr_1"
+          }
+        },
+        "oa:hasSelector": [
+          {
+            "@type": "oa:TextQuoteSelector",
+            "oa:exact": "六十五歳",
+            "oa:prefix": "同じ。）その者によつて生計を維持していたその者の",
+            "oa:suffix": "未満の配偶者又は子（十八歳に達する日以後の最初の"
+          },
+          {
+            "@type": "oa:TextPositionSelector",
+            "oa:start": 194,
+            "oa:end": 198
+          }
+        ]
+      }
+    },
+    {
+      "@id": "https://driedsandwich.github.io/jp-law-ages/2027-01-01/law/329AC0000000115#a44-p1-n2",
+      "@type": [
+        "ns:AgeCondition",
+        "oa:Annotation"
+      ],
+      "schema:isPartOf": {
+        "@id": "https://driedsandwich.github.io/jp-law-ages/2027-01-01/law/329AC0000000115#legislation"
+      },
+      "schema:identifier": 478,
+      "schema:position": 2,
+      "ns:article": "44",
+      "ns:paragraph": "1",
+      "ns:inTable": false,
+      "ns:years": 18,
+      "ns:months": 0,
+      "ns:fullAge": false,
+      "ns:relation": {
+        "@id": "https://driedsandwich.github.io/jp-law-ages/ns#fiscalYearEndAfterReaching"
+      },
+      "ns:exceptionInSentence": false,
+      "ns:aiWho": "子",
+      "ns:aiFor": "老齢厚生年金に加給年金額を加算する子の要件",
+      "ns:checked": "agreed",
+      "ns:apiElement": "MainProvision-Article_44-Paragraph_1",
+      "ns:sourceAnchor": "Mp-Ch_3-Se_2-At_44-Pr_1",
+      "dcterms:source": {
+        "@id": "https://laws.e-gov.go.jp/law/329AC0000000115/20261201_507AC0000000074#Mp-Ch_3-Se_2-At_44-Pr_1"
+      },
+      "prov:wasDerivedFrom": {
+        "@id": "https://laws.e-gov.go.jp/api/2/law_data/329AC0000000115_20261201_507AC0000000074?elm=MainProvision-Article_44-Paragraph_1"
+      },
+      "schema:duration": {
+        "@value": "P18Y",
+        "@type": "xsd:duration"
+      },
+      "oa:hasTarget": {
+        "@type": "oa:SpecificResource",
+        "oa:hasSource": {
+          "@type": "schema:CreativeWork",
+          "schema:text": {
+            "@value": "老齢厚生年金（その年金額の計算の基礎となる被保険者期間の月数が二百四十以上であるものに限る。）の額は、受給権者がその権利を取得した当時（その権利を取得した当時、当該老齢厚生年金の額の計算の基礎となる被保険者期間の月数が二百四十未満であつたときは、第四十三条第二項又は第三項の規定により当該月数が二百四十以上となるに至つた当時。第三項において同じ。）その者によつて生計を維持していたその者の六十五歳未満の配偶者又は子（十八歳に達する日以後の最初の三月三十一日までの間にある子及び二十歳未満で第四十七条第二項に規定する障害等級（以下この条において単に「障害等級」という。）の一級若しくは二級に該当する障害の状態にある子に限る。）があるときは、第四十三条の規定にかかわらず、同条に定める額に加給年金額を加算した額とする。",
+            "@language": "ja"
+          },
+          "dcterms:source": {
+            "@id": "https://laws.e-gov.go.jp/law/329AC0000000115/20261201_507AC0000000074#Mp-Ch_3-Se_2-At_44-Pr_1"
+          }
+        },
+        "oa:hasSelector": [
+          {
+            "@type": "oa:TextQuoteSelector",
+            "oa:exact": "十八歳",
+            "oa:prefix": "維持していたその者の六十五歳未満の配偶者又は子（",
+            "oa:suffix": "に達する日以後の最初の三月三十一日までの間にある"
+          },
+          {
+            "@type": "oa:TextPositionSelector",
+            "oa:start": 208,
+            "oa:end": 211
+          }
+        ]
+      }
+    },
+    {
+      "@id": "https://driedsandwich.github.io/jp-law-ages/2027-01-01/law/329AC0000000115#a44-p1-n3",
+      "@type": [
+        "ns:AgeCondition",
+        "oa:Annotation"
+      ],
+      "schema:isPartOf": {
+        "@id": "https://driedsandwich.github.io/jp-law-ages/2027-01-01/law/329AC0000000115#legislation"
+      },
+      "schema:identifier": 479,
+      "schema:position": 3,
+      "ns:article": "44",
+      "ns:paragraph": "1",
+      "ns:inTable": false,
+      "ns:years": 20,
+      "ns:months": 0,
+      "ns:fullAge": false,
+      "ns:relation": {
+        "@id": "https://driedsandwich.github.io/jp-law-ages/ns#lessThan"
+      },
+      "ns:exceptionInSentence": false,
+      "ns:aiWho": "子",
+      "ns:aiFor": "所定の障害がある子についての加給年金額の加算要件",
+      "ns:checked": "agreed",
+      "ns:apiElement": "MainProvision-Article_44-Paragraph_1",
+      "ns:sourceAnchor": "Mp-Ch_3-Se_2-At_44-Pr_1",
+      "dcterms:source": {
+        "@id": "https://laws.e-gov.go.jp/law/329AC0000000115/20261201_507AC0000000074#Mp-Ch_3-Se_2-At_44-Pr_1"
+      },
+      "prov:wasDerivedFrom": {
+        "@id": "https://laws.e-gov.go.jp/api/2/law_data/329AC0000000115_20261201_507AC0000000074?elm=MainProvision-Article_44-Paragraph_1"
+      },
+      "schema:duration": {
+        "@value": "P20Y",
+        "@type": "xsd:duration"
+      },
+      "oa:hasTarget": {
+        "@type": "oa:SpecificResource",
+        "oa:hasSource": {
+          "@type": "schema:CreativeWork",
+          "schema:text": {
+            "@value": "老齢厚生年金（その年金額の計算の基礎となる被保険者期間の月数が二百四十以上であるものに限る。）の額は、受給権者がその権利を取得した当時（その権利を取得した当時、当該老齢厚生年金の額の計算の基礎となる被保険者期間の月数が二百四十未満であつたときは、第四十三条第二項又は第三項の規定により当該月数が二百四十以上となるに至つた当時。第三項において同じ。）その者によつて生計を維持していたその者の六十五歳未満の配偶者又は子（十八歳に達する日以後の最初の三月三十一日までの間にある子及び二十歳未満で第四十七条第二項に規定する障害等級（以下この条において単に「障害等級」という。）の一級若しくは二級に該当する障害の状態にある子に限る。）があるときは、第四十三条の規定にかかわらず、同条に定める額に加給年金額を加算した額とする。",
+            "@language": "ja"
+          },
+          "dcterms:source": {
+            "@id": "https://laws.e-gov.go.jp/law/329AC0000000115/20261201_507AC0000000074#Mp-Ch_3-Se_2-At_44-Pr_1"
+          }
+        },
+        "oa:hasSelector": [
+          {
+            "@type": "oa:TextQuoteSelector",
+            "oa:exact": "二十歳",
+            "oa:prefix": "る日以後の最初の三月三十一日までの間にある子及び",
+            "oa:suffix": "未満で第四十七条第二項に規定する障害等級（以下こ"
+          },
+          {
+            "@type": "oa:TextPositionSelector",
+            "oa:start": 238,
+            "oa:end": 241
+          }
+        ]
+      }
+    },
+    {
+      "@id": "https://driedsandwich.github.io/jp-law-ages/2027-01-01/law/329AC0000000115#a44-p4-i4-n1",
+      "@type": [
+        "ns:AgeCondition",
+        "oa:Annotation"
+      ],
+      "schema:isPartOf": {
+        "@id": "https://driedsandwich.github.io/jp-law-ages/2027-01-01/law/329AC0000000115#legislation"
+      },
+      "schema:identifier": 480,
+      "schema:position": 1,
+      "ns:article": "44",
+      "ns:paragraph": "4",
+      "ns:item": "4",
+      "ns:inTable": false,
+      "ns:years": 65,
+      "ns:months": 0,
+      "ns:fullAge": false,
+      "ns:relation": {
+        "@id": "https://driedsandwich.github.io/jp-law-ages/ns#reached"
+      },
+      "ns:exceptionInSentence": false,
+      "ns:aiWho": "配偶者",
+      "ns:aiFor": "加給年金額を加算せず翌月から年金額を改定",
+      "ns:checked": "agreed",
+      "ns:apiElement": "MainProvision-Article_44-Paragraph_4-Item_4",
+      "ns:sourceAnchor": "Mp-Ch_3-Se_2-At_44-Pr_4-It_4",
+      "ns:readWithParent": {
+        "@list": [
+          "for"
+        ]
+      },
+      "dcterms:source": {
+        "@id": "https://laws.e-gov.go.jp/law/329AC0000000115/20261201_507AC0000000074#Mp-Ch_3-Se_2-At_44-Pr_4-It_4"
+      },
+      "prov:wasDerivedFrom": {
+        "@id": "https://laws.e-gov.go.jp/api/2/law_data/329AC0000000115_20261201_507AC0000000074?elm=MainProvision-Article_44-Paragraph_4-Item_4"
+      },
+      "schema:duration": {
+        "@value": "P65Y",
+        "@type": "xsd:duration"
+      },
+      "oa:hasTarget": {
+        "@type": "oa:SpecificResource",
+        "oa:hasSource": {
+          "@type": "schema:CreativeWork",
+          "schema:text": {
+            "@value": "配偶者が、六十五歳に達したとき。",
+            "@language": "ja"
+          },
+          "dcterms:source": {
+            "@id": "https://laws.e-gov.go.jp/law/329AC0000000115/20261201_507AC0000000074#Mp-Ch_3-Se_2-At_44-Pr_4-It_4"
+          }
+        },
+        "oa:hasSelector": [
+          {
+            "@type": "oa:TextQuoteSelector",
+            "oa:exact": "六十五歳",
+            "oa:prefix": "配偶者が、",
+            "oa:suffix": "に達したとき。"
+          },
+          {
+            "@type": "oa:TextPositionSelector",
+            "oa:start": 5,
+            "oa:end": 9
+          }
+        ]
+      }
+    },
+    {
+      "@id": "https://driedsandwich.github.io/jp-law-ages/2027-01-01/law/329AC0000000115#a44-p4-i8-n1",
+      "@type": [
+        "ns:AgeCondition",
+        "oa:Annotation"
+      ],
+      "schema:isPartOf": {
+        "@id": "https://driedsandwich.github.io/jp-law-ages/2027-01-01/law/329AC0000000115#legislation"
+      },
+      "schema:identifier": 481,
+      "schema:position": 1,
+      "ns:article": "44",
+      "ns:paragraph": "4",
+      "ns:item": "8",
+      "ns:inTable": false,
+      "ns:years": 18,
+      "ns:months": 0,
+      "ns:fullAge": false,
+      "ns:relation": {
+        "@id": "https://driedsandwich.github.io/jp-law-ages/ns#fiscalYearEndAfterReaching"
+      },
+      "ns:exceptionInSentence": true,
+      "ns:aiWho": "子",
+      "ns:aiFor": "到達後初の三月末終了で加算せず翌月から年金額改定",
+      "ns:checked": "agreed",
+      "ns:apiElement": "MainProvision-Article_44-Paragraph_4-Item_8",
+      "ns:sourceAnchor": "Mp-Ch_3-Se_2-At_44-Pr_4-It_8",
+      "ns:readWithParent": {
+        "@list": [
+          "for"
+        ]
+      },
+      "dcterms:source": {
+        "@id": "https://laws.e-gov.go.jp/law/329AC0000000115/20261201_507AC0000000074#Mp-Ch_3-Se_2-At_44-Pr_4-It_8"
+      },
+      "prov:wasDerivedFrom": {
+        "@id": "https://laws.e-gov.go.jp/api/2/law_data/329AC0000000115_20261201_507AC0000000074?elm=MainProvision-Article_44-Paragraph_4-Item_8"
+      },
+      "schema:duration": {
+        "@value": "P18Y",
+        "@type": "xsd:duration"
+      },
+      "oa:hasTarget": {
+        "@type": "oa:SpecificResource",
+        "oa:hasSource": {
+          "@type": "schema:CreativeWork",
+          "schema:text": {
+            "@value": "子（障害等級の一級又は二級に該当する障害の状態にある子を除く。）について、十八歳に達した日以後の最初の三月三十一日が終了したとき。",
+            "@language": "ja"
+          },
+          "dcterms:source": {
+            "@id": "https://laws.e-gov.go.jp/law/329AC0000000115/20261201_507AC0000000074#Mp-Ch_3-Se_2-At_44-Pr_4-It_8"
+          }
+        },
+        "oa:hasSelector": [
+          {
+            "@type": "oa:TextQuoteSelector",
+            "oa:exact": "十八歳",
+            "oa:prefix": "に該当する障害の状態にある子を除く。）について、",
+            "oa:suffix": "に達した日以後の最初の三月三十一日が終了したとき"
+          },
+          {
+            "@type": "oa:TextPositionSelector",
+            "oa:start": 37,
+            "oa:end": 40
+          }
+        ]
+      }
+    },
+    {
+      "@id": "https://driedsandwich.github.io/jp-law-ages/2027-01-01/law/329AC0000000115#a44-p4-i9-n1",
+      "@type": [
+        "ns:AgeCondition",
+        "oa:Annotation"
+      ],
+      "schema:isPartOf": {
+        "@id": "https://driedsandwich.github.io/jp-law-ages/2027-01-01/law/329AC0000000115#legislation"
+      },
+      "schema:identifier": 482,
+      "schema:position": 1,
+      "ns:article": "44",
+      "ns:paragraph": "4",
+      "ns:item": "9",
+      "ns:inTable": false,
+      "ns:years": 18,
+      "ns:months": 0,
+      "ns:fullAge": false,
+      "ns:relation": {
+        "@id": "https://driedsandwich.github.io/jp-law-ages/ns#fiscalYearEndAfterReaching"
+      },
+      "ns:exceptionInSentence": true,
+      "ns:aiWho": "子",
+      "ns:aiFor": "障害の事情がやんだときの規定から除く子の範囲",
+      "ns:checked": "agreed",
+      "ns:apiElement": "MainProvision-Article_44-Paragraph_4-Item_9",
+      "ns:sourceAnchor": "Mp-Ch_3-Se_2-At_44-Pr_4-It_9",
+      "dcterms:source": {
+        "@id": "https://laws.e-gov.go.jp/law/329AC0000000115/20261201_507AC0000000074#Mp-Ch_3-Se_2-At_44-Pr_4-It_9"
+      },
+      "prov:wasDerivedFrom": {
+        "@id": "https://laws.e-gov.go.jp/api/2/law_data/329AC0000000115_20261201_507AC0000000074?elm=MainProvision-Article_44-Paragraph_4-Item_9"
+      },
+      "schema:duration": {
+        "@value": "P18Y",
+        "@type": "xsd:duration"
+      },
+      "oa:hasTarget": {
+        "@type": "oa:SpecificResource",
+        "oa:hasSource": {
+          "@type": "schema:CreativeWork",
+          "schema:text": {
+            "@value": "障害等級の一級又は二級に該当する障害の状態にある子（十八歳に達する日以後の最初の三月三十一日までの間にある子を除く。）について、その事情がやんだとき。",
+            "@language": "ja"
+          },
+          "dcterms:source": {
+            "@id": "https://laws.e-gov.go.jp/law/329AC0000000115/20261201_507AC0000000074#Mp-Ch_3-Se_2-At_44-Pr_4-It_9"
+          }
+        },
+        "oa:hasSelector": [
+          {
+            "@type": "oa:TextQuoteSelector",
+            "oa:exact": "十八歳",
+            "oa:prefix": "等級の一級又は二級に該当する障害の状態にある子（",
+            "oa:suffix": "に達する日以後の最初の三月三十一日までの間にある"
+          },
+          {
+            "@type": "oa:TextPositionSelector",
+            "oa:start": 26,
+            "oa:end": 29
+          }
+        ]
+      }
+    },
+    {
+      "@id": "https://driedsandwich.github.io/jp-law-ages/2027-01-01/law/329AC0000000115#a44-p4-i10-n1",
+      "@type": [
+        "ns:AgeCondition",
+        "oa:Annotation"
+      ],
+      "schema:isPartOf": {
+        "@id": "https://driedsandwich.github.io/jp-law-ages/2027-01-01/law/329AC0000000115#legislation"
+      },
+      "schema:identifier": 483,
+      "schema:position": 1,
+      "ns:article": "44",
+      "ns:paragraph": "4",
+      "ns:item": "10",
+      "ns:inTable": false,
+      "ns:years": 20,
+      "ns:months": 0,
+      "ns:fullAge": false,
+      "ns:relation": {
+        "@id": "https://driedsandwich.github.io/jp-law-ages/ns#reached"
+      },
+      "ns:exceptionInSentence": false,
+      "ns:aiWho": "子",
+      "ns:aiFor": "加給年金額を加算せず翌月から年金額を改定",
+      "ns:checked": "agreed",
+      "ns:apiElement": "MainProvision-Article_44-Paragraph_4-Item_10",
+      "ns:sourceAnchor": "Mp-Ch_3-Se_2-At_44-Pr_4-It_10",
+      "ns:readWithParent": {
+        "@list": [
+          "for"
+        ]
+      },
+      "dcterms:source": {
+        "@id": "https://laws.e-gov.go.jp/law/329AC0000000115/20261201_507AC0000000074#Mp-Ch_3-Se_2-At_44-Pr_4-It_10"
+      },
+      "prov:wasDerivedFrom": {
+        "@id": "https://laws.e-gov.go.jp/api/2/law_data/329AC0000000115_20261201_507AC0000000074?elm=MainProvision-Article_44-Paragraph_4-Item_10"
+      },
+      "schema:duration": {
+        "@value": "P20Y",
+        "@type": "xsd:duration"
+      },
+      "oa:hasTarget": {
+        "@type": "oa:SpecificResource",
+        "oa:hasSource": {
+          "@type": "schema:CreativeWork",
+          "schema:text": {
+            "@value": "子が、二十歳に達したとき。",
+            "@language": "ja"
+          },
+          "dcterms:source": {
+            "@id": "https://laws.e-gov.go.jp/law/329AC0000000115/20261201_507AC0000000074#Mp-Ch_3-Se_2-At_44-Pr_4-It_10"
+          }
+        },
+        "oa:hasSelector": [
+          {
+            "@type": "oa:TextQuoteSelector",
+            "oa:exact": "二十歳",
+            "oa:prefix": "子が、",
+            "oa:suffix": "に達したとき。"
+          },
+          {
+            "@type": "oa:TextPositionSelector",
+            "oa:start": 3,
+            "oa:end": 6
+          }
+        ]
+      }
+    },
+    {
+      "@id": "https://driedsandwich.github.io/jp-law-ages/2027-01-01/law/329AC0000000115#a46-p1-n1",
+      "@type": [
+        "ns:AgeCondition",
+        "oa:Annotation"
+      ],
+      "schema:isPartOf": {
+        "@id": "https://driedsandwich.github.io/jp-law-ages/2027-01-01/law/329AC0000000115#legislation"
+      },
+      "schema:identifier": 484,
+      "schema:position": 1,
+      "ns:article": "46",
+      "ns:paragraph": "1",
+      "ns:inTable": false,
+      "ns:years": 70,
+      "ns:months": 0,
+      "ns:fullAge": false,
+      "ns:relation": {
+        "@id": "https://driedsandwich.github.io/jp-law-ages/ns#atLeast"
+      },
+      "ns:exceptionInSentence": true,
+      "ns:aiWho": "使用される者",
+      "ns:aiFor": "老齢厚生年金の一部支給停止の判定対象となる月",
+      "ns:checked": "agreed",
+      "ns:apiElement": "MainProvision-Article_46-Paragraph_1",
+      "ns:sourceAnchor": "Mp-Ch_3-Se_2-At_46-Pr_1",
+      "dcterms:source": {
+        "@id": "https://laws.e-gov.go.jp/law/329AC0000000115/20261201_507AC0000000074#Mp-Ch_3-Se_2-At_46-Pr_1"
+      },
+      "prov:wasDerivedFrom": {
+        "@id": "https://laws.e-gov.go.jp/api/2/law_data/329AC0000000115_20261201_507AC0000000074?elm=MainProvision-Article_46-Paragraph_1"
+      },
+      "schema:duration": {
+        "@value": "P70Y",
+        "@type": "xsd:duration"
+      },
+      "oa:hasTarget": {
+        "@type": "oa:SpecificResource",
+        "oa:hasSource": {
+          "@type": "schema:CreativeWork",
+          "schema:text": {
+            "@value": "老齢厚生年金の受給権者が被保険者（前月以前の月に属する日から引き続き当該被保険者の資格を有する者に限る。）である日（厚生労働省令で定める日を除く。）、国会議員若しくは地方公共団体の議会の議員（前月以前の月に属する日から引き続き当該国会議員又は地方公共団体の議会の議員である者に限る。）である日又は七十歳以上の使用される者（前月以前の月に属する日から引き続き当該適用事業所において第二十七条の厚生労働省令で定める要件に該当する者に限る。）である日が属する月において、その者の標準報酬月額とその月以前の一年間の標準賞与額の総額を十二で除して得た額とを合算して得た額（国会議員又は地方公共団体の議会の議員については、その者の標準報酬月額に相当する額として政令で定める額とその月以前の一年間の標準賞与額及び標準賞与額に相当する額として政令で定める額の総額を十二で除して得た額とを合算して得た額とし、七十歳以上の使用される者（国会議員又は地方公共団体の議会の議員を除く。次項において同じ。）については、その者の標準報酬月額に相当する額とその月以前の一年間の標準賞与額及び標準賞与額に相当する額の総額を十二で除して得た額とを合算して得た額とする。以下「総報酬月額相当額」という。）及び老齢厚生年金の額（第四十四条第一項に規定する加給年金額及び第四十四条の三第四項に規定する加算額を除く。以下この項において同じ。）を十二で除して得た額（以下この項において「基本月額」という。）との合計額が支給停止調整額を超えるときは、その月の分の当該老齢厚生年金について、総報酬月額相当額と基本月額との合計額から支給停止調整額を控除して得た額の二分の一に相当する額に十二を乗じて得た額（以下この項において「支給停止基準額」という。）に相当する部分の支給を停止する。",
+            "@language": "ja"
+          },
+          "dcterms:source": {
+            "@id": "https://laws.e-gov.go.jp/law/329AC0000000115/20261201_507AC0000000074#Mp-Ch_3-Se_2-At_46-Pr_1"
+          }
+        },
+        "oa:hasSelector": [
+          {
+            "@type": "oa:TextQuoteSelector",
+            "oa:exact": "七十歳",
+            "oa:prefix": "共団体の議会の議員である者に限る。）である日又は",
+            "oa:suffix": "以上の使用される者（前月以前の月に属する日から引"
+          },
+          {
+            "@type": "oa:TextPositionSelector",
+            "oa:start": 148,
+            "oa:end": 151
+          }
+        ]
+      }
+    },
+    {
+      "@id": "https://driedsandwich.github.io/jp-law-ages/2027-01-01/law/329AC0000000115#a46-p1-n2",
+      "@type": [
+        "ns:AgeCondition",
+        "oa:Annotation"
+      ],
+      "schema:isPartOf": {
+        "@id": "https://driedsandwich.github.io/jp-law-ages/2027-01-01/law/329AC0000000115#legislation"
+      },
+      "schema:identifier": 485,
+      "schema:position": 2,
+      "ns:article": "46",
+      "ns:paragraph": "1",
+      "ns:inTable": false,
+      "ns:years": 70,
+      "ns:months": 0,
+      "ns:fullAge": false,
+      "ns:relation": {
+        "@id": "https://driedsandwich.github.io/jp-law-ages/ns#atLeast"
+      },
+      "ns:exceptionInSentence": true,
+      "ns:aiWho": "使用される者",
+      "ns:aiFor": "総報酬月額相当額の算定方法",
+      "ns:checked": "agreed",
+      "ns:apiElement": "MainProvision-Article_46-Paragraph_1",
+      "ns:sourceAnchor": "Mp-Ch_3-Se_2-At_46-Pr_1",
+      "dcterms:source": {
+        "@id": "https://laws.e-gov.go.jp/law/329AC0000000115/20261201_507AC0000000074#Mp-Ch_3-Se_2-At_46-Pr_1"
+      },
+      "prov:wasDerivedFrom": {
+        "@id": "https://laws.e-gov.go.jp/api/2/law_data/329AC0000000115_20261201_507AC0000000074?elm=MainProvision-Article_46-Paragraph_1"
+      },
+      "schema:duration": {
+        "@value": "P70Y",
+        "@type": "xsd:duration"
+      },
+      "oa:hasTarget": {
+        "@type": "oa:SpecificResource",
+        "oa:hasSource": {
+          "@type": "schema:CreativeWork",
+          "schema:text": {
+            "@value": "老齢厚生年金の受給権者が被保険者（前月以前の月に属する日から引き続き当該被保険者の資格を有する者に限る。）である日（厚生労働省令で定める日を除く。）、国会議員若しくは地方公共団体の議会の議員（前月以前の月に属する日から引き続き当該国会議員又は地方公共団体の議会の議員である者に限る。）である日又は七十歳以上の使用される者（前月以前の月に属する日から引き続き当該適用事業所において第二十七条の厚生労働省令で定める要件に該当する者に限る。）である日が属する月において、その者の標準報酬月額とその月以前の一年間の標準賞与額の総額を十二で除して得た額とを合算して得た額（国会議員又は地方公共団体の議会の議員については、その者の標準報酬月額に相当する額として政令で定める額とその月以前の一年間の標準賞与額及び標準賞与額に相当する額として政令で定める額の総額を十二で除して得た額とを合算して得た額とし、七十歳以上の使用される者（国会議員又は地方公共団体の議会の議員を除く。次項において同じ。）については、その者の標準報酬月額に相当する額とその月以前の一年間の標準賞与額及び標準賞与額に相当する額の総額を十二で除して得た額とを合算して得た額とする。以下「総報酬月額相当額」という。）及び老齢厚生年金の額（第四十四条第一項に規定する加給年金額及び第四十四条の三第四項に規定する加算額を除く。以下この項において同じ。）を十二で除して得た額（以下この項において「基本月額」という。）との合計額が支給停止調整額を超えるときは、その月の分の当該老齢厚生年金について、総報酬月額相当額と基本月額との合計額から支給停止調整額を控除して得た額の二分の一に相当する額に十二を乗じて得た額（以下この項において「支給停止基準額」という。）に相当する部分の支給を停止する。",
+            "@language": "ja"
+          },
+          "dcterms:source": {
+            "@id": "https://laws.e-gov.go.jp/law/329AC0000000115/20261201_507AC0000000074#Mp-Ch_3-Se_2-At_46-Pr_1"
+          }
+        },
+        "oa:hasSelector": [
+          {
+            "@type": "oa:TextQuoteSelector",
+            "oa:exact": "七十歳",
+            "oa:prefix": "総額を十二で除して得た額とを合算して得た額とし、",
+            "oa:suffix": "以上の使用される者（国会議員又は地方公共団体の議"
+          },
+          {
+            "@type": "oa:TextPositionSelector",
+            "oa:start": 395,
+            "oa:end": 398
+          }
+        ]
+      }
+    },
+    {
+      "@id": "https://driedsandwich.github.io/jp-law-ages/2027-01-01/law/329AC0000000115#a46-p2-n1",
+      "@type": [
+        "ns:AgeCondition",
+        "oa:Annotation"
+      ],
+      "schema:isPartOf": {
+        "@id": "https://driedsandwich.github.io/jp-law-ages/2027-01-01/law/329AC0000000115#legislation"
+      },
+      "schema:identifier": 486,
+      "schema:position": 1,
+      "ns:article": "46",
+      "ns:paragraph": "2",
+      "ns:inTable": false,
+      "ns:years": 70,
+      "ns:months": 0,
+      "ns:fullAge": false,
+      "ns:relation": {
+        "@id": "https://driedsandwich.github.io/jp-law-ages/ns#atLeast"
+      },
+      "ns:exceptionInSentence": false,
+      "ns:aiWho": "使用される者",
+      "ns:aiFor": "報酬月額等の相当額の算定に第二十条から第二十五条を準用",
+      "ns:checked": "agreed",
+      "ns:apiElement": "MainProvision-Article_46-Paragraph_2",
+      "ns:sourceAnchor": "Mp-Ch_3-Se_2-At_46-Pr_2",
+      "dcterms:source": {
+        "@id": "https://laws.e-gov.go.jp/law/329AC0000000115/20261201_507AC0000000074#Mp-Ch_3-Se_2-At_46-Pr_2"
+      },
+      "prov:wasDerivedFrom": {
+        "@id": "https://laws.e-gov.go.jp/api/2/law_data/329AC0000000115_20261201_507AC0000000074?elm=MainProvision-Article_46-Paragraph_2"
+      },
+      "schema:duration": {
+        "@value": "P70Y",
+        "@type": "xsd:duration"
+      },
+      "oa:hasTarget": {
+        "@type": "oa:SpecificResource",
+        "oa:hasSource": {
+          "@type": "schema:CreativeWork",
+          "schema:text": {
+            "@value": "第二十条から第二十五条までの規定は、前項の七十歳以上の使用される者の標準報酬月額に相当する額及び標準賞与額に相当する額を算定する場合に準用する。",
+            "@language": "ja"
+          },
+          "dcterms:source": {
+            "@id": "https://laws.e-gov.go.jp/law/329AC0000000115/20261201_507AC0000000074#Mp-Ch_3-Se_2-At_46-Pr_2"
+          }
+        },
+        "oa:hasSelector": [
+          {
+            "@type": "oa:TextQuoteSelector",
+            "oa:exact": "七十歳",
+            "oa:prefix": "第二十条から第二十五条までの規定は、前項の",
+            "oa:suffix": "以上の使用される者の標準報酬月額に相当する額及び"
+          },
+          {
+            "@type": "oa:TextPositionSelector",
+            "oa:start": 21,
+            "oa:end": 24
+          }
+        ]
+      }
+    },
+    {
+      "@id": "https://driedsandwich.github.io/jp-law-ages/2027-01-01/law/329AC0000000115#a47_2-p1-n1",
+      "@type": [
+        "ns:AgeCondition",
+        "oa:Annotation"
+      ],
+      "schema:isPartOf": {
+        "@id": "https://driedsandwich.github.io/jp-law-ages/2027-01-01/law/329AC0000000115#legislation"
+      },
+      "schema:identifier": 487,
+      "schema:position": 1,
+      "ns:article": "47_2",
+      "ns:paragraph": "1",
+      "ns:inTable": false,
+      "ns:years": 65,
+      "ns:months": 0,
+      "ns:fullAge": false,
+      "ns:relation": {
+        "@id": "https://driedsandwich.github.io/jp-law-ages/ns#lessThan"
+      },
+      "ns:exceptionInSentence": false,
+      "ns:aiWho": "その者",
+      "ns:aiFor": "障害厚生年金の支給を請求できる期間",
+      "ns:checked": "agreed",
+      "ns:apiElement": "MainProvision-Article_47_2-Paragraph_1",
+      "ns:sourceAnchor": "Mp-Ch_3-Se_3-At_47_2-Pr_1",
+      "dcterms:source": {
+        "@id": "https://laws.e-gov.go.jp/law/329AC0000000115/20261201_507AC0000000074#Mp-Ch_3-Se_3-At_47_2-Pr_1"
+      },
+      "prov:wasDerivedFrom": {
+        "@id": "https://laws.e-gov.go.jp/api/2/law_data/329AC0000000115_20261201_507AC0000000074?elm=MainProvision-Article_47_2-Paragraph_1"
+      },
+      "schema:duration": {
+        "@value": "P65Y",
+        "@type": "xsd:duration"
+      },
+      "oa:hasTarget": {
+        "@type": "oa:SpecificResource",
+        "oa:hasSource": {
+          "@type": "schema:CreativeWork",
+          "schema:text": {
+            "@value": "疾病にかかり、又は負傷し、かつ、その傷病に係る初診日において被保険者であつた者であつて、障害認定日において前条第二項に規定する障害等級（以下単に「障害等級」という。）に該当する程度の障害の状態になかつたものが、同日後六十五歳に達する日の前日までの間において、その傷病により障害等級に該当する程度の障害の状態に該当するに至つたときは、その者は、その期間内に同条第一項の障害厚生年金の支給を請求することができる。",
+            "@language": "ja"
+          },
+          "dcterms:source": {
+            "@id": "https://laws.e-gov.go.jp/law/329AC0000000115/20261201_507AC0000000074#Mp-Ch_3-Se_3-At_47_2-Pr_1"
+          }
+        },
+        "oa:hasSelector": [
+          {
+            "@type": "oa:TextQuoteSelector",
+            "oa:exact": "六十五歳",
+            "oa:prefix": "該当する程度の障害の状態になかつたものが、同日後",
+            "oa:suffix": "に達する日の前日までの間において、その傷病により"
+          },
+          {
+            "@type": "oa:TextPositionSelector",
+            "oa:start": 108,
+            "oa:end": 112
+          }
+        ]
+      }
+    },
+    {
+      "@id": "https://driedsandwich.github.io/jp-law-ages/2027-01-01/law/329AC0000000115#a47_3-p1-n1",
+      "@type": [
+        "ns:AgeCondition",
+        "oa:Annotation"
+      ],
+      "schema:isPartOf": {
+        "@id": "https://driedsandwich.github.io/jp-law-ages/2027-01-01/law/329AC0000000115#legislation"
+      },
+      "schema:identifier": 488,
+      "schema:position": 1,
+      "ns:article": "47_3",
+      "ns:paragraph": "1",
+      "ns:inTable": false,
+      "ns:years": 65,
+      "ns:months": 0,
+      "ns:fullAge": false,
+      "ns:relation": {
+        "@id": "https://driedsandwich.github.io/jp-law-ages/ns#lessThan"
+      },
+      "ns:exceptionInSentence": false,
+      "ns:aiWho": "その者",
+      "ns:aiFor": "併合した障害による障害厚生年金の支給要件となる期間",
+      "ns:checked": "agreed",
+      "ns:apiElement": "MainProvision-Article_47_3-Paragraph_1",
+      "ns:sourceAnchor": "Mp-Ch_3-Se_3-At_47_3-Pr_1",
+      "dcterms:source": {
+        "@id": "https://laws.e-gov.go.jp/law/329AC0000000115/20261201_507AC0000000074#Mp-Ch_3-Se_3-At_47_3-Pr_1"
+      },
+      "prov:wasDerivedFrom": {
+        "@id": "https://laws.e-gov.go.jp/api/2/law_data/329AC0000000115_20261201_507AC0000000074?elm=MainProvision-Article_47_3-Paragraph_1"
+      },
+      "schema:duration": {
+        "@value": "P65Y",
+        "@type": "xsd:duration"
+      },
+      "oa:hasTarget": {
+        "@type": "oa:SpecificResource",
+        "oa:hasSource": {
+          "@type": "schema:CreativeWork",
+          "schema:text": {
+            "@value": "疾病にかかり、又は負傷し、かつ、その傷病（以下この条において「基準傷病」という。）に係る初診日において被保険者であつた者であつて、基準傷病以外の傷病により障害の状態にあるものが、基準傷病に係る障害認定日以後六十五歳に達する日の前日までの間において、初めて、基準傷病による障害（以下この条において「基準障害」という。）と他の障害とを併合して障害等級の一級又は二級に該当する程度の障害の状態に該当するに至つたとき（基準傷病の初診日が、基準傷病以外の傷病（基準傷病以外の傷病が二以上ある場合は、基準傷病以外のすべての傷病）に係る初診日以降であるときに限る。）は、その者に基準障害と他の障害とを併合した障害の程度による障害厚生年金を支給する。",
+            "@language": "ja"
+          },
+          "dcterms:source": {
+            "@id": "https://laws.e-gov.go.jp/law/329AC0000000115/20261201_507AC0000000074#Mp-Ch_3-Se_3-At_47_3-Pr_1"
+          }
+        },
+        "oa:hasSelector": [
+          {
+            "@type": "oa:TextQuoteSelector",
+            "oa:exact": "六十五歳",
+            "oa:prefix": "の状態にあるものが、基準傷病に係る障害認定日以後",
+            "oa:suffix": "に達する日の前日までの間において、初めて、基準傷"
+          },
+          {
+            "@type": "oa:TextPositionSelector",
+            "oa:start": 103,
+            "oa:end": 107
+          }
+        ]
+      }
+    },
+    {
+      "@id": "https://driedsandwich.github.io/jp-law-ages/2027-01-01/law/329AC0000000115#a50_2-p1-n1",
+      "@type": [
+        "ns:AgeCondition",
+        "oa:Annotation"
+      ],
+      "schema:isPartOf": {
+        "@id": "https://driedsandwich.github.io/jp-law-ages/2027-01-01/law/329AC0000000115#legislation"
+      },
+      "schema:identifier": 489,
+      "schema:position": 1,
+      "ns:article": "50_2",
+      "ns:paragraph": "1",
+      "ns:inTable": false,
+      "ns:years": 65,
+      "ns:months": 0,
+      "ns:fullAge": false,
+      "ns:relation": {
+        "@id": "https://driedsandwich.github.io/jp-law-ages/ns#lessThan"
+      },
+      "ns:exceptionInSentence": false,
+      "ns:aiWho": "配偶者",
+      "ns:aiFor": "障害厚生年金に加給年金額を加算する配偶者の要件",
+      "ns:checked": "agreed",
+      "ns:apiElement": "MainProvision-Article_50_2-Paragraph_1",
+      "ns:sourceAnchor": "Mp-Ch_3-Se_3-At_50_2-Pr_1",
+      "dcterms:source": {
+        "@id": "https://laws.e-gov.go.jp/law/329AC0000000115/20261201_507AC0000000074#Mp-Ch_3-Se_3-At_50_2-Pr_1"
+      },
+      "prov:wasDerivedFrom": {
+        "@id": "https://laws.e-gov.go.jp/api/2/law_data/329AC0000000115_20261201_507AC0000000074?elm=MainProvision-Article_50_2-Paragraph_1"
+      },
+      "schema:duration": {
+        "@value": "P65Y",
+        "@type": "xsd:duration"
+      },
+      "oa:hasTarget": {
+        "@type": "oa:SpecificResource",
+        "oa:hasSource": {
+          "@type": "schema:CreativeWork",
+          "schema:text": {
+            "@value": "障害の程度が障害等級の一級又は二級に該当する者に支給する障害厚生年金の額は、受給権者によつて生計を維持しているその者の六十五歳未満の配偶者があるときは、前条の規定にかかわらず、同条に定める額に加給年金額を加算した額とする。",
+            "@language": "ja"
+          },
+          "dcterms:source": {
+            "@id": "https://laws.e-gov.go.jp/law/329AC0000000115/20261201_507AC0000000074#Mp-Ch_3-Se_3-At_50_2-Pr_1"
+          }
+        },
+        "oa:hasSelector": [
+          {
+            "@type": "oa:TextQuoteSelector",
+            "oa:exact": "六十五歳",
+            "oa:prefix": "額は、受給権者によつて生計を維持しているその者の",
+            "oa:suffix": "未満の配偶者があるときは、前条の規定にかかわらず"
+          },
+          {
+            "@type": "oa:TextPositionSelector",
+            "oa:start": 59,
+            "oa:end": 63
+          }
+        ]
+      }
+    },
+    {
+      "@id": "https://driedsandwich.github.io/jp-law-ages/2027-01-01/law/329AC0000000115#a50_2-p3-n1",
+      "@type": [
+        "ns:AgeCondition",
+        "oa:Annotation"
+      ],
+      "schema:isPartOf": {
+        "@id": "https://driedsandwich.github.io/jp-law-ages/2027-01-01/law/329AC0000000115#legislation"
+      },
+      "schema:identifier": 490,
+      "schema:position": 1,
+      "ns:article": "50_2",
+      "ns:paragraph": "3",
+      "ns:inTable": false,
+      "ns:years": 65,
+      "ns:months": 0,
+      "ns:fullAge": false,
+      "ns:relation": {
+        "@id": "https://driedsandwich.github.io/jp-law-ages/ns#lessThan"
+      },
+      "ns:exceptionInSentence": false,
+      "ns:aiWho": "配偶者",
+      "ns:aiFor": "加給年金額の加算による障害厚生年金の額の改定",
+      "ns:checked": "agreed",
+      "ns:apiElement": "MainProvision-Article_50_2-Paragraph_3",
+      "ns:sourceAnchor": "Mp-Ch_3-Se_3-At_50_2-Pr_3",
+      "dcterms:source": {
+        "@id": "https://laws.e-gov.go.jp/law/329AC0000000115/20261201_507AC0000000074#Mp-Ch_3-Se_3-At_50_2-Pr_3"
+      },
+      "prov:wasDerivedFrom": {
+        "@id": "https://laws.e-gov.go.jp/api/2/law_data/329AC0000000115_20261201_507AC0000000074?elm=MainProvision-Article_50_2-Paragraph_3"
+      },
+      "schema:duration": {
+        "@value": "P65Y",
+        "@type": "xsd:duration"
+      },
+      "oa:hasTarget": {
+        "@type": "oa:SpecificResource",
+        "oa:hasSource": {
+          "@type": "schema:CreativeWork",
+          "schema:text": {
+            "@value": "受給権者がその権利を取得した日の翌日以後にその者によつて生計を維持しているその者の六十五歳未満の配偶者を有するに至つたことにより第一項に規定する加給年金額を加算することとなつたときは、当該配偶者を有するに至つた日の属する月の翌月から、障害厚生年金の額を改定する。",
+            "@language": "ja"
+          },
+          "dcterms:source": {
+            "@id": "https://laws.e-gov.go.jp/law/329AC0000000115/20261201_507AC0000000074#Mp-Ch_3-Se_3-At_50_2-Pr_3"
+          }
+        },
+        "oa:hasSelector": [
+          {
+            "@type": "oa:TextQuoteSelector",
+            "oa:exact": "六十五歳",
+            "oa:prefix": "日以後にその者によつて生計を維持しているその者の",
+            "oa:suffix": "未満の配偶者を有するに至つたことにより第一項に規"
+          },
+          {
+            "@type": "oa:TextPositionSelector",
+            "oa:start": 41,
+            "oa:end": 45
+          }
+        ]
+      }
+    },
+    {
+      "@id": "https://driedsandwich.github.io/jp-law-ages/2027-01-01/law/329AC0000000115#a52-p4-n1",
+      "@type": [
+        "ns:AgeCondition",
+        "oa:Annotation"
+      ],
+      "schema:isPartOf": {
+        "@id": "https://driedsandwich.github.io/jp-law-ages/2027-01-01/law/329AC0000000115#legislation"
+      },
+      "schema:identifier": 491,
+      "schema:position": 1,
+      "ns:article": "52",
+      "ns:paragraph": "4",
+      "ns:inTable": false,
+      "ns:years": 65,
+      "ns:months": 0,
+      "ns:fullAge": false,
+      "ns:relation": {
+        "@id": "https://driedsandwich.github.io/jp-law-ages/ns#lessThan"
+      },
+      "ns:exceptionInSentence": false,
+      "ns:aiWho": "障害厚生年金の受給権者",
+      "ns:aiFor": "障害厚生年金の額の改定を請求できる期間",
+      "ns:checked": "agreed",
+      "ns:apiElement": "MainProvision-Article_52-Paragraph_4",
+      "ns:sourceAnchor": "Mp-Ch_3-Se_3-At_52-Pr_4",
+      "dcterms:source": {
+        "@id": "https://laws.e-gov.go.jp/law/329AC0000000115/20261201_507AC0000000074#Mp-Ch_3-Se_3-At_52-Pr_4"
+      },
+      "prov:wasDerivedFrom": {
+        "@id": "https://laws.e-gov.go.jp/api/2/law_data/329AC0000000115_20261201_507AC0000000074?elm=MainProvision-Article_52-Paragraph_4"
+      },
+      "schema:duration": {
+        "@value": "P65Y",
+        "@type": "xsd:duration"
+      },
+      "oa:hasTarget": {
+        "@type": "oa:SpecificResource",
+        "oa:hasSource": {
+          "@type": "schema:CreativeWork",
+          "schema:text": {
+            "@value": "障害厚生年金の受給権者であつて、疾病にかかり、又は負傷し、かつ、その傷病（当該障害厚生年金の支給事由となつた障害に係る傷病の初診日後に初診日があるものに限る。以下この項及び第五十四条第二項ただし書において同じ。）に係る当該初診日において被保険者であつたものが、当該傷病により障害（障害等級の一級又は二級に該当しない程度のものに限る。以下この項及び同条第二項ただし書において「その他障害」という。）の状態にあり、かつ、当該傷病に係る障害認定日以後六十五歳に達する日の前日までの間において、当該障害厚生年金の支給事由となつた障害とその他障害（その他障害が二以上ある場合は、全てのその他障害を併合した障害）とを併合した障害の程度が当該障害厚生年金の支給事由となつた障害の程度より増進したときは、その者は、実施機関に対し、その期間内に障害厚生年金の額の改定を請求することができる。",
+            "@language": "ja"
+          },
+          "dcterms:source": {
+            "@id": "https://laws.e-gov.go.jp/law/329AC0000000115/20261201_507AC0000000074#Mp-Ch_3-Se_3-At_52-Pr_4"
+          }
+        },
+        "oa:hasSelector": [
+          {
+            "@type": "oa:TextQuoteSelector",
+            "oa:exact": "六十五歳",
+            "oa:prefix": "の状態にあり、かつ、当該傷病に係る障害認定日以後",
+            "oa:suffix": "に達する日の前日までの間において、当該障害厚生年"
+          },
+          {
+            "@type": "oa:TextPositionSelector",
+            "oa:start": 222,
+            "oa:end": 226
+          }
+        ]
+      }
+    },
+    {
+      "@id": "https://driedsandwich.github.io/jp-law-ages/2027-01-01/law/329AC0000000115#a52-p7-n1",
+      "@type": [
+        "ns:AgeCondition",
+        "oa:Annotation"
+      ],
+      "schema:isPartOf": {
+        "@id": "https://driedsandwich.github.io/jp-law-ages/2027-01-01/law/329AC0000000115#legislation"
+      },
+      "schema:identifier": 492,
+      "schema:position": 1,
+      "ns:article": "52",
+      "ns:paragraph": "7",
+      "ns:inTable": false,
+      "ns:years": 65,
+      "ns:months": 0,
+      "ns:fullAge": false,
+      "ns:relation": {
+        "@id": "https://driedsandwich.github.io/jp-law-ages/ns#atLeast"
+      },
+      "ns:exceptionInSentence": false,
+      "ns:aiWho": "障害厚生年金の受給権者",
+      "ns:aiFor": "第一項から第三項まで及び前項を適用しない要件",
+      "ns:checked": "agreed",
+      "ns:apiElement": "MainProvision-Article_52-Paragraph_7",
+      "ns:sourceAnchor": "Mp-Ch_3-Se_3-At_52-Pr_7",
+      "dcterms:source": {
+        "@id": "https://laws.e-gov.go.jp/law/329AC0000000115/20261201_507AC0000000074#Mp-Ch_3-Se_3-At_52-Pr_7"
+      },
+      "prov:wasDerivedFrom": {
+        "@id": "https://laws.e-gov.go.jp/api/2/law_data/329AC0000000115_20261201_507AC0000000074?elm=MainProvision-Article_52-Paragraph_7"
+      },
+      "schema:duration": {
+        "@value": "P65Y",
+        "@type": "xsd:duration"
+      },
+      "oa:hasTarget": {
+        "@type": "oa:SpecificResource",
+        "oa:hasSource": {
+          "@type": "schema:CreativeWork",
+          "schema:text": {
+            "@value": "第一項から第三項まで及び前項の規定は、六十五歳以上の者であつて、かつ、障害厚生年金の受給権者（当該障害厚生年金と同一の支給事由に基づく国民年金法による障害基礎年金の受給権を有しないものに限る。）については、適用しない。",
+            "@language": "ja"
+          },
+          "dcterms:source": {
+            "@id": "https://laws.e-gov.go.jp/law/329AC0000000115/20261201_507AC0000000074#Mp-Ch_3-Se_3-At_52-Pr_7"
+          }
+        },
+        "oa:hasSelector": [
+          {
+            "@type": "oa:TextQuoteSelector",
+            "oa:exact": "六十五歳",
+            "oa:prefix": "第一項から第三項まで及び前項の規定は、",
+            "oa:suffix": "以上の者であつて、かつ、障害厚生年金の受給権者（"
+          },
+          {
+            "@type": "oa:TextPositionSelector",
+            "oa:start": 19,
+            "oa:end": 23
+          }
+        ]
+      }
+    },
+    {
+      "@id": "https://driedsandwich.github.io/jp-law-ages/2027-01-01/law/329AC0000000115#a53-p1-i2-n1",
+      "@type": [
+        "ns:AgeCondition",
+        "oa:Annotation"
+      ],
+      "schema:isPartOf": {
+        "@id": "https://driedsandwich.github.io/jp-law-ages/2027-01-01/law/329AC0000000115#legislation"
+      },
+      "schema:identifier": 493,
+      "schema:position": 1,
+      "ns:article": "53",
+      "ns:paragraph": "1",
+      "ns:item": "2",
+      "ns:inTable": false,
+      "ns:years": 65,
+      "ns:months": 0,
+      "ns:fullAge": false,
+      "ns:relation": {
+        "@id": "https://driedsandwich.github.io/jp-law-ages/ns#reached"
+      },
+      "ns:exceptionInSentence": false,
+      "ns:aiWho": "者",
+      "ns:aiFor": "障害厚生年金の受給権が消滅する年齢要件",
+      "ns:checked": "agreed",
+      "ns:apiElement": "MainProvision-Article_53-Paragraph_1-Item_2",
+      "ns:sourceAnchor": "Mp-Ch_3-Se_3-At_53-Pr_1-It_2",
+      "ns:readWithParent": {
+        "@list": [
+          "for"
+        ]
+      },
+      "dcterms:source": {
+        "@id": "https://laws.e-gov.go.jp/law/329AC0000000115/20261201_507AC0000000074#Mp-Ch_3-Se_3-At_53-Pr_1-It_2"
+      },
+      "prov:wasDerivedFrom": {
+        "@id": "https://laws.e-gov.go.jp/api/2/law_data/329AC0000000115_20261201_507AC0000000074?elm=MainProvision-Article_53-Paragraph_1-Item_2"
+      },
+      "schema:duration": {
+        "@value": "P65Y",
+        "@type": "xsd:duration"
+      },
+      "oa:hasTarget": {
+        "@type": "oa:SpecificResource",
+        "oa:hasSource": {
+          "@type": "schema:CreativeWork",
+          "schema:text": {
+            "@value": "障害等級に該当する程度の障害の状態にない者が、六十五歳に達したとき。",
+            "@language": "ja"
+          },
+          "dcterms:source": {
+            "@id": "https://laws.e-gov.go.jp/law/329AC0000000115/20261201_507AC0000000074#Mp-Ch_3-Se_3-At_53-Pr_1-It_2"
+          }
+        },
+        "oa:hasSelector": [
+          {
+            "@type": "oa:TextQuoteSelector",
+            "oa:exact": "六十五歳",
+            "oa:prefix": "障害等級に該当する程度の障害の状態にない者が、",
+            "oa:suffix": "に達したとき。"
+          },
+          {
+            "@type": "oa:TextPositionSelector",
+            "oa:start": 23,
+            "oa:end": 27
+          }
+        ]
+      }
+    },
+    {
+      "@id": "https://driedsandwich.github.io/jp-law-ages/2027-01-01/law/329AC0000000115#a53-p1-i2-n2",
+      "@type": [
+        "ns:AgeCondition",
+        "oa:Annotation"
+      ],
+      "schema:isPartOf": {
+        "@id": "https://driedsandwich.github.io/jp-law-ages/2027-01-01/law/329AC0000000115#legislation"
+      },
+      "schema:identifier": 494,
+      "schema:position": 2,
+      "ns:article": "53",
+      "ns:paragraph": "1",
+      "ns:item": "2",
+      "ns:inTable": false,
+      "ns:years": 65,
+      "ns:months": 0,
+      "ns:fullAge": false,
+      "ns:relation": {
+        "@id": "https://driedsandwich.github.io/jp-law-ages/ns#reached"
+      },
+      "ns:exceptionInSentence": true,
+      "ns:aiWho": "受給権者",
+      "ns:aiFor": "障害等級に該当せず三年を経過したかを判定する日",
+      "ns:checked": "agreed",
+      "ns:apiElement": "MainProvision-Article_53-Paragraph_1-Item_2",
+      "ns:sourceAnchor": "Mp-Ch_3-Se_3-At_53-Pr_1-It_2",
+      "ns:readWithParent": {
+        "@list": [
+          "who"
+        ]
+      },
+      "dcterms:source": {
+        "@id": "https://laws.e-gov.go.jp/law/329AC0000000115/20261201_507AC0000000074#Mp-Ch_3-Se_3-At_53-Pr_1-It_2"
+      },
+      "prov:wasDerivedFrom": {
+        "@id": "https://laws.e-gov.go.jp/api/2/law_data/329AC0000000115_20261201_507AC0000000074?elm=MainProvision-Article_53-Paragraph_1-Item_2"
+      },
+      "schema:duration": {
+        "@value": "P65Y",
+        "@type": "xsd:duration"
+      },
+      "oa:hasTarget": {
+        "@type": "oa:SpecificResource",
+        "oa:hasSource": {
+          "@type": "schema:CreativeWork",
+          "schema:text": {
+            "@value": "ただし、六十五歳に達した日において、障害等級に該当する程度の障害の状態に該当しなくなつた日から起算して障害等級に該当する程度の障害の状態に該当することなく三年を経過していないときを除く。",
+            "@language": "ja"
+          },
+          "dcterms:source": {
+            "@id": "https://laws.e-gov.go.jp/law/329AC0000000115/20261201_507AC0000000074#Mp-Ch_3-Se_3-At_53-Pr_1-It_2"
+          }
+        },
+        "oa:hasSelector": [
+          {
+            "@type": "oa:TextQuoteSelector",
+            "oa:exact": "六十五歳",
+            "oa:prefix": "ただし、",
+            "oa:suffix": "に達した日において、障害等級に該当する程度の障害"
+          },
+          {
+            "@type": "oa:TextPositionSelector",
+            "oa:start": 4,
+            "oa:end": 8
+          }
+        ]
+      }
+    },
+    {
+      "@id": "https://driedsandwich.github.io/jp-law-ages/2027-01-01/law/329AC0000000115#a53-p1-i3-n1",
+      "@type": [
+        "ns:AgeCondition",
+        "oa:Annotation"
+      ],
+      "schema:isPartOf": {
+        "@id": "https://driedsandwich.github.io/jp-law-ages/2027-01-01/law/329AC0000000115#legislation"
+      },
+      "schema:identifier": 495,
+      "schema:position": 1,
+      "ns:article": "53",
+      "ns:paragraph": "1",
+      "ns:item": "3",
+      "ns:inTable": false,
+      "ns:years": 65,
+      "ns:months": 0,
+      "ns:fullAge": false,
+      "ns:relation": {
+        "@id": "https://driedsandwich.github.io/jp-law-ages/ns#lessThan"
+      },
+      "ns:exceptionInSentence": true,
+      "ns:aiWho": "当該受給権者",
+      "ns:aiFor": "三年を経過した日における除外要件",
+      "ns:checked": "agreed",
+      "ns:apiElement": "MainProvision-Article_53-Paragraph_1-Item_3",
+      "ns:sourceAnchor": "Mp-Ch_3-Se_3-At_53-Pr_1-It_3",
+      "dcterms:source": {
+        "@id": "https://laws.e-gov.go.jp/law/329AC0000000115/20261201_507AC0000000074#Mp-Ch_3-Se_3-At_53-Pr_1-It_3"
+      },
+      "prov:wasDerivedFrom": {
+        "@id": "https://laws.e-gov.go.jp/api/2/law_data/329AC0000000115_20261201_507AC0000000074?elm=MainProvision-Article_53-Paragraph_1-Item_3"
+      },
+      "schema:duration": {
+        "@value": "P65Y",
+        "@type": "xsd:duration"
+      },
+      "oa:hasTarget": {
+        "@type": "oa:SpecificResource",
+        "oa:hasSource": {
+          "@type": "schema:CreativeWork",
+          "schema:text": {
+            "@value": "ただし、三年を経過した日において、当該受給権者が六十五歳未満であるときを除く。",
+            "@language": "ja"
+          },
+          "dcterms:source": {
+            "@id": "https://laws.e-gov.go.jp/law/329AC0000000115/20261201_507AC0000000074#Mp-Ch_3-Se_3-At_53-Pr_1-It_3"
+          }
+        },
+        "oa:hasSelector": [
+          {
+            "@type": "oa:TextQuoteSelector",
+            "oa:exact": "六十五歳",
+            "oa:prefix": "ただし、三年を経過した日において、当該受給権者が",
+            "oa:suffix": "未満であるときを除く。"
+          },
+          {
+            "@type": "oa:TextPositionSelector",
+            "oa:start": 24,
+            "oa:end": 28
+          }
+        ]
+      }
+    },
+    {
+      "@id": "https://driedsandwich.github.io/jp-law-ages/2027-01-01/law/329AC0000000115#a54-p2-n1",
+      "@type": [
+        "ns:AgeCondition",
+        "oa:Annotation"
+      ],
+      "schema:isPartOf": {
+        "@id": "https://driedsandwich.github.io/jp-law-ages/2027-01-01/law/329AC0000000115#legislation"
+      },
+      "schema:identifier": 496,
+      "schema:position": 1,
+      "ns:article": "54",
+      "ns:paragraph": "2",
+      "ns:inTable": false,
+      "ns:years": 65,
+      "ns:months": 0,
+      "ns:fullAge": false,
+      "ns:relation": {
+        "@id": "https://driedsandwich.github.io/jp-law-ages/ns#lessThan"
+      },
+      "ns:exceptionInSentence": true,
+      "ns:aiWho": "障害厚生年金の受給権者",
+      "ns:aiFor": "併合した障害が一級又は二級に該当する例外の期間",
+      "ns:checked": "agreed",
+      "ns:apiElement": "MainProvision-Article_54-Paragraph_2",
+      "ns:sourceAnchor": "Mp-Ch_3-Se_3-At_54-Pr_2",
+      "dcterms:source": {
+        "@id": "https://laws.e-gov.go.jp/law/329AC0000000115/20261201_507AC0000000074#Mp-Ch_3-Se_3-At_54-Pr_2"
+      },
+      "prov:wasDerivedFrom": {
+        "@id": "https://laws.e-gov.go.jp/api/2/law_data/329AC0000000115_20261201_507AC0000000074?elm=MainProvision-Article_54-Paragraph_2"
+      },
+      "schema:duration": {
+        "@value": "P65Y",
+        "@type": "xsd:duration"
+      },
+      "oa:hasTarget": {
+        "@type": "oa:SpecificResource",
+        "oa:hasSource": {
+          "@type": "schema:CreativeWork",
+          "schema:text": {
+            "@value": "ただし、その支給を停止された障害厚生年金の受給権者が疾病にかかり、又は負傷し、かつ、その傷病に係る初診日において被保険者であつた場合であつて、当該傷病によりその他障害の状態にあり、かつ、当該傷病に係る障害認定日以後六十五歳に達する日の前日までの間において、当該障害厚生年金の支給事由となつた障害とその他障害（その他障害が二以上ある場合は、すべてのその他障害を併合した障害）とを併合した障害の程度が障害等級の一級又は二級に該当するに至つたときは、この限りでない。",
+            "@language": "ja"
+          },
+          "dcterms:source": {
+            "@id": "https://laws.e-gov.go.jp/law/329AC0000000115/20261201_507AC0000000074#Mp-Ch_3-Se_3-At_54-Pr_2"
+          }
+        },
+        "oa:hasSelector": [
+          {
+            "@type": "oa:TextQuoteSelector",
+            "oa:exact": "六十五歳",
+            "oa:prefix": "の状態にあり、かつ、当該傷病に係る障害認定日以後",
+            "oa:suffix": "に達する日の前日までの間において、当該障害厚生年"
+          },
+          {
+            "@type": "oa:TextPositionSelector",
+            "oa:start": 107,
+            "oa:end": 111
+          }
+        ]
+      }
+    },
+    {
+      "@id": "https://driedsandwich.github.io/jp-law-ages/2027-01-01/law/329AC0000000115#a59-p1-i1-n1",
+      "@type": [
+        "ns:AgeCondition",
+        "oa:Annotation"
+      ],
+      "schema:isPartOf": {
+        "@id": "https://driedsandwich.github.io/jp-law-ages/2027-01-01/law/329AC0000000115#legislation"
+      },
+      "schema:identifier": 497,
+      "schema:position": 1,
+      "ns:article": "59",
+      "ns:paragraph": "1",
+      "ns:item": "1",
+      "ns:inTable": false,
+      "ns:years": 55,
+      "ns:months": 0,
+      "ns:fullAge": false,
+      "ns:relation": {
+        "@id": "https://driedsandwich.github.io/jp-law-ages/ns#atLeast"
+      },
+      "ns:exceptionInSentence": false,
+      "ns:aiWho": "夫、父母又は祖父母",
+      "ns:aiFor": "遺族厚生年金を受けられる遺族の年齢要件",
+      "ns:checked": "agreed",
+      "ns:apiElement": "MainProvision-Article_59-Paragraph_1-Item_1",
+      "ns:sourceAnchor": "Mp-Ch_3-Se_4-At_59-Pr_1-It_1",
+      "ns:readWithParent": {
+        "@list": [
+          "for"
+        ]
+      },
+      "dcterms:source": {
+        "@id": "https://laws.e-gov.go.jp/law/329AC0000000115/20261201_507AC0000000074#Mp-Ch_3-Se_4-At_59-Pr_1-It_1"
+      },
+      "prov:wasDerivedFrom": {
+        "@id": "https://laws.e-gov.go.jp/api/2/law_data/329AC0000000115_20261201_507AC0000000074?elm=MainProvision-Article_59-Paragraph_1-Item_1"
+      },
+      "schema:duration": {
+        "@value": "P55Y",
+        "@type": "xsd:duration"
+      },
+      "oa:hasTarget": {
+        "@type": "oa:SpecificResource",
+        "oa:hasSource": {
+          "@type": "schema:CreativeWork",
+          "schema:text": {
+            "@value": "夫、父母又は祖父母については、五十五歳以上であること。",
+            "@language": "ja"
+          },
+          "dcterms:source": {
+            "@id": "https://laws.e-gov.go.jp/law/329AC0000000115/20261201_507AC0000000074#Mp-Ch_3-Se_4-At_59-Pr_1-It_1"
+          }
+        },
+        "oa:hasSelector": [
+          {
+            "@type": "oa:TextQuoteSelector",
+            "oa:exact": "五十五歳",
+            "oa:prefix": "夫、父母又は祖父母については、",
+            "oa:suffix": "以上であること。"
+          },
+          {
+            "@type": "oa:TextPositionSelector",
+            "oa:start": 15,
+            "oa:end": 19
+          }
+        ]
+      }
+    },
+    {
+      "@id": "https://driedsandwich.github.io/jp-law-ages/2027-01-01/law/329AC0000000115#a59-p1-i2-n1",
+      "@type": [
+        "ns:AgeCondition",
+        "oa:Annotation"
+      ],
+      "schema:isPartOf": {
+        "@id": "https://driedsandwich.github.io/jp-law-ages/2027-01-01/law/329AC0000000115#legislation"
+      },
+      "schema:identifier": 498,
+      "schema:position": 1,
+      "ns:article": "59",
+      "ns:paragraph": "1",
+      "ns:item": "2",
+      "ns:inTable": false,
+      "ns:years": 18,
+      "ns:months": 0,
+      "ns:fullAge": false,
+      "ns:relation": {
+        "@id": "https://driedsandwich.github.io/jp-law-ages/ns#fiscalYearEndAfterReaching"
+      },
+      "ns:exceptionInSentence": false,
+      "ns:aiWho": "子又は孫",
+      "ns:aiFor": "遺族厚生年金を受けられる到達後最初の三月末までの要件",
+      "ns:checked": "agreed",
+      "ns:apiElement": "MainProvision-Article_59-Paragraph_1-Item_2",
+      "ns:sourceAnchor": "Mp-Ch_3-Se_4-At_59-Pr_1-It_2",
+      "ns:readWithParent": {
+        "@list": [
+          "for"
+        ]
+      },
+      "dcterms:source": {
+        "@id": "https://laws.e-gov.go.jp/law/329AC0000000115/20261201_507AC0000000074#Mp-Ch_3-Se_4-At_59-Pr_1-It_2"
+      },
+      "prov:wasDerivedFrom": {
+        "@id": "https://laws.e-gov.go.jp/api/2/law_data/329AC0000000115_20261201_507AC0000000074?elm=MainProvision-Article_59-Paragraph_1-Item_2"
+      },
+      "schema:duration": {
+        "@value": "P18Y",
+        "@type": "xsd:duration"
+      },
+      "oa:hasTarget": {
+        "@type": "oa:SpecificResource",
+        "oa:hasSource": {
+          "@type": "schema:CreativeWork",
+          "schema:text": {
+            "@value": "子又は孫については、十八歳に達する日以後の最初の三月三十一日までの間にあるか、又は二十歳未満で障害等級の一級若しくは二級に該当する障害の状態にあり、かつ、現に婚姻をしていないこと。",
+            "@language": "ja"
+          },
+          "dcterms:source": {
+            "@id": "https://laws.e-gov.go.jp/law/329AC0000000115/20261201_507AC0000000074#Mp-Ch_3-Se_4-At_59-Pr_1-It_2"
+          }
+        },
+        "oa:hasSelector": [
+          {
+            "@type": "oa:TextQuoteSelector",
+            "oa:exact": "十八歳",
+            "oa:prefix": "子又は孫については、",
+            "oa:suffix": "に達する日以後の最初の三月三十一日までの間にある"
+          },
+          {
+            "@type": "oa:TextPositionSelector",
+            "oa:start": 10,
+            "oa:end": 13
+          }
+        ]
+      }
+    },
+    {
+      "@id": "https://driedsandwich.github.io/jp-law-ages/2027-01-01/law/329AC0000000115#a59-p1-i2-n2",
+      "@type": [
+        "ns:AgeCondition",
+        "oa:Annotation"
+      ],
+      "schema:isPartOf": {
+        "@id": "https://driedsandwich.github.io/jp-law-ages/2027-01-01/law/329AC0000000115#legislation"
+      },
+      "schema:identifier": 499,
+      "schema:position": 2,
+      "ns:article": "59",
+      "ns:paragraph": "1",
+      "ns:item": "2",
+      "ns:inTable": false,
+      "ns:years": 20,
+      "ns:months": 0,
+      "ns:fullAge": false,
+      "ns:relation": {
+        "@id": "https://driedsandwich.github.io/jp-law-ages/ns#lessThan"
+      },
+      "ns:exceptionInSentence": false,
+      "ns:aiWho": "子又は孫",
+      "ns:aiFor": "一級・二級の障害がある場合の遺族厚生年金の年齢要件",
+      "ns:checked": "agreed",
+      "ns:apiElement": "MainProvision-Article_59-Paragraph_1-Item_2",
+      "ns:sourceAnchor": "Mp-Ch_3-Se_4-At_59-Pr_1-It_2",
+      "ns:readWithParent": {
+        "@list": [
+          "for"
+        ]
+      },
+      "dcterms:source": {
+        "@id": "https://laws.e-gov.go.jp/law/329AC0000000115/20261201_507AC0000000074#Mp-Ch_3-Se_4-At_59-Pr_1-It_2"
+      },
+      "prov:wasDerivedFrom": {
+        "@id": "https://laws.e-gov.go.jp/api/2/law_data/329AC0000000115_20261201_507AC0000000074?elm=MainProvision-Article_59-Paragraph_1-Item_2"
+      },
+      "schema:duration": {
+        "@value": "P20Y",
+        "@type": "xsd:duration"
+      },
+      "oa:hasTarget": {
+        "@type": "oa:SpecificResource",
+        "oa:hasSource": {
+          "@type": "schema:CreativeWork",
+          "schema:text": {
+            "@value": "子又は孫については、十八歳に達する日以後の最初の三月三十一日までの間にあるか、又は二十歳未満で障害等級の一級若しくは二級に該当する障害の状態にあり、かつ、現に婚姻をしていないこと。",
+            "@language": "ja"
+          },
+          "dcterms:source": {
+            "@id": "https://laws.e-gov.go.jp/law/329AC0000000115/20261201_507AC0000000074#Mp-Ch_3-Se_4-At_59-Pr_1-It_2"
+          }
+        },
+        "oa:hasSelector": [
+          {
+            "@type": "oa:TextQuoteSelector",
+            "oa:exact": "二十歳",
+            "oa:prefix": "日以後の最初の三月三十一日までの間にあるか、又は",
+            "oa:suffix": "未満で障害等級の一級若しくは二級に該当する障害の"
+          },
+          {
+            "@type": "oa:TextPositionSelector",
+            "oa:start": 41,
+            "oa:end": 44
+          }
+        ]
+      }
+    },
+    {
+      "@id": "https://driedsandwich.github.io/jp-law-ages/2027-01-01/law/329AC0000000115#a62-p1-n1",
+      "@type": [
+        "ns:AgeCondition",
+        "oa:Annotation"
+      ],
+      "schema:isPartOf": {
+        "@id": "https://driedsandwich.github.io/jp-law-ages/2027-01-01/law/329AC0000000115#legislation"
+      },
+      "schema:identifier": 500,
+      "schema:position": 1,
+      "ns:article": "62",
+      "ns:paragraph": "1",
+      "ns:inTable": false,
+      "ns:years": 40,
+      "ns:months": 0,
+      "ns:fullAge": false,
+      "ns:relation": {
+        "@id": "https://driedsandwich.github.io/jp-law-ages/ns#atLeast"
+      },
+      "ns:exceptionInSentence": true,
+      "ns:aiWho": "妻",
+      "ns:aiFor": "遺族厚生年金の加算に係る権利取得時の年齢の下限",
+      "ns:checked": "agreed",
+      "ns:apiElement": "MainProvision-Article_62-Paragraph_1",
+      "ns:sourceAnchor": "Mp-Ch_3-Se_4-At_62-Pr_1",
+      "dcterms:source": {
+        "@id": "https://laws.e-gov.go.jp/law/329AC0000000115/20261201_507AC0000000074#Mp-Ch_3-Se_4-At_62-Pr_1"
+      },
+      "prov:wasDerivedFrom": {
+        "@id": "https://laws.e-gov.go.jp/api/2/law_data/329AC0000000115_20261201_507AC0000000074?elm=MainProvision-Article_62-Paragraph_1"
+      },
+      "schema:duration": {
+        "@value": "P40Y",
+        "@type": "xsd:duration"
+      },
+      "oa:hasTarget": {
+        "@type": "oa:SpecificResource",
+        "oa:hasSource": {
+          "@type": "schema:CreativeWork",
+          "schema:text": {
+            "@value": "遺族厚生年金（第五十八条第一項第四号に該当することにより支給されるものであつて、その額の計算の基礎となる被保険者期間の月数が二百四十未満であるものを除く。）の受給権者である妻であつてその権利を取得した当時四十歳以上六十五歳未満であつたもの又は四十歳に達した当時当該被保険者若しくは被保険者であつた者の子で国民年金法第三十七条の二第一項に規定する要件に該当するもの（当該被保険者又は被保険者であつた者の死亡後に同法第三十九条第三項第二号から第八号までのいずれかに該当したことがあるものを除く。）と生計を同じくしていたものが六十五歳未満であるときは、第六十条第一項第一号の遺族厚生年金の額に同法第三十八条に規定する遺族基礎年金の額に四分の三を乗じて得た額（その額に五十円未満の端数が生じたときは、これを切り捨て、五十円以上百円未満の端数が生じたときは、これを百円に切り上げるものとする。）を加算する。",
+            "@language": "ja"
+          },
+          "dcterms:source": {
+            "@id": "https://laws.e-gov.go.jp/law/329AC0000000115/20261201_507AC0000000074#Mp-Ch_3-Se_4-At_62-Pr_1"
+          }
+        },
+        "oa:hasSelector": [
+          {
+            "@type": "oa:TextQuoteSelector",
+            "oa:exact": "四十歳",
+            "oa:prefix": "の受給権者である妻であつてその権利を取得した当時",
+            "oa:suffix": "以上六十五歳未満であつたもの又は四十歳に達した当"
+          },
+          {
+            "@type": "oa:TextPositionSelector",
+            "oa:start": 102,
+            "oa:end": 105
+          }
+        ]
+      }
+    },
+    {
+      "@id": "https://driedsandwich.github.io/jp-law-ages/2027-01-01/law/329AC0000000115#a62-p1-n2",
+      "@type": [
+        "ns:AgeCondition",
+        "oa:Annotation"
+      ],
+      "schema:isPartOf": {
+        "@id": "https://driedsandwich.github.io/jp-law-ages/2027-01-01/law/329AC0000000115#legislation"
+      },
+      "schema:identifier": 501,
+      "schema:position": 2,
+      "ns:article": "62",
+      "ns:paragraph": "1",
+      "ns:inTable": false,
+      "ns:years": 65,
+      "ns:months": 0,
+      "ns:fullAge": false,
+      "ns:relation": {
+        "@id": "https://driedsandwich.github.io/jp-law-ages/ns#lessThan"
+      },
+      "ns:exceptionInSentence": true,
+      "ns:aiWho": "妻",
+      "ns:aiFor": "遺族厚生年金の加算に係る権利取得時の年齢の上限",
+      "ns:checked": "agreed",
+      "ns:apiElement": "MainProvision-Article_62-Paragraph_1",
+      "ns:sourceAnchor": "Mp-Ch_3-Se_4-At_62-Pr_1",
+      "dcterms:source": {
+        "@id": "https://laws.e-gov.go.jp/law/329AC0000000115/20261201_507AC0000000074#Mp-Ch_3-Se_4-At_62-Pr_1"
+      },
+      "prov:wasDerivedFrom": {
+        "@id": "https://laws.e-gov.go.jp/api/2/law_data/329AC0000000115_20261201_507AC0000000074?elm=MainProvision-Article_62-Paragraph_1"
+      },
+      "schema:duration": {
+        "@value": "P65Y",
+        "@type": "xsd:duration"
+      },
+      "oa:hasTarget": {
+        "@type": "oa:SpecificResource",
+        "oa:hasSource": {
+          "@type": "schema:CreativeWork",
+          "schema:text": {
+            "@value": "遺族厚生年金（第五十八条第一項第四号に該当することにより支給されるものであつて、その額の計算の基礎となる被保険者期間の月数が二百四十未満であるものを除く。）の受給権者である妻であつてその権利を取得した当時四十歳以上六十五歳未満であつたもの又は四十歳に達した当時当該被保険者若しくは被保険者であつた者の子で国民年金法第三十七条の二第一項に規定する要件に該当するもの（当該被保険者又は被保険者であつた者の死亡後に同法第三十九条第三項第二号から第八号までのいずれかに該当したことがあるものを除く。）と生計を同じくしていたものが六十五歳未満であるときは、第六十条第一項第一号の遺族厚生年金の額に同法第三十八条に規定する遺族基礎年金の額に四分の三を乗じて得た額（その額に五十円未満の端数が生じたときは、これを切り捨て、五十円以上百円未満の端数が生じたときは、これを百円に切り上げるものとする。）を加算する。",
+            "@language": "ja"
+          },
+          "dcterms:source": {
+            "@id": "https://laws.e-gov.go.jp/law/329AC0000000115/20261201_507AC0000000074#Mp-Ch_3-Se_4-At_62-Pr_1"
+          }
+        },
+        "oa:hasSelector": [
+          {
+            "@type": "oa:TextQuoteSelector",
+            "oa:exact": "六十五歳",
+            "oa:prefix": "である妻であつてその権利を取得した当時四十歳以上",
+            "oa:suffix": "未満であつたもの又は四十歳に達した当時当該被保険"
+          },
+          {
+            "@type": "oa:TextPositionSelector",
+            "oa:start": 107,
+            "oa:end": 111
+          }
+        ]
+      }
+    },
+    {
+      "@id": "https://driedsandwich.github.io/jp-law-ages/2027-01-01/law/329AC0000000115#a62-p1-n3",
+      "@type": [
+        "ns:AgeCondition",
+        "oa:Annotation"
+      ],
+      "schema:isPartOf": {
+        "@id": "https://driedsandwich.github.io/jp-law-ages/2027-01-01/law/329AC0000000115#legislation"
+      },
+      "schema:identifier": 502,
+      "schema:position": 3,
+      "ns:article": "62",
+      "ns:paragraph": "1",
+      "ns:inTable": false,
+      "ns:years": 40,
+      "ns:months": 0,
+      "ns:fullAge": false,
+      "ns:relation": {
+        "@id": "https://driedsandwich.github.io/jp-law-ages/ns#reached"
+      },
+      "ns:exceptionInSentence": true,
+      "ns:aiWho": "妻",
+      "ns:aiFor": "加算要件として所定の子と生計を同じくしていたかの判定時点",
+      "ns:checked": "agreed",
+      "ns:apiElement": "MainProvision-Article_62-Paragraph_1",
+      "ns:sourceAnchor": "Mp-Ch_3-Se_4-At_62-Pr_1",
+      "dcterms:source": {
+        "@id": "https://laws.e-gov.go.jp/law/329AC0000000115/20261201_507AC0000000074#Mp-Ch_3-Se_4-At_62-Pr_1"
+      },
+      "prov:wasDerivedFrom": {
+        "@id": "https://laws.e-gov.go.jp/api/2/law_data/329AC0000000115_20261201_507AC0000000074?elm=MainProvision-Article_62-Paragraph_1"
+      },
+      "schema:duration": {
+        "@value": "P40Y",
+        "@type": "xsd:duration"
+      },
+      "oa:hasTarget": {
+        "@type": "oa:SpecificResource",
+        "oa:hasSource": {
+          "@type": "schema:CreativeWork",
+          "schema:text": {
+            "@value": "遺族厚生年金（第五十八条第一項第四号に該当することにより支給されるものであつて、その額の計算の基礎となる被保険者期間の月数が二百四十未満であるものを除く。）の受給権者である妻であつてその権利を取得した当時四十歳以上六十五歳未満であつたもの又は四十歳に達した当時当該被保険者若しくは被保険者であつた者の子で国民年金法第三十七条の二第一項に規定する要件に該当するもの（当該被保険者又は被保険者であつた者の死亡後に同法第三十九条第三項第二号から第八号までのいずれかに該当したことがあるものを除く。）と生計を同じくしていたものが六十五歳未満であるときは、第六十条第一項第一号の遺族厚生年金の額に同法第三十八条に規定する遺族基礎年金の額に四分の三を乗じて得た額（その額に五十円未満の端数が生じたときは、これを切り捨て、五十円以上百円未満の端数が生じたときは、これを百円に切り上げるものとする。）を加算する。",
+            "@language": "ja"
+          },
+          "dcterms:source": {
+            "@id": "https://laws.e-gov.go.jp/law/329AC0000000115/20261201_507AC0000000074#Mp-Ch_3-Se_4-At_62-Pr_1"
+          }
+        },
+        "oa:hasSelector": [
+          {
+            "@type": "oa:TextQuoteSelector",
+            "oa:exact": "四十歳",
+            "oa:prefix": "得した当時四十歳以上六十五歳未満であつたもの又は",
+            "oa:suffix": "に達した当時当該被保険者若しくは被保険者であつた"
+          },
+          {
+            "@type": "oa:TextPositionSelector",
+            "oa:start": 121,
+            "oa:end": 124
+          }
+        ]
+      }
+    },
+    {
+      "@id": "https://driedsandwich.github.io/jp-law-ages/2027-01-01/law/329AC0000000115#a62-p1-n4",
+      "@type": [
+        "ns:AgeCondition",
+        "oa:Annotation"
+      ],
+      "schema:isPartOf": {
+        "@id": "https://driedsandwich.github.io/jp-law-ages/2027-01-01/law/329AC0000000115#legislation"
+      },
+      "schema:identifier": 503,
+      "schema:position": 4,
+      "ns:article": "62",
+      "ns:paragraph": "1",
+      "ns:inTable": false,
+      "ns:years": 65,
+      "ns:months": 0,
+      "ns:fullAge": false,
+      "ns:relation": {
+        "@id": "https://driedsandwich.github.io/jp-law-ages/ns#lessThan"
+      },
+      "ns:exceptionInSentence": true,
+      "ns:aiWho": "妻",
+      "ns:aiFor": "遺族厚生年金に遺族基礎年金の額の四分の三を加算する要件",
+      "ns:checked": "agreed",
+      "ns:apiElement": "MainProvision-Article_62-Paragraph_1",
+      "ns:sourceAnchor": "Mp-Ch_3-Se_4-At_62-Pr_1",
+      "dcterms:source": {
+        "@id": "https://laws.e-gov.go.jp/law/329AC0000000115/20261201_507AC0000000074#Mp-Ch_3-Se_4-At_62-Pr_1"
+      },
+      "prov:wasDerivedFrom": {
+        "@id": "https://laws.e-gov.go.jp/api/2/law_data/329AC0000000115_20261201_507AC0000000074?elm=MainProvision-Article_62-Paragraph_1"
+      },
+      "schema:duration": {
+        "@value": "P65Y",
+        "@type": "xsd:duration"
+      },
+      "oa:hasTarget": {
+        "@type": "oa:SpecificResource",
+        "oa:hasSource": {
+          "@type": "schema:CreativeWork",
+          "schema:text": {
+            "@value": "遺族厚生年金（第五十八条第一項第四号に該当することにより支給されるものであつて、その額の計算の基礎となる被保険者期間の月数が二百四十未満であるものを除く。）の受給権者である妻であつてその権利を取得した当時四十歳以上六十五歳未満であつたもの又は四十歳に達した当時当該被保険者若しくは被保険者であつた者の子で国民年金法第三十七条の二第一項に規定する要件に該当するもの（当該被保険者又は被保険者であつた者の死亡後に同法第三十九条第三項第二号から第八号までのいずれかに該当したことがあるものを除く。）と生計を同じくしていたものが六十五歳未満であるときは、第六十条第一項第一号の遺族厚生年金の額に同法第三十八条に規定する遺族基礎年金の額に四分の三を乗じて得た額（その額に五十円未満の端数が生じたときは、これを切り捨て、五十円以上百円未満の端数が生じたときは、これを百円に切り上げるものとする。）を加算する。",
+            "@language": "ja"
+          },
+          "dcterms:source": {
+            "@id": "https://laws.e-gov.go.jp/law/329AC0000000115/20261201_507AC0000000074#Mp-Ch_3-Se_4-At_62-Pr_1"
+          }
+        },
+        "oa:hasSelector": [
+          {
+            "@type": "oa:TextQuoteSelector",
+            "oa:exact": "六十五歳",
+            "oa:prefix": "があるものを除く。）と生計を同じくしていたものが",
+            "oa:suffix": "未満であるときは、第六十条第一項第一号の遺族厚生"
+          },
+          {
+            "@type": "oa:TextPositionSelector",
+            "oa:start": 260,
+            "oa:end": 264
+          }
+        ]
+      }
+    },
+    {
+      "@id": "https://driedsandwich.github.io/jp-law-ages/2027-01-01/law/329AC0000000115#a63-p1-i5-s1-n1",
+      "@type": [
+        "ns:AgeCondition",
+        "oa:Annotation"
+      ],
+      "schema:isPartOf": {
+        "@id": "https://driedsandwich.github.io/jp-law-ages/2027-01-01/law/329AC0000000115#legislation"
+      },
+      "schema:identifier": 504,
+      "schema:position": 1,
+      "ns:article": "63",
+      "ns:paragraph": "1",
+      "ns:item": "5",
+      "ns:subitem1": "1",
+      "ns:inTable": false,
+      "ns:years": 30,
+      "ns:months": 0,
+      "ns:fullAge": false,
+      "ns:relation": {
+        "@id": "https://driedsandwich.github.io/jp-law-ages/ns#lessThan"
+      },
+      "ns:exceptionInSentence": false,
+      "ns:aiWho": "妻",
+      "ns:aiFor": "遺族基礎年金受給権を取得しない妻の五年経過による失権要件",
+      "ns:checked": "agreed",
+      "ns:apiElement": "MainProvision-Article_63-Paragraph_1-Item_5",
+      "ns:sourceAnchor": "Mp-Ch_3-Se_4-At_63-Pr_1-It_5",
+      "ns:readWithParent": {
+        "@list": [
+          "for"
+        ]
+      },
+      "dcterms:source": {
+        "@id": "https://laws.e-gov.go.jp/law/329AC0000000115/20261201_507AC0000000074#Mp-Ch_3-Se_4-At_63-Pr_1-It_5"
+      },
+      "prov:wasDerivedFrom": {
+        "@id": "https://laws.e-gov.go.jp/api/2/law_data/329AC0000000115_20261201_507AC0000000074?elm=MainProvision-Article_63-Paragraph_1-Item_5"
+      },
+      "schema:duration": {
+        "@value": "P30Y",
+        "@type": "xsd:duration"
+      },
+      "oa:hasTarget": {
+        "@type": "oa:SpecificResource",
+        "oa:hasSource": {
+          "@type": "schema:CreativeWork",
+          "schema:text": {
+            "@value": "遺族厚生年金の受給権を取得した当時三十歳未満である妻が当該遺族厚生年金と同一の支給事由に基づく国民年金法による遺族基礎年金の受給権を取得しないとき",
+            "@language": "ja"
+          },
+          "dcterms:source": {
+            "@id": "https://laws.e-gov.go.jp/law/329AC0000000115/20261201_507AC0000000074#Mp-Ch_3-Se_4-At_63-Pr_1-It_5"
+          }
+        },
+        "oa:hasSelector": [
+          {
+            "@type": "oa:TextQuoteSelector",
+            "oa:exact": "三十歳",
+            "oa:prefix": "遺族厚生年金の受給権を取得した当時",
+            "oa:suffix": "未満である妻が当該遺族厚生年金と同一の支給事由に"
+          },
+          {
+            "@type": "oa:TextPositionSelector",
+            "oa:start": 17,
+            "oa:end": 20
+          }
+        ]
+      }
+    },
+    {
+      "@id": "https://driedsandwich.github.io/jp-law-ages/2027-01-01/law/329AC0000000115#a63-p1-i5-s2-n1",
+      "@type": [
+        "ns:AgeCondition",
+        "oa:Annotation"
+      ],
+      "schema:isPartOf": {
+        "@id": "https://driedsandwich.github.io/jp-law-ages/2027-01-01/law/329AC0000000115#legislation"
+      },
+      "schema:identifier": 505,
+      "schema:position": 1,
+      "ns:article": "63",
+      "ns:paragraph": "1",
+      "ns:item": "5",
+      "ns:subitem1": "2",
+      "ns:inTable": false,
+      "ns:years": 30,
+      "ns:months": 0,
+      "ns:fullAge": false,
+      "ns:relation": {
+        "@id": "https://driedsandwich.github.io/jp-law-ages/ns#lessThan"
+      },
+      "ns:exceptionInSentence": false,
+      "ns:aiWho": "妻",
+      "ns:aiFor": "遺族基礎年金受給権消滅時の五年経過による失権の年齢要件",
+      "ns:checked": "agreed",
+      "ns:apiElement": "MainProvision-Article_63-Paragraph_1-Item_5",
+      "ns:sourceAnchor": "Mp-Ch_3-Se_4-At_63-Pr_1-It_5",
+      "ns:readWithParent": {
+        "@list": [
+          "for"
+        ]
+      },
+      "dcterms:source": {
+        "@id": "https://laws.e-gov.go.jp/law/329AC0000000115/20261201_507AC0000000074#Mp-Ch_3-Se_4-At_63-Pr_1-It_5"
+      },
+      "prov:wasDerivedFrom": {
+        "@id": "https://laws.e-gov.go.jp/api/2/law_data/329AC0000000115_20261201_507AC0000000074?elm=MainProvision-Article_63-Paragraph_1-Item_5"
+      },
+      "schema:duration": {
+        "@value": "P30Y",
+        "@type": "xsd:duration"
+      },
+      "oa:hasTarget": {
+        "@type": "oa:SpecificResource",
+        "oa:hasSource": {
+          "@type": "schema:CreativeWork",
+          "schema:text": {
+            "@value": "遺族厚生年金と当該遺族厚生年金と同一の支給事由に基づく国民年金法による遺族基礎年金の受給権を有する妻が三十歳に到達する日前に当該遺族基礎年金の受給権が消滅したとき",
+            "@language": "ja"
+          },
+          "dcterms:source": {
+            "@id": "https://laws.e-gov.go.jp/law/329AC0000000115/20261201_507AC0000000074#Mp-Ch_3-Se_4-At_63-Pr_1-It_5"
+          }
+        },
+        "oa:hasSelector": [
+          {
+            "@type": "oa:TextQuoteSelector",
+            "oa:exact": "三十歳",
+            "oa:prefix": "国民年金法による遺族基礎年金の受給権を有する妻が",
+            "oa:suffix": "に到達する日前に当該遺族基礎年金の受給権が消滅し"
+          },
+          {
+            "@type": "oa:TextPositionSelector",
+            "oa:start": 51,
+            "oa:end": 54
+          }
+        ]
+      }
+    },
+    {
+      "@id": "https://driedsandwich.github.io/jp-law-ages/2027-01-01/law/329AC0000000115#a63-p2-i1-n1",
+      "@type": [
+        "ns:AgeCondition",
+        "oa:Annotation"
+      ],
+      "schema:isPartOf": {
+        "@id": "https://driedsandwich.github.io/jp-law-ages/2027-01-01/law/329AC0000000115#legislation"
+      },
+      "schema:identifier": 506,
+      "schema:position": 1,
+      "ns:article": "63",
+      "ns:paragraph": "2",
+      "ns:item": "1",
+      "ns:inTable": false,
+      "ns:years": 18,
+      "ns:months": 0,
+      "ns:fullAge": false,
+      "ns:relation": {
+        "@id": "https://driedsandwich.github.io/jp-law-ages/ns#fiscalYearEndAfterReaching"
+      },
+      "ns:exceptionInSentence": false,
+      "ns:aiWho": "子又は孫",
+      "ns:aiFor": "到達後初の三月末終了で遺族厚生年金の受給権が消滅",
+      "ns:checked": "agreed",
+      "ns:apiElement": "MainProvision-Article_63-Paragraph_2-Item_1",
+      "ns:sourceAnchor": "Mp-Ch_3-Se_4-At_63-Pr_2-It_1",
+      "ns:readWithParent": {
+        "@list": [
+          "for"
+        ]
+      },
+      "dcterms:source": {
+        "@id": "https://laws.e-gov.go.jp/law/329AC0000000115/20261201_507AC0000000074#Mp-Ch_3-Se_4-At_63-Pr_2-It_1"
+      },
+      "prov:wasDerivedFrom": {
+        "@id": "https://laws.e-gov.go.jp/api/2/law_data/329AC0000000115_20261201_507AC0000000074?elm=MainProvision-Article_63-Paragraph_2-Item_1"
+      },
+      "schema:duration": {
+        "@value": "P18Y",
+        "@type": "xsd:duration"
+      },
+      "oa:hasTarget": {
+        "@type": "oa:SpecificResource",
+        "oa:hasSource": {
+          "@type": "schema:CreativeWork",
+          "schema:text": {
+            "@value": "子又は孫について、十八歳に達した日以後の最初の三月三十一日が終了したとき。",
+            "@language": "ja"
+          },
+          "dcterms:source": {
+            "@id": "https://laws.e-gov.go.jp/law/329AC0000000115/20261201_507AC0000000074#Mp-Ch_3-Se_4-At_63-Pr_2-It_1"
+          }
+        },
+        "oa:hasSelector": [
+          {
+            "@type": "oa:TextQuoteSelector",
+            "oa:exact": "十八歳",
+            "oa:prefix": "子又は孫について、",
+            "oa:suffix": "に達した日以後の最初の三月三十一日が終了したとき"
+          },
+          {
+            "@type": "oa:TextPositionSelector",
+            "oa:start": 9,
+            "oa:end": 12
+          }
+        ]
+      }
+    },
+    {
+      "@id": "https://driedsandwich.github.io/jp-law-ages/2027-01-01/law/329AC0000000115#a63-p2-i2-n1",
+      "@type": [
+        "ns:AgeCondition",
+        "oa:Annotation"
+      ],
+      "schema:isPartOf": {
+        "@id": "https://driedsandwich.github.io/jp-law-ages/2027-01-01/law/329AC0000000115#legislation"
+      },
+      "schema:identifier": 507,
+      "schema:position": 1,
+      "ns:article": "63",
+      "ns:paragraph": "2",
+      "ns:item": "2",
+      "ns:inTable": false,
+      "ns:years": 18,
+      "ns:months": 0,
+      "ns:fullAge": false,
+      "ns:relation": {
+        "@id": "https://driedsandwich.github.io/jp-law-ages/ns#fiscalYearEndAfterReaching"
+      },
+      "ns:exceptionInSentence": true,
+      "ns:aiWho": "子又は孫",
+      "ns:aiFor": "ただし書で除く期間",
+      "ns:checked": "agreed",
+      "ns:apiElement": "MainProvision-Article_63-Paragraph_2-Item_2",
+      "ns:sourceAnchor": "Mp-Ch_3-Se_4-At_63-Pr_2-It_2",
+      "dcterms:source": {
+        "@id": "https://laws.e-gov.go.jp/law/329AC0000000115/20261201_507AC0000000074#Mp-Ch_3-Se_4-At_63-Pr_2-It_2"
+      },
+      "prov:wasDerivedFrom": {
+        "@id": "https://laws.e-gov.go.jp/api/2/law_data/329AC0000000115_20261201_507AC0000000074?elm=MainProvision-Article_63-Paragraph_2-Item_2"
+      },
+      "schema:duration": {
+        "@value": "P18Y",
+        "@type": "xsd:duration"
+      },
+      "oa:hasTarget": {
+        "@type": "oa:SpecificResource",
+        "oa:hasSource": {
+          "@type": "schema:CreativeWork",
+          "schema:text": {
+            "@value": "ただし、子又は孫が十八歳に達する日以後の最初の三月三十一日までの間にあるときを除く。",
+            "@language": "ja"
+          },
+          "dcterms:source": {
+            "@id": "https://laws.e-gov.go.jp/law/329AC0000000115/20261201_507AC0000000074#Mp-Ch_3-Se_4-At_63-Pr_2-It_2"
+          }
+        },
+        "oa:hasSelector": [
+          {
+            "@type": "oa:TextQuoteSelector",
+            "oa:exact": "十八歳",
+            "oa:prefix": "ただし、子又は孫が",
+            "oa:suffix": "に達する日以後の最初の三月三十一日までの間にある"
+          },
+          {
+            "@type": "oa:TextPositionSelector",
+            "oa:start": 9,
+            "oa:end": 12
+          }
+        ]
+      }
+    },
+    {
+      "@id": "https://driedsandwich.github.io/jp-law-ages/2027-01-01/law/329AC0000000115#a63-p2-i3-n1",
+      "@type": [
+        "ns:AgeCondition",
+        "oa:Annotation"
+      ],
+      "schema:isPartOf": {
+        "@id": "https://driedsandwich.github.io/jp-law-ages/2027-01-01/law/329AC0000000115#legislation"
+      },
+      "schema:identifier": 508,
+      "schema:position": 1,
+      "ns:article": "63",
+      "ns:paragraph": "2",
+      "ns:item": "3",
+      "ns:inTable": false,
+      "ns:years": 20,
+      "ns:months": 0,
+      "ns:fullAge": false,
+      "ns:relation": {
+        "@id": "https://driedsandwich.github.io/jp-law-ages/ns#reached"
+      },
+      "ns:exceptionInSentence": false,
+      "ns:aiWho": "子又は孫",
+      "ns:aiFor": "二十歳到達で遺族厚生年金の受給権が消滅",
+      "ns:checked": "agreed",
+      "ns:apiElement": "MainProvision-Article_63-Paragraph_2-Item_3",
+      "ns:sourceAnchor": "Mp-Ch_3-Se_4-At_63-Pr_2-It_3",
+      "ns:readWithParent": {
+        "@list": [
+          "for"
+        ]
+      },
+      "dcterms:source": {
+        "@id": "https://laws.e-gov.go.jp/law/329AC0000000115/20261201_507AC0000000074#Mp-Ch_3-Se_4-At_63-Pr_2-It_3"
+      },
+      "prov:wasDerivedFrom": {
+        "@id": "https://laws.e-gov.go.jp/api/2/law_data/329AC0000000115_20261201_507AC0000000074?elm=MainProvision-Article_63-Paragraph_2-Item_3"
+      },
+      "schema:duration": {
+        "@value": "P20Y",
+        "@type": "xsd:duration"
+      },
+      "oa:hasTarget": {
+        "@type": "oa:SpecificResource",
+        "oa:hasSource": {
+          "@type": "schema:CreativeWork",
+          "schema:text": {
+            "@value": "子又は孫が、二十歳に達したとき。",
+            "@language": "ja"
+          },
+          "dcterms:source": {
+            "@id": "https://laws.e-gov.go.jp/law/329AC0000000115/20261201_507AC0000000074#Mp-Ch_3-Se_4-At_63-Pr_2-It_3"
+          }
+        },
+        "oa:hasSelector": [
+          {
+            "@type": "oa:TextQuoteSelector",
+            "oa:exact": "二十歳",
+            "oa:prefix": "子又は孫が、",
+            "oa:suffix": "に達したとき。"
+          },
+          {
+            "@type": "oa:TextPositionSelector",
+            "oa:start": 6,
+            "oa:end": 9
+          }
+        ]
+      }
+    },
+    {
+      "@id": "https://driedsandwich.github.io/jp-law-ages/2027-01-01/law/329AC0000000115#a64_2-p1-n1",
+      "@type": [
+        "ns:AgeCondition",
+        "oa:Annotation"
+      ],
+      "schema:isPartOf": {
+        "@id": "https://driedsandwich.github.io/jp-law-ages/2027-01-01/law/329AC0000000115#legislation"
+      },
+      "schema:identifier": 509,
+      "schema:position": 1,
+      "ns:article": "64_2",
+      "ns:paragraph": "1",
+      "ns:inTable": false,
+      "ns:years": 65,
+      "ns:months": 0,
+      "ns:fullAge": false,
+      "ns:relation": {
+        "@id": "https://driedsandwich.github.io/jp-law-ages/ns#atLeast"
+      },
+      "ns:exceptionInSentence": false,
+      "ns:aiWho": "受給権者",
+      "ns:aiFor": "老齢厚生年金相当部分の支給停止の対象となる要件",
+      "ns:checked": "agreed",
+      "ns:apiElement": "MainProvision-Article_64_2-Paragraph_1",
+      "ns:sourceAnchor": "Mp-Ch_3-Se_4-At_64_2-Pr_1",
+      "dcterms:source": {
+        "@id": "https://laws.e-gov.go.jp/law/329AC0000000115/20261201_507AC0000000074#Mp-Ch_3-Se_4-At_64_2-Pr_1"
+      },
+      "prov:wasDerivedFrom": {
+        "@id": "https://laws.e-gov.go.jp/api/2/law_data/329AC0000000115_20261201_507AC0000000074?elm=MainProvision-Article_64_2-Paragraph_1"
+      },
+      "schema:duration": {
+        "@value": "P65Y",
+        "@type": "xsd:duration"
+      },
+      "oa:hasTarget": {
+        "@type": "oa:SpecificResource",
+        "oa:hasSource": {
+          "@type": "schema:CreativeWork",
+          "schema:text": {
+            "@value": "遺族厚生年金（その受給権者が六十五歳に達しているものに限る。）は、その受給権者が老齢厚生年金の受給権を有するときは、当該老齢厚生年金の額に相当する部分の支給を停止する。",
+            "@language": "ja"
+          },
+          "dcterms:source": {
+            "@id": "https://laws.e-gov.go.jp/law/329AC0000000115/20261201_507AC0000000074#Mp-Ch_3-Se_4-At_64_2-Pr_1"
+          }
+        },
+        "oa:hasSelector": [
+          {
+            "@type": "oa:TextQuoteSelector",
+            "oa:exact": "六十五歳",
+            "oa:prefix": "遺族厚生年金（その受給権者が",
+            "oa:suffix": "に達しているものに限る。）は、その受給権者が老齢"
+          },
+          {
+            "@type": "oa:TextPositionSelector",
+            "oa:start": 14,
+            "oa:end": 18
+          }
+        ]
+      }
+    },
+    {
+      "@id": "https://driedsandwich.github.io/jp-law-ages/2027-01-01/law/329AC0000000115#a65_2-p1-n1",
+      "@type": [
+        "ns:AgeCondition",
+        "oa:Annotation"
+      ],
+      "schema:isPartOf": {
+        "@id": "https://driedsandwich.github.io/jp-law-ages/2027-01-01/law/329AC0000000115#legislation"
+      },
+      "schema:identifier": 510,
+      "schema:position": 1,
+      "ns:article": "65_2",
+      "ns:paragraph": "1",
+      "ns:inTable": false,
+      "ns:years": 60,
+      "ns:months": 0,
+      "ns:fullAge": false,
+      "ns:relation": {
+        "@id": "https://driedsandwich.github.io/jp-law-ages/ns#lessThan"
+      },
+      "ns:exceptionInSentence": false,
+      "ns:aiWho": "受給権者",
+      "ns:aiFor": "遺族厚生年金の支給を停止する期間",
+      "ns:checked": "agreed",
+      "ns:apiElement": "MainProvision-Article_65_2-Paragraph_1",
+      "ns:sourceAnchor": "Mp-Ch_3-Se_4-At_65_2-Pr_1",
+      "dcterms:source": {
+        "@id": "https://laws.e-gov.go.jp/law/329AC0000000115/20261201_507AC0000000074#Mp-Ch_3-Se_4-At_65_2-Pr_1"
+      },
+      "prov:wasDerivedFrom": {
+        "@id": "https://laws.e-gov.go.jp/api/2/law_data/329AC0000000115_20261201_507AC0000000074?elm=MainProvision-Article_65_2-Paragraph_1"
+      },
+      "schema:duration": {
+        "@value": "P60Y",
+        "@type": "xsd:duration"
+      },
+      "oa:hasTarget": {
+        "@type": "oa:SpecificResource",
+        "oa:hasSource": {
+          "@type": "schema:CreativeWork",
+          "schema:text": {
+            "@value": "夫、父母又は祖父母に対する遺族厚生年金は、受給権者が六十歳に達するまでの期間、その支給を停止する。",
+            "@language": "ja"
+          },
+          "dcterms:source": {
+            "@id": "https://laws.e-gov.go.jp/law/329AC0000000115/20261201_507AC0000000074#Mp-Ch_3-Se_4-At_65_2-Pr_1"
+          }
+        },
+        "oa:hasSelector": [
+          {
+            "@type": "oa:TextQuoteSelector",
+            "oa:exact": "六十歳",
+            "oa:prefix": "父母又は祖父母に対する遺族厚生年金は、受給権者が",
+            "oa:suffix": "に達するまでの期間、その支給を停止する。"
+          },
+          {
+            "@type": "oa:TextPositionSelector",
+            "oa:start": 26,
+            "oa:end": 29
+          }
+        ]
+      }
+    }
+  ]
+}

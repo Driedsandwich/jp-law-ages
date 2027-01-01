@@ -1,0 +1,55 @@
+{
+  "metadata": {
+    "reference_date": "2027-01-01",
+    "attribution": "出典：e-Gov 法令検索（https://laws.e-gov.go.jp/）の法令データ、公共データ利用規約（第1.0版）。条文から年齢の条件を取り出して加工したのは、この作品の作者です。",
+    "source_site": "https://laws.e-gov.go.jp/",
+    "data_license": "https://creativecommons.org/licenses/by/4.0/",
+    "data_notice": "データは CC BY 4.0（https://creativecommons.org/licenses/by/4.0/）。",
+    "scope": "法律の本則だけ。附則・別表・政令・省令・「成年」のように歳の字を使わない書き方は入っていない。",
+    "program_license": "https://opensource.org/license/mit",
+    "program_notice": "プログラムは MIT。"
+  },
+  "law": {
+    "law_id": "425AC1000000066",
+    "law": "死刑再審無罪者に対し国民年金の給付等を行うための国民年金の保険料の納付の特例等に関する法律",
+    "law_num": "平成二十五年法律第六十六号",
+    "in_force_since": "20130924",
+    "revision": "425AC1000000066_20130924_000000000000000",
+    "count": 1,
+    "url": "https://driedsandwich.github.io/jp-law-ages/2027-01-01/law/425AC1000000066"
+  },
+  "conditions": [
+    {
+      "no": 2577,
+      "law_id": "425AC1000000066",
+      "law": "死刑再審無罪者に対し国民年金の給付等を行うための国民年金の保険料の納付の特例等に関する法律",
+      "law_num": "平成二十五年法律第六十六号",
+      "in_force_since": "20130924",
+      "article": "3",
+      "paragraph": "1",
+      "in_table": false,
+      "age": 60,
+      "months": 0,
+      "age_text": "六十歳",
+      "full_age": false,
+      "relation": "reached",
+      "start": 156,
+      "end": 159,
+      "sentence": "国は、前条第一項の規定により保険料が納付された場合には、国民年金法の規定による老齢基礎年金その他政令で定める給付（以下この項において「老齢基礎年金等」という。）の支給を開始すべき年齢（以下この項において「支給開始年齢」という。）に達した日の属する月の翌月以後に死刑再審無罪者となった者に対し、当該者の請求により、六十歳に達した日に対象期間のうち旧被保険者期間又は新被保険者期間であるものに係る保険料が納付されたものとみなして計算された老齢基礎年金等が支給開始年齢に達した日の属する月の翌月から無罪判決確定日の属する月まで支給されたとした場合における当該老齢基礎年金等の額に相当する額（死刑再審無罪者が無罪判決確定日前に国民年金法その他の法律による政令で定める給付の支給を受けた場合にあっては、その額から既に支給された当該政令で定める給付の額を控除した額）として政令で定めるところにより計算した額の特別給付金を支給する。",
+      "role": "condition",
+      "exception_in_sentence": false,
+      "who": "死刑再審無罪者",
+      "for": "特別給付金の計算上、保険料が納付されたとみなす日",
+      "checked": "agreed",
+      "source": "https://laws.e-gov.go.jp/law/425AC1000000066/20130924_000000000000000#Mp-At_3-Pr_1",
+      "elm": "MainProvision-Article_3-Paragraph_1",
+      "revision": "425AC1000000066_20130924_000000000000000",
+      "anchor": "Mp-At_3-Pr_1",
+      "place_order": 1,
+      "fragment": "a3-p1-n1",
+      "uri": "https://driedsandwich.github.io/jp-law-ages/2027-01-01/law/425AC1000000066#a3-p1-n1",
+      "duration": "P60Y",
+      "api_url": "https://laws.e-gov.go.jp/api/2/law_data/425AC1000000066_20130924_000000000000000?elm=MainProvision-Article_3-Paragraph_1"
+    }
+  ]
+}

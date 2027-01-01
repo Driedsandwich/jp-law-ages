@@ -1,0 +1,944 @@
+@prefix schema: <https://schema.org/> .
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix dcat: <http://www.w3.org/ns/dcat#> .
+@prefix prov: <http://www.w3.org/ns/prov#> .
+@prefix oa: <http://www.w3.org/ns/oa#> .
+@prefix skos: <http://www.w3.org/2004/02/skos/core#> .
+@prefix eli: <http://data.europa.eu/eli/ontology#> .
+@prefix rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+@prefix sh: <http://www.w3.org/ns/shacl#> .
+@prefix ns: <https://driedsandwich.github.io/jp-law-ages/ns#> .
+
+<https://driedsandwich.github.io/jp-law-ages/2027-01-01/law/426AC0000000058>
+  a schema:WebPage ;
+  dcterms:source <https://laws.e-gov.go.jp/> ;
+  dcterms:license <https://creativecommons.org/licenses/by/4.0/> ;
+  dcterms:rights "出典：e-Gov 法令検索（https://laws.e-gov.go.jp/）の法令データ、公共データ利用規約（第1.0版）。条文から年齢の条件を取り出して加工したのは、この作品の作者です。"@ja, "データは CC BY 4.0（https://creativecommons.org/licenses/by/4.0/）。"@ja, "プログラムは MIT。"@ja ;
+  dcterms:description "法律の本則だけ。附則・別表・政令・省令・「成年」のように歳の字を使わない書き方は入っていない。"@ja ;
+  schema:name "少年院法"@ja ;
+  schema:mainEntity <https://driedsandwich.github.io/jp-law-ages/2027-01-01/law/426AC0000000058#legislation> .
+
+<https://driedsandwich.github.io/jp-law-ages/2027-01-01/law/426AC0000000058#legislation>
+  a schema:Legislation ;
+  schema:legislationIdentifier "426AC0000000058" ;
+  schema:url <https://driedsandwich.github.io/jp-law-ages/2027-01-01/law/426AC0000000058> ;
+  schema:name "少年院法"@ja ;
+  schema:identifier "平成二十六年法律第五十八号" ;
+  schema:version "426AC0000000058_20260624_508AC0000000046" ;
+  eli:first_date_entry_in_force "2026-06-24"^^xsd:date .
+
+<https://driedsandwich.github.io/jp-law-ages/2027-01-01/law/426AC0000000058.json>
+  a dcat:Distribution ;
+  dcterms:source <https://laws.e-gov.go.jp/> ;
+  dcterms:license <https://creativecommons.org/licenses/by/4.0/> ;
+  dcterms:rights "出典：e-Gov 法令検索（https://laws.e-gov.go.jp/）の法令データ、公共データ利用規約（第1.0版）。条文から年齢の条件を取り出して加工したのは、この作品の作者です。"@ja, "データは CC BY 4.0（https://creativecommons.org/licenses/by/4.0/）。"@ja, "プログラムは MIT。"@ja ;
+  dcterms:description "法律の本則だけ。附則・別表・政令・省令・「成年」のように歳の字を使わない書き方は入っていない。"@ja ;
+  dcterms:title "JSON"@ja ;
+  dcat:downloadURL <https://driedsandwich.github.io/jp-law-ages/2027-01-01/law/426AC0000000058.json> ;
+  dcat:mediaType <https://www.iana.org/assignments/media-types/application/json> .
+
+<https://driedsandwich.github.io/jp-law-ages/2027-01-01/law/426AC0000000058.jsonld>
+  a dcat:Distribution ;
+  dcterms:source <https://laws.e-gov.go.jp/> ;
+  dcterms:license <https://creativecommons.org/licenses/by/4.0/> ;
+  dcterms:rights "出典：e-Gov 法令検索（https://laws.e-gov.go.jp/）の法令データ、公共データ利用規約（第1.0版）。条文から年齢の条件を取り出して加工したのは、この作品の作者です。"@ja, "データは CC BY 4.0（https://creativecommons.org/licenses/by/4.0/）。"@ja, "プログラムは MIT。"@ja ;
+  dcterms:description "法律の本則だけ。附則・別表・政令・省令・「成年」のように歳の字を使わない書き方は入っていない。"@ja ;
+  dcterms:title "JSON-LD"@ja ;
+  dcat:downloadURL <https://driedsandwich.github.io/jp-law-ages/2027-01-01/law/426AC0000000058.jsonld> ;
+  dcat:mediaType <https://www.iana.org/assignments/media-types/application/ld+json> .
+
+<https://driedsandwich.github.io/jp-law-ages/2027-01-01/law/426AC0000000058.ttl>
+  a dcat:Distribution ;
+  dcterms:source <https://laws.e-gov.go.jp/> ;
+  dcterms:license <https://creativecommons.org/licenses/by/4.0/> ;
+  dcterms:rights "出典：e-Gov 法令検索（https://laws.e-gov.go.jp/）の法令データ、公共データ利用規約（第1.0版）。条文から年齢の条件を取り出して加工したのは、この作品の作者です。"@ja, "データは CC BY 4.0（https://creativecommons.org/licenses/by/4.0/）。"@ja, "プログラムは MIT。"@ja ;
+  dcterms:description "法律の本則だけ。附則・別表・政令・省令・「成年」のように歳の字を使わない書き方は入っていない。"@ja ;
+  dcterms:title "Turtle"@ja ;
+  dcat:downloadURL <https://driedsandwich.github.io/jp-law-ages/2027-01-01/law/426AC0000000058.ttl> ;
+  dcat:mediaType <https://www.iana.org/assignments/media-types/text/turtle> .
+
+<https://driedsandwich.github.io/jp-law-ages/ns#relations>
+  a skos:ConceptScheme ;
+  skos:prefLabel "比べ方"@ja ;
+  skos:definition "比べ方は条文の文言の型による分類です。誕生日の前日に年齢に達するかなど、法的な当てはめはしていません。"@ja .
+
+<https://driedsandwich.github.io/jp-law-ages/ns#lessThan>
+  a skos:Concept ;
+  skos:prefLabel "未満・満たない"@ja ;
+  skos:notation "lessThan" ;
+  skos:inScheme <https://driedsandwich.github.io/jp-law-ages/ns#relations> .
+
+<https://driedsandwich.github.io/jp-law-ages/ns#atLeast>
+  a skos:Concept ;
+  skos:prefLabel "以上"@ja ;
+  skos:notation "atLeast" ;
+  skos:inScheme <https://driedsandwich.github.io/jp-law-ages/ns#relations> .
+
+<https://driedsandwich.github.io/jp-law-ages/ns#reached>
+  a skos:Concept ;
+  skos:prefLabel "達した・達するまで"@ja ;
+  skos:notation "reached" ;
+  skos:inScheme <https://driedsandwich.github.io/jp-law-ages/ns#relations> .
+
+<https://driedsandwich.github.io/jp-law-ages/ns#fiscalYearEndAfterReaching>
+  a skos:Concept ;
+  skos:prefLabel "達した日より後の最初の三月三十一日まで"@ja ;
+  skos:notation "fiscalYearEndAfterReaching" ;
+  skos:inScheme <https://driedsandwich.github.io/jp-law-ages/ns#relations> .
+
+<https://driedsandwich.github.io/jp-law-ages/ns#turning>
+  a skos:Concept ;
+  skos:prefLabel "その年のうちに達する"@ja ;
+  skos:notation "turning" ;
+  skos:inScheme <https://driedsandwich.github.io/jp-law-ages/ns#relations> .
+
+<https://driedsandwich.github.io/jp-law-ages/ns#atMost>
+  a skos:Concept ;
+  skos:prefLabel "以下"@ja ;
+  skos:notation "atMost" ;
+  skos:inScheme <https://driedsandwich.github.io/jp-law-ages/ns#relations> .
+
+<https://driedsandwich.github.io/jp-law-ages/ns#exact>
+  a skos:Concept ;
+  skos:prefLabel "ちょうど"@ja ;
+  skos:notation "exact" ;
+  skos:inScheme <https://driedsandwich.github.io/jp-law-ages/ns#relations> .
+
+<https://driedsandwich.github.io/jp-law-ages/ns#moreThan>
+  a skos:Concept ;
+  skos:prefLabel "超える"@ja ;
+  skos:notation "moreThan" ;
+  skos:inScheme <https://driedsandwich.github.io/jp-law-ages/ns#relations> .
+
+<https://driedsandwich.github.io/jp-law-ages/ns#upTo>
+  a skos:Concept ;
+  skos:prefLabel "まで"@ja ;
+  skos:notation "upTo" ;
+  skos:inScheme <https://driedsandwich.github.io/jp-law-ages/ns#relations> .
+
+<https://driedsandwich.github.io/jp-law-ages/ns#unclassified>
+  a skos:Concept ;
+  skos:prefLabel "決められない"@ja ;
+  skos:notation "unclassified" ;
+  skos:inScheme <https://driedsandwich.github.io/jp-law-ages/ns#relations> .
+
+<https://driedsandwich.github.io/jp-law-ages/2027-01-01/law/426AC0000000058#a4-p1-i1-n1>
+  a ns:AgeCondition, oa:Annotation ;
+  schema:isPartOf <https://driedsandwich.github.io/jp-law-ages/2027-01-01/law/426AC0000000058#legislation> ;
+  schema:identifier 2581 ;
+  schema:position 1 ;
+  ns:article "4" ;
+  ns:paragraph "1" ;
+  ns:item "1" ;
+  ns:inTable false ;
+  ns:years 12 ;
+  ns:months 0 ;
+  ns:fullAge false ;
+  ns:relation <https://driedsandwich.github.io/jp-law-ages/ns#atLeast> ;
+  ns:exceptionInSentence true ;
+  ns:aiWho "保護処分の執行を受ける者" ;
+  ns:aiFor "少年院の種類ごとの収容対象" ;
+  ns:checked "agreed" ;
+  ns:apiElement "MainProvision-Article_4-Paragraph_1-Item_1" ;
+  ns:sourceAnchor "Mp-Ch_2-At_4-Pr_1-It_1" ;
+  ns:readWithParent ("for") ;
+  dcterms:source <https://laws.e-gov.go.jp/law/426AC0000000058/20260624_508AC0000000046#Mp-Ch_2-At_4-Pr_1-It_1> ;
+  prov:wasDerivedFrom <https://laws.e-gov.go.jp/api/2/law_data/426AC0000000058_20260624_508AC0000000046?elm=MainProvision-Article_4-Paragraph_1-Item_1> ;
+  schema:duration "P12Y"^^xsd:duration ;
+  oa:hasTarget [
+    a oa:SpecificResource ;
+    oa:hasSource [
+      a schema:CreativeWork ;
+      schema:text "保護処分の執行を受ける者（第五号に定める者を除く。次号及び第三号において同じ。）であって、心身に著しい障害がないおおむね十二歳以上二十三歳未満のもの（次号に定める者を除く。）"@ja ;
+      dcterms:source <https://laws.e-gov.go.jp/law/426AC0000000058/20260624_508AC0000000046#Mp-Ch_2-At_4-Pr_1-It_1>
+    ] ;
+    oa:hasSelector [
+      a oa:TextQuoteSelector ;
+      oa:exact "十二歳" ;
+      oa:prefix "同じ。）であって、心身に著しい障害がないおおむね" ;
+      oa:suffix "以上二十三歳未満のもの（次号に定める者を除く。）"
+    ], [
+      a oa:TextPositionSelector ;
+      oa:start 60 ;
+      oa:end 63
+    ]
+  ] .
+
+<https://driedsandwich.github.io/jp-law-ages/2027-01-01/law/426AC0000000058#a4-p1-i1-n2>
+  a ns:AgeCondition, oa:Annotation ;
+  schema:isPartOf <https://driedsandwich.github.io/jp-law-ages/2027-01-01/law/426AC0000000058#legislation> ;
+  schema:identifier 2582 ;
+  schema:position 2 ;
+  ns:article "4" ;
+  ns:paragraph "1" ;
+  ns:item "1" ;
+  ns:inTable false ;
+  ns:years 23 ;
+  ns:months 0 ;
+  ns:fullAge false ;
+  ns:relation <https://driedsandwich.github.io/jp-law-ages/ns#lessThan> ;
+  ns:exceptionInSentence true ;
+  ns:aiWho "保護処分の執行を受ける者" ;
+  ns:aiFor "少年院の種類ごとの収容対象" ;
+  ns:checked "agreed" ;
+  ns:apiElement "MainProvision-Article_4-Paragraph_1-Item_1" ;
+  ns:sourceAnchor "Mp-Ch_2-At_4-Pr_1-It_1" ;
+  ns:readWithParent ("for") ;
+  dcterms:source <https://laws.e-gov.go.jp/law/426AC0000000058/20260624_508AC0000000046#Mp-Ch_2-At_4-Pr_1-It_1> ;
+  prov:wasDerivedFrom <https://laws.e-gov.go.jp/api/2/law_data/426AC0000000058_20260624_508AC0000000046?elm=MainProvision-Article_4-Paragraph_1-Item_1> ;
+  schema:duration "P23Y"^^xsd:duration ;
+  oa:hasTarget [
+    a oa:SpecificResource ;
+    oa:hasSource [
+      a schema:CreativeWork ;
+      schema:text "保護処分の執行を受ける者（第五号に定める者を除く。次号及び第三号において同じ。）であって、心身に著しい障害がないおおむね十二歳以上二十三歳未満のもの（次号に定める者を除く。）"@ja ;
+      dcterms:source <https://laws.e-gov.go.jp/law/426AC0000000058/20260624_508AC0000000046#Mp-Ch_2-At_4-Pr_1-It_1>
+    ] ;
+    oa:hasSelector [
+      a oa:TextQuoteSelector ;
+      oa:exact "二十三歳" ;
+      oa:prefix "あって、心身に著しい障害がないおおむね十二歳以上" ;
+      oa:suffix "未満のもの（次号に定める者を除く。）"
+    ], [
+      a oa:TextPositionSelector ;
+      oa:start 65 ;
+      oa:end 69
+    ]
+  ] .
+
+<https://driedsandwich.github.io/jp-law-ages/2027-01-01/law/426AC0000000058#a4-p1-i2-n1>
+  a ns:AgeCondition, oa:Annotation ;
+  schema:isPartOf <https://driedsandwich.github.io/jp-law-ages/2027-01-01/law/426AC0000000058#legislation> ;
+  schema:identifier 2583 ;
+  schema:position 1 ;
+  ns:article "4" ;
+  ns:paragraph "1" ;
+  ns:item "2" ;
+  ns:inTable false ;
+  ns:years 16 ;
+  ns:months 0 ;
+  ns:fullAge false ;
+  ns:relation <https://driedsandwich.github.io/jp-law-ages/ns#atLeast> ;
+  ns:exceptionInSentence false ;
+  ns:aiWho "保護処分の執行を受ける者" ;
+  ns:aiFor "少年院の種類ごとの収容対象" ;
+  ns:checked "agreed" ;
+  ns:apiElement "MainProvision-Article_4-Paragraph_1-Item_2" ;
+  ns:sourceAnchor "Mp-Ch_2-At_4-Pr_1-It_2" ;
+  ns:readWithParent ("for") ;
+  dcterms:source <https://laws.e-gov.go.jp/law/426AC0000000058/20260624_508AC0000000046#Mp-Ch_2-At_4-Pr_1-It_2> ;
+  prov:wasDerivedFrom <https://laws.e-gov.go.jp/api/2/law_data/426AC0000000058_20260624_508AC0000000046?elm=MainProvision-Article_4-Paragraph_1-Item_2> ;
+  schema:duration "P16Y"^^xsd:duration ;
+  oa:hasTarget [
+    a oa:SpecificResource ;
+    oa:hasSource [
+      a schema:CreativeWork ;
+      schema:text "保護処分の執行を受ける者であって、心身に著しい障害がない犯罪的傾向が進んだおおむね十六歳以上二十三歳未満のもの"@ja ;
+      dcterms:source <https://laws.e-gov.go.jp/law/426AC0000000058/20260624_508AC0000000046#Mp-Ch_2-At_4-Pr_1-It_2>
+    ] ;
+    oa:hasSelector [
+      a oa:TextQuoteSelector ;
+      oa:exact "十六歳" ;
+      oa:prefix "心身に著しい障害がない犯罪的傾向が進んだおおむね" ;
+      oa:suffix "以上二十三歳未満のもの"
+    ], [
+      a oa:TextPositionSelector ;
+      oa:start 41 ;
+      oa:end 44
+    ]
+  ] .
+
+<https://driedsandwich.github.io/jp-law-ages/2027-01-01/law/426AC0000000058#a4-p1-i2-n2>
+  a ns:AgeCondition, oa:Annotation ;
+  schema:isPartOf <https://driedsandwich.github.io/jp-law-ages/2027-01-01/law/426AC0000000058#legislation> ;
+  schema:identifier 2584 ;
+  schema:position 2 ;
+  ns:article "4" ;
+  ns:paragraph "1" ;
+  ns:item "2" ;
+  ns:inTable false ;
+  ns:years 23 ;
+  ns:months 0 ;
+  ns:fullAge false ;
+  ns:relation <https://driedsandwich.github.io/jp-law-ages/ns#lessThan> ;
+  ns:exceptionInSentence false ;
+  ns:aiWho "保護処分の執行を受ける者" ;
+  ns:aiFor "少年院の種類ごとの収容対象" ;
+  ns:checked "agreed" ;
+  ns:apiElement "MainProvision-Article_4-Paragraph_1-Item_2" ;
+  ns:sourceAnchor "Mp-Ch_2-At_4-Pr_1-It_2" ;
+  ns:readWithParent ("for") ;
+  dcterms:source <https://laws.e-gov.go.jp/law/426AC0000000058/20260624_508AC0000000046#Mp-Ch_2-At_4-Pr_1-It_2> ;
+  prov:wasDerivedFrom <https://laws.e-gov.go.jp/api/2/law_data/426AC0000000058_20260624_508AC0000000046?elm=MainProvision-Article_4-Paragraph_1-Item_2> ;
+  schema:duration "P23Y"^^xsd:duration ;
+  oa:hasTarget [
+    a oa:SpecificResource ;
+    oa:hasSource [
+      a schema:CreativeWork ;
+      schema:text "保護処分の執行を受ける者であって、心身に著しい障害がない犯罪的傾向が進んだおおむね十六歳以上二十三歳未満のもの"@ja ;
+      dcterms:source <https://laws.e-gov.go.jp/law/426AC0000000058/20260624_508AC0000000046#Mp-Ch_2-At_4-Pr_1-It_2>
+    ] ;
+    oa:hasSelector [
+      a oa:TextQuoteSelector ;
+      oa:exact "二十三歳" ;
+      oa:prefix "い障害がない犯罪的傾向が進んだおおむね十六歳以上" ;
+      oa:suffix "未満のもの"
+    ], [
+      a oa:TextPositionSelector ;
+      oa:start 46 ;
+      oa:end 50
+    ]
+  ] .
+
+<https://driedsandwich.github.io/jp-law-ages/2027-01-01/law/426AC0000000058#a4-p1-i3-n1>
+  a ns:AgeCondition, oa:Annotation ;
+  schema:isPartOf <https://driedsandwich.github.io/jp-law-ages/2027-01-01/law/426AC0000000058#legislation> ;
+  schema:identifier 2585 ;
+  schema:position 1 ;
+  ns:article "4" ;
+  ns:paragraph "1" ;
+  ns:item "3" ;
+  ns:inTable false ;
+  ns:years 12 ;
+  ns:months 0 ;
+  ns:fullAge false ;
+  ns:relation <https://driedsandwich.github.io/jp-law-ages/ns#atLeast> ;
+  ns:exceptionInSentence false ;
+  ns:aiWho "保護処分の執行を受ける者" ;
+  ns:aiFor "少年院の種類ごとの収容対象" ;
+  ns:checked "agreed" ;
+  ns:apiElement "MainProvision-Article_4-Paragraph_1-Item_3" ;
+  ns:sourceAnchor "Mp-Ch_2-At_4-Pr_1-It_3" ;
+  ns:readWithParent ("for") ;
+  dcterms:source <https://laws.e-gov.go.jp/law/426AC0000000058/20260624_508AC0000000046#Mp-Ch_2-At_4-Pr_1-It_3> ;
+  prov:wasDerivedFrom <https://laws.e-gov.go.jp/api/2/law_data/426AC0000000058_20260624_508AC0000000046?elm=MainProvision-Article_4-Paragraph_1-Item_3> ;
+  schema:duration "P12Y"^^xsd:duration ;
+  oa:hasTarget [
+    a oa:SpecificResource ;
+    oa:hasSource [
+      a schema:CreativeWork ;
+      schema:text "保護処分の執行を受ける者であって、心身に著しい障害があるおおむね十二歳以上二十六歳未満のもの"@ja ;
+      dcterms:source <https://laws.e-gov.go.jp/law/426AC0000000058/20260624_508AC0000000046#Mp-Ch_2-At_4-Pr_1-It_3>
+    ] ;
+    oa:hasSelector [
+      a oa:TextQuoteSelector ;
+      oa:exact "十二歳" ;
+      oa:prefix "受ける者であって、心身に著しい障害があるおおむね" ;
+      oa:suffix "以上二十六歳未満のもの"
+    ], [
+      a oa:TextPositionSelector ;
+      oa:start 32 ;
+      oa:end 35
+    ]
+  ] .
+
+<https://driedsandwich.github.io/jp-law-ages/2027-01-01/law/426AC0000000058#a4-p1-i3-n2>
+  a ns:AgeCondition, oa:Annotation ;
+  schema:isPartOf <https://driedsandwich.github.io/jp-law-ages/2027-01-01/law/426AC0000000058#legislation> ;
+  schema:identifier 2586 ;
+  schema:position 2 ;
+  ns:article "4" ;
+  ns:paragraph "1" ;
+  ns:item "3" ;
+  ns:inTable false ;
+  ns:years 26 ;
+  ns:months 0 ;
+  ns:fullAge false ;
+  ns:relation <https://driedsandwich.github.io/jp-law-ages/ns#lessThan> ;
+  ns:exceptionInSentence false ;
+  ns:aiWho "保護処分の執行を受ける者" ;
+  ns:aiFor "少年院の種類ごとの収容対象" ;
+  ns:checked "agreed" ;
+  ns:apiElement "MainProvision-Article_4-Paragraph_1-Item_3" ;
+  ns:sourceAnchor "Mp-Ch_2-At_4-Pr_1-It_3" ;
+  ns:readWithParent ("for") ;
+  dcterms:source <https://laws.e-gov.go.jp/law/426AC0000000058/20260624_508AC0000000046#Mp-Ch_2-At_4-Pr_1-It_3> ;
+  prov:wasDerivedFrom <https://laws.e-gov.go.jp/api/2/law_data/426AC0000000058_20260624_508AC0000000046?elm=MainProvision-Article_4-Paragraph_1-Item_3> ;
+  schema:duration "P26Y"^^xsd:duration ;
+  oa:hasTarget [
+    a oa:SpecificResource ;
+    oa:hasSource [
+      a schema:CreativeWork ;
+      schema:text "保護処分の執行を受ける者であって、心身に著しい障害があるおおむね十二歳以上二十六歳未満のもの"@ja ;
+      dcterms:source <https://laws.e-gov.go.jp/law/426AC0000000058/20260624_508AC0000000046#Mp-Ch_2-At_4-Pr_1-It_3>
+    ] ;
+    oa:hasSelector [
+      a oa:TextQuoteSelector ;
+      oa:exact "二十六歳" ;
+      oa:prefix "あって、心身に著しい障害があるおおむね十二歳以上" ;
+      oa:suffix "未満のもの"
+    ], [
+      a oa:TextPositionSelector ;
+      oa:start 37 ;
+      oa:end 41
+    ]
+  ] .
+
+<https://driedsandwich.github.io/jp-law-ages/2027-01-01/law/426AC0000000058#a59-p1-n1>
+  a ns:AgeCondition, oa:Annotation ;
+  schema:isPartOf <https://driedsandwich.github.io/jp-law-ages/2027-01-01/law/426AC0000000058#legislation> ;
+  schema:identifier 2587 ;
+  schema:position 1 ;
+  ns:article "59" ;
+  ns:paragraph "1" ;
+  ns:inTable false ;
+  ns:years 1 ;
+  ns:months 0 ;
+  ns:fullAge false ;
+  ns:relation <https://driedsandwich.github.io/jp-law-ages/ns#lessThan> ;
+  ns:exceptionInSentence false ;
+  ns:aiWho "その子" ;
+  ns:aiFor "少年院内での養育を許すことができる期限" ;
+  ns:checked "agreed" ;
+  ns:apiElement "MainProvision-Article_59-Paragraph_1" ;
+  ns:sourceAnchor "Mp-Ch_7-At_59-Pr_1" ;
+  dcterms:source <https://laws.e-gov.go.jp/law/426AC0000000058/20260624_508AC0000000046#Mp-Ch_7-At_59-Pr_1> ;
+  prov:wasDerivedFrom <https://laws.e-gov.go.jp/api/2/law_data/426AC0000000058_20260624_508AC0000000046?elm=MainProvision-Article_59-Paragraph_1> ;
+  schema:duration "P1Y"^^xsd:duration ;
+  oa:hasTarget [
+    a oa:SpecificResource ;
+    oa:hasSource [
+      a schema:CreativeWork ;
+      schema:text "少年院の長は、女子の在院者がその子を少年院内で養育したい旨の申出をした場合において、相当と認めるときは、その子が一歳に達するまで、これを許すことができる。"@ja ;
+      dcterms:source <https://laws.e-gov.go.jp/law/426AC0000000058/20260624_508AC0000000046#Mp-Ch_7-At_59-Pr_1>
+    ] ;
+    oa:hasSelector [
+      a oa:TextQuoteSelector ;
+      oa:exact "一歳" ;
+      oa:prefix "をした場合において、相当と認めるときは、その子が" ;
+      oa:suffix "に達するまで、これを許すことができる。"
+    ], [
+      a oa:TextPositionSelector ;
+      oa:start 56 ;
+      oa:end 58
+    ]
+  ] .
+
+<https://driedsandwich.github.io/jp-law-ages/2027-01-01/law/426AC0000000058#a59-p2-n1>
+  a ns:AgeCondition, oa:Annotation ;
+  schema:isPartOf <https://driedsandwich.github.io/jp-law-ages/2027-01-01/law/426AC0000000058#legislation> ;
+  schema:identifier 2588 ;
+  schema:position 1 ;
+  ns:article "59" ;
+  ns:paragraph "2" ;
+  ns:inTable false ;
+  ns:years 1 ;
+  ns:months 0 ;
+  ns:fullAge false ;
+  ns:relation <https://driedsandwich.github.io/jp-law-ages/ns#atLeast> ;
+  ns:exceptionInSentence false ;
+  ns:aiWho "子" ;
+  ns:aiFor "少年院内での養育を引き続き六月間許可できる条件" ;
+  ns:checked "decided" ;
+  ns:apiElement "MainProvision-Article_59-Paragraph_2" ;
+  ns:sourceAnchor "Mp-Ch_7-At_59-Pr_2" ;
+  dcterms:source <https://laws.e-gov.go.jp/law/426AC0000000058/20260624_508AC0000000046#Mp-Ch_7-At_59-Pr_2> ;
+  prov:wasDerivedFrom <https://laws.e-gov.go.jp/api/2/law_data/426AC0000000058_20260624_508AC0000000046?elm=MainProvision-Article_59-Paragraph_2> ;
+  skos:editorialNote "「達した者・子・もの」＝その年齢以上の状態"@ja ;
+  schema:duration "P1Y"^^xsd:duration ;
+  oa:hasTarget [
+    a oa:SpecificResource ;
+    oa:hasSource [
+      a schema:CreativeWork ;
+      schema:text "少年院の長は、在院者が、前項の規定により養育され一歳に達した子について、引き続いて少年院内で養育したい旨の申出をした場合において、その在院者の心身の状況に照らして、又はその子を養育する上で、特に必要があるときは、引き続き六月間に限り、これを許すことができる。"@ja ;
+      dcterms:source <https://laws.e-gov.go.jp/law/426AC0000000058/20260624_508AC0000000046#Mp-Ch_7-At_59-Pr_2>
+    ] ;
+    oa:hasSelector [
+      a oa:TextQuoteSelector ;
+      oa:exact "一歳" ;
+      oa:prefix "少年院の長は、在院者が、前項の規定により養育され" ;
+      oa:suffix "に達した子について、引き続いて少年院内で養育した"
+    ], [
+      a oa:TextPositionSelector ;
+      oa:start 24 ;
+      oa:end 26
+    ]
+  ] .
+
+<https://driedsandwich.github.io/jp-law-ages/2027-01-01/law/426AC0000000058#a137-p1-n1>
+  a ns:AgeCondition, oa:Annotation ;
+  schema:isPartOf <https://driedsandwich.github.io/jp-law-ages/2027-01-01/law/426AC0000000058#legislation> ;
+  schema:identifier 2589 ;
+  schema:position 1 ;
+  ns:article "137" ;
+  ns:paragraph "1" ;
+  ns:inTable false ;
+  ns:years 20 ;
+  ns:months 0 ;
+  ns:fullAge false ;
+  ns:relation <https://driedsandwich.github.io/jp-law-ages/ns#reached> ;
+  ns:exceptionInSentence false ;
+  ns:aiWho "保護処分在院者" ;
+  ns:aiFor "退院させる時期" ;
+  ns:checked "agreed" ;
+  ns:apiElement "MainProvision-Article_137-Paragraph_1" ;
+  ns:sourceAnchor "Mp-Ch_18-At_137-Pr_1" ;
+  dcterms:source <https://laws.e-gov.go.jp/law/426AC0000000058/20260624_508AC0000000046#Mp-Ch_18-At_137-Pr_1> ;
+  prov:wasDerivedFrom <https://laws.e-gov.go.jp/api/2/law_data/426AC0000000058_20260624_508AC0000000046?elm=MainProvision-Article_137-Paragraph_1> ;
+  schema:duration "P20Y"^^xsd:duration ;
+  oa:hasTarget [
+    a oa:SpecificResource ;
+    oa:hasSource [
+      a schema:CreativeWork ;
+      schema:text "少年院の長は、少年法第二十四条第一項第三号の保護処分（更生保護法第七十二条第一項の規定による措置を含む。）の執行を受けるため少年院に収容されている保護処分在院者が二十歳に達したときは退院させるものとし、二十歳に達した日の翌日にその者を出院させなければならない。"@ja ;
+      dcterms:source <https://laws.e-gov.go.jp/law/426AC0000000058/20260624_508AC0000000046#Mp-Ch_18-At_137-Pr_1>
+    ] ;
+    oa:hasSelector [
+      a oa:TextQuoteSelector ;
+      oa:exact "二十歳" ;
+      oa:prefix "受けるため少年院に収容されている保護処分在院者が" ;
+      oa:suffix "に達したときは退院させるものとし、二十歳に達した"
+    ], [
+      a oa:TextPositionSelector ;
+      oa:start 81 ;
+      oa:end 84
+    ]
+  ] .
+
+<https://driedsandwich.github.io/jp-law-ages/2027-01-01/law/426AC0000000058#a137-p1-n2>
+  a ns:AgeCondition, oa:Annotation ;
+  schema:isPartOf <https://driedsandwich.github.io/jp-law-ages/2027-01-01/law/426AC0000000058#legislation> ;
+  schema:identifier 2590 ;
+  schema:position 2 ;
+  ns:article "137" ;
+  ns:paragraph "1" ;
+  ns:inTable false ;
+  ns:years 20 ;
+  ns:months 0 ;
+  ns:fullAge false ;
+  ns:relation <https://driedsandwich.github.io/jp-law-ages/ns#reached> ;
+  ns:exceptionInSentence false ;
+  ns:aiWho "保護処分在院者" ;
+  ns:aiFor "翌日に出院させなければならない" ;
+  ns:checked "agreed" ;
+  ns:apiElement "MainProvision-Article_137-Paragraph_1" ;
+  ns:sourceAnchor "Mp-Ch_18-At_137-Pr_1" ;
+  dcterms:source <https://laws.e-gov.go.jp/law/426AC0000000058/20260624_508AC0000000046#Mp-Ch_18-At_137-Pr_1> ;
+  prov:wasDerivedFrom <https://laws.e-gov.go.jp/api/2/law_data/426AC0000000058_20260624_508AC0000000046?elm=MainProvision-Article_137-Paragraph_1> ;
+  schema:duration "P20Y"^^xsd:duration ;
+  oa:hasTarget [
+    a oa:SpecificResource ;
+    oa:hasSource [
+      a schema:CreativeWork ;
+      schema:text "少年院の長は、少年法第二十四条第一項第三号の保護処分（更生保護法第七十二条第一項の規定による措置を含む。）の執行を受けるため少年院に収容されている保護処分在院者が二十歳に達したときは退院させるものとし、二十歳に達した日の翌日にその者を出院させなければならない。"@ja ;
+      dcterms:source <https://laws.e-gov.go.jp/law/426AC0000000058/20260624_508AC0000000046#Mp-Ch_18-At_137-Pr_1>
+    ] ;
+    oa:hasSelector [
+      a oa:TextQuoteSelector ;
+      oa:exact "二十歳" ;
+      oa:prefix "在院者が二十歳に達したときは退院させるものとし、" ;
+      oa:suffix "に達した日の翌日にその者を出院させなければならな"
+    ], [
+      a oa:TextPositionSelector ;
+      oa:start 101 ;
+      oa:end 104
+    ]
+  ] .
+
+<https://driedsandwich.github.io/jp-law-ages/2027-01-01/law/426AC0000000058#a138-p1-i1-n1>
+  a ns:AgeCondition, oa:Annotation ;
+  schema:isPartOf <https://driedsandwich.github.io/jp-law-ages/2027-01-01/law/426AC0000000058#legislation> ;
+  schema:identifier 2591 ;
+  schema:position 1 ;
+  ns:article "138" ;
+  ns:paragraph "1" ;
+  ns:item "1" ;
+  ns:inTable false ;
+  ns:years 20 ;
+  ns:months 0 ;
+  ns:fullAge false ;
+  ns:relation <https://driedsandwich.github.io/jp-law-ages/ns#reached> ;
+  ns:exceptionInSentence false ;
+  ns:aiWho "保護処分在院者" ;
+  ns:aiFor "収容継続の決定の申請が必要となる基準日" ;
+  ns:checked "agreed" ;
+  ns:apiElement "MainProvision-Article_138-Paragraph_1-Item_1" ;
+  ns:sourceAnchor "Mp-Ch_18-At_138-Pr_1-It_1" ;
+  ns:readWithParent ("who" "for") ;
+  dcterms:source <https://laws.e-gov.go.jp/law/426AC0000000058/20260624_508AC0000000046#Mp-Ch_18-At_138-Pr_1-It_1> ;
+  prov:wasDerivedFrom <https://laws.e-gov.go.jp/api/2/law_data/426AC0000000058_20260624_508AC0000000046?elm=MainProvision-Article_138-Paragraph_1-Item_1> ;
+  schema:duration "P20Y"^^xsd:duration ;
+  oa:hasTarget [
+    a oa:SpecificResource ;
+    oa:hasSource [
+      a schema:CreativeWork ;
+      schema:text "二十歳に達した日"@ja ;
+      dcterms:source <https://laws.e-gov.go.jp/law/426AC0000000058/20260624_508AC0000000046#Mp-Ch_18-At_138-Pr_1-It_1>
+    ] ;
+    oa:hasSelector [
+      a oa:TextQuoteSelector ;
+      oa:exact "二十歳" ;
+      oa:suffix "に達した日"
+    ], [
+      a oa:TextPositionSelector ;
+      oa:start 0 ;
+      oa:end 3
+    ]
+  ] .
+
+<https://driedsandwich.github.io/jp-law-ages/2027-01-01/law/426AC0000000058#a138-p1-i2-n1>
+  a ns:AgeCondition, oa:Annotation ;
+  schema:isPartOf <https://driedsandwich.github.io/jp-law-ages/2027-01-01/law/426AC0000000058#legislation> ;
+  schema:identifier 2592 ;
+  schema:position 1 ;
+  ns:article "138" ;
+  ns:paragraph "1" ;
+  ns:item "2" ;
+  ns:inTable false ;
+  ns:years 23 ;
+  ns:months 0 ;
+  ns:fullAge false ;
+  ns:relation <https://driedsandwich.github.io/jp-law-ages/ns#reached> ;
+  ns:exceptionInSentence true ;
+  ns:aiWho "者" ;
+  ns:aiFor "収容期間満了者のうち除外される場合の末日" ;
+  ns:checked "agreed" ;
+  ns:apiElement "MainProvision-Article_138-Paragraph_1-Item_2" ;
+  ns:sourceAnchor "Mp-Ch_18-At_138-Pr_1-It_2" ;
+  dcterms:source <https://laws.e-gov.go.jp/law/426AC0000000058/20260624_508AC0000000046#Mp-Ch_18-At_138-Pr_1-It_2> ;
+  prov:wasDerivedFrom <https://laws.e-gov.go.jp/api/2/law_data/426AC0000000058_20260624_508AC0000000046?elm=MainProvision-Article_138-Paragraph_1-Item_2> ;
+  schema:duration "P23Y"^^xsd:duration ;
+  oa:hasTarget [
+    a oa:SpecificResource ;
+    oa:hasSource [
+      a schema:CreativeWork ;
+      schema:text "前条第一項ただし書の規定により少年院に収容することができる期間又は家庭裁判所が次項、少年法第二十六条の四第二項若しくは更生保護法第六十八条第三項若しくは第七十二条第二項の規定により定めた少年院に収容する期間（当該期間の末日が二十三歳に達した日である場合を除く。）が満了する者"@ja ;
+      dcterms:source <https://laws.e-gov.go.jp/law/426AC0000000058/20260624_508AC0000000046#Mp-Ch_18-At_138-Pr_1-It_2>
+    ] ;
+    oa:hasSelector [
+      a oa:TextQuoteSelector ;
+      oa:exact "二十三歳" ;
+      oa:prefix "より定めた少年院に収容する期間（当該期間の末日が" ;
+      oa:suffix "に達した日である場合を除く。）が満了する者"
+    ], [
+      a oa:TextPositionSelector ;
+      oa:start 112 ;
+      oa:end 116
+    ]
+  ] .
+
+<https://driedsandwich.github.io/jp-law-ages/2027-01-01/law/426AC0000000058#a138-p2-n1>
+  a ns:AgeCondition, oa:Annotation ;
+  schema:isPartOf <https://driedsandwich.github.io/jp-law-ages/2027-01-01/law/426AC0000000058#legislation> ;
+  schema:identifier 2593 ;
+  schema:position 1 ;
+  ns:article "138" ;
+  ns:paragraph "2" ;
+  ns:inTable false ;
+  ns:years 23 ;
+  ns:months 0 ;
+  ns:fullAge false ;
+  ns:relation <https://driedsandwich.github.io/jp-law-ages/ns#atMost> ;
+  ns:exceptionInSentence false ;
+  ns:aiWho "その者" ;
+  ns:aiFor "少年院に収容する期間の上限" ;
+  ns:checked "agreed" ;
+  ns:apiElement "MainProvision-Article_138-Paragraph_2" ;
+  ns:sourceAnchor "Mp-Ch_18-At_138-Pr_2" ;
+  dcterms:source <https://laws.e-gov.go.jp/law/426AC0000000058/20260624_508AC0000000046#Mp-Ch_18-At_138-Pr_2> ;
+  prov:wasDerivedFrom <https://laws.e-gov.go.jp/api/2/law_data/426AC0000000058_20260624_508AC0000000046?elm=MainProvision-Article_138-Paragraph_2> ;
+  schema:duration "P23Y"^^xsd:duration ;
+  oa:hasTarget [
+    a oa:SpecificResource ;
+    oa:hasSource [
+      a schema:CreativeWork ;
+      schema:text "この場合においては、当該決定と同時に、その者が二十三歳を超えない期間の範囲内で、少年院に収容する期間を定めなければならない。"@ja ;
+      dcterms:source <https://laws.e-gov.go.jp/law/426AC0000000058/20260624_508AC0000000046#Mp-Ch_18-At_138-Pr_2>
+    ] ;
+    oa:hasSelector [
+      a oa:TextQuoteSelector ;
+      oa:exact "二十三歳" ;
+      oa:prefix "この場合においては、当該決定と同時に、その者が" ;
+      oa:suffix "を超えない期間の範囲内で、少年院に収容する期間を"
+    ], [
+      a oa:TextPositionSelector ;
+      oa:start 23 ;
+      oa:end 27
+    ]
+  ] .
+
+<https://driedsandwich.github.io/jp-law-ages/2027-01-01/law/426AC0000000058#a138-p5-n1>
+  a ns:AgeCondition, oa:Annotation ;
+  schema:isPartOf <https://driedsandwich.github.io/jp-law-ages/2027-01-01/law/426AC0000000058#legislation> ;
+  schema:identifier 2594 ;
+  schema:position 1 ;
+  ns:article "138" ;
+  ns:paragraph "5" ;
+  ns:inTable false ;
+  ns:years 18 ;
+  ns:months 0 ;
+  ns:fullAge false ;
+  ns:relation <https://driedsandwich.github.io/jp-law-ages/ns#lessThan> ;
+  ns:exceptionInSentence false ;
+  ns:aiWho "少年" ;
+  ns:aiFor "第二項の決定に係る事件の手続がよる例" ;
+  ns:checked "agreed" ;
+  ns:apiElement "MainProvision-Article_138-Paragraph_5" ;
+  ns:sourceAnchor "Mp-Ch_18-At_138-Pr_5" ;
+  dcterms:source <https://laws.e-gov.go.jp/law/426AC0000000058/20260624_508AC0000000046#Mp-Ch_18-At_138-Pr_5> ;
+  prov:wasDerivedFrom <https://laws.e-gov.go.jp/api/2/law_data/426AC0000000058_20260624_508AC0000000046?elm=MainProvision-Article_138-Paragraph_5> ;
+  schema:duration "P18Y"^^xsd:duration ;
+  oa:hasTarget [
+    a oa:SpecificResource ;
+    oa:hasSource [
+      a schema:CreativeWork ;
+      schema:text "前三項に定めるもののほか、第二項の決定に係る事件の手続は、その性質に反しない限り、十八歳に満たない少年の保護処分に係る事件の手続の例による。"@ja ;
+      dcterms:source <https://laws.e-gov.go.jp/law/426AC0000000058/20260624_508AC0000000046#Mp-Ch_18-At_138-Pr_5>
+    ] ;
+    oa:hasSelector [
+      a oa:TextQuoteSelector ;
+      oa:exact "十八歳" ;
+      oa:prefix "決定に係る事件の手続は、その性質に反しない限り、" ;
+      oa:suffix "に満たない少年の保護処分に係る事件の手続の例によ"
+    ], [
+      a oa:TextPositionSelector ;
+      oa:start 41 ;
+      oa:end 44
+    ]
+  ] .
+
+<https://driedsandwich.github.io/jp-law-ages/2027-01-01/law/426AC0000000058#a139-p1-i1-n1>
+  a ns:AgeCondition, oa:Annotation ;
+  schema:isPartOf <https://driedsandwich.github.io/jp-law-ages/2027-01-01/law/426AC0000000058#legislation> ;
+  schema:identifier 2595 ;
+  schema:position 1 ;
+  ns:article "139" ;
+  ns:paragraph "1" ;
+  ns:item "1" ;
+  ns:inTable false ;
+  ns:years 23 ;
+  ns:months 0 ;
+  ns:fullAge false ;
+  ns:relation <https://driedsandwich.github.io/jp-law-ages/ns#reached> ;
+  ns:exceptionInSentence false ;
+  ns:aiWho "者" ;
+  ns:aiFor "少年院に収容する期間が満了する日" ;
+  ns:checked "agreed" ;
+  ns:apiElement "MainProvision-Article_139-Paragraph_1-Item_1" ;
+  ns:sourceAnchor "Mp-Ch_18-At_139-Pr_1-It_1" ;
+  dcterms:source <https://laws.e-gov.go.jp/law/426AC0000000058/20260624_508AC0000000046#Mp-Ch_18-At_139-Pr_1-It_1> ;
+  prov:wasDerivedFrom <https://laws.e-gov.go.jp/api/2/law_data/426AC0000000058_20260624_508AC0000000046?elm=MainProvision-Article_139-Paragraph_1-Item_1> ;
+  schema:duration "P23Y"^^xsd:duration ;
+  oa:hasTarget [
+    a oa:SpecificResource ;
+    oa:hasSource [
+      a schema:CreativeWork ;
+      schema:text "家庭裁判所が前条第二項、少年法第二十六条の四第二項又は更生保護法第六十八条第三項若しくは第七十二条第二項の規定により定めた少年院に収容する期間が二十三歳に達した日に満了する者"@ja ;
+      dcterms:source <https://laws.e-gov.go.jp/law/426AC0000000058/20260624_508AC0000000046#Mp-Ch_18-At_139-Pr_1-It_1>
+    ] ;
+    oa:hasSelector [
+      a oa:TextQuoteSelector ;
+      oa:exact "二十三歳" ;
+      oa:prefix "条第二項の規定により定めた少年院に収容する期間が" ;
+      oa:suffix "に達した日に満了する者"
+    ], [
+      a oa:TextPositionSelector ;
+      oa:start 72 ;
+      oa:end 76
+    ]
+  ] .
+
+<https://driedsandwich.github.io/jp-law-ages/2027-01-01/law/426AC0000000058#a139-p1-i1-n2>
+  a ns:AgeCondition, oa:Annotation ;
+  schema:isPartOf <https://driedsandwich.github.io/jp-law-ages/2027-01-01/law/426AC0000000058#legislation> ;
+  schema:identifier 2596 ;
+  schema:position 2 ;
+  ns:article "139" ;
+  ns:paragraph "1" ;
+  ns:item "1" ;
+  ns:inTable false ;
+  ns:years 23 ;
+  ns:months 0 ;
+  ns:fullAge false ;
+  ns:relation <https://driedsandwich.github.io/jp-law-ages/ns#reached> ;
+  ns:exceptionInSentence false ;
+  ns:aiWho "保護処分在院者" ;
+  ns:aiFor "収容継続の決定の申請が必要となる基準日" ;
+  ns:checked "agreed" ;
+  ns:apiElement "MainProvision-Article_139-Paragraph_1-Item_1" ;
+  ns:sourceAnchor "Mp-Ch_18-At_139-Pr_1-It_1" ;
+  ns:readWithParent ("who" "for") ;
+  dcterms:source <https://laws.e-gov.go.jp/law/426AC0000000058/20260624_508AC0000000046#Mp-Ch_18-At_139-Pr_1-It_1> ;
+  prov:wasDerivedFrom <https://laws.e-gov.go.jp/api/2/law_data/426AC0000000058_20260624_508AC0000000046?elm=MainProvision-Article_139-Paragraph_1-Item_1> ;
+  schema:duration "P23Y"^^xsd:duration ;
+  oa:hasTarget [
+    a oa:SpecificResource ;
+    oa:hasSource [
+      a schema:CreativeWork ;
+      schema:text "二十三歳に達した日"@ja ;
+      dcterms:source <https://laws.e-gov.go.jp/law/426AC0000000058/20260624_508AC0000000046#Mp-Ch_18-At_139-Pr_1-It_1>
+    ] ;
+    oa:hasSelector [
+      a oa:TextQuoteSelector ;
+      oa:exact "二十三歳" ;
+      oa:suffix "に達した日"
+    ], [
+      a oa:TextPositionSelector ;
+      oa:start 0 ;
+      oa:end 4
+    ]
+  ] .
+
+<https://driedsandwich.github.io/jp-law-ages/2027-01-01/law/426AC0000000058#a139-p1-i2-n1>
+  a ns:AgeCondition, oa:Annotation ;
+  schema:isPartOf <https://driedsandwich.github.io/jp-law-ages/2027-01-01/law/426AC0000000058#legislation> ;
+  schema:identifier 2597 ;
+  schema:position 1 ;
+  ns:article "139" ;
+  ns:paragraph "1" ;
+  ns:item "2" ;
+  ns:inTable false ;
+  ns:years 26 ;
+  ns:months 0 ;
+  ns:fullAge false ;
+  ns:relation <https://driedsandwich.github.io/jp-law-ages/ns#reached> ;
+  ns:exceptionInSentence true ;
+  ns:aiWho "者" ;
+  ns:aiFor "収容期間満了者のうち除外される場合の末日" ;
+  ns:checked "agreed" ;
+  ns:apiElement "MainProvision-Article_139-Paragraph_1-Item_2" ;
+  ns:sourceAnchor "Mp-Ch_18-At_139-Pr_1-It_2" ;
+  dcterms:source <https://laws.e-gov.go.jp/law/426AC0000000058/20260624_508AC0000000046#Mp-Ch_18-At_139-Pr_1-It_2> ;
+  prov:wasDerivedFrom <https://laws.e-gov.go.jp/api/2/law_data/426AC0000000058_20260624_508AC0000000046?elm=MainProvision-Article_139-Paragraph_1-Item_2> ;
+  schema:duration "P26Y"^^xsd:duration ;
+  oa:hasTarget [
+    a oa:SpecificResource ;
+    oa:hasSource [
+      a schema:CreativeWork ;
+      schema:text "家庭裁判所が次項又は更生保護法第七十二条第三項の規定により定めた少年院に収容する期間（当該期間の末日が二十六歳に達した日である場合を除く。）が満了する者"@ja ;
+      dcterms:source <https://laws.e-gov.go.jp/law/426AC0000000058/20260624_508AC0000000046#Mp-Ch_18-At_139-Pr_1-It_2>
+    ] ;
+    oa:hasSelector [
+      a oa:TextQuoteSelector ;
+      oa:exact "二十六歳" ;
+      oa:prefix "より定めた少年院に収容する期間（当該期間の末日が" ;
+      oa:suffix "に達した日である場合を除く。）が満了する者"
+    ], [
+      a oa:TextPositionSelector ;
+      oa:start 51 ;
+      oa:end 55
+    ]
+  ] .
+
+<https://driedsandwich.github.io/jp-law-ages/2027-01-01/law/426AC0000000058#a139-p2-n1>
+  a ns:AgeCondition, oa:Annotation ;
+  schema:isPartOf <https://driedsandwich.github.io/jp-law-ages/2027-01-01/law/426AC0000000058#legislation> ;
+  schema:identifier 2598 ;
+  schema:position 1 ;
+  ns:article "139" ;
+  ns:paragraph "2" ;
+  ns:inTable false ;
+  ns:years 26 ;
+  ns:months 0 ;
+  ns:fullAge false ;
+  ns:relation <https://driedsandwich.github.io/jp-law-ages/ns#atMost> ;
+  ns:exceptionInSentence false ;
+  ns:aiWho "その者" ;
+  ns:aiFor "少年院に収容する期間の上限" ;
+  ns:checked "agreed" ;
+  ns:apiElement "MainProvision-Article_139-Paragraph_2" ;
+  ns:sourceAnchor "Mp-Ch_18-At_139-Pr_2" ;
+  dcterms:source <https://laws.e-gov.go.jp/law/426AC0000000058/20260624_508AC0000000046#Mp-Ch_18-At_139-Pr_2> ;
+  prov:wasDerivedFrom <https://laws.e-gov.go.jp/api/2/law_data/426AC0000000058_20260624_508AC0000000046?elm=MainProvision-Article_139-Paragraph_2> ;
+  schema:duration "P26Y"^^xsd:duration ;
+  oa:hasTarget [
+    a oa:SpecificResource ;
+    oa:hasSource [
+      a schema:CreativeWork ;
+      schema:text "この場合においては、当該決定と同時に、その者が二十六歳を超えない期間の範囲内で、少年院に収容する期間を定めなければならない。"@ja ;
+      dcterms:source <https://laws.e-gov.go.jp/law/426AC0000000058/20260624_508AC0000000046#Mp-Ch_18-At_139-Pr_2>
+    ] ;
+    oa:hasSelector [
+      a oa:TextQuoteSelector ;
+      oa:exact "二十六歳" ;
+      oa:prefix "この場合においては、当該決定と同時に、その者が" ;
+      oa:suffix "を超えない期間の範囲内で、少年院に収容する期間を"
+    ], [
+      a oa:TextPositionSelector ;
+      oa:start 23 ;
+      oa:end 27
+    ]
+  ] .
+
+<https://driedsandwich.github.io/jp-law-ages/2027-01-01/law/426AC0000000058#a141-p1-n1>
+  a ns:AgeCondition, oa:Annotation ;
+  schema:isPartOf <https://driedsandwich.github.io/jp-law-ages/2027-01-01/law/426AC0000000058#legislation> ;
+  schema:identifier 2599 ;
+  schema:position 1 ;
+  ns:article "141" ;
+  ns:paragraph "1" ;
+  ns:inTable false ;
+  ns:years 16 ;
+  ns:months 0 ;
+  ns:fullAge false ;
+  ns:relation <https://driedsandwich.github.io/jp-law-ages/ns#reached> ;
+  ns:exceptionInSentence false ;
+  ns:aiWho "受刑在院者" ;
+  ns:aiFor "刑事施設の長に引き渡して出院させる義務" ;
+  ns:checked "agreed" ;
+  ns:apiElement "MainProvision-Article_141-Paragraph_1" ;
+  ns:sourceAnchor "Mp-Ch_19-At_141-Pr_1" ;
+  dcterms:source <https://laws.e-gov.go.jp/law/426AC0000000058/20260624_508AC0000000046#Mp-Ch_19-At_141-Pr_1> ;
+  prov:wasDerivedFrom <https://laws.e-gov.go.jp/api/2/law_data/426AC0000000058_20260624_508AC0000000046?elm=MainProvision-Article_141-Paragraph_1> ;
+  schema:duration "P16Y"^^xsd:duration ;
+  oa:hasTarget [
+    a oa:SpecificResource ;
+    oa:hasSource [
+      a schema:CreativeWork ;
+      schema:text "少年院の長は、受刑在院者が十六歳に達したときは、十六歳に達した日の翌日から起算して十四日以内に、その者を刑事施設の長に引き渡して出院させなければならない。"@ja ;
+      dcterms:source <https://laws.e-gov.go.jp/law/426AC0000000058/20260624_508AC0000000046#Mp-Ch_19-At_141-Pr_1>
+    ] ;
+    oa:hasSelector [
+      a oa:TextQuoteSelector ;
+      oa:exact "十六歳" ;
+      oa:prefix "少年院の長は、受刑在院者が" ;
+      oa:suffix "に達したときは、十六歳に達した日の翌日から起算し"
+    ], [
+      a oa:TextPositionSelector ;
+      oa:start 13 ;
+      oa:end 16
+    ]
+  ] .
+
+<https://driedsandwich.github.io/jp-law-ages/2027-01-01/law/426AC0000000058#a141-p1-n2>
+  a ns:AgeCondition, oa:Annotation ;
+  schema:isPartOf <https://driedsandwich.github.io/jp-law-ages/2027-01-01/law/426AC0000000058#legislation> ;
+  schema:identifier 2600 ;
+  schema:position 2 ;
+  ns:article "141" ;
+  ns:paragraph "1" ;
+  ns:inTable false ;
+  ns:years 16 ;
+  ns:months 0 ;
+  ns:fullAge false ;
+  ns:relation <https://driedsandwich.github.io/jp-law-ages/ns#reached> ;
+  ns:exceptionInSentence false ;
+  ns:aiWho "受刑在院者" ;
+  ns:aiFor "引渡しと出院の期限を翌日から十四日以内とする基準日" ;
+  ns:checked "agreed" ;
+  ns:apiElement "MainProvision-Article_141-Paragraph_1" ;
+  ns:sourceAnchor "Mp-Ch_19-At_141-Pr_1" ;
+  dcterms:source <https://laws.e-gov.go.jp/law/426AC0000000058/20260624_508AC0000000046#Mp-Ch_19-At_141-Pr_1> ;
+  prov:wasDerivedFrom <https://laws.e-gov.go.jp/api/2/law_data/426AC0000000058_20260624_508AC0000000046?elm=MainProvision-Article_141-Paragraph_1> ;
+  schema:duration "P16Y"^^xsd:duration ;
+  oa:hasTarget [
+    a oa:SpecificResource ;
+    oa:hasSource [
+      a schema:CreativeWork ;
+      schema:text "少年院の長は、受刑在院者が十六歳に達したときは、十六歳に達した日の翌日から起算して十四日以内に、その者を刑事施設の長に引き渡して出院させなければならない。"@ja ;
+      dcterms:source <https://laws.e-gov.go.jp/law/426AC0000000058/20260624_508AC0000000046#Mp-Ch_19-At_141-Pr_1>
+    ] ;
+    oa:hasSelector [
+      a oa:TextQuoteSelector ;
+      oa:exact "十六歳" ;
+      oa:prefix "少年院の長は、受刑在院者が十六歳に達したときは、" ;
+      oa:suffix "に達した日の翌日から起算して十四日以内に、その者"
+    ], [
+      a oa:TextPositionSelector ;
+      oa:start 24 ;
+      oa:end 27
+    ]
+  ] .
+

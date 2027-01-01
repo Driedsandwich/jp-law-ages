@@ -1,0 +1,1519 @@
+{
+  "@context": {
+    "schema": "https://schema.org/",
+    "dcterms": "http://purl.org/dc/terms/",
+    "dcat": "http://www.w3.org/ns/dcat#",
+    "prov": "http://www.w3.org/ns/prov#",
+    "oa": "http://www.w3.org/ns/oa#",
+    "skos": "http://www.w3.org/2004/02/skos/core#",
+    "eli": "http://data.europa.eu/eli/ontology#",
+    "rdf": "http://www.w3.org/1999/02/22-rdf-syntax-ns#",
+    "rdfs": "http://www.w3.org/2000/01/rdf-schema#",
+    "xsd": "http://www.w3.org/2001/XMLSchema#",
+    "sh": "http://www.w3.org/ns/shacl#",
+    "ns": "https://driedsandwich.github.io/jp-law-ages/ns#"
+  },
+  "@graph": [
+    {
+      "@id": "https://driedsandwich.github.io/jp-law-ages/2027-01-01/law/346AC0000000073",
+      "@type": "schema:WebPage",
+      "dcterms:source": {
+        "@id": "https://laws.e-gov.go.jp/"
+      },
+      "dcterms:license": {
+        "@id": "https://creativecommons.org/licenses/by/4.0/"
+      },
+      "dcterms:rights": [
+        {
+          "@value": "出典：e-Gov 法令検索（https://laws.e-gov.go.jp/）の法令データ、公共データ利用規約（第1.0版）。条文から年齢の条件を取り出して加工したのは、この作品の作者です。",
+          "@language": "ja"
+        },
+        {
+          "@value": "データは CC BY 4.0（https://creativecommons.org/licenses/by/4.0/）。",
+          "@language": "ja"
+        },
+        {
+          "@value": "プログラムは MIT。",
+          "@language": "ja"
+        }
+      ],
+      "dcterms:description": {
+        "@value": "法律の本則だけ。附則・別表・政令・省令・「成年」のように歳の字を使わない書き方は入っていない。",
+        "@language": "ja"
+      },
+      "schema:name": {
+        "@value": "児童手当法",
+        "@language": "ja"
+      },
+      "schema:mainEntity": {
+        "@id": "https://driedsandwich.github.io/jp-law-ages/2027-01-01/law/346AC0000000073#legislation"
+      }
+    },
+    {
+      "@id": "https://driedsandwich.github.io/jp-law-ages/2027-01-01/law/346AC0000000073#legislation",
+      "@type": "schema:Legislation",
+      "schema:legislationIdentifier": "346AC0000000073",
+      "schema:url": {
+        "@id": "https://driedsandwich.github.io/jp-law-ages/2027-01-01/law/346AC0000000073"
+      },
+      "schema:name": {
+        "@value": "児童手当法",
+        "@language": "ja"
+      },
+      "schema:identifier": "昭和四十六年法律第七十三号",
+      "schema:version": "346AC0000000073_20250601_504AC0000000068",
+      "eli:first_date_entry_in_force": {
+        "@value": "2025-06-01",
+        "@type": "xsd:date"
+      }
+    },
+    {
+      "@id": "https://driedsandwich.github.io/jp-law-ages/2027-01-01/law/346AC0000000073.json",
+      "@type": "dcat:Distribution",
+      "dcterms:source": {
+        "@id": "https://laws.e-gov.go.jp/"
+      },
+      "dcterms:license": {
+        "@id": "https://creativecommons.org/licenses/by/4.0/"
+      },
+      "dcterms:rights": [
+        {
+          "@value": "出典：e-Gov 法令検索（https://laws.e-gov.go.jp/）の法令データ、公共データ利用規約（第1.0版）。条文から年齢の条件を取り出して加工したのは、この作品の作者です。",
+          "@language": "ja"
+        },
+        {
+          "@value": "データは CC BY 4.0（https://creativecommons.org/licenses/by/4.0/）。",
+          "@language": "ja"
+        },
+        {
+          "@value": "プログラムは MIT。",
+          "@language": "ja"
+        }
+      ],
+      "dcterms:description": {
+        "@value": "法律の本則だけ。附則・別表・政令・省令・「成年」のように歳の字を使わない書き方は入っていない。",
+        "@language": "ja"
+      },
+      "dcterms:title": {
+        "@value": "JSON",
+        "@language": "ja"
+      },
+      "dcat:downloadURL": {
+        "@id": "https://driedsandwich.github.io/jp-law-ages/2027-01-01/law/346AC0000000073.json"
+      },
+      "dcat:mediaType": {
+        "@id": "https://www.iana.org/assignments/media-types/application/json"
+      }
+    },
+    {
+      "@id": "https://driedsandwich.github.io/jp-law-ages/2027-01-01/law/346AC0000000073.jsonld",
+      "@type": "dcat:Distribution",
+      "dcterms:source": {
+        "@id": "https://laws.e-gov.go.jp/"
+      },
+      "dcterms:license": {
+        "@id": "https://creativecommons.org/licenses/by/4.0/"
+      },
+      "dcterms:rights": [
+        {
+          "@value": "出典：e-Gov 法令検索（https://laws.e-gov.go.jp/）の法令データ、公共データ利用規約（第1.0版）。条文から年齢の条件を取り出して加工したのは、この作品の作者です。",
+          "@language": "ja"
+        },
+        {
+          "@value": "データは CC BY 4.0（https://creativecommons.org/licenses/by/4.0/）。",
+          "@language": "ja"
+        },
+        {
+          "@value": "プログラムは MIT。",
+          "@language": "ja"
+        }
+      ],
+      "dcterms:description": {
+        "@value": "法律の本則だけ。附則・別表・政令・省令・「成年」のように歳の字を使わない書き方は入っていない。",
+        "@language": "ja"
+      },
+      "dcterms:title": {
+        "@value": "JSON-LD",
+        "@language": "ja"
+      },
+      "dcat:downloadURL": {
+        "@id": "https://driedsandwich.github.io/jp-law-ages/2027-01-01/law/346AC0000000073.jsonld"
+      },
+      "dcat:mediaType": {
+        "@id": "https://www.iana.org/assignments/media-types/application/ld+json"
+      }
+    },
+    {
+      "@id": "https://driedsandwich.github.io/jp-law-ages/2027-01-01/law/346AC0000000073.ttl",
+      "@type": "dcat:Distribution",
+      "dcterms:source": {
+        "@id": "https://laws.e-gov.go.jp/"
+      },
+      "dcterms:license": {
+        "@id": "https://creativecommons.org/licenses/by/4.0/"
+      },
+      "dcterms:rights": [
+        {
+          "@value": "出典：e-Gov 法令検索（https://laws.e-gov.go.jp/）の法令データ、公共データ利用規約（第1.0版）。条文から年齢の条件を取り出して加工したのは、この作品の作者です。",
+          "@language": "ja"
+        },
+        {
+          "@value": "データは CC BY 4.0（https://creativecommons.org/licenses/by/4.0/）。",
+          "@language": "ja"
+        },
+        {
+          "@value": "プログラムは MIT。",
+          "@language": "ja"
+        }
+      ],
+      "dcterms:description": {
+        "@value": "法律の本則だけ。附則・別表・政令・省令・「成年」のように歳の字を使わない書き方は入っていない。",
+        "@language": "ja"
+      },
+      "dcterms:title": {
+        "@value": "Turtle",
+        "@language": "ja"
+      },
+      "dcat:downloadURL": {
+        "@id": "https://driedsandwich.github.io/jp-law-ages/2027-01-01/law/346AC0000000073.ttl"
+      },
+      "dcat:mediaType": {
+        "@id": "https://www.iana.org/assignments/media-types/text/turtle"
+      }
+    },
+    {
+      "@id": "https://driedsandwich.github.io/jp-law-ages/ns#relations",
+      "@type": "skos:ConceptScheme",
+      "skos:prefLabel": {
+        "@value": "比べ方",
+        "@language": "ja"
+      },
+      "skos:definition": {
+        "@value": "比べ方は条文の文言の型による分類です。誕生日の前日に年齢に達するかなど、法的な当てはめはしていません。",
+        "@language": "ja"
+      }
+    },
+    {
+      "@id": "https://driedsandwich.github.io/jp-law-ages/ns#lessThan",
+      "@type": "skos:Concept",
+      "skos:prefLabel": {
+        "@value": "未満・満たない",
+        "@language": "ja"
+      },
+      "skos:notation": "lessThan",
+      "skos:inScheme": {
+        "@id": "https://driedsandwich.github.io/jp-law-ages/ns#relations"
+      }
+    },
+    {
+      "@id": "https://driedsandwich.github.io/jp-law-ages/ns#atLeast",
+      "@type": "skos:Concept",
+      "skos:prefLabel": {
+        "@value": "以上",
+        "@language": "ja"
+      },
+      "skos:notation": "atLeast",
+      "skos:inScheme": {
+        "@id": "https://driedsandwich.github.io/jp-law-ages/ns#relations"
+      }
+    },
+    {
+      "@id": "https://driedsandwich.github.io/jp-law-ages/ns#reached",
+      "@type": "skos:Concept",
+      "skos:prefLabel": {
+        "@value": "達した・達するまで",
+        "@language": "ja"
+      },
+      "skos:notation": "reached",
+      "skos:inScheme": {
+        "@id": "https://driedsandwich.github.io/jp-law-ages/ns#relations"
+      }
+    },
+    {
+      "@id": "https://driedsandwich.github.io/jp-law-ages/ns#fiscalYearEndAfterReaching",
+      "@type": "skos:Concept",
+      "skos:prefLabel": {
+        "@value": "達した日より後の最初の三月三十一日まで",
+        "@language": "ja"
+      },
+      "skos:notation": "fiscalYearEndAfterReaching",
+      "skos:inScheme": {
+        "@id": "https://driedsandwich.github.io/jp-law-ages/ns#relations"
+      }
+    },
+    {
+      "@id": "https://driedsandwich.github.io/jp-law-ages/ns#turning",
+      "@type": "skos:Concept",
+      "skos:prefLabel": {
+        "@value": "その年のうちに達する",
+        "@language": "ja"
+      },
+      "skos:notation": "turning",
+      "skos:inScheme": {
+        "@id": "https://driedsandwich.github.io/jp-law-ages/ns#relations"
+      }
+    },
+    {
+      "@id": "https://driedsandwich.github.io/jp-law-ages/ns#atMost",
+      "@type": "skos:Concept",
+      "skos:prefLabel": {
+        "@value": "以下",
+        "@language": "ja"
+      },
+      "skos:notation": "atMost",
+      "skos:inScheme": {
+        "@id": "https://driedsandwich.github.io/jp-law-ages/ns#relations"
+      }
+    },
+    {
+      "@id": "https://driedsandwich.github.io/jp-law-ages/ns#exact",
+      "@type": "skos:Concept",
+      "skos:prefLabel": {
+        "@value": "ちょうど",
+        "@language": "ja"
+      },
+      "skos:notation": "exact",
+      "skos:inScheme": {
+        "@id": "https://driedsandwich.github.io/jp-law-ages/ns#relations"
+      }
+    },
+    {
+      "@id": "https://driedsandwich.github.io/jp-law-ages/ns#moreThan",
+      "@type": "skos:Concept",
+      "skos:prefLabel": {
+        "@value": "超える",
+        "@language": "ja"
+      },
+      "skos:notation": "moreThan",
+      "skos:inScheme": {
+        "@id": "https://driedsandwich.github.io/jp-law-ages/ns#relations"
+      }
+    },
+    {
+      "@id": "https://driedsandwich.github.io/jp-law-ages/ns#upTo",
+      "@type": "skos:Concept",
+      "skos:prefLabel": {
+        "@value": "まで",
+        "@language": "ja"
+      },
+      "skos:notation": "upTo",
+      "skos:inScheme": {
+        "@id": "https://driedsandwich.github.io/jp-law-ages/ns#relations"
+      }
+    },
+    {
+      "@id": "https://driedsandwich.github.io/jp-law-ages/ns#unclassified",
+      "@type": "skos:Concept",
+      "skos:prefLabel": {
+        "@value": "決められない",
+        "@language": "ja"
+      },
+      "skos:notation": "unclassified",
+      "skos:inScheme": {
+        "@id": "https://driedsandwich.github.io/jp-law-ages/ns#relations"
+      }
+    },
+    {
+      "@id": "https://driedsandwich.github.io/jp-law-ages/2027-01-01/law/346AC0000000073#a3-p1-n1",
+      "@type": [
+        "ns:AgeCondition",
+        "oa:Annotation"
+      ],
+      "schema:isPartOf": {
+        "@id": "https://driedsandwich.github.io/jp-law-ages/2027-01-01/law/346AC0000000073#legislation"
+      },
+      "schema:identifier": 1907,
+      "schema:position": 1,
+      "ns:article": "3",
+      "ns:paragraph": "1",
+      "ns:inTable": false,
+      "ns:years": 18,
+      "ns:months": 0,
+      "ns:fullAge": false,
+      "ns:relation": {
+        "@id": "https://driedsandwich.github.io/jp-law-ages/ns#fiscalYearEndAfterReaching"
+      },
+      "ns:exceptionInSentence": false,
+      "ns:aiWho": "者",
+      "ns:aiFor": "児童に該当する年齢の期限",
+      "ns:checked": "agreed",
+      "ns:apiElement": "MainProvision-Article_3-Paragraph_1",
+      "ns:sourceAnchor": "Mp-Ch_1-At_3-Pr_1",
+      "dcterms:source": {
+        "@id": "https://laws.e-gov.go.jp/law/346AC0000000073/20250601_504AC0000000068#Mp-Ch_1-At_3-Pr_1"
+      },
+      "prov:wasDerivedFrom": {
+        "@id": "https://laws.e-gov.go.jp/api/2/law_data/346AC0000000073_20250601_504AC0000000068?elm=MainProvision-Article_3-Paragraph_1"
+      },
+      "schema:duration": {
+        "@value": "P18Y",
+        "@type": "xsd:duration"
+      },
+      "oa:hasTarget": {
+        "@type": "oa:SpecificResource",
+        "oa:hasSource": {
+          "@type": "schema:CreativeWork",
+          "schema:text": {
+            "@value": "この法律において「児童」とは、十八歳に達する日以後の最初の三月三十一日までの間にある者であつて、日本国内に住所を有するもの又は留学その他の内閣府令で定める理由により日本国内に住所を有しないものをいう。",
+            "@language": "ja"
+          },
+          "dcterms:source": {
+            "@id": "https://laws.e-gov.go.jp/law/346AC0000000073/20250601_504AC0000000068#Mp-Ch_1-At_3-Pr_1"
+          }
+        },
+        "oa:hasSelector": [
+          {
+            "@type": "oa:TextQuoteSelector",
+            "oa:exact": "十八歳",
+            "oa:prefix": "この法律において「児童」とは、",
+            "oa:suffix": "に達する日以後の最初の三月三十一日までの間にある"
+          },
+          {
+            "@type": "oa:TextPositionSelector",
+            "oa:start": 15,
+            "oa:end": 18
+          }
+        ]
+      }
+    },
+    {
+      "@id": "https://driedsandwich.github.io/jp-law-ages/2027-01-01/law/346AC0000000073#a6-p1-i3-n2",
+      "@type": [
+        "ns:AgeCondition",
+        "oa:Annotation"
+      ],
+      "schema:isPartOf": {
+        "@id": "https://driedsandwich.github.io/jp-law-ages/2027-01-01/law/346AC0000000073#legislation"
+      },
+      "schema:identifier": 1937,
+      "schema:position": 2,
+      "ns:article": "6",
+      "ns:paragraph": "1",
+      "ns:item": "3",
+      "ns:inTable": false,
+      "ns:years": 3,
+      "ns:months": 0,
+      "ns:fullAge": false,
+      "ns:relation": {
+        "@id": "https://driedsandwich.github.io/jp-law-ages/ns#atLeast"
+      },
+      "ns:exceptionInSentence": false,
+      "ns:aiWho": "施設入所等児童",
+      "ns:aiFor": "三歳以上児童算定額に乗じる人数",
+      "ns:checked": "agreed",
+      "ns:apiElement": "MainProvision-Article_6-Paragraph_1-Item_3",
+      "ns:sourceAnchor": "Mp-Ch_2-At_6-Pr_1-It_3",
+      "dcterms:source": {
+        "@id": "https://laws.e-gov.go.jp/law/346AC0000000073/20250601_504AC0000000068#Mp-Ch_2-At_6-Pr_1-It_3"
+      },
+      "prov:wasDerivedFrom": {
+        "@id": "https://laws.e-gov.go.jp/api/2/law_data/346AC0000000073_20250601_504AC0000000068?elm=MainProvision-Article_6-Paragraph_1-Item_3"
+      },
+      "schema:duration": {
+        "@value": "P3Y",
+        "@type": "xsd:duration"
+      },
+      "oa:hasTarget": {
+        "@type": "oa:SpecificResource",
+        "oa:hasSource": {
+          "@type": "schema:CreativeWork",
+          "schema:text": {
+            "@value": "三歳以上児童算定額に三歳以上施設入所等児童の数を乗じた額と、三歳未満児童算定額に三歳未満施設入所等児童の数を乗じた額を合算した額",
+            "@language": "ja"
+          },
+          "dcterms:source": {
+            "@id": "https://laws.e-gov.go.jp/law/346AC0000000073/20250601_504AC0000000068#Mp-Ch_2-At_6-Pr_1-It_3"
+          }
+        },
+        "oa:hasSelector": [
+          {
+            "@type": "oa:TextQuoteSelector",
+            "oa:exact": "三歳",
+            "oa:prefix": "三歳以上児童算定額に",
+            "oa:suffix": "以上施設入所等児童の数を乗じた額と、三歳未満児童"
+          },
+          {
+            "@type": "oa:TextPositionSelector",
+            "oa:start": 10,
+            "oa:end": 12
+          }
+        ]
+      }
+    },
+    {
+      "@id": "https://driedsandwich.github.io/jp-law-ages/2027-01-01/law/346AC0000000073#a6-p1-i3-n4",
+      "@type": [
+        "ns:AgeCondition",
+        "oa:Annotation"
+      ],
+      "schema:isPartOf": {
+        "@id": "https://driedsandwich.github.io/jp-law-ages/2027-01-01/law/346AC0000000073#legislation"
+      },
+      "schema:identifier": 1939,
+      "schema:position": 4,
+      "ns:article": "6",
+      "ns:paragraph": "1",
+      "ns:item": "3",
+      "ns:inTable": false,
+      "ns:years": 3,
+      "ns:months": 0,
+      "ns:fullAge": false,
+      "ns:relation": {
+        "@id": "https://driedsandwich.github.io/jp-law-ages/ns#lessThan"
+      },
+      "ns:exceptionInSentence": false,
+      "ns:aiWho": "施設入所等児童",
+      "ns:aiFor": "三歳未満児童算定額に乗じる人数",
+      "ns:checked": "agreed",
+      "ns:apiElement": "MainProvision-Article_6-Paragraph_1-Item_3",
+      "ns:sourceAnchor": "Mp-Ch_2-At_6-Pr_1-It_3",
+      "dcterms:source": {
+        "@id": "https://laws.e-gov.go.jp/law/346AC0000000073/20250601_504AC0000000068#Mp-Ch_2-At_6-Pr_1-It_3"
+      },
+      "prov:wasDerivedFrom": {
+        "@id": "https://laws.e-gov.go.jp/api/2/law_data/346AC0000000073_20250601_504AC0000000068?elm=MainProvision-Article_6-Paragraph_1-Item_3"
+      },
+      "schema:duration": {
+        "@value": "P3Y",
+        "@type": "xsd:duration"
+      },
+      "oa:hasTarget": {
+        "@type": "oa:SpecificResource",
+        "oa:hasSource": {
+          "@type": "schema:CreativeWork",
+          "schema:text": {
+            "@value": "三歳以上児童算定額に三歳以上施設入所等児童の数を乗じた額と、三歳未満児童算定額に三歳未満施設入所等児童の数を乗じた額を合算した額",
+            "@language": "ja"
+          },
+          "dcterms:source": {
+            "@id": "https://laws.e-gov.go.jp/law/346AC0000000073/20250601_504AC0000000068#Mp-Ch_2-At_6-Pr_1-It_3"
+          }
+        },
+        "oa:hasSelector": [
+          {
+            "@type": "oa:TextQuoteSelector",
+            "oa:exact": "三歳",
+            "oa:prefix": "入所等児童の数を乗じた額と、三歳未満児童算定額に",
+            "oa:suffix": "未満施設入所等児童の数を乗じた額を合算した額"
+          },
+          {
+            "@type": "oa:TextPositionSelector",
+            "oa:start": 40,
+            "oa:end": 42
+          }
+        ]
+      }
+    },
+    {
+      "@id": "https://driedsandwich.github.io/jp-law-ages/2027-01-01/law/346AC0000000073#a6-p2-i2-n1",
+      "@type": [
+        "ns:AgeCondition",
+        "oa:Annotation"
+      ],
+      "schema:isPartOf": {
+        "@id": "https://driedsandwich.github.io/jp-law-ages/2027-01-01/law/346AC0000000073#legislation"
+      },
+      "schema:identifier": 1940,
+      "schema:position": 1,
+      "ns:article": "6",
+      "ns:paragraph": "2",
+      "ns:item": "2",
+      "ns:inTable": false,
+      "ns:years": 22,
+      "ns:months": 0,
+      "ns:fullAge": false,
+      "ns:relation": {
+        "@id": "https://driedsandwich.github.io/jp-law-ages/ns#fiscalYearEndAfterReaching"
+      },
+      "ns:exceptionInSentence": true,
+      "ns:aiWho": "者",
+      "ns:aiFor": "定義に該当し得る期間の上限",
+      "ns:checked": "agreed",
+      "ns:apiElement": "MainProvision-Article_6-Paragraph_2-Item_2",
+      "ns:sourceAnchor": "Mp-Ch_2-At_6-Pr_2-It_2",
+      "dcterms:source": {
+        "@id": "https://laws.e-gov.go.jp/law/346AC0000000073/20250601_504AC0000000068#Mp-Ch_2-At_6-Pr_2-It_2"
+      },
+      "prov:wasDerivedFrom": {
+        "@id": "https://laws.e-gov.go.jp/api/2/law_data/346AC0000000073_20250601_504AC0000000068?elm=MainProvision-Article_6-Paragraph_2-Item_2"
+      },
+      "schema:duration": {
+        "@value": "P22Y",
+        "@type": "xsd:duration"
+      },
+      "oa:hasTarget": {
+        "@type": "oa:SpecificResource",
+        "oa:hasSource": {
+          "@type": "schema:CreativeWork",
+          "schema:text": {
+            "@value": "二十二歳に達する日以後の最初の三月三十一日までの間にある者（児童及び延長者等（児童福祉法第三十一条第四項に規定する延長者及びこれに類する者として内閣府令で定めるものをいい、十八歳に達する日以後の最初の三月三十一日を経過した者に限る。）を除く。）のうち、個人受給資格者によつて監護に相当する日常生活上の世話及び必要な保護並びにその生計費の相当部分の負担が行われている者として内閣府令で定めるものであつて、日本国内に住所を有するもの又は留学その他の内閣府令で定める理由により日本国内に住所を有しないものをいう。",
+            "@language": "ja"
+          },
+          "dcterms:source": {
+            "@id": "https://laws.e-gov.go.jp/law/346AC0000000073/20250601_504AC0000000068#Mp-Ch_2-At_6-Pr_2-It_2"
+          }
+        },
+        "oa:hasSelector": [
+          {
+            "@type": "oa:TextQuoteSelector",
+            "oa:exact": "二十二歳",
+            "oa:suffix": "に達する日以後の最初の三月三十一日までの間にある"
+          },
+          {
+            "@type": "oa:TextPositionSelector",
+            "oa:start": 0,
+            "oa:end": 4
+          }
+        ]
+      }
+    },
+    {
+      "@id": "https://driedsandwich.github.io/jp-law-ages/2027-01-01/law/346AC0000000073#a6-p2-i2-n2",
+      "@type": [
+        "ns:AgeCondition",
+        "oa:Annotation"
+      ],
+      "schema:isPartOf": {
+        "@id": "https://driedsandwich.github.io/jp-law-ages/2027-01-01/law/346AC0000000073#legislation"
+      },
+      "schema:identifier": 1941,
+      "schema:position": 2,
+      "ns:article": "6",
+      "ns:paragraph": "2",
+      "ns:item": "2",
+      "ns:inTable": false,
+      "ns:years": 18,
+      "ns:months": 0,
+      "ns:fullAge": false,
+      "ns:relation": {
+        "@id": "https://driedsandwich.github.io/jp-law-ages/ns#fiscalYearEndAfterReaching"
+      },
+      "ns:exceptionInSentence": true,
+      "ns:aiWho": "延長者等",
+      "ns:aiFor": "定義から除かれる延長者等の範囲",
+      "ns:checked": "agreed",
+      "ns:apiElement": "MainProvision-Article_6-Paragraph_2-Item_2",
+      "ns:sourceAnchor": "Mp-Ch_2-At_6-Pr_2-It_2",
+      "dcterms:source": {
+        "@id": "https://laws.e-gov.go.jp/law/346AC0000000073/20250601_504AC0000000068#Mp-Ch_2-At_6-Pr_2-It_2"
+      },
+      "prov:wasDerivedFrom": {
+        "@id": "https://laws.e-gov.go.jp/api/2/law_data/346AC0000000073_20250601_504AC0000000068?elm=MainProvision-Article_6-Paragraph_2-Item_2"
+      },
+      "schema:duration": {
+        "@value": "P18Y",
+        "@type": "xsd:duration"
+      },
+      "oa:hasTarget": {
+        "@type": "oa:SpecificResource",
+        "oa:hasSource": {
+          "@type": "schema:CreativeWork",
+          "schema:text": {
+            "@value": "二十二歳に達する日以後の最初の三月三十一日までの間にある者（児童及び延長者等（児童福祉法第三十一条第四項に規定する延長者及びこれに類する者として内閣府令で定めるものをいい、十八歳に達する日以後の最初の三月三十一日を経過した者に限る。）を除く。）のうち、個人受給資格者によつて監護に相当する日常生活上の世話及び必要な保護並びにその生計費の相当部分の負担が行われている者として内閣府令で定めるものであつて、日本国内に住所を有するもの又は留学その他の内閣府令で定める理由により日本国内に住所を有しないものをいう。",
+            "@language": "ja"
+          },
+          "dcterms:source": {
+            "@id": "https://laws.e-gov.go.jp/law/346AC0000000073/20250601_504AC0000000068#Mp-Ch_2-At_6-Pr_2-It_2"
+          }
+        },
+        "oa:hasSelector": [
+          {
+            "@type": "oa:TextQuoteSelector",
+            "oa:exact": "十八歳",
+            "oa:prefix": "これに類する者として内閣府令で定めるものをいい、",
+            "oa:suffix": "に達する日以後の最初の三月三十一日を経過した者に"
+          },
+          {
+            "@type": "oa:TextPositionSelector",
+            "oa:start": 86,
+            "oa:end": 89
+          }
+        ]
+      }
+    },
+    {
+      "@id": "https://driedsandwich.github.io/jp-law-ages/2027-01-01/law/346AC0000000073#a6-p2-i8-n1",
+      "@type": [
+        "ns:AgeCondition",
+        "oa:Annotation"
+      ],
+      "schema:isPartOf": {
+        "@id": "https://driedsandwich.github.io/jp-law-ages/2027-01-01/law/346AC0000000073#legislation"
+      },
+      "schema:identifier": 1946,
+      "schema:position": 1,
+      "ns:article": "6",
+      "ns:paragraph": "2",
+      "ns:item": "8",
+      "ns:inTable": false,
+      "ns:years": 3,
+      "ns:months": 0,
+      "ns:fullAge": false,
+      "ns:relation": {
+        "@id": "https://driedsandwich.github.io/jp-law-ages/ns#atLeast"
+      },
+      "ns:exceptionInSentence": false,
+      "ns:aiWho": "施設入所等児童",
+      "ns:aiFor": "施設入所等児童の区分",
+      "ns:checked": "agreed",
+      "ns:apiElement": "MainProvision-Article_6-Paragraph_2-Item_8",
+      "ns:sourceAnchor": "Mp-Ch_2-At_6-Pr_2-It_8",
+      "dcterms:source": {
+        "@id": "https://laws.e-gov.go.jp/law/346AC0000000073/20250601_504AC0000000068#Mp-Ch_2-At_6-Pr_2-It_8"
+      },
+      "prov:wasDerivedFrom": {
+        "@id": "https://laws.e-gov.go.jp/api/2/law_data/346AC0000000073_20250601_504AC0000000068?elm=MainProvision-Article_6-Paragraph_2-Item_8"
+      },
+      "schema:duration": {
+        "@value": "P3Y",
+        "@type": "xsd:duration"
+      },
+      "oa:hasTarget": {
+        "@type": "oa:SpecificResource",
+        "oa:hasSource": {
+          "@type": "schema:CreativeWork",
+          "schema:text": {
+            "@value": "三歳以上施設入所等児童",
+            "@language": "ja"
+          },
+          "dcterms:source": {
+            "@id": "https://laws.e-gov.go.jp/law/346AC0000000073/20250601_504AC0000000068#Mp-Ch_2-At_6-Pr_2-It_8"
+          }
+        },
+        "oa:hasSelector": [
+          {
+            "@type": "oa:TextQuoteSelector",
+            "oa:exact": "三歳",
+            "oa:suffix": "以上施設入所等児童"
+          },
+          {
+            "@type": "oa:TextPositionSelector",
+            "oa:start": 0,
+            "oa:end": 2
+          }
+        ]
+      }
+    },
+    {
+      "@id": "https://driedsandwich.github.io/jp-law-ages/2027-01-01/law/346AC0000000073#a6-p2-i8-n2",
+      "@type": [
+        "ns:AgeCondition",
+        "oa:Annotation"
+      ],
+      "schema:isPartOf": {
+        "@id": "https://driedsandwich.github.io/jp-law-ages/2027-01-01/law/346AC0000000073#legislation"
+      },
+      "schema:identifier": 1947,
+      "schema:position": 2,
+      "ns:article": "6",
+      "ns:paragraph": "2",
+      "ns:item": "8",
+      "ns:inTable": false,
+      "ns:years": 3,
+      "ns:months": 0,
+      "ns:fullAge": false,
+      "ns:relation": {
+        "@id": "https://driedsandwich.github.io/jp-law-ages/ns#atLeast"
+      },
+      "ns:exceptionInSentence": false,
+      "ns:aiWho": "施設入所等児童",
+      "ns:aiFor": "三歳以上施設入所等児童の範囲",
+      "ns:checked": "agreed",
+      "ns:apiElement": "MainProvision-Article_6-Paragraph_2-Item_8",
+      "ns:sourceAnchor": "Mp-Ch_2-At_6-Pr_2-It_8",
+      "dcterms:source": {
+        "@id": "https://laws.e-gov.go.jp/law/346AC0000000073/20250601_504AC0000000068#Mp-Ch_2-At_6-Pr_2-It_8"
+      },
+      "prov:wasDerivedFrom": {
+        "@id": "https://laws.e-gov.go.jp/api/2/law_data/346AC0000000073_20250601_504AC0000000068?elm=MainProvision-Article_6-Paragraph_2-Item_8"
+      },
+      "schema:duration": {
+        "@value": "P3Y",
+        "@type": "xsd:duration"
+      },
+      "oa:hasTarget": {
+        "@type": "oa:SpecificResource",
+        "oa:hasSource": {
+          "@type": "schema:CreativeWork",
+          "schema:text": {
+            "@value": "次条第二項の認定に係る三歳以上の施設入所等児童（月の初日に生まれた施設入所等児童にあつては、出生の日から三年を経過したもの）をいう。",
+            "@language": "ja"
+          },
+          "dcterms:source": {
+            "@id": "https://laws.e-gov.go.jp/law/346AC0000000073/20250601_504AC0000000068#Mp-Ch_2-At_6-Pr_2-It_8"
+          }
+        },
+        "oa:hasSelector": [
+          {
+            "@type": "oa:TextQuoteSelector",
+            "oa:exact": "三歳",
+            "oa:prefix": "次条第二項の認定に係る",
+            "oa:suffix": "以上の施設入所等児童（月の初日に生まれた施設入所"
+          },
+          {
+            "@type": "oa:TextPositionSelector",
+            "oa:start": 11,
+            "oa:end": 13
+          }
+        ]
+      }
+    },
+    {
+      "@id": "https://driedsandwich.github.io/jp-law-ages/2027-01-01/law/346AC0000000073#a6-p2-i9-n1",
+      "@type": [
+        "ns:AgeCondition",
+        "oa:Annotation"
+      ],
+      "schema:isPartOf": {
+        "@id": "https://driedsandwich.github.io/jp-law-ages/2027-01-01/law/346AC0000000073#legislation"
+      },
+      "schema:identifier": 1948,
+      "schema:position": 1,
+      "ns:article": "6",
+      "ns:paragraph": "2",
+      "ns:item": "9",
+      "ns:inTable": false,
+      "ns:years": 3,
+      "ns:months": 0,
+      "ns:fullAge": false,
+      "ns:relation": {
+        "@id": "https://driedsandwich.github.io/jp-law-ages/ns#lessThan"
+      },
+      "ns:exceptionInSentence": false,
+      "ns:aiWho": "施設入所等児童",
+      "ns:aiFor": "施設入所等児童の区分",
+      "ns:checked": "agreed",
+      "ns:apiElement": "MainProvision-Article_6-Paragraph_2-Item_9",
+      "ns:sourceAnchor": "Mp-Ch_2-At_6-Pr_2-It_9",
+      "dcterms:source": {
+        "@id": "https://laws.e-gov.go.jp/law/346AC0000000073/20250601_504AC0000000068#Mp-Ch_2-At_6-Pr_2-It_9"
+      },
+      "prov:wasDerivedFrom": {
+        "@id": "https://laws.e-gov.go.jp/api/2/law_data/346AC0000000073_20250601_504AC0000000068?elm=MainProvision-Article_6-Paragraph_2-Item_9"
+      },
+      "schema:duration": {
+        "@value": "P3Y",
+        "@type": "xsd:duration"
+      },
+      "oa:hasTarget": {
+        "@type": "oa:SpecificResource",
+        "oa:hasSource": {
+          "@type": "schema:CreativeWork",
+          "schema:text": {
+            "@value": "三歳未満施設入所等児童",
+            "@language": "ja"
+          },
+          "dcterms:source": {
+            "@id": "https://laws.e-gov.go.jp/law/346AC0000000073/20250601_504AC0000000068#Mp-Ch_2-At_6-Pr_2-It_9"
+          }
+        },
+        "oa:hasSelector": [
+          {
+            "@type": "oa:TextQuoteSelector",
+            "oa:exact": "三歳",
+            "oa:suffix": "未満施設入所等児童"
+          },
+          {
+            "@type": "oa:TextPositionSelector",
+            "oa:start": 0,
+            "oa:end": 2
+          }
+        ]
+      }
+    },
+    {
+      "@id": "https://driedsandwich.github.io/jp-law-ages/2027-01-01/law/346AC0000000073#a6-p2-i9-n2",
+      "@type": [
+        "ns:AgeCondition",
+        "oa:Annotation"
+      ],
+      "schema:isPartOf": {
+        "@id": "https://driedsandwich.github.io/jp-law-ages/2027-01-01/law/346AC0000000073#legislation"
+      },
+      "schema:identifier": 1949,
+      "schema:position": 2,
+      "ns:article": "6",
+      "ns:paragraph": "2",
+      "ns:item": "9",
+      "ns:inTable": false,
+      "ns:years": 3,
+      "ns:months": 0,
+      "ns:fullAge": false,
+      "ns:relation": {
+        "@id": "https://driedsandwich.github.io/jp-law-ages/ns#lessThan"
+      },
+      "ns:exceptionInSentence": false,
+      "ns:aiWho": "施設入所等児童",
+      "ns:aiFor": "三歳未満施設入所等児童の範囲",
+      "ns:checked": "agreed",
+      "ns:apiElement": "MainProvision-Article_6-Paragraph_2-Item_9",
+      "ns:sourceAnchor": "Mp-Ch_2-At_6-Pr_2-It_9",
+      "dcterms:source": {
+        "@id": "https://laws.e-gov.go.jp/law/346AC0000000073/20250601_504AC0000000068#Mp-Ch_2-At_6-Pr_2-It_9"
+      },
+      "prov:wasDerivedFrom": {
+        "@id": "https://laws.e-gov.go.jp/api/2/law_data/346AC0000000073_20250601_504AC0000000068?elm=MainProvision-Article_6-Paragraph_2-Item_9"
+      },
+      "schema:duration": {
+        "@value": "P3Y",
+        "@type": "xsd:duration"
+      },
+      "oa:hasTarget": {
+        "@type": "oa:SpecificResource",
+        "oa:hasSource": {
+          "@type": "schema:CreativeWork",
+          "schema:text": {
+            "@value": "次条第二項の認定に係る三歳未満の施設入所等児童（月の初日に生まれた施設入所等児童にあつては、出生の日から三年を経過しないもの）をいう。",
+            "@language": "ja"
+          },
+          "dcterms:source": {
+            "@id": "https://laws.e-gov.go.jp/law/346AC0000000073/20250601_504AC0000000068#Mp-Ch_2-At_6-Pr_2-It_9"
+          }
+        },
+        "oa:hasSelector": [
+          {
+            "@type": "oa:TextQuoteSelector",
+            "oa:exact": "三歳",
+            "oa:prefix": "次条第二項の認定に係る",
+            "oa:suffix": "未満の施設入所等児童（月の初日に生まれた施設入所"
+          },
+          {
+            "@type": "oa:TextPositionSelector",
+            "oa:start": 11,
+            "oa:end": 13
+          }
+        ]
+      }
+    },
+    {
+      "@id": "https://driedsandwich.github.io/jp-law-ages/2027-01-01/law/346AC0000000073#a18-p1-n1",
+      "@type": [
+        "ns:AgeCondition",
+        "oa:Annotation"
+      ],
+      "schema:isPartOf": {
+        "@id": "https://driedsandwich.github.io/jp-law-ages/2027-01-01/law/346AC0000000073#legislation"
+      },
+      "schema:identifier": 1952,
+      "schema:position": 1,
+      "ns:article": "18",
+      "ns:paragraph": "1",
+      "ns:inTable": false,
+      "ns:years": 3,
+      "ns:months": 0,
+      "ns:fullAge": false,
+      "ns:relation": {
+        "@id": "https://driedsandwich.github.io/jp-law-ages/ns#lessThan"
+      },
+      "ns:exceptionInSentence": false,
+      "ns:aiWho": "児童",
+      "ns:aiFor": "被用者への手当の支給費用全額を国の交付金で充当",
+      "ns:checked": "agreed",
+      "ns:apiElement": "MainProvision-Article_18-Paragraph_1",
+      "ns:sourceAnchor": "Mp-Ch_3-At_18-Pr_1",
+      "dcterms:source": {
+        "@id": "https://laws.e-gov.go.jp/law/346AC0000000073/20250601_504AC0000000068#Mp-Ch_3-At_18-Pr_1"
+      },
+      "prov:wasDerivedFrom": {
+        "@id": "https://laws.e-gov.go.jp/api/2/law_data/346AC0000000073_20250601_504AC0000000068?elm=MainProvision-Article_18-Paragraph_1"
+      },
+      "schema:duration": {
+        "@value": "P3Y",
+        "@type": "xsd:duration"
+      },
+      "oa:hasTarget": {
+        "@type": "oa:SpecificResource",
+        "oa:hasSource": {
+          "@type": "schema:CreativeWork",
+          "schema:text": {
+            "@value": "被用者（子ども・子育て支援法第六十九条第一項各号に掲げる者が保険料を負担し、又は納付する義務を負う被保険者であつて公務員でない者をいう。以下同じ。）に対する三歳未満児童手当（児童手当のうち、第六条第二項第五号に規定する三歳未満支給対象児童若しくは同項第九号に規定する三歳未満施設入所等児童の人数又は同条第三項に規定する三歳未満児童算定額により算定した額に係る部分をいう。以下この章において同じ。）の支給に要する費用は、その全額につき次条第一項の規定による国からの交付金をもつて充てる。",
+            "@language": "ja"
+          },
+          "dcterms:source": {
+            "@id": "https://laws.e-gov.go.jp/law/346AC0000000073/20250601_504AC0000000068#Mp-Ch_3-At_18-Pr_1"
+          }
+        },
+        "oa:hasSelector": [
+          {
+            "@type": "oa:TextQuoteSelector",
+            "oa:exact": "三歳",
+            "oa:prefix": "あつて公務員でない者をいう。以下同じ。）に対する",
+            "oa:suffix": "未満児童手当（児童手当のうち、第六条第二項第五号"
+          },
+          {
+            "@type": "oa:TextPositionSelector",
+            "oa:start": 78,
+            "oa:end": 80
+          }
+        ]
+      }
+    },
+    {
+      "@id": "https://driedsandwich.github.io/jp-law-ages/2027-01-01/law/346AC0000000073#a18-p1-n3",
+      "@type": [
+        "ns:AgeCondition",
+        "oa:Annotation"
+      ],
+      "schema:isPartOf": {
+        "@id": "https://driedsandwich.github.io/jp-law-ages/2027-01-01/law/346AC0000000073#legislation"
+      },
+      "schema:identifier": 1954,
+      "schema:position": 3,
+      "ns:article": "18",
+      "ns:paragraph": "1",
+      "ns:inTable": false,
+      "ns:years": 3,
+      "ns:months": 0,
+      "ns:fullAge": false,
+      "ns:relation": {
+        "@id": "https://driedsandwich.github.io/jp-law-ages/ns#lessThan"
+      },
+      "ns:exceptionInSentence": false,
+      "ns:aiWho": "施設入所等児童",
+      "ns:aiFor": "三歳未満児童手当の額の算定に用いる人数",
+      "ns:checked": "agreed",
+      "ns:apiElement": "MainProvision-Article_18-Paragraph_1",
+      "ns:sourceAnchor": "Mp-Ch_3-At_18-Pr_1",
+      "dcterms:source": {
+        "@id": "https://laws.e-gov.go.jp/law/346AC0000000073/20250601_504AC0000000068#Mp-Ch_3-At_18-Pr_1"
+      },
+      "prov:wasDerivedFrom": {
+        "@id": "https://laws.e-gov.go.jp/api/2/law_data/346AC0000000073_20250601_504AC0000000068?elm=MainProvision-Article_18-Paragraph_1"
+      },
+      "schema:duration": {
+        "@value": "P3Y",
+        "@type": "xsd:duration"
+      },
+      "oa:hasTarget": {
+        "@type": "oa:SpecificResource",
+        "oa:hasSource": {
+          "@type": "schema:CreativeWork",
+          "schema:text": {
+            "@value": "被用者（子ども・子育て支援法第六十九条第一項各号に掲げる者が保険料を負担し、又は納付する義務を負う被保険者であつて公務員でない者をいう。以下同じ。）に対する三歳未満児童手当（児童手当のうち、第六条第二項第五号に規定する三歳未満支給対象児童若しくは同項第九号に規定する三歳未満施設入所等児童の人数又は同条第三項に規定する三歳未満児童算定額により算定した額に係る部分をいう。以下この章において同じ。）の支給に要する費用は、その全額につき次条第一項の規定による国からの交付金をもつて充てる。",
+            "@language": "ja"
+          },
+          "dcterms:source": {
+            "@id": "https://laws.e-gov.go.jp/law/346AC0000000073/20250601_504AC0000000068#Mp-Ch_3-At_18-Pr_1"
+          }
+        },
+        "oa:hasSelector": [
+          {
+            "@type": "oa:TextQuoteSelector",
+            "oa:exact": "三歳",
+            "oa:prefix": "三歳未満支給対象児童若しくは同項第九号に規定する",
+            "oa:suffix": "未満施設入所等児童の人数又は同条第三項に規定する"
+          },
+          {
+            "@type": "oa:TextPositionSelector",
+            "oa:start": 133,
+            "oa:end": 135
+          }
+        ]
+      }
+    },
+    {
+      "@id": "https://driedsandwich.github.io/jp-law-ages/2027-01-01/law/346AC0000000073#a18-p2-n1",
+      "@type": [
+        "ns:AgeCondition",
+        "oa:Annotation"
+      ],
+      "schema:isPartOf": {
+        "@id": "https://driedsandwich.github.io/jp-law-ages/2027-01-01/law/346AC0000000073#legislation"
+      },
+      "schema:identifier": 1956,
+      "schema:position": 1,
+      "ns:article": "18",
+      "ns:paragraph": "2",
+      "ns:inTable": false,
+      "ns:years": 3,
+      "ns:months": 0,
+      "ns:fullAge": false,
+      "ns:relation": {
+        "@id": "https://driedsandwich.github.io/jp-law-ages/ns#lessThan"
+      },
+      "ns:exceptionInSentence": true,
+      "ns:aiWho": "児童",
+      "ns:aiFor": "支給費用の国・都道府県・市町村の負担割合",
+      "ns:checked": "agreed",
+      "ns:apiElement": "MainProvision-Article_18-Paragraph_2",
+      "ns:sourceAnchor": "Mp-Ch_3-At_18-Pr_2",
+      "dcterms:source": {
+        "@id": "https://laws.e-gov.go.jp/law/346AC0000000073/20250601_504AC0000000068#Mp-Ch_3-At_18-Pr_2"
+      },
+      "prov:wasDerivedFrom": {
+        "@id": "https://laws.e-gov.go.jp/api/2/law_data/346AC0000000073_20250601_504AC0000000068?elm=MainProvision-Article_18-Paragraph_2"
+      },
+      "schema:duration": {
+        "@value": "P3Y",
+        "@type": "xsd:duration"
+      },
+      "oa:hasTarget": {
+        "@type": "oa:SpecificResource",
+        "oa:hasSource": {
+          "@type": "schema:CreativeWork",
+          "schema:text": {
+            "@value": "被用者等でない者（被用者又は公務員（施設等受給資格者である公務員を除く。）でない者をいう。以下同じ。）に対する三歳未満児童手当の支給に要する費用は、その十五分の十三に相当する額につき次条第二項の規定による国からの交付金を、十五分の一に相当する額につき第十九条の二第一項の規定による都道府県からの交付金をもつて充てるものとし、当該費用の十五分の一に相当する額を市町村が負担する。",
+            "@language": "ja"
+          },
+          "dcterms:source": {
+            "@id": "https://laws.e-gov.go.jp/law/346AC0000000073/20250601_504AC0000000068#Mp-Ch_3-At_18-Pr_2"
+          }
+        },
+        "oa:hasSelector": [
+          {
+            "@type": "oa:TextQuoteSelector",
+            "oa:exact": "三歳",
+            "oa:prefix": "員を除く。）でない者をいう。以下同じ。）に対する",
+            "oa:suffix": "未満児童手当の支給に要する費用は、その十五分の十"
+          },
+          {
+            "@type": "oa:TextPositionSelector",
+            "oa:start": 55,
+            "oa:end": 57
+          }
+        ]
+      }
+    },
+    {
+      "@id": "https://driedsandwich.github.io/jp-law-ages/2027-01-01/law/346AC0000000073#a18-p3-n1",
+      "@type": [
+        "ns:AgeCondition",
+        "oa:Annotation"
+      ],
+      "schema:isPartOf": {
+        "@id": "https://driedsandwich.github.io/jp-law-ages/2027-01-01/law/346AC0000000073#legislation"
+      },
+      "schema:identifier": 1957,
+      "schema:position": 1,
+      "ns:article": "18",
+      "ns:paragraph": "3",
+      "ns:inTable": false,
+      "ns:years": 3,
+      "ns:months": 0,
+      "ns:fullAge": false,
+      "ns:relation": {
+        "@id": "https://driedsandwich.github.io/jp-law-ages/ns#atLeast"
+      },
+      "ns:exceptionInSentence": false,
+      "ns:aiWho": "児童",
+      "ns:aiFor": "支給費用の国・都道府県・市町村の負担割合",
+      "ns:checked": "agreed",
+      "ns:apiElement": "MainProvision-Article_18-Paragraph_3",
+      "ns:sourceAnchor": "Mp-Ch_3-At_18-Pr_3",
+      "dcterms:source": {
+        "@id": "https://laws.e-gov.go.jp/law/346AC0000000073/20250601_504AC0000000068#Mp-Ch_3-At_18-Pr_3"
+      },
+      "prov:wasDerivedFrom": {
+        "@id": "https://laws.e-gov.go.jp/api/2/law_data/346AC0000000073_20250601_504AC0000000068?elm=MainProvision-Article_18-Paragraph_3"
+      },
+      "schema:duration": {
+        "@value": "P3Y",
+        "@type": "xsd:duration"
+      },
+      "oa:hasTarget": {
+        "@type": "oa:SpecificResource",
+        "oa:hasSource": {
+          "@type": "schema:CreativeWork",
+          "schema:text": {
+            "@value": "被用者及び被用者等でない者に対する三歳以上児童手当（児童手当のうち、三歳未満児童手当を除いたものをいう。以下この章において同じ。）の支給に要する費用は、その九分の七に相当する額につき次条第三項の規定による国からの交付金を、九分の一に相当する額につき第十九条の二第二項の規定による都道府県からの交付金をもつて充てるものとし、当該費用の九分の一に相当する額につき市町村が負担する。",
+            "@language": "ja"
+          },
+          "dcterms:source": {
+            "@id": "https://laws.e-gov.go.jp/law/346AC0000000073/20250601_504AC0000000068#Mp-Ch_3-At_18-Pr_3"
+          }
+        },
+        "oa:hasSelector": [
+          {
+            "@type": "oa:TextQuoteSelector",
+            "oa:exact": "三歳",
+            "oa:prefix": "被用者及び被用者等でない者に対する",
+            "oa:suffix": "以上児童手当（児童手当のうち、三歳未満児童手当を"
+          },
+          {
+            "@type": "oa:TextPositionSelector",
+            "oa:start": 17,
+            "oa:end": 19
+          }
+        ]
+      }
+    },
+    {
+      "@id": "https://driedsandwich.github.io/jp-law-ages/2027-01-01/law/346AC0000000073#a18-p3-n2",
+      "@type": [
+        "ns:AgeCondition",
+        "oa:Annotation"
+      ],
+      "schema:isPartOf": {
+        "@id": "https://driedsandwich.github.io/jp-law-ages/2027-01-01/law/346AC0000000073#legislation"
+      },
+      "schema:identifier": 1958,
+      "schema:position": 2,
+      "ns:article": "18",
+      "ns:paragraph": "3",
+      "ns:inTable": false,
+      "ns:years": 3,
+      "ns:months": 0,
+      "ns:fullAge": false,
+      "ns:relation": {
+        "@id": "https://driedsandwich.github.io/jp-law-ages/ns#lessThan"
+      },
+      "ns:exceptionInSentence": false,
+      "ns:aiWho": "児童",
+      "ns:aiFor": "三歳以上児童手当から除く範囲",
+      "ns:checked": "agreed",
+      "ns:apiElement": "MainProvision-Article_18-Paragraph_3",
+      "ns:sourceAnchor": "Mp-Ch_3-At_18-Pr_3",
+      "dcterms:source": {
+        "@id": "https://laws.e-gov.go.jp/law/346AC0000000073/20250601_504AC0000000068#Mp-Ch_3-At_18-Pr_3"
+      },
+      "prov:wasDerivedFrom": {
+        "@id": "https://laws.e-gov.go.jp/api/2/law_data/346AC0000000073_20250601_504AC0000000068?elm=MainProvision-Article_18-Paragraph_3"
+      },
+      "schema:duration": {
+        "@value": "P3Y",
+        "@type": "xsd:duration"
+      },
+      "oa:hasTarget": {
+        "@type": "oa:SpecificResource",
+        "oa:hasSource": {
+          "@type": "schema:CreativeWork",
+          "schema:text": {
+            "@value": "被用者及び被用者等でない者に対する三歳以上児童手当（児童手当のうち、三歳未満児童手当を除いたものをいう。以下この章において同じ。）の支給に要する費用は、その九分の七に相当する額につき次条第三項の規定による国からの交付金を、九分の一に相当する額につき第十九条の二第二項の規定による都道府県からの交付金をもつて充てるものとし、当該費用の九分の一に相当する額につき市町村が負担する。",
+            "@language": "ja"
+          },
+          "dcterms:source": {
+            "@id": "https://laws.e-gov.go.jp/law/346AC0000000073/20250601_504AC0000000068#Mp-Ch_3-At_18-Pr_3"
+          }
+        },
+        "oa:hasSelector": [
+          {
+            "@type": "oa:TextQuoteSelector",
+            "oa:exact": "三歳",
+            "oa:prefix": "ない者に対する三歳以上児童手当（児童手当のうち、",
+            "oa:suffix": "未満児童手当を除いたものをいう。以下この章におい"
+          },
+          {
+            "@type": "oa:TextPositionSelector",
+            "oa:start": 34,
+            "oa:end": 36
+          }
+        ]
+      }
+    },
+    {
+      "@id": "https://driedsandwich.github.io/jp-law-ages/2027-01-01/law/346AC0000000073#a19-p1-n1",
+      "@type": [
+        "ns:AgeCondition",
+        "oa:Annotation"
+      ],
+      "schema:isPartOf": {
+        "@id": "https://driedsandwich.github.io/jp-law-ages/2027-01-01/law/346AC0000000073#legislation"
+      },
+      "schema:identifier": 1959,
+      "schema:position": 1,
+      "ns:article": "19",
+      "ns:paragraph": "1",
+      "ns:inTable": false,
+      "ns:years": 3,
+      "ns:months": 0,
+      "ns:fullAge": false,
+      "ns:relation": {
+        "@id": "https://driedsandwich.github.io/jp-law-ages/ns#lessThan"
+      },
+      "ns:exceptionInSentence": false,
+      "ns:aiWho": "児童",
+      "ns:aiFor": "被用者の手当の支給費用全額を国が交付",
+      "ns:checked": "agreed",
+      "ns:apiElement": "MainProvision-Article_19-Paragraph_1",
+      "ns:sourceAnchor": "Mp-Ch_3-At_19-Pr_1",
+      "dcterms:source": {
+        "@id": "https://laws.e-gov.go.jp/law/346AC0000000073/20250601_504AC0000000068#Mp-Ch_3-At_19-Pr_1"
+      },
+      "prov:wasDerivedFrom": {
+        "@id": "https://laws.e-gov.go.jp/api/2/law_data/346AC0000000073_20250601_504AC0000000068?elm=MainProvision-Article_19-Paragraph_1"
+      },
+      "schema:duration": {
+        "@value": "P3Y",
+        "@type": "xsd:duration"
+      },
+      "oa:hasTarget": {
+        "@type": "oa:SpecificResource",
+        "oa:hasSource": {
+          "@type": "schema:CreativeWork",
+          "schema:text": {
+            "@value": "政府は、政令で定めるところにより、市町村に対し、市町村長が第八条第一項の規定により支給する児童手当の支給に要する費用のうち被用者の三歳未満児童手当に係る部分に充当させるため、当該費用の全額に相当する額を交付する。",
+            "@language": "ja"
+          },
+          "dcterms:source": {
+            "@id": "https://laws.e-gov.go.jp/law/346AC0000000073/20250601_504AC0000000068#Mp-Ch_3-At_19-Pr_1"
+          }
+        },
+        "oa:hasSelector": [
+          {
+            "@type": "oa:TextQuoteSelector",
+            "oa:exact": "三歳",
+            "oa:prefix": "支給する児童手当の支給に要する費用のうち被用者の",
+            "oa:suffix": "未満児童手当に係る部分に充当させるため、当該費用"
+          },
+          {
+            "@type": "oa:TextPositionSelector",
+            "oa:start": 65,
+            "oa:end": 67
+          }
+        ]
+      }
+    },
+    {
+      "@id": "https://driedsandwich.github.io/jp-law-ages/2027-01-01/law/346AC0000000073#a19-p2-n1",
+      "@type": [
+        "ns:AgeCondition",
+        "oa:Annotation"
+      ],
+      "schema:isPartOf": {
+        "@id": "https://driedsandwich.github.io/jp-law-ages/2027-01-01/law/346AC0000000073#legislation"
+      },
+      "schema:identifier": 1960,
+      "schema:position": 1,
+      "ns:article": "19",
+      "ns:paragraph": "2",
+      "ns:inTable": false,
+      "ns:years": 3,
+      "ns:months": 0,
+      "ns:fullAge": false,
+      "ns:relation": {
+        "@id": "https://driedsandwich.github.io/jp-law-ages/ns#lessThan"
+      },
+      "ns:exceptionInSentence": false,
+      "ns:aiWho": "児童",
+      "ns:aiFor": "該当する支給費用の十五分の十三を国が交付",
+      "ns:checked": "agreed",
+      "ns:apiElement": "MainProvision-Article_19-Paragraph_2",
+      "ns:sourceAnchor": "Mp-Ch_3-At_19-Pr_2",
+      "dcterms:source": {
+        "@id": "https://laws.e-gov.go.jp/law/346AC0000000073/20250601_504AC0000000068#Mp-Ch_3-At_19-Pr_2"
+      },
+      "prov:wasDerivedFrom": {
+        "@id": "https://laws.e-gov.go.jp/api/2/law_data/346AC0000000073_20250601_504AC0000000068?elm=MainProvision-Article_19-Paragraph_2"
+      },
+      "schema:duration": {
+        "@value": "P3Y",
+        "@type": "xsd:duration"
+      },
+      "oa:hasTarget": {
+        "@type": "oa:SpecificResource",
+        "oa:hasSource": {
+          "@type": "schema:CreativeWork",
+          "schema:text": {
+            "@value": "政府は、政令で定めるところにより、市町村に対し、市町村長が第八条第一項の規定により支給する児童手当の支給に要する費用のうち被用者等でない者の三歳未満児童手当に係る部分に充当させるため、その十五分の十三に相当する額を交付する。",
+            "@language": "ja"
+          },
+          "dcterms:source": {
+            "@id": "https://laws.e-gov.go.jp/law/346AC0000000073/20250601_504AC0000000068#Mp-Ch_3-At_19-Pr_2"
+          }
+        },
+        "oa:hasSelector": [
+          {
+            "@type": "oa:TextQuoteSelector",
+            "oa:exact": "三歳",
+            "oa:prefix": "童手当の支給に要する費用のうち被用者等でない者の",
+            "oa:suffix": "未満児童手当に係る部分に充当させるため、その十五"
+          },
+          {
+            "@type": "oa:TextPositionSelector",
+            "oa:start": 70,
+            "oa:end": 72
+          }
+        ]
+      }
+    },
+    {
+      "@id": "https://driedsandwich.github.io/jp-law-ages/2027-01-01/law/346AC0000000073#a19-p3-n1",
+      "@type": [
+        "ns:AgeCondition",
+        "oa:Annotation"
+      ],
+      "schema:isPartOf": {
+        "@id": "https://driedsandwich.github.io/jp-law-ages/2027-01-01/law/346AC0000000073#legislation"
+      },
+      "schema:identifier": 1961,
+      "schema:position": 1,
+      "ns:article": "19",
+      "ns:paragraph": "3",
+      "ns:inTable": false,
+      "ns:years": 3,
+      "ns:months": 0,
+      "ns:fullAge": false,
+      "ns:relation": {
+        "@id": "https://driedsandwich.github.io/jp-law-ages/ns#atLeast"
+      },
+      "ns:exceptionInSentence": false,
+      "ns:aiWho": "児童",
+      "ns:aiFor": "該当する支給費用の九分の七を国が交付",
+      "ns:checked": "agreed",
+      "ns:apiElement": "MainProvision-Article_19-Paragraph_3",
+      "ns:sourceAnchor": "Mp-Ch_3-At_19-Pr_3",
+      "dcterms:source": {
+        "@id": "https://laws.e-gov.go.jp/law/346AC0000000073/20250601_504AC0000000068#Mp-Ch_3-At_19-Pr_3"
+      },
+      "prov:wasDerivedFrom": {
+        "@id": "https://laws.e-gov.go.jp/api/2/law_data/346AC0000000073_20250601_504AC0000000068?elm=MainProvision-Article_19-Paragraph_3"
+      },
+      "schema:duration": {
+        "@value": "P3Y",
+        "@type": "xsd:duration"
+      },
+      "oa:hasTarget": {
+        "@type": "oa:SpecificResource",
+        "oa:hasSource": {
+          "@type": "schema:CreativeWork",
+          "schema:text": {
+            "@value": "政府は、政令で定めるところにより、市町村に対し、市町村長が第八条第一項の規定により支給する児童手当の支給に要する費用のうち被用者及び被用者等でない者の三歳以上児童手当に係る部分に充当させるため、その九分の七に相当する額を交付する。",
+            "@language": "ja"
+          },
+          "dcterms:source": {
+            "@id": "https://laws.e-gov.go.jp/law/346AC0000000073/20250601_504AC0000000068#Mp-Ch_3-At_19-Pr_3"
+          }
+        },
+        "oa:hasSelector": [
+          {
+            "@type": "oa:TextQuoteSelector",
+            "oa:exact": "三歳",
+            "oa:prefix": "給に要する費用のうち被用者及び被用者等でない者の",
+            "oa:suffix": "以上児童手当に係る部分に充当させるため、その九分"
+          },
+          {
+            "@type": "oa:TextPositionSelector",
+            "oa:start": 75,
+            "oa:end": 77
+          }
+        ]
+      }
+    },
+    {
+      "@id": "https://driedsandwich.github.io/jp-law-ages/2027-01-01/law/346AC0000000073#a19_2-p1-n1",
+      "@type": [
+        "ns:AgeCondition",
+        "oa:Annotation"
+      ],
+      "schema:isPartOf": {
+        "@id": "https://driedsandwich.github.io/jp-law-ages/2027-01-01/law/346AC0000000073#legislation"
+      },
+      "schema:identifier": 1962,
+      "schema:position": 1,
+      "ns:article": "19_2",
+      "ns:paragraph": "1",
+      "ns:inTable": false,
+      "ns:years": 3,
+      "ns:months": 0,
+      "ns:fullAge": false,
+      "ns:relation": {
+        "@id": "https://driedsandwich.github.io/jp-law-ages/ns#lessThan"
+      },
+      "ns:exceptionInSentence": false,
+      "ns:aiWho": "児童",
+      "ns:aiFor": "該当する支給費用の十五分の一を都道府県が負担し交付",
+      "ns:checked": "agreed",
+      "ns:apiElement": "MainProvision-Article_19_2-Paragraph_1",
+      "ns:sourceAnchor": "Mp-Ch_3-At_19_2-Pr_1",
+      "dcterms:source": {
+        "@id": "https://laws.e-gov.go.jp/law/346AC0000000073/20250601_504AC0000000068#Mp-Ch_3-At_19_2-Pr_1"
+      },
+      "prov:wasDerivedFrom": {
+        "@id": "https://laws.e-gov.go.jp/api/2/law_data/346AC0000000073_20250601_504AC0000000068?elm=MainProvision-Article_19_2-Paragraph_1"
+      },
+      "schema:duration": {
+        "@value": "P3Y",
+        "@type": "xsd:duration"
+      },
+      "oa:hasTarget": {
+        "@type": "oa:SpecificResource",
+        "oa:hasSource": {
+          "@type": "schema:CreativeWork",
+          "schema:text": {
+            "@value": "都道府県は、市町村に対し、市町村長が第八条第一項の規定により支給する児童手当の支給に要する費用のうち被用者等でない者の三歳未満児童手当に係る部分の十五分の一に相当する額を負担するものとし、市町村に対し、当該費用に充当させるため当該額を交付する。",
+            "@language": "ja"
+          },
+          "dcterms:source": {
+            "@id": "https://laws.e-gov.go.jp/law/346AC0000000073/20250601_504AC0000000068#Mp-Ch_3-At_19_2-Pr_1"
+          }
+        },
+        "oa:hasSelector": [
+          {
+            "@type": "oa:TextQuoteSelector",
+            "oa:exact": "三歳",
+            "oa:prefix": "童手当の支給に要する費用のうち被用者等でない者の",
+            "oa:suffix": "未満児童手当に係る部分の十五分の一に相当する額を"
+          },
+          {
+            "@type": "oa:TextPositionSelector",
+            "oa:start": 59,
+            "oa:end": 61
+          }
+        ]
+      }
+    },
+    {
+      "@id": "https://driedsandwich.github.io/jp-law-ages/2027-01-01/law/346AC0000000073#a19_2-p2-n1",
+      "@type": [
+        "ns:AgeCondition",
+        "oa:Annotation"
+      ],
+      "schema:isPartOf": {
+        "@id": "https://driedsandwich.github.io/jp-law-ages/2027-01-01/law/346AC0000000073#legislation"
+      },
+      "schema:identifier": 1963,
+      "schema:position": 1,
+      "ns:article": "19_2",
+      "ns:paragraph": "2",
+      "ns:inTable": false,
+      "ns:years": 3,
+      "ns:months": 0,
+      "ns:fullAge": false,
+      "ns:relation": {
+        "@id": "https://driedsandwich.github.io/jp-law-ages/ns#atLeast"
+      },
+      "ns:exceptionInSentence": false,
+      "ns:aiWho": "児童",
+      "ns:aiFor": "該当する支給費用の九分の一を都道府県が負担し交付",
+      "ns:checked": "agreed",
+      "ns:apiElement": "MainProvision-Article_19_2-Paragraph_2",
+      "ns:sourceAnchor": "Mp-Ch_3-At_19_2-Pr_2",
+      "dcterms:source": {
+        "@id": "https://laws.e-gov.go.jp/law/346AC0000000073/20250601_504AC0000000068#Mp-Ch_3-At_19_2-Pr_2"
+      },
+      "prov:wasDerivedFrom": {
+        "@id": "https://laws.e-gov.go.jp/api/2/law_data/346AC0000000073_20250601_504AC0000000068?elm=MainProvision-Article_19_2-Paragraph_2"
+      },
+      "schema:duration": {
+        "@value": "P3Y",
+        "@type": "xsd:duration"
+      },
+      "oa:hasTarget": {
+        "@type": "oa:SpecificResource",
+        "oa:hasSource": {
+          "@type": "schema:CreativeWork",
+          "schema:text": {
+            "@value": "都道府県は、市町村に対し、市町村長が第八条第一項の規定により支給する児童手当の支給に要する費用のうち被用者及び被用者等でない者の三歳以上児童手当に係る部分の九分の一に相当する額を負担するものとし、市町村に対し、当該費用に充当させるため当該額を交付する。",
+            "@language": "ja"
+          },
+          "dcterms:source": {
+            "@id": "https://laws.e-gov.go.jp/law/346AC0000000073/20250601_504AC0000000068#Mp-Ch_3-At_19_2-Pr_2"
+          }
+        },
+        "oa:hasSelector": [
+          {
+            "@type": "oa:TextQuoteSelector",
+            "oa:exact": "三歳",
+            "oa:prefix": "給に要する費用のうち被用者及び被用者等でない者の",
+            "oa:suffix": "以上児童手当に係る部分の九分の一に相当する額を負"
+          },
+          {
+            "@type": "oa:TextPositionSelector",
+            "oa:start": 64,
+            "oa:end": 66
+          }
+        ]
+      }
+    }
+  ]
+}

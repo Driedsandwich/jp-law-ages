@@ -1,0 +1,206 @@
+@prefix schema: <https://schema.org/> .
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix dcat: <http://www.w3.org/ns/dcat#> .
+@prefix prov: <http://www.w3.org/ns/prov#> .
+@prefix oa: <http://www.w3.org/ns/oa#> .
+@prefix skos: <http://www.w3.org/2004/02/skos/core#> .
+@prefix eli: <http://data.europa.eu/eli/ontology#> .
+@prefix rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+@prefix sh: <http://www.w3.org/ns/shacl#> .
+@prefix ns: <https://driedsandwich.github.io/jp-law-ages/ns#> .
+
+<https://driedsandwich.github.io/jp-law-ages/2027-01-01/law/412AC1000000082>
+  a schema:WebPage ;
+  dcterms:source <https://laws.e-gov.go.jp/> ;
+  dcterms:license <https://creativecommons.org/licenses/by/4.0/> ;
+  dcterms:rights "出典：e-Gov 法令検索（https://laws.e-gov.go.jp/）の法令データ、公共データ利用規約（第1.0版）。条文から年齢の条件を取り出して加工したのは、この作品の作者です。"@ja, "データは CC BY 4.0（https://creativecommons.org/licenses/by/4.0/）。"@ja, "プログラムは MIT。"@ja ;
+  dcterms:description "法律の本則だけ。附則・別表・政令・省令・「成年」のように歳の字を使わない書き方は入っていない。"@ja ;
+  schema:name "児童虐待の防止等に関する法律"@ja ;
+  schema:mainEntity <https://driedsandwich.github.io/jp-law-ages/2027-01-01/law/412AC1000000082#legislation> .
+
+<https://driedsandwich.github.io/jp-law-ages/2027-01-01/law/412AC1000000082#legislation>
+  a schema:Legislation ;
+  schema:legislationIdentifier "412AC1000000082" ;
+  schema:url <https://driedsandwich.github.io/jp-law-ages/2027-01-01/law/412AC1000000082> ;
+  schema:name "児童虐待の防止等に関する法律"@ja ;
+  schema:identifier "平成十二年法律第八十二号" ;
+  schema:version "412AC1000000082_20261001_507AC0000000029" ;
+  eli:first_date_entry_in_force "2026-10-01"^^xsd:date .
+
+<https://driedsandwich.github.io/jp-law-ages/2027-01-01/law/412AC1000000082.json>
+  a dcat:Distribution ;
+  dcterms:source <https://laws.e-gov.go.jp/> ;
+  dcterms:license <https://creativecommons.org/licenses/by/4.0/> ;
+  dcterms:rights "出典：e-Gov 法令検索（https://laws.e-gov.go.jp/）の法令データ、公共データ利用規約（第1.0版）。条文から年齢の条件を取り出して加工したのは、この作品の作者です。"@ja, "データは CC BY 4.0（https://creativecommons.org/licenses/by/4.0/）。"@ja, "プログラムは MIT。"@ja ;
+  dcterms:description "法律の本則だけ。附則・別表・政令・省令・「成年」のように歳の字を使わない書き方は入っていない。"@ja ;
+  dcterms:title "JSON"@ja ;
+  dcat:downloadURL <https://driedsandwich.github.io/jp-law-ages/2027-01-01/law/412AC1000000082.json> ;
+  dcat:mediaType <https://www.iana.org/assignments/media-types/application/json> .
+
+<https://driedsandwich.github.io/jp-law-ages/2027-01-01/law/412AC1000000082.jsonld>
+  a dcat:Distribution ;
+  dcterms:source <https://laws.e-gov.go.jp/> ;
+  dcterms:license <https://creativecommons.org/licenses/by/4.0/> ;
+  dcterms:rights "出典：e-Gov 法令検索（https://laws.e-gov.go.jp/）の法令データ、公共データ利用規約（第1.0版）。条文から年齢の条件を取り出して加工したのは、この作品の作者です。"@ja, "データは CC BY 4.0（https://creativecommons.org/licenses/by/4.0/）。"@ja, "プログラムは MIT。"@ja ;
+  dcterms:description "法律の本則だけ。附則・別表・政令・省令・「成年」のように歳の字を使わない書き方は入っていない。"@ja ;
+  dcterms:title "JSON-LD"@ja ;
+  dcat:downloadURL <https://driedsandwich.github.io/jp-law-ages/2027-01-01/law/412AC1000000082.jsonld> ;
+  dcat:mediaType <https://www.iana.org/assignments/media-types/application/ld+json> .
+
+<https://driedsandwich.github.io/jp-law-ages/2027-01-01/law/412AC1000000082.ttl>
+  a dcat:Distribution ;
+  dcterms:source <https://laws.e-gov.go.jp/> ;
+  dcterms:license <https://creativecommons.org/licenses/by/4.0/> ;
+  dcterms:rights "出典：e-Gov 法令検索（https://laws.e-gov.go.jp/）の法令データ、公共データ利用規約（第1.0版）。条文から年齢の条件を取り出して加工したのは、この作品の作者です。"@ja, "データは CC BY 4.0（https://creativecommons.org/licenses/by/4.0/）。"@ja, "プログラムは MIT。"@ja ;
+  dcterms:description "法律の本則だけ。附則・別表・政令・省令・「成年」のように歳の字を使わない書き方は入っていない。"@ja ;
+  dcterms:title "Turtle"@ja ;
+  dcat:downloadURL <https://driedsandwich.github.io/jp-law-ages/2027-01-01/law/412AC1000000082.ttl> ;
+  dcat:mediaType <https://www.iana.org/assignments/media-types/text/turtle> .
+
+<https://driedsandwich.github.io/jp-law-ages/ns#relations>
+  a skos:ConceptScheme ;
+  skos:prefLabel "比べ方"@ja ;
+  skos:definition "比べ方は条文の文言の型による分類です。誕生日の前日に年齢に達するかなど、法的な当てはめはしていません。"@ja .
+
+<https://driedsandwich.github.io/jp-law-ages/ns#lessThan>
+  a skos:Concept ;
+  skos:prefLabel "未満・満たない"@ja ;
+  skos:notation "lessThan" ;
+  skos:inScheme <https://driedsandwich.github.io/jp-law-ages/ns#relations> .
+
+<https://driedsandwich.github.io/jp-law-ages/ns#atLeast>
+  a skos:Concept ;
+  skos:prefLabel "以上"@ja ;
+  skos:notation "atLeast" ;
+  skos:inScheme <https://driedsandwich.github.io/jp-law-ages/ns#relations> .
+
+<https://driedsandwich.github.io/jp-law-ages/ns#reached>
+  a skos:Concept ;
+  skos:prefLabel "達した・達するまで"@ja ;
+  skos:notation "reached" ;
+  skos:inScheme <https://driedsandwich.github.io/jp-law-ages/ns#relations> .
+
+<https://driedsandwich.github.io/jp-law-ages/ns#fiscalYearEndAfterReaching>
+  a skos:Concept ;
+  skos:prefLabel "達した日より後の最初の三月三十一日まで"@ja ;
+  skos:notation "fiscalYearEndAfterReaching" ;
+  skos:inScheme <https://driedsandwich.github.io/jp-law-ages/ns#relations> .
+
+<https://driedsandwich.github.io/jp-law-ages/ns#turning>
+  a skos:Concept ;
+  skos:prefLabel "その年のうちに達する"@ja ;
+  skos:notation "turning" ;
+  skos:inScheme <https://driedsandwich.github.io/jp-law-ages/ns#relations> .
+
+<https://driedsandwich.github.io/jp-law-ages/ns#atMost>
+  a skos:Concept ;
+  skos:prefLabel "以下"@ja ;
+  skos:notation "atMost" ;
+  skos:inScheme <https://driedsandwich.github.io/jp-law-ages/ns#relations> .
+
+<https://driedsandwich.github.io/jp-law-ages/ns#exact>
+  a skos:Concept ;
+  skos:prefLabel "ちょうど"@ja ;
+  skos:notation "exact" ;
+  skos:inScheme <https://driedsandwich.github.io/jp-law-ages/ns#relations> .
+
+<https://driedsandwich.github.io/jp-law-ages/ns#moreThan>
+  a skos:Concept ;
+  skos:prefLabel "超える"@ja ;
+  skos:notation "moreThan" ;
+  skos:inScheme <https://driedsandwich.github.io/jp-law-ages/ns#relations> .
+
+<https://driedsandwich.github.io/jp-law-ages/ns#upTo>
+  a skos:Concept ;
+  skos:prefLabel "まで"@ja ;
+  skos:notation "upTo" ;
+  skos:inScheme <https://driedsandwich.github.io/jp-law-ages/ns#relations> .
+
+<https://driedsandwich.github.io/jp-law-ages/ns#unclassified>
+  a skos:Concept ;
+  skos:prefLabel "決められない"@ja ;
+  skos:notation "unclassified" ;
+  skos:inScheme <https://driedsandwich.github.io/jp-law-ages/ns#relations> .
+
+<https://driedsandwich.github.io/jp-law-ages/2027-01-01/law/412AC1000000082#a2-p1-n1>
+  a ns:AgeCondition, oa:Annotation ;
+  schema:isPartOf <https://driedsandwich.github.io/jp-law-ages/2027-01-01/law/412AC1000000082#legislation> ;
+  schema:identifier 2195 ;
+  schema:position 1 ;
+  ns:article "2" ;
+  ns:paragraph "1" ;
+  ns:inTable false ;
+  ns:years 18 ;
+  ns:months 0 ;
+  ns:fullAge false ;
+  ns:relation <https://driedsandwich.github.io/jp-law-ages/ns#lessThan> ;
+  ns:exceptionInSentence false ;
+  ns:aiWho "児童" ;
+  ns:aiFor "児童虐待の定義における児童の範囲" ;
+  ns:checked "agreed" ;
+  ns:apiElement "MainProvision-Article_2-Paragraph_1" ;
+  ns:sourceAnchor "Mp-At_2-Pr_1" ;
+  dcterms:source <https://laws.e-gov.go.jp/law/412AC1000000082/20261001_507AC0000000029#Mp-At_2-Pr_1> ;
+  prov:wasDerivedFrom <https://laws.e-gov.go.jp/api/2/law_data/412AC1000000082_20261001_507AC0000000029?elm=MainProvision-Article_2-Paragraph_1> ;
+  schema:duration "P18Y"^^xsd:duration ;
+  oa:hasTarget [
+    a oa:SpecificResource ;
+    oa:hasSource [
+      a schema:CreativeWork ;
+      schema:text "この法律において、「児童虐待」とは、保護者（親権を行う者、未成年後見人その他の者で、児童を現に監護するものをいう。以下同じ。）がその監護する児童（十八歳に満たない者をいう。以下同じ。）について行う次に掲げる行為をいう。"@ja ;
+      dcterms:source <https://laws.e-gov.go.jp/law/412AC1000000082/20261001_507AC0000000029#Mp-At_2-Pr_1>
+    ] ;
+    oa:hasSelector [
+      a oa:TextQuoteSelector ;
+      oa:exact "十八歳" ;
+      oa:prefix "するものをいう。以下同じ。）がその監護する児童（" ;
+      oa:suffix "に満たない者をいう。以下同じ。）について行う次に"
+    ], [
+      a oa:TextPositionSelector ;
+      oa:start 73 ;
+      oa:end 76
+    ]
+  ] .
+
+<https://driedsandwich.github.io/jp-law-ages/2027-01-01/law/412AC1000000082#a4-p1-n1>
+  a ns:AgeCondition, oa:Annotation ;
+  schema:isPartOf <https://driedsandwich.github.io/jp-law-ages/2027-01-01/law/412AC1000000082#legislation> ;
+  schema:identifier 2196 ;
+  schema:position 1 ;
+  ns:article "4" ;
+  ns:paragraph "1" ;
+  ns:inTable false ;
+  ns:years 18 ;
+  ns:months 0 ;
+  ns:fullAge false ;
+  ns:relation <https://driedsandwich.github.io/jp-law-ages/ns#turning> ;
+  ns:exceptionInSentence false ;
+  ns:aiWho "児童虐待を受けた後十八歳となった者" ;
+  ns:aiFor "自立の支援の対象に含まれる" ;
+  ns:checked "agreed" ;
+  ns:apiElement "MainProvision-Article_4-Paragraph_1" ;
+  ns:sourceAnchor "Mp-At_4-Pr_1" ;
+  dcterms:source <https://laws.e-gov.go.jp/law/412AC1000000082/20261001_507AC0000000029#Mp-At_4-Pr_1> ;
+  prov:wasDerivedFrom <https://laws.e-gov.go.jp/api/2/law_data/412AC1000000082_20261001_507AC0000000029?elm=MainProvision-Article_4-Paragraph_1> ;
+  schema:duration "P18Y"^^xsd:duration ;
+  oa:hasTarget [
+    a oa:SpecificResource ;
+    oa:hasSource [
+      a schema:CreativeWork ;
+      schema:text "国及び地方公共団体は、児童虐待の予防及び早期発見、迅速かつ適切な児童虐待を受けた児童の保護及び自立の支援（児童虐待を受けた後十八歳となった者に対する自立の支援を含む。第三項及び次条第二項において同じ。）並びに児童虐待を行った保護者に対する親子の再統合の促進への配慮その他の児童虐待を受けた児童が家庭（家庭における養育環境と同様の養育環境及び良好な家庭的環境を含む。）で生活するために必要な配慮をした適切な指導及び支援を行うため、関係省庁相互間又は関係地方公共団体相互間、市町村、児童相談所、福祉事務所、配偶者からの暴力の防止及び被害者の保護等に関する法律（平成十三年法律第三十一号）第三条第一項に規定する配偶者暴力相談支援センター（次条第一項において単に「配偶者暴力相談支援センター」という。）、学校及び医療機関の間その他関係機関及び民間団体の間の連携の強化、民間団体の支援、医療の提供体制の整備その他児童虐待の防止等のために必要な体制の整備に努めなければならない。"@ja ;
+      dcterms:source <https://laws.e-gov.go.jp/law/412AC1000000082/20261001_507AC0000000029#Mp-At_4-Pr_1>
+    ] ;
+    oa:hasSelector [
+      a oa:TextQuoteSelector ;
+      oa:exact "十八歳" ;
+      oa:prefix "けた児童の保護及び自立の支援（児童虐待を受けた後" ;
+      oa:suffix "となった者に対する自立の支援を含む。第三項及び次"
+    ], [
+      a oa:TextPositionSelector ;
+      oa:start 62 ;
+      oa:end 65
+    ]
+  ] .
+

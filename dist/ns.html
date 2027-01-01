@@ -1,0 +1,632 @@
+<!doctype html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>用語集</title>
+<link rel="canonical" href="https://driedsandwich.github.io/jp-law-ages/ns">
+<link rel="stylesheet" href="https://driedsandwich.github.io/jp-law-ages/style.css">
+<script type="application/ld+json">
+{
+  "@context": {
+    "schema": "https://schema.org/",
+    "dcterms": "http://purl.org/dc/terms/",
+    "dcat": "http://www.w3.org/ns/dcat#",
+    "prov": "http://www.w3.org/ns/prov#",
+    "oa": "http://www.w3.org/ns/oa#",
+    "skos": "http://www.w3.org/2004/02/skos/core#",
+    "eli": "http://data.europa.eu/eli/ontology#",
+    "rdf": "http://www.w3.org/1999/02/22-rdf-syntax-ns#",
+    "rdfs": "http://www.w3.org/2000/01/rdf-schema#",
+    "xsd": "http://www.w3.org/2001/XMLSchema#",
+    "sh": "http://www.w3.org/ns/shacl#",
+    "ns": "https://driedsandwich.github.io/jp-law-ages/ns#"
+  },
+  "@graph": [
+    {
+      "@id": "https://driedsandwich.github.io/jp-law-ages/ns",
+      "@type": "schema:WebPage",
+      "dcterms:source": {
+        "@id": "https://laws.e-gov.go.jp/"
+      },
+      "dcterms:license": {
+        "@id": "https://creativecommons.org/licenses/by/4.0/"
+      },
+      "dcterms:rights": [
+        {
+          "@value": "出典：e-Gov 法令検索（https://laws.e-gov.go.jp/）の法令データ、公共データ利用規約（第1.0版）。条文から年齢の条件を取り出して加工したのは、この作品の作者です。",
+          "@language": "ja"
+        },
+        {
+          "@value": "データは CC BY 4.0（https://creativecommons.org/licenses/by/4.0/）。",
+          "@language": "ja"
+        },
+        {
+          "@value": "プログラムは MIT。",
+          "@language": "ja"
+        }
+      ],
+      "dcterms:description": {
+        "@value": "法律の本則だけ。附則・別表・政令・省令・「成年」のように歳の字を使わない書き方は入っていない。",
+        "@language": "ja"
+      },
+      "schema:name": {
+        "@value": "用語集",
+        "@language": "ja"
+      }
+    },
+    {
+      "@id": "ns:AgeCondition",
+      "@type": "rdfs:Class",
+      "rdfs:label": {
+        "@value": "年齢の条件",
+        "@language": "ja"
+      },
+      "rdfs:comment": {
+        "@value": "法律の本則から取り出した、年齢の条件一か所。",
+        "@language": "ja"
+      },
+      "rdfs:subClassOf": {
+        "@id": "oa:Annotation"
+      },
+      "rdfs:isDefinedBy": {
+        "@id": "https://driedsandwich.github.io/jp-law-ages/ns"
+      }
+    },
+    {
+      "@id": "https://driedsandwich.github.io/jp-law-ages/ns#relations",
+      "@type": "skos:ConceptScheme",
+      "skos:prefLabel": {
+        "@value": "比べ方",
+        "@language": "ja"
+      },
+      "skos:definition": {
+        "@value": "比べ方は条文の文言の型による分類です。誕生日の前日に年齢に達するかなど、法的な当てはめはしていません。",
+        "@language": "ja"
+      }
+    },
+    {
+      "@id": "https://driedsandwich.github.io/jp-law-ages/ns#lessThan",
+      "@type": "skos:Concept",
+      "skos:prefLabel": {
+        "@value": "未満・満たない",
+        "@language": "ja"
+      },
+      "skos:notation": "lessThan",
+      "skos:inScheme": {
+        "@id": "https://driedsandwich.github.io/jp-law-ages/ns#relations"
+      }
+    },
+    {
+      "@id": "https://driedsandwich.github.io/jp-law-ages/ns#atLeast",
+      "@type": "skos:Concept",
+      "skos:prefLabel": {
+        "@value": "以上",
+        "@language": "ja"
+      },
+      "skos:notation": "atLeast",
+      "skos:inScheme": {
+        "@id": "https://driedsandwich.github.io/jp-law-ages/ns#relations"
+      }
+    },
+    {
+      "@id": "https://driedsandwich.github.io/jp-law-ages/ns#reached",
+      "@type": "skos:Concept",
+      "skos:prefLabel": {
+        "@value": "達した・達するまで",
+        "@language": "ja"
+      },
+      "skos:notation": "reached",
+      "skos:inScheme": {
+        "@id": "https://driedsandwich.github.io/jp-law-ages/ns#relations"
+      }
+    },
+    {
+      "@id": "https://driedsandwich.github.io/jp-law-ages/ns#fiscalYearEndAfterReaching",
+      "@type": "skos:Concept",
+      "skos:prefLabel": {
+        "@value": "達した日より後の最初の三月三十一日まで",
+        "@language": "ja"
+      },
+      "skos:notation": "fiscalYearEndAfterReaching",
+      "skos:inScheme": {
+        "@id": "https://driedsandwich.github.io/jp-law-ages/ns#relations"
+      }
+    },
+    {
+      "@id": "https://driedsandwich.github.io/jp-law-ages/ns#turning",
+      "@type": "skos:Concept",
+      "skos:prefLabel": {
+        "@value": "その年のうちに達する",
+        "@language": "ja"
+      },
+      "skos:notation": "turning",
+      "skos:inScheme": {
+        "@id": "https://driedsandwich.github.io/jp-law-ages/ns#relations"
+      }
+    },
+    {
+      "@id": "https://driedsandwich.github.io/jp-law-ages/ns#atMost",
+      "@type": "skos:Concept",
+      "skos:prefLabel": {
+        "@value": "以下",
+        "@language": "ja"
+      },
+      "skos:notation": "atMost",
+      "skos:inScheme": {
+        "@id": "https://driedsandwich.github.io/jp-law-ages/ns#relations"
+      }
+    },
+    {
+      "@id": "https://driedsandwich.github.io/jp-law-ages/ns#exact",
+      "@type": "skos:Concept",
+      "skos:prefLabel": {
+        "@value": "ちょうど",
+        "@language": "ja"
+      },
+      "skos:notation": "exact",
+      "skos:inScheme": {
+        "@id": "https://driedsandwich.github.io/jp-law-ages/ns#relations"
+      }
+    },
+    {
+      "@id": "https://driedsandwich.github.io/jp-law-ages/ns#moreThan",
+      "@type": "skos:Concept",
+      "skos:prefLabel": {
+        "@value": "超える",
+        "@language": "ja"
+      },
+      "skos:notation": "moreThan",
+      "skos:inScheme": {
+        "@id": "https://driedsandwich.github.io/jp-law-ages/ns#relations"
+      }
+    },
+    {
+      "@id": "https://driedsandwich.github.io/jp-law-ages/ns#upTo",
+      "@type": "skos:Concept",
+      "skos:prefLabel": {
+        "@value": "まで",
+        "@language": "ja"
+      },
+      "skos:notation": "upTo",
+      "skos:inScheme": {
+        "@id": "https://driedsandwich.github.io/jp-law-ages/ns#relations"
+      }
+    },
+    {
+      "@id": "https://driedsandwich.github.io/jp-law-ages/ns#unclassified",
+      "@type": "skos:Concept",
+      "skos:prefLabel": {
+        "@value": "決められない",
+        "@language": "ja"
+      },
+      "skos:notation": "unclassified",
+      "skos:inScheme": {
+        "@id": "https://driedsandwich.github.io/jp-law-ages/ns#relations"
+      }
+    },
+    {
+      "@id": "ns:article",
+      "@type": "rdf:Property",
+      "rdfs:label": {
+        "@value": "条",
+        "@language": "ja"
+      },
+      "rdfs:comment": {
+        "@value": "条の番号。枝番号はアンダースコアでつなぐ。",
+        "@language": "ja"
+      },
+      "rdfs:domain": {
+        "@id": "ns:AgeCondition"
+      },
+      "rdfs:range": {
+        "@id": "xsd:string"
+      },
+      "rdfs:isDefinedBy": {
+        "@id": "https://driedsandwich.github.io/jp-law-ages/ns"
+      }
+    },
+    {
+      "@id": "ns:paragraph",
+      "@type": "rdf:Property",
+      "rdfs:label": {
+        "@value": "項",
+        "@language": "ja"
+      },
+      "rdfs:comment": {
+        "@value": "項の番号。",
+        "@language": "ja"
+      },
+      "rdfs:domain": {
+        "@id": "ns:AgeCondition"
+      },
+      "rdfs:range": {
+        "@id": "xsd:string"
+      },
+      "rdfs:isDefinedBy": {
+        "@id": "https://driedsandwich.github.io/jp-law-ages/ns"
+      }
+    },
+    {
+      "@id": "ns:item",
+      "@type": "rdf:Property",
+      "rdfs:label": {
+        "@value": "号",
+        "@language": "ja"
+      },
+      "rdfs:comment": {
+        "@value": "号の番号。枝番号はアンダースコアでつなぐ。",
+        "@language": "ja"
+      },
+      "rdfs:domain": {
+        "@id": "ns:AgeCondition"
+      },
+      "rdfs:range": {
+        "@id": "xsd:string"
+      },
+      "rdfs:isDefinedBy": {
+        "@id": "https://driedsandwich.github.io/jp-law-ages/ns"
+      }
+    },
+    {
+      "@id": "ns:subitem1",
+      "@type": "rdf:Property",
+      "rdfs:label": {
+        "@value": "号の下の第一階層",
+        "@language": "ja"
+      },
+      "rdfs:comment": {
+        "@value": "入力にある第一階層の記号。",
+        "@language": "ja"
+      },
+      "rdfs:domain": {
+        "@id": "ns:AgeCondition"
+      },
+      "rdfs:range": {
+        "@id": "xsd:string"
+      },
+      "rdfs:isDefinedBy": {
+        "@id": "https://driedsandwich.github.io/jp-law-ages/ns"
+      }
+    },
+    {
+      "@id": "ns:subitem2",
+      "@type": "rdf:Property",
+      "rdfs:label": {
+        "@value": "号の下の第二階層",
+        "@language": "ja"
+      },
+      "rdfs:comment": {
+        "@value": "入力にある第二階層の記号。",
+        "@language": "ja"
+      },
+      "rdfs:domain": {
+        "@id": "ns:AgeCondition"
+      },
+      "rdfs:range": {
+        "@id": "xsd:string"
+      },
+      "rdfs:isDefinedBy": {
+        "@id": "https://driedsandwich.github.io/jp-law-ages/ns"
+      }
+    },
+    {
+      "@id": "ns:inTable",
+      "@type": "rdf:Property",
+      "rdfs:label": {
+        "@value": "本則中の表",
+        "@language": "ja"
+      },
+      "rdfs:comment": {
+        "@value": "本則の条文の中にある表の記載か。",
+        "@language": "ja"
+      },
+      "rdfs:domain": {
+        "@id": "ns:AgeCondition"
+      },
+      "rdfs:range": {
+        "@id": "xsd:boolean"
+      },
+      "rdfs:isDefinedBy": {
+        "@id": "https://driedsandwich.github.io/jp-law-ages/ns"
+      }
+    },
+    {
+      "@id": "ns:years",
+      "@type": "rdf:Property",
+      "rdfs:label": {
+        "@value": "年",
+        "@language": "ja"
+      },
+      "rdfs:comment": {
+        "@value": "条件に現れる年齢の年の部分。",
+        "@language": "ja"
+      },
+      "rdfs:domain": {
+        "@id": "ns:AgeCondition"
+      },
+      "rdfs:range": {
+        "@id": "xsd:integer"
+      },
+      "rdfs:isDefinedBy": {
+        "@id": "https://driedsandwich.github.io/jp-law-ages/ns"
+      }
+    },
+    {
+      "@id": "ns:months",
+      "@type": "rdf:Property",
+      "rdfs:label": {
+        "@value": "月",
+        "@language": "ja"
+      },
+      "rdfs:comment": {
+        "@value": "条件に現れる年齢の月の部分。",
+        "@language": "ja"
+      },
+      "rdfs:domain": {
+        "@id": "ns:AgeCondition"
+      },
+      "rdfs:range": {
+        "@id": "xsd:integer"
+      },
+      "rdfs:isDefinedBy": {
+        "@id": "https://driedsandwich.github.io/jp-law-ages/ns"
+      }
+    },
+    {
+      "@id": "ns:fullAge",
+      "@type": "rdf:Property",
+      "rdfs:label": {
+        "@value": "満の有無",
+        "@language": "ja"
+      },
+      "rdfs:comment": {
+        "@value": "年齢の原文に「満」が付くか。",
+        "@language": "ja"
+      },
+      "rdfs:domain": {
+        "@id": "ns:AgeCondition"
+      },
+      "rdfs:range": {
+        "@id": "xsd:boolean"
+      },
+      "rdfs:isDefinedBy": {
+        "@id": "https://driedsandwich.github.io/jp-law-ages/ns"
+      }
+    },
+    {
+      "@id": "ns:relation",
+      "@type": "rdf:Property",
+      "rdfs:label": {
+        "@value": "比べ方",
+        "@language": "ja"
+      },
+      "rdfs:comment": {
+        "@value": "比べ方は条文の文言の型による分類です。誕生日の前日に年齢に達するかなど、法的な当てはめはしていません。",
+        "@language": "ja"
+      },
+      "rdfs:domain": {
+        "@id": "ns:AgeCondition"
+      },
+      "rdfs:range": {
+        "@id": "skos:Concept"
+      },
+      "rdfs:isDefinedBy": {
+        "@id": "https://driedsandwich.github.io/jp-law-ages/ns"
+      }
+    },
+    {
+      "@id": "ns:exceptionInSentence",
+      "@type": "rdf:Property",
+      "rdfs:label": {
+        "@value": "一文中の例外",
+        "@language": "ja"
+      },
+      "rdfs:comment": {
+        "@value": "入力で付けられた例外の印。",
+        "@language": "ja"
+      },
+      "rdfs:domain": {
+        "@id": "ns:AgeCondition"
+      },
+      "rdfs:range": {
+        "@id": "xsd:boolean"
+      },
+      "rdfs:isDefinedBy": {
+        "@id": "https://driedsandwich.github.io/jp-law-ages/ns"
+      }
+    },
+    {
+      "@id": "ns:aiWho",
+      "@type": "rdf:Property",
+      "rdfs:label": {
+        "@value": "誰の（AI 要約）",
+        "@language": "ja"
+      },
+      "rdfs:comment": {
+        "@value": "対象となる人などについての AI の要約。",
+        "@language": "ja"
+      },
+      "rdfs:domain": {
+        "@id": "ns:AgeCondition"
+      },
+      "rdfs:range": {
+        "@id": "xsd:string"
+      },
+      "rdfs:isDefinedBy": {
+        "@id": "https://driedsandwich.github.io/jp-law-ages/ns"
+      }
+    },
+    {
+      "@id": "ns:aiFor",
+      "@type": "rdf:Property",
+      "rdfs:label": {
+        "@value": "何が決まる（AI 要約）",
+        "@language": "ja"
+      },
+      "rdfs:comment": {
+        "@value": "何が決まるかについての AI の要約。",
+        "@language": "ja"
+      },
+      "rdfs:domain": {
+        "@id": "ns:AgeCondition"
+      },
+      "rdfs:range": {
+        "@id": "xsd:string"
+      },
+      "rdfs:isDefinedBy": {
+        "@id": "https://driedsandwich.github.io/jp-law-ages/ns"
+      }
+    },
+    {
+      "@id": "ns:checked",
+      "@type": "rdf:Property",
+      "rdfs:label": {
+        "@value": "照合結果",
+        "@language": "ja"
+      },
+      "rdfs:comment": {
+        "@value": "入力の照合区分を表す記号。",
+        "@language": "ja"
+      },
+      "rdfs:domain": {
+        "@id": "ns:AgeCondition"
+      },
+      "rdfs:range": {
+        "@id": "xsd:string"
+      },
+      "rdfs:isDefinedBy": {
+        "@id": "https://driedsandwich.github.io/jp-law-ages/ns"
+      }
+    },
+    {
+      "@id": "ns:apiElement",
+      "@type": "rdf:Property",
+      "rdfs:label": {
+        "@value": "法令 API の要素名",
+        "@language": "ja"
+      },
+      "rdfs:comment": {
+        "@value": "法令 API の elm パラメーターの値。",
+        "@language": "ja"
+      },
+      "rdfs:domain": {
+        "@id": "ns:AgeCondition"
+      },
+      "rdfs:range": {
+        "@id": "xsd:string"
+      },
+      "rdfs:isDefinedBy": {
+        "@id": "https://driedsandwich.github.io/jp-law-ages/ns"
+      }
+    },
+    {
+      "@id": "ns:sourceAnchor",
+      "@type": "rdf:Property",
+      "rdfs:label": {
+        "@value": "出典ページのアンカー",
+        "@language": "ja"
+      },
+      "rdfs:comment": {
+        "@value": "入力に記された e-Gov のアンカー。",
+        "@language": "ja"
+      },
+      "rdfs:domain": {
+        "@id": "ns:AgeCondition"
+      },
+      "rdfs:range": {
+        "@id": "xsd:string"
+      },
+      "rdfs:isDefinedBy": {
+        "@id": "https://driedsandwich.github.io/jp-law-ages/ns"
+      }
+    },
+    {
+      "@id": "ns:readWithParent",
+      "@type": "rdf:Property",
+      "rdfs:label": {
+        "@value": "上位の条文と読んだ欄",
+        "@language": "ja"
+      },
+      "rdfs:comment": {
+        "@value": "入力で印のある要約欄を、入力順の RDF リストで示す。",
+        "@language": "ja"
+      },
+      "rdfs:domain": {
+        "@id": "ns:AgeCondition"
+      },
+      "rdfs:range": {
+        "@id": "rdf:List"
+      },
+      "rdfs:isDefinedBy": {
+        "@id": "https://driedsandwich.github.io/jp-law-ages/ns"
+      }
+    }
+  ]
+}
+</script>
+</head>
+<body>
+<main>
+<h1>用語集</h1>
+<nav><a href="https://driedsandwich.github.io/jp-law-ages/">表紙</a></nav>
+<section aria-labelledby="relations">
+<h2 id="relations">比べ方</h2>
+<p>比べ方は条文の文言の型による分類です。誕生日の前日に年齢に達するかなど、法的な当てはめはしていません。</p>
+<dl><dt id="lessThan"><code>lessThan</code></dt><dd>未満・満たない</dd>
+<dt id="atLeast"><code>atLeast</code></dt><dd>以上</dd>
+<dt id="reached"><code>reached</code></dt><dd>達した・達するまで</dd>
+<dt id="fiscalYearEndAfterReaching"><code>fiscalYearEndAfterReaching</code></dt><dd>達した日より後の最初の三月三十一日まで</dd>
+<dt id="turning"><code>turning</code></dt><dd>その年のうちに達する</dd>
+<dt id="atMost"><code>atMost</code></dt><dd>以下</dd>
+<dt id="exact"><code>exact</code></dt><dd>ちょうど</dd>
+<dt id="moreThan"><code>moreThan</code></dt><dd>超える</dd>
+<dt id="upTo"><code>upTo</code></dt><dd>まで</dd>
+<dt id="unclassified"><code>unclassified</code></dt><dd>決められない</dd></dl>
+</section>
+<section>
+<h2>条件とその欄</h2>
+<dl><dt id="AgeCondition"><code>AgeCondition</code> 年齢の条件</dt>
+<dd>法律の本則から取り出した、年齢の条件一か所。</dd>
+<dt id="article"><code>article</code> 条</dt><dd>条の番号。枝番号はアンダースコアでつなぐ。</dd>
+<dt id="paragraph"><code>paragraph</code> 項</dt><dd>項の番号。</dd>
+<dt id="item"><code>item</code> 号</dt><dd>号の番号。枝番号はアンダースコアでつなぐ。</dd>
+<dt id="subitem1"><code>subitem1</code> 号の下の第一階層</dt><dd>入力にある第一階層の記号。</dd>
+<dt id="subitem2"><code>subitem2</code> 号の下の第二階層</dt><dd>入力にある第二階層の記号。</dd>
+<dt id="inTable"><code>inTable</code> 本則中の表</dt><dd>本則の条文の中にある表の記載か。</dd>
+<dt id="years"><code>years</code> 年</dt><dd>条件に現れる年齢の年の部分。</dd>
+<dt id="months"><code>months</code> 月</dt><dd>条件に現れる年齢の月の部分。</dd>
+<dt id="fullAge"><code>fullAge</code> 満の有無</dt><dd>年齢の原文に「満」が付くか。</dd>
+<dt id="relation"><code>relation</code> 比べ方</dt><dd>比べ方は条文の文言の型による分類です。誕生日の前日に年齢に達するかなど、法的な当てはめはしていません。</dd>
+<dt id="exceptionInSentence"><code>exceptionInSentence</code> 一文中の例外</dt><dd>入力で付けられた例外の印。</dd>
+<dt id="aiWho"><code>aiWho</code> 誰の（AI 要約）</dt><dd>対象となる人などについての AI の要約。</dd>
+<dt id="aiFor"><code>aiFor</code> 何が決まる（AI 要約）</dt><dd>何が決まるかについての AI の要約。</dd>
+<dt id="checked"><code>checked</code> 照合結果</dt><dd>入力の照合区分を表す記号。</dd>
+<dt id="apiElement"><code>apiElement</code> 法令 API の要素名</dt><dd>法令 API の elm パラメーターの値。</dd>
+<dt id="sourceAnchor"><code>sourceAnchor</code> 出典ページのアンカー</dt><dd>入力に記された e-Gov のアンカー。</dd>
+<dt id="readWithParent"><code>readWithParent</code> 上位の条文と読んだ欄</dt><dd>入力で印のある要約欄を、入力順の RDF リストで示す。</dd>
+</dl>
+<p>年齢の長さは <code>xsd:duration</code> で表します。18 年は <code>P18Y</code>、11 か月は <code>P11M</code>、1 年 6 か月は <code>P1Y6M</code> です。</p>
+<p>字の位置は条文の一文の中を Unicode の符号位置で数えます。開始は 0 から数え、終了の位置の字は範囲に含みません。</p>
+</section>
+<section><h2>行の役割</h2><dl>
+<dt>condition</dt><dd>条件</dd>
+<dt>replacement</dt><dd>読み替えの文</dd>
+<dt>label</dt><dd>法律が付けた名の一部</dd>
+<dt>citation</dt><dd>引用した題</dd>
+<dt>mention</dt><dd>言及</dd>
+</dl></section>
+<section><h2>照合結果</h2><dl>
+<dt>agreed</dt><dd>規則と言語モデルの二つの読みが一致</dd>
+<dt>decided</dt><dd>割れた所を原文で読み直して決めた</dd>
+<dt>open</dt><dd>条件ではない行で、比べ方を決めていない</dd>
+</dl></section>
+<p><a href="https://driedsandwich.github.io/jp-law-ages/ns.ttl">語彙の Turtle</a>・<a href="https://driedsandwich.github.io/jp-law-ages/shapes.ttl">SHACL</a></p>
+</main>
+<footer>
+<p>出典：e-Gov 法令検索（https://laws.e-gov.go.jp/）の法令データ、公共データ利用規約（第1.0版）。条文から年齢の条件を取り出して加工したのは、この作品の作者です。</p>
+<p>データは <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a>。プログラムは <a href="https://opensource.org/license/mit">MIT</a>。</p>
+<p>法律の本則だけ。附則・別表・政令・省令・「成年」のように歳の字を使わない書き方は入っていない。</p>
+</footer>
+</body>
+</html>

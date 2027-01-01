@@ -1,0 +1,621 @@
+@prefix schema: <https://schema.org/> .
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix dcat: <http://www.w3.org/ns/dcat#> .
+@prefix prov: <http://www.w3.org/ns/prov#> .
+@prefix oa: <http://www.w3.org/ns/oa#> .
+@prefix skos: <http://www.w3.org/2004/02/skos/core#> .
+@prefix eli: <http://data.europa.eu/eli/ontology#> .
+@prefix rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+@prefix sh: <http://www.w3.org/ns/shacl#> .
+@prefix ns: <https://driedsandwich.github.io/jp-law-ages/ns#> .
+
+<https://driedsandwich.github.io/jp-law-ages/2027-01-01/law/503AC1000000019>
+  a schema:WebPage ;
+  dcterms:source <https://laws.e-gov.go.jp/> ;
+  dcterms:license <https://creativecommons.org/licenses/by/4.0/> ;
+  dcterms:rights "出典：e-Gov 法令検索（https://laws.e-gov.go.jp/）の法令データ、公共データ利用規約（第1.0版）。条文から年齢の条件を取り出して加工したのは、この作品の作者です。"@ja, "データは CC BY 4.0（https://creativecommons.org/licenses/by/4.0/）。"@ja, "プログラムは MIT。"@ja ;
+  dcterms:description "法律の本則だけ。附則・別表・政令・省令・「成年」のように歳の字を使わない書き方は入っていない。"@ja ;
+  schema:name "過疎地域の持続的発展の支援に関する特別措置法"@ja ;
+  schema:mainEntity <https://driedsandwich.github.io/jp-law-ages/2027-01-01/law/503AC1000000019#legislation> .
+
+<https://driedsandwich.github.io/jp-law-ages/2027-01-01/law/503AC1000000019#legislation>
+  a schema:Legislation ;
+  schema:legislationIdentifier "503AC1000000019" ;
+  schema:url <https://driedsandwich.github.io/jp-law-ages/2027-01-01/law/503AC1000000019> ;
+  schema:name "過疎地域の持続的発展の支援に関する特別措置法"@ja ;
+  schema:identifier "令和三年法律第十九号" ;
+  schema:version "503AC1000000019_20230401_504AC0000000076" ;
+  eli:first_date_entry_in_force "2023-04-01"^^xsd:date .
+
+<https://driedsandwich.github.io/jp-law-ages/2027-01-01/law/503AC1000000019.json>
+  a dcat:Distribution ;
+  dcterms:source <https://laws.e-gov.go.jp/> ;
+  dcterms:license <https://creativecommons.org/licenses/by/4.0/> ;
+  dcterms:rights "出典：e-Gov 法令検索（https://laws.e-gov.go.jp/）の法令データ、公共データ利用規約（第1.0版）。条文から年齢の条件を取り出して加工したのは、この作品の作者です。"@ja, "データは CC BY 4.0（https://creativecommons.org/licenses/by/4.0/）。"@ja, "プログラムは MIT。"@ja ;
+  dcterms:description "法律の本則だけ。附則・別表・政令・省令・「成年」のように歳の字を使わない書き方は入っていない。"@ja ;
+  dcterms:title "JSON"@ja ;
+  dcat:downloadURL <https://driedsandwich.github.io/jp-law-ages/2027-01-01/law/503AC1000000019.json> ;
+  dcat:mediaType <https://www.iana.org/assignments/media-types/application/json> .
+
+<https://driedsandwich.github.io/jp-law-ages/2027-01-01/law/503AC1000000019.jsonld>
+  a dcat:Distribution ;
+  dcterms:source <https://laws.e-gov.go.jp/> ;
+  dcterms:license <https://creativecommons.org/licenses/by/4.0/> ;
+  dcterms:rights "出典：e-Gov 法令検索（https://laws.e-gov.go.jp/）の法令データ、公共データ利用規約（第1.0版）。条文から年齢の条件を取り出して加工したのは、この作品の作者です。"@ja, "データは CC BY 4.0（https://creativecommons.org/licenses/by/4.0/）。"@ja, "プログラムは MIT。"@ja ;
+  dcterms:description "法律の本則だけ。附則・別表・政令・省令・「成年」のように歳の字を使わない書き方は入っていない。"@ja ;
+  dcterms:title "JSON-LD"@ja ;
+  dcat:downloadURL <https://driedsandwich.github.io/jp-law-ages/2027-01-01/law/503AC1000000019.jsonld> ;
+  dcat:mediaType <https://www.iana.org/assignments/media-types/application/ld+json> .
+
+<https://driedsandwich.github.io/jp-law-ages/2027-01-01/law/503AC1000000019.ttl>
+  a dcat:Distribution ;
+  dcterms:source <https://laws.e-gov.go.jp/> ;
+  dcterms:license <https://creativecommons.org/licenses/by/4.0/> ;
+  dcterms:rights "出典：e-Gov 法令検索（https://laws.e-gov.go.jp/）の法令データ、公共データ利用規約（第1.0版）。条文から年齢の条件を取り出して加工したのは、この作品の作者です。"@ja, "データは CC BY 4.0（https://creativecommons.org/licenses/by/4.0/）。"@ja, "プログラムは MIT。"@ja ;
+  dcterms:description "法律の本則だけ。附則・別表・政令・省令・「成年」のように歳の字を使わない書き方は入っていない。"@ja ;
+  dcterms:title "Turtle"@ja ;
+  dcat:downloadURL <https://driedsandwich.github.io/jp-law-ages/2027-01-01/law/503AC1000000019.ttl> ;
+  dcat:mediaType <https://www.iana.org/assignments/media-types/text/turtle> .
+
+<https://driedsandwich.github.io/jp-law-ages/ns#relations>
+  a skos:ConceptScheme ;
+  skos:prefLabel "比べ方"@ja ;
+  skos:definition "比べ方は条文の文言の型による分類です。誕生日の前日に年齢に達するかなど、法的な当てはめはしていません。"@ja .
+
+<https://driedsandwich.github.io/jp-law-ages/ns#lessThan>
+  a skos:Concept ;
+  skos:prefLabel "未満・満たない"@ja ;
+  skos:notation "lessThan" ;
+  skos:inScheme <https://driedsandwich.github.io/jp-law-ages/ns#relations> .
+
+<https://driedsandwich.github.io/jp-law-ages/ns#atLeast>
+  a skos:Concept ;
+  skos:prefLabel "以上"@ja ;
+  skos:notation "atLeast" ;
+  skos:inScheme <https://driedsandwich.github.io/jp-law-ages/ns#relations> .
+
+<https://driedsandwich.github.io/jp-law-ages/ns#reached>
+  a skos:Concept ;
+  skos:prefLabel "達した・達するまで"@ja ;
+  skos:notation "reached" ;
+  skos:inScheme <https://driedsandwich.github.io/jp-law-ages/ns#relations> .
+
+<https://driedsandwich.github.io/jp-law-ages/ns#fiscalYearEndAfterReaching>
+  a skos:Concept ;
+  skos:prefLabel "達した日より後の最初の三月三十一日まで"@ja ;
+  skos:notation "fiscalYearEndAfterReaching" ;
+  skos:inScheme <https://driedsandwich.github.io/jp-law-ages/ns#relations> .
+
+<https://driedsandwich.github.io/jp-law-ages/ns#turning>
+  a skos:Concept ;
+  skos:prefLabel "その年のうちに達する"@ja ;
+  skos:notation "turning" ;
+  skos:inScheme <https://driedsandwich.github.io/jp-law-ages/ns#relations> .
+
+<https://driedsandwich.github.io/jp-law-ages/ns#atMost>
+  a skos:Concept ;
+  skos:prefLabel "以下"@ja ;
+  skos:notation "atMost" ;
+  skos:inScheme <https://driedsandwich.github.io/jp-law-ages/ns#relations> .
+
+<https://driedsandwich.github.io/jp-law-ages/ns#exact>
+  a skos:Concept ;
+  skos:prefLabel "ちょうど"@ja ;
+  skos:notation "exact" ;
+  skos:inScheme <https://driedsandwich.github.io/jp-law-ages/ns#relations> .
+
+<https://driedsandwich.github.io/jp-law-ages/ns#moreThan>
+  a skos:Concept ;
+  skos:prefLabel "超える"@ja ;
+  skos:notation "moreThan" ;
+  skos:inScheme <https://driedsandwich.github.io/jp-law-ages/ns#relations> .
+
+<https://driedsandwich.github.io/jp-law-ages/ns#upTo>
+  a skos:Concept ;
+  skos:prefLabel "まで"@ja ;
+  skos:notation "upTo" ;
+  skos:inScheme <https://driedsandwich.github.io/jp-law-ages/ns#relations> .
+
+<https://driedsandwich.github.io/jp-law-ages/ns#unclassified>
+  a skos:Concept ;
+  skos:prefLabel "決められない"@ja ;
+  skos:notation "unclassified" ;
+  skos:inScheme <https://driedsandwich.github.io/jp-law-ages/ns#relations> .
+
+<https://driedsandwich.github.io/jp-law-ages/2027-01-01/law/503AC1000000019#a2-p1-i1-s2-n1>
+  a ns:AgeCondition, oa:Annotation ;
+  schema:isPartOf <https://driedsandwich.github.io/jp-law-ages/2027-01-01/law/503AC1000000019#legislation> ;
+  schema:identifier 2626 ;
+  schema:position 1 ;
+  ns:article "2" ;
+  ns:paragraph "1" ;
+  ns:item "1" ;
+  ns:subitem1 "2" ;
+  ns:inTable false ;
+  ns:years 65 ;
+  ns:months 0 ;
+  ns:fullAge false ;
+  ns:relation <https://driedsandwich.github.io/jp-law-ages/ns#atLeast> ;
+  ns:exceptionInSentence false ;
+  ns:aiWho "人口" ;
+  ns:aiFor "人口割合が〇・三五以上かを判定する分子の範囲" ;
+  ns:checked "agreed" ;
+  ns:apiElement "MainProvision-Article_2-Paragraph_1-Item_1" ;
+  ns:sourceAnchor "Mp-Ch_1-At_2-Pr_1-It_1" ;
+  dcterms:source <https://laws.e-gov.go.jp/law/503AC1000000019/20230401_504AC0000000076#Mp-Ch_1-At_2-Pr_1-It_1> ;
+  prov:wasDerivedFrom <https://laws.e-gov.go.jp/api/2/law_data/503AC1000000019_20230401_504AC0000000076?elm=MainProvision-Article_2-Paragraph_1-Item_1> ;
+  schema:duration "P65Y"^^xsd:duration ;
+  oa:hasTarget [
+    a oa:SpecificResource ;
+    oa:hasSource [
+      a schema:CreativeWork ;
+      schema:text "四十年間人口減少率が〇・二三以上であって、国勢調査の結果による市町村人口に係る平成二十七年の人口のうち六十五歳以上の人口を当該市町村人口に係る同年の人口で除して得た数値が〇・三五以上であること。"@ja ;
+      dcterms:source <https://laws.e-gov.go.jp/law/503AC1000000019/20230401_504AC0000000076#Mp-Ch_1-At_2-Pr_1-It_1>
+    ] ;
+    oa:hasSelector [
+      a oa:TextQuoteSelector ;
+      oa:exact "六十五歳" ;
+      oa:prefix "果による市町村人口に係る平成二十七年の人口のうち" ;
+      oa:suffix "以上の人口を当該市町村人口に係る同年の人口で除し"
+    ], [
+      a oa:TextPositionSelector ;
+      oa:start 51 ;
+      oa:end 55
+    ]
+  ] .
+
+<https://driedsandwich.github.io/jp-law-ages/2027-01-01/law/503AC1000000019#a2-p1-i1-s3-n1>
+  a ns:AgeCondition, oa:Annotation ;
+  schema:isPartOf <https://driedsandwich.github.io/jp-law-ages/2027-01-01/law/503AC1000000019#legislation> ;
+  schema:identifier 2627 ;
+  schema:position 1 ;
+  ns:article "2" ;
+  ns:paragraph "1" ;
+  ns:item "1" ;
+  ns:subitem1 "3" ;
+  ns:inTable false ;
+  ns:years 15 ;
+  ns:months 0 ;
+  ns:fullAge false ;
+  ns:relation <https://driedsandwich.github.io/jp-law-ages/ns#atLeast> ;
+  ns:exceptionInSentence false ;
+  ns:aiWho "人口" ;
+  ns:aiFor "人口割合が〇・一一以下かを判定する分子の年齢下限" ;
+  ns:checked "agreed" ;
+  ns:apiElement "MainProvision-Article_2-Paragraph_1-Item_1" ;
+  ns:sourceAnchor "Mp-Ch_1-At_2-Pr_1-It_1" ;
+  dcterms:source <https://laws.e-gov.go.jp/law/503AC1000000019/20230401_504AC0000000076#Mp-Ch_1-At_2-Pr_1-It_1> ;
+  prov:wasDerivedFrom <https://laws.e-gov.go.jp/api/2/law_data/503AC1000000019_20230401_504AC0000000076?elm=MainProvision-Article_2-Paragraph_1-Item_1> ;
+  schema:duration "P15Y"^^xsd:duration ;
+  oa:hasTarget [
+    a oa:SpecificResource ;
+    oa:hasSource [
+      a schema:CreativeWork ;
+      schema:text "四十年間人口減少率が〇・二三以上であって、国勢調査の結果による市町村人口に係る平成二十七年の人口のうち十五歳以上三十歳未満の人口を当該市町村人口に係る同年の人口で除して得た数値が〇・一一以下であること。"@ja ;
+      dcterms:source <https://laws.e-gov.go.jp/law/503AC1000000019/20230401_504AC0000000076#Mp-Ch_1-At_2-Pr_1-It_1>
+    ] ;
+    oa:hasSelector [
+      a oa:TextQuoteSelector ;
+      oa:exact "十五歳" ;
+      oa:prefix "果による市町村人口に係る平成二十七年の人口のうち" ;
+      oa:suffix "以上三十歳未満の人口を当該市町村人口に係る同年の"
+    ], [
+      a oa:TextPositionSelector ;
+      oa:start 51 ;
+      oa:end 54
+    ]
+  ] .
+
+<https://driedsandwich.github.io/jp-law-ages/2027-01-01/law/503AC1000000019#a2-p1-i1-s3-n2>
+  a ns:AgeCondition, oa:Annotation ;
+  schema:isPartOf <https://driedsandwich.github.io/jp-law-ages/2027-01-01/law/503AC1000000019#legislation> ;
+  schema:identifier 2628 ;
+  schema:position 2 ;
+  ns:article "2" ;
+  ns:paragraph "1" ;
+  ns:item "1" ;
+  ns:subitem1 "3" ;
+  ns:inTable false ;
+  ns:years 30 ;
+  ns:months 0 ;
+  ns:fullAge false ;
+  ns:relation <https://driedsandwich.github.io/jp-law-ages/ns#lessThan> ;
+  ns:exceptionInSentence false ;
+  ns:aiWho "人口" ;
+  ns:aiFor "人口割合が〇・一一以下かを判定する分子の年齢上限" ;
+  ns:checked "agreed" ;
+  ns:apiElement "MainProvision-Article_2-Paragraph_1-Item_1" ;
+  ns:sourceAnchor "Mp-Ch_1-At_2-Pr_1-It_1" ;
+  dcterms:source <https://laws.e-gov.go.jp/law/503AC1000000019/20230401_504AC0000000076#Mp-Ch_1-At_2-Pr_1-It_1> ;
+  prov:wasDerivedFrom <https://laws.e-gov.go.jp/api/2/law_data/503AC1000000019_20230401_504AC0000000076?elm=MainProvision-Article_2-Paragraph_1-Item_1> ;
+  schema:duration "P30Y"^^xsd:duration ;
+  oa:hasTarget [
+    a oa:SpecificResource ;
+    oa:hasSource [
+      a schema:CreativeWork ;
+      schema:text "四十年間人口減少率が〇・二三以上であって、国勢調査の結果による市町村人口に係る平成二十七年の人口のうち十五歳以上三十歳未満の人口を当該市町村人口に係る同年の人口で除して得た数値が〇・一一以下であること。"@ja ;
+      dcterms:source <https://laws.e-gov.go.jp/law/503AC1000000019/20230401_504AC0000000076#Mp-Ch_1-At_2-Pr_1-It_1>
+    ] ;
+    oa:hasSelector [
+      a oa:TextQuoteSelector ;
+      oa:exact "三十歳" ;
+      oa:prefix "町村人口に係る平成二十七年の人口のうち十五歳以上" ;
+      oa:suffix "未満の人口を当該市町村人口に係る同年の人口で除し"
+    ], [
+      a oa:TextPositionSelector ;
+      oa:start 56 ;
+      oa:end 59
+    ]
+  ] .
+
+<https://driedsandwich.github.io/jp-law-ages/2027-01-01/law/503AC1000000019#a3-p1-i2-n1>
+  a ns:AgeCondition, oa:Annotation ;
+  schema:isPartOf <https://driedsandwich.github.io/jp-law-ages/2027-01-01/law/503AC1000000019#legislation> ;
+  schema:identifier 2629 ;
+  schema:position 1 ;
+  ns:article "3" ;
+  ns:paragraph "1" ;
+  ns:item "2" ;
+  ns:inTable false ;
+  ns:years 65 ;
+  ns:months 0 ;
+  ns:fullAge false ;
+  ns:relation <https://driedsandwich.github.io/jp-law-ages/ns#atLeast> ;
+  ns:exceptionInSentence false ;
+  ns:aiWho "人口" ;
+  ns:aiFor "人口割合が〇・三五以上かを判定する分子の範囲" ;
+  ns:checked "agreed" ;
+  ns:apiElement "MainProvision-Article_3-Paragraph_1-Item_2" ;
+  ns:sourceAnchor "Mp-Ch_1-At_3-Pr_1-It_2" ;
+  dcterms:source <https://laws.e-gov.go.jp/law/503AC1000000019/20230401_504AC0000000076#Mp-Ch_1-At_3-Pr_1-It_2> ;
+  prov:wasDerivedFrom <https://laws.e-gov.go.jp/api/2/law_data/503AC1000000019_20230401_504AC0000000076?elm=MainProvision-Article_3-Paragraph_1-Item_2> ;
+  schema:duration "P65Y"^^xsd:duration ;
+  oa:hasTarget [
+    a oa:SpecificResource ;
+    oa:hasSource [
+      a schema:CreativeWork ;
+      schema:text "特定期間合併関係市町村四十年間人口減少率が〇・二三以上であって、国勢調査の結果による特定期間合併関係市町村の人口に係る平成二十七年の人口のうち六十五歳以上の人口を当該特定期間合併関係市町村の人口に係る同年の人口で除して得た数値が〇・三五以上であること。"@ja ;
+      dcterms:source <https://laws.e-gov.go.jp/law/503AC1000000019/20230401_504AC0000000076#Mp-Ch_1-At_3-Pr_1-It_2>
+    ] ;
+    oa:hasSelector [
+      a oa:TextQuoteSelector ;
+      oa:exact "六十五歳" ;
+      oa:prefix "併関係市町村の人口に係る平成二十七年の人口のうち" ;
+      oa:suffix "以上の人口を当該特定期間合併関係市町村の人口に係"
+    ], [
+      a oa:TextPositionSelector ;
+      oa:start 71 ;
+      oa:end 75
+    ]
+  ] .
+
+<https://driedsandwich.github.io/jp-law-ages/2027-01-01/law/503AC1000000019#a3-p1-i3-n1>
+  a ns:AgeCondition, oa:Annotation ;
+  schema:isPartOf <https://driedsandwich.github.io/jp-law-ages/2027-01-01/law/503AC1000000019#legislation> ;
+  schema:identifier 2630 ;
+  schema:position 1 ;
+  ns:article "3" ;
+  ns:paragraph "1" ;
+  ns:item "3" ;
+  ns:inTable false ;
+  ns:years 15 ;
+  ns:months 0 ;
+  ns:fullAge false ;
+  ns:relation <https://driedsandwich.github.io/jp-law-ages/ns#atLeast> ;
+  ns:exceptionInSentence false ;
+  ns:aiWho "人口" ;
+  ns:aiFor "人口割合が〇・一一以下かを判定する分子の年齢下限" ;
+  ns:checked "agreed" ;
+  ns:apiElement "MainProvision-Article_3-Paragraph_1-Item_3" ;
+  ns:sourceAnchor "Mp-Ch_1-At_3-Pr_1-It_3" ;
+  dcterms:source <https://laws.e-gov.go.jp/law/503AC1000000019/20230401_504AC0000000076#Mp-Ch_1-At_3-Pr_1-It_3> ;
+  prov:wasDerivedFrom <https://laws.e-gov.go.jp/api/2/law_data/503AC1000000019_20230401_504AC0000000076?elm=MainProvision-Article_3-Paragraph_1-Item_3> ;
+  schema:duration "P15Y"^^xsd:duration ;
+  oa:hasTarget [
+    a oa:SpecificResource ;
+    oa:hasSource [
+      a schema:CreativeWork ;
+      schema:text "特定期間合併関係市町村四十年間人口減少率が〇・二三以上であって、国勢調査の結果による特定期間合併関係市町村の人口に係る平成二十七年の人口のうち十五歳以上三十歳未満の人口を当該特定期間合併関係市町村の人口に係る同年の人口で除して得た数値が〇・一一以下であること。"@ja ;
+      dcterms:source <https://laws.e-gov.go.jp/law/503AC1000000019/20230401_504AC0000000076#Mp-Ch_1-At_3-Pr_1-It_3>
+    ] ;
+    oa:hasSelector [
+      a oa:TextQuoteSelector ;
+      oa:exact "十五歳" ;
+      oa:prefix "併関係市町村の人口に係る平成二十七年の人口のうち" ;
+      oa:suffix "以上三十歳未満の人口を当該特定期間合併関係市町村"
+    ], [
+      a oa:TextPositionSelector ;
+      oa:start 71 ;
+      oa:end 74
+    ]
+  ] .
+
+<https://driedsandwich.github.io/jp-law-ages/2027-01-01/law/503AC1000000019#a3-p1-i3-n2>
+  a ns:AgeCondition, oa:Annotation ;
+  schema:isPartOf <https://driedsandwich.github.io/jp-law-ages/2027-01-01/law/503AC1000000019#legislation> ;
+  schema:identifier 2631 ;
+  schema:position 2 ;
+  ns:article "3" ;
+  ns:paragraph "1" ;
+  ns:item "3" ;
+  ns:inTable false ;
+  ns:years 30 ;
+  ns:months 0 ;
+  ns:fullAge false ;
+  ns:relation <https://driedsandwich.github.io/jp-law-ages/ns#lessThan> ;
+  ns:exceptionInSentence false ;
+  ns:aiWho "人口" ;
+  ns:aiFor "人口割合が〇・一一以下かを判定する分子の年齢上限" ;
+  ns:checked "agreed" ;
+  ns:apiElement "MainProvision-Article_3-Paragraph_1-Item_3" ;
+  ns:sourceAnchor "Mp-Ch_1-At_3-Pr_1-It_3" ;
+  dcterms:source <https://laws.e-gov.go.jp/law/503AC1000000019/20230401_504AC0000000076#Mp-Ch_1-At_3-Pr_1-It_3> ;
+  prov:wasDerivedFrom <https://laws.e-gov.go.jp/api/2/law_data/503AC1000000019_20230401_504AC0000000076?elm=MainProvision-Article_3-Paragraph_1-Item_3> ;
+  schema:duration "P30Y"^^xsd:duration ;
+  oa:hasTarget [
+    a oa:SpecificResource ;
+    oa:hasSource [
+      a schema:CreativeWork ;
+      schema:text "特定期間合併関係市町村四十年間人口減少率が〇・二三以上であって、国勢調査の結果による特定期間合併関係市町村の人口に係る平成二十七年の人口のうち十五歳以上三十歳未満の人口を当該特定期間合併関係市町村の人口に係る同年の人口で除して得た数値が〇・一一以下であること。"@ja ;
+      dcterms:source <https://laws.e-gov.go.jp/law/503AC1000000019/20230401_504AC0000000076#Mp-Ch_1-At_3-Pr_1-It_3>
+    ] ;
+    oa:hasSelector [
+      a oa:TextQuoteSelector ;
+      oa:exact "三十歳" ;
+      oa:prefix "村の人口に係る平成二十七年の人口のうち十五歳以上" ;
+      oa:suffix "未満の人口を当該特定期間合併関係市町村の人口に係"
+    ], [
+      a oa:TextPositionSelector ;
+      oa:start 76 ;
+      oa:end 79
+    ]
+  ] .
+
+<https://driedsandwich.github.io/jp-law-ages/2027-01-01/law/503AC1000000019#a41-p1-i2-n1>
+  a ns:AgeCondition, oa:Annotation ;
+  schema:isPartOf <https://driedsandwich.github.io/jp-law-ages/2027-01-01/law/503AC1000000019#legislation> ;
+  schema:identifier 2632 ;
+  schema:position 1 ;
+  ns:article "41" ;
+  ns:paragraph "1" ;
+  ns:item "2" ;
+  ns:inTable false ;
+  ns:years 65 ;
+  ns:months 0 ;
+  ns:fullAge false ;
+  ns:relation <https://driedsandwich.github.io/jp-law-ages/ns#atLeast> ;
+  ns:exceptionInSentence false ;
+  ns:aiWho "人口" ;
+  ns:aiFor "人口割合が〇・三五以上かを判定する分子の範囲" ;
+  ns:checked "agreed" ;
+  ns:apiElement "MainProvision-Article_41-Paragraph_1-Item_2" ;
+  ns:sourceAnchor "Mp-Ch_6-At_41-Pr_1-It_2" ;
+  dcterms:source <https://laws.e-gov.go.jp/law/503AC1000000019/20230401_504AC0000000076#Mp-Ch_6-At_41-Pr_1-It_2> ;
+  prov:wasDerivedFrom <https://laws.e-gov.go.jp/api/2/law_data/503AC1000000019_20230401_504AC0000000076?elm=MainProvision-Article_41-Paragraph_1-Item_2> ;
+  schema:duration "P65Y"^^xsd:duration ;
+  oa:hasTarget [
+    a oa:SpecificResource ;
+    oa:hasSource [
+      a schema:CreativeWork ;
+      schema:text "五十五年間人口減少率が〇・三以上であって、国勢調査の結果による市町村人口に係る平成二十七年の人口のうち六十五歳以上の人口を当該市町村人口に係る同年の人口で除して得た数値が〇・三五以上であること。"@ja ;
+      dcterms:source <https://laws.e-gov.go.jp/law/503AC1000000019/20230401_504AC0000000076#Mp-Ch_6-At_41-Pr_1-It_2>
+    ] ;
+    oa:hasSelector [
+      a oa:TextQuoteSelector ;
+      oa:exact "六十五歳" ;
+      oa:prefix "果による市町村人口に係る平成二十七年の人口のうち" ;
+      oa:suffix "以上の人口を当該市町村人口に係る同年の人口で除し"
+    ], [
+      a oa:TextPositionSelector ;
+      oa:start 51 ;
+      oa:end 55
+    ]
+  ] .
+
+<https://driedsandwich.github.io/jp-law-ages/2027-01-01/law/503AC1000000019#a41-p1-i3-n1>
+  a ns:AgeCondition, oa:Annotation ;
+  schema:isPartOf <https://driedsandwich.github.io/jp-law-ages/2027-01-01/law/503AC1000000019#legislation> ;
+  schema:identifier 2633 ;
+  schema:position 1 ;
+  ns:article "41" ;
+  ns:paragraph "1" ;
+  ns:item "3" ;
+  ns:inTable false ;
+  ns:years 15 ;
+  ns:months 0 ;
+  ns:fullAge false ;
+  ns:relation <https://driedsandwich.github.io/jp-law-ages/ns#atLeast> ;
+  ns:exceptionInSentence false ;
+  ns:aiWho "人口" ;
+  ns:aiFor "人口割合が〇・一一以下かを判定する分子の年齢下限" ;
+  ns:checked "agreed" ;
+  ns:apiElement "MainProvision-Article_41-Paragraph_1-Item_3" ;
+  ns:sourceAnchor "Mp-Ch_6-At_41-Pr_1-It_3" ;
+  dcterms:source <https://laws.e-gov.go.jp/law/503AC1000000019/20230401_504AC0000000076#Mp-Ch_6-At_41-Pr_1-It_3> ;
+  prov:wasDerivedFrom <https://laws.e-gov.go.jp/api/2/law_data/503AC1000000019_20230401_504AC0000000076?elm=MainProvision-Article_41-Paragraph_1-Item_3> ;
+  schema:duration "P15Y"^^xsd:duration ;
+  oa:hasTarget [
+    a oa:SpecificResource ;
+    oa:hasSource [
+      a schema:CreativeWork ;
+      schema:text "五十五年間人口減少率が〇・三以上であって、国勢調査の結果による市町村人口に係る平成二十七年の人口のうち十五歳以上三十歳未満の人口を当該市町村人口に係る同年の人口で除して得た数値が〇・一一以下であること。"@ja ;
+      dcterms:source <https://laws.e-gov.go.jp/law/503AC1000000019/20230401_504AC0000000076#Mp-Ch_6-At_41-Pr_1-It_3>
+    ] ;
+    oa:hasSelector [
+      a oa:TextQuoteSelector ;
+      oa:exact "十五歳" ;
+      oa:prefix "果による市町村人口に係る平成二十七年の人口のうち" ;
+      oa:suffix "以上三十歳未満の人口を当該市町村人口に係る同年の"
+    ], [
+      a oa:TextPositionSelector ;
+      oa:start 51 ;
+      oa:end 54
+    ]
+  ] .
+
+<https://driedsandwich.github.io/jp-law-ages/2027-01-01/law/503AC1000000019#a41-p1-i3-n2>
+  a ns:AgeCondition, oa:Annotation ;
+  schema:isPartOf <https://driedsandwich.github.io/jp-law-ages/2027-01-01/law/503AC1000000019#legislation> ;
+  schema:identifier 2634 ;
+  schema:position 2 ;
+  ns:article "41" ;
+  ns:paragraph "1" ;
+  ns:item "3" ;
+  ns:inTable false ;
+  ns:years 30 ;
+  ns:months 0 ;
+  ns:fullAge false ;
+  ns:relation <https://driedsandwich.github.io/jp-law-ages/ns#lessThan> ;
+  ns:exceptionInSentence false ;
+  ns:aiWho "人口" ;
+  ns:aiFor "人口割合が〇・一一以下かを判定する分子の年齢上限" ;
+  ns:checked "agreed" ;
+  ns:apiElement "MainProvision-Article_41-Paragraph_1-Item_3" ;
+  ns:sourceAnchor "Mp-Ch_6-At_41-Pr_1-It_3" ;
+  dcterms:source <https://laws.e-gov.go.jp/law/503AC1000000019/20230401_504AC0000000076#Mp-Ch_6-At_41-Pr_1-It_3> ;
+  prov:wasDerivedFrom <https://laws.e-gov.go.jp/api/2/law_data/503AC1000000019_20230401_504AC0000000076?elm=MainProvision-Article_41-Paragraph_1-Item_3> ;
+  schema:duration "P30Y"^^xsd:duration ;
+  oa:hasTarget [
+    a oa:SpecificResource ;
+    oa:hasSource [
+      a schema:CreativeWork ;
+      schema:text "五十五年間人口減少率が〇・三以上であって、国勢調査の結果による市町村人口に係る平成二十七年の人口のうち十五歳以上三十歳未満の人口を当該市町村人口に係る同年の人口で除して得た数値が〇・一一以下であること。"@ja ;
+      dcterms:source <https://laws.e-gov.go.jp/law/503AC1000000019/20230401_504AC0000000076#Mp-Ch_6-At_41-Pr_1-It_3>
+    ] ;
+    oa:hasSelector [
+      a oa:TextQuoteSelector ;
+      oa:exact "三十歳" ;
+      oa:prefix "町村人口に係る平成二十七年の人口のうち十五歳以上" ;
+      oa:suffix "未満の人口を当該市町村人口に係る同年の人口で除し"
+    ], [
+      a oa:TextPositionSelector ;
+      oa:start 56 ;
+      oa:end 59
+    ]
+  ] .
+
+<https://driedsandwich.github.io/jp-law-ages/2027-01-01/law/503AC1000000019#a41-p2-i2-n1>
+  a ns:AgeCondition, oa:Annotation ;
+  schema:isPartOf <https://driedsandwich.github.io/jp-law-ages/2027-01-01/law/503AC1000000019#legislation> ;
+  schema:identifier 2635 ;
+  schema:position 1 ;
+  ns:article "41" ;
+  ns:paragraph "2" ;
+  ns:item "2" ;
+  ns:inTable false ;
+  ns:years 65 ;
+  ns:months 0 ;
+  ns:fullAge false ;
+  ns:relation <https://driedsandwich.github.io/jp-law-ages/ns#atLeast> ;
+  ns:exceptionInSentence false ;
+  ns:aiWho "人口" ;
+  ns:aiFor "人口割合が〇・三五以上かを判定する分子の範囲" ;
+  ns:checked "agreed" ;
+  ns:apiElement "MainProvision-Article_41-Paragraph_2-Item_2" ;
+  ns:sourceAnchor "Mp-Ch_6-At_41-Pr_2-It_2" ;
+  dcterms:source <https://laws.e-gov.go.jp/law/503AC1000000019/20230401_504AC0000000076#Mp-Ch_6-At_41-Pr_2-It_2> ;
+  prov:wasDerivedFrom <https://laws.e-gov.go.jp/api/2/law_data/503AC1000000019_20230401_504AC0000000076?elm=MainProvision-Article_41-Paragraph_2-Item_2> ;
+  schema:duration "P65Y"^^xsd:duration ;
+  oa:hasTarget [
+    a oa:SpecificResource ;
+    oa:hasSource [
+      a schema:CreativeWork ;
+      schema:text "特定期間合併関係市町村五十五年間人口減少率が〇・三以上であって、国勢調査の結果による特定期間合併関係市町村の人口に係る平成二十七年の人口のうち六十五歳以上の人口を当該特定期間合併関係市町村の人口に係る同年の人口で除して得た数値が〇・三五以上であること。"@ja ;
+      dcterms:source <https://laws.e-gov.go.jp/law/503AC1000000019/20230401_504AC0000000076#Mp-Ch_6-At_41-Pr_2-It_2>
+    ] ;
+    oa:hasSelector [
+      a oa:TextQuoteSelector ;
+      oa:exact "六十五歳" ;
+      oa:prefix "併関係市町村の人口に係る平成二十七年の人口のうち" ;
+      oa:suffix "以上の人口を当該特定期間合併関係市町村の人口に係"
+    ], [
+      a oa:TextPositionSelector ;
+      oa:start 71 ;
+      oa:end 75
+    ]
+  ] .
+
+<https://driedsandwich.github.io/jp-law-ages/2027-01-01/law/503AC1000000019#a41-p2-i3-n1>
+  a ns:AgeCondition, oa:Annotation ;
+  schema:isPartOf <https://driedsandwich.github.io/jp-law-ages/2027-01-01/law/503AC1000000019#legislation> ;
+  schema:identifier 2636 ;
+  schema:position 1 ;
+  ns:article "41" ;
+  ns:paragraph "2" ;
+  ns:item "3" ;
+  ns:inTable false ;
+  ns:years 15 ;
+  ns:months 0 ;
+  ns:fullAge false ;
+  ns:relation <https://driedsandwich.github.io/jp-law-ages/ns#atLeast> ;
+  ns:exceptionInSentence false ;
+  ns:aiWho "人口" ;
+  ns:aiFor "人口割合が〇・一一以下かを判定する分子の年齢下限" ;
+  ns:checked "agreed" ;
+  ns:apiElement "MainProvision-Article_41-Paragraph_2-Item_3" ;
+  ns:sourceAnchor "Mp-Ch_6-At_41-Pr_2-It_3" ;
+  dcterms:source <https://laws.e-gov.go.jp/law/503AC1000000019/20230401_504AC0000000076#Mp-Ch_6-At_41-Pr_2-It_3> ;
+  prov:wasDerivedFrom <https://laws.e-gov.go.jp/api/2/law_data/503AC1000000019_20230401_504AC0000000076?elm=MainProvision-Article_41-Paragraph_2-Item_3> ;
+  schema:duration "P15Y"^^xsd:duration ;
+  oa:hasTarget [
+    a oa:SpecificResource ;
+    oa:hasSource [
+      a schema:CreativeWork ;
+      schema:text "特定期間合併関係市町村五十五年間人口減少率が〇・三以上であって、国勢調査の結果による特定期間合併関係市町村の人口に係る平成二十七年の人口のうち十五歳以上三十歳未満の人口を当該特定期間合併関係市町村の人口に係る同年の人口で除して得た数値が〇・一一以下であること。"@ja ;
+      dcterms:source <https://laws.e-gov.go.jp/law/503AC1000000019/20230401_504AC0000000076#Mp-Ch_6-At_41-Pr_2-It_3>
+    ] ;
+    oa:hasSelector [
+      a oa:TextQuoteSelector ;
+      oa:exact "十五歳" ;
+      oa:prefix "併関係市町村の人口に係る平成二十七年の人口のうち" ;
+      oa:suffix "以上三十歳未満の人口を当該特定期間合併関係市町村"
+    ], [
+      a oa:TextPositionSelector ;
+      oa:start 71 ;
+      oa:end 74
+    ]
+  ] .
+
+<https://driedsandwich.github.io/jp-law-ages/2027-01-01/law/503AC1000000019#a41-p2-i3-n2>
+  a ns:AgeCondition, oa:Annotation ;
+  schema:isPartOf <https://driedsandwich.github.io/jp-law-ages/2027-01-01/law/503AC1000000019#legislation> ;
+  schema:identifier 2637 ;
+  schema:position 2 ;
+  ns:article "41" ;
+  ns:paragraph "2" ;
+  ns:item "3" ;
+  ns:inTable false ;
+  ns:years 30 ;
+  ns:months 0 ;
+  ns:fullAge false ;
+  ns:relation <https://driedsandwich.github.io/jp-law-ages/ns#lessThan> ;
+  ns:exceptionInSentence false ;
+  ns:aiWho "人口" ;
+  ns:aiFor "人口割合が〇・一一以下かを判定する分子の年齢上限" ;
+  ns:checked "agreed" ;
+  ns:apiElement "MainProvision-Article_41-Paragraph_2-Item_3" ;
+  ns:sourceAnchor "Mp-Ch_6-At_41-Pr_2-It_3" ;
+  dcterms:source <https://laws.e-gov.go.jp/law/503AC1000000019/20230401_504AC0000000076#Mp-Ch_6-At_41-Pr_2-It_3> ;
+  prov:wasDerivedFrom <https://laws.e-gov.go.jp/api/2/law_data/503AC1000000019_20230401_504AC0000000076?elm=MainProvision-Article_41-Paragraph_2-Item_3> ;
+  schema:duration "P30Y"^^xsd:duration ;
+  oa:hasTarget [
+    a oa:SpecificResource ;
+    oa:hasSource [
+      a schema:CreativeWork ;
+      schema:text "特定期間合併関係市町村五十五年間人口減少率が〇・三以上であって、国勢調査の結果による特定期間合併関係市町村の人口に係る平成二十七年の人口のうち十五歳以上三十歳未満の人口を当該特定期間合併関係市町村の人口に係る同年の人口で除して得た数値が〇・一一以下であること。"@ja ;
+      dcterms:source <https://laws.e-gov.go.jp/law/503AC1000000019/20230401_504AC0000000076#Mp-Ch_6-At_41-Pr_2-It_3>
+    ] ;
+    oa:hasSelector [
+      a oa:TextQuoteSelector ;
+      oa:exact "三十歳" ;
+      oa:prefix "村の人口に係る平成二十七年の人口のうち十五歳以上" ;
+      oa:suffix "未満の人口を当該特定期間合併関係市町村の人口に係"
+    ], [
+      a oa:TextPositionSelector ;
+      oa:start 76 ;
+      oa:end 79
+    ]
+  ] .
+

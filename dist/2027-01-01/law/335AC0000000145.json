@@ -1,0 +1,55 @@
+{
+  "metadata": {
+    "reference_date": "2027-01-01",
+    "attribution": "出典：e-Gov 法令検索（https://laws.e-gov.go.jp/）の法令データ、公共データ利用規約（第1.0版）。条文から年齢の条件を取り出して加工したのは、この作品の作者です。",
+    "source_site": "https://laws.e-gov.go.jp/",
+    "data_license": "https://creativecommons.org/licenses/by/4.0/",
+    "data_notice": "データは CC BY 4.0（https://creativecommons.org/licenses/by/4.0/）。",
+    "scope": "法律の本則だけ。附則・別表・政令・省令・「成年」のように歳の字を使わない書き方は入っていない。",
+    "program_license": "https://opensource.org/license/mit",
+    "program_notice": "プログラムは MIT。"
+  },
+  "law": {
+    "law_id": "335AC0000000145",
+    "law": "医薬品、医療機器等の品質、有効性及び安全性の確保等に関する法律",
+    "law_num": "昭和三十五年法律第百四十五号",
+    "in_force_since": "20260521",
+    "revision": "335AC0000000145_20260521_505AC0000000063",
+    "count": 1,
+    "url": "https://driedsandwich.github.io/jp-law-ages/2027-01-01/law/335AC0000000145"
+  },
+  "conditions": [
+    {
+      "no": 839,
+      "law_id": "335AC0000000145",
+      "law": "医薬品、医療機器等の品質、有効性及び安全性の確保等に関する法律",
+      "law_num": "昭和三十五年法律第百四十五号",
+      "in_force_since": "20260521",
+      "article": "47",
+      "paragraph": "1",
+      "in_table": false,
+      "age": 14,
+      "months": 0,
+      "age_text": "十四歳",
+      "full_age": false,
+      "relation": "lessThan",
+      "start": 8,
+      "end": 11,
+      "sentence": "毒薬又は劇薬は、十四歳未満の者その他安全な取扱いをすることについて不安があると認められる者には、交付してはならない。",
+      "role": "condition",
+      "exception_in_sentence": false,
+      "who": "者",
+      "for": "毒薬又は劇薬の交付禁止",
+      "checked": "agreed",
+      "source": "https://laws.e-gov.go.jp/law/335AC0000000145/20260521_505AC0000000063#Mp-Ch_9-Se_1-At_47-Pr_1",
+      "elm": "MainProvision-Article_47-Paragraph_1",
+      "revision": "335AC0000000145_20260521_505AC0000000063",
+      "anchor": "Mp-Ch_9-Se_1-At_47-Pr_1",
+      "place_order": 1,
+      "fragment": "a47-p1-n1",
+      "uri": "https://driedsandwich.github.io/jp-law-ages/2027-01-01/law/335AC0000000145#a47-p1-n1",
+      "duration": "P14Y",
+      "api_url": "https://laws.e-gov.go.jp/api/2/law_data/335AC0000000145_20260521_505AC0000000063?elm=MainProvision-Article_47-Paragraph_1"
+    }
+  ]
+}

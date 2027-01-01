@@ -1,0 +1,59 @@
+{
+  "metadata": {
+    "reference_date": "2027-01-01",
+    "attribution": "出典：e-Gov 法令検索（https://laws.e-gov.go.jp/）の法令データ、公共データ利用規約（第1.0版）。条文から年齢の条件を取り出して加工したのは、この作品の作者です。",
+    "source_site": "https://laws.e-gov.go.jp/",
+    "data_license": "https://creativecommons.org/licenses/by/4.0/",
+    "data_notice": "データは CC BY 4.0（https://creativecommons.org/licenses/by/4.0/）。",
+    "scope": "法律の本則だけ。附則・別表・政令・省令・「成年」のように歳の字を使わない書き方は入っていない。",
+    "program_license": "https://opensource.org/license/mit",
+    "program_notice": "プログラムは MIT。"
+  },
+  "law": {
+    "law_id": "141AC0000000053",
+    "law": "公証人法",
+    "law_num": "明治四十一年法律第五十三号",
+    "in_force_since": "20261218",
+    "revision": "141AC0000000053_20261218_508AC0000000098",
+    "count": 1,
+    "url": "https://driedsandwich.github.io/jp-law-ages/2027-01-01/law/141AC0000000053"
+  },
+  "conditions": [
+    {
+      "no": 40,
+      "law_id": "141AC0000000053",
+      "law": "公証人法",
+      "law_num": "明治四十一年法律第五十三号",
+      "in_force_since": "20261218",
+      "article": "15",
+      "paragraph": "1",
+      "item": "3",
+      "in_table": false,
+      "age": 70,
+      "months": 0,
+      "age_text": "七十歳",
+      "full_age": false,
+      "relation": "reached",
+      "start": 5,
+      "end": 8,
+      "sentence": "公証人年齢七十歳ニ達シタルトキ",
+      "role": "condition",
+      "exception_in_sentence": false,
+      "who": "公証人",
+      "for": "法務大臣が公証人を免ずることができるか",
+      "checked": "agreed",
+      "source": "https://laws.e-gov.go.jp/law/141AC0000000053/20261218_508AC0000000098#Mp-Ch_2-At_15-Pr_1-It_3",
+      "elm": "MainProvision-Article_15-Paragraph_1-Item_3",
+      "revision": "141AC0000000053_20261218_508AC0000000098",
+      "anchor": "Mp-Ch_2-At_15-Pr_1-It_3",
+      "read_with_parent": [
+        "for"
+      ],
+      "place_order": 1,
+      "fragment": "a15-p1-i3-n1",
+      "uri": "https://driedsandwich.github.io/jp-law-ages/2027-01-01/law/141AC0000000053#a15-p1-i3-n1",
+      "duration": "P70Y",
+      "api_url": "https://laws.e-gov.go.jp/api/2/law_data/141AC0000000053_20261218_508AC0000000098?elm=MainProvision-Article_15-Paragraph_1-Item_3"
+    }
+  ]
+}

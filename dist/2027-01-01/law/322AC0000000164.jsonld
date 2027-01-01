@@ -1,0 +1,3624 @@
+{
+  "@context": {
+    "schema": "https://schema.org/",
+    "dcterms": "http://purl.org/dc/terms/",
+    "dcat": "http://www.w3.org/ns/dcat#",
+    "prov": "http://www.w3.org/ns/prov#",
+    "oa": "http://www.w3.org/ns/oa#",
+    "skos": "http://www.w3.org/2004/02/skos/core#",
+    "eli": "http://data.europa.eu/eli/ontology#",
+    "rdf": "http://www.w3.org/1999/02/22-rdf-syntax-ns#",
+    "rdfs": "http://www.w3.org/2000/01/rdf-schema#",
+    "xsd": "http://www.w3.org/2001/XMLSchema#",
+    "sh": "http://www.w3.org/ns/shacl#",
+    "ns": "https://driedsandwich.github.io/jp-law-ages/ns#"
+  },
+  "@graph": [
+    {
+      "@id": "https://driedsandwich.github.io/jp-law-ages/2027-01-01/law/322AC0000000164",
+      "@type": "schema:WebPage",
+      "dcterms:source": {
+        "@id": "https://laws.e-gov.go.jp/"
+      },
+      "dcterms:license": {
+        "@id": "https://creativecommons.org/licenses/by/4.0/"
+      },
+      "dcterms:rights": [
+        {
+          "@value": "出典：e-Gov 法令検索（https://laws.e-gov.go.jp/）の法令データ、公共データ利用規約（第1.0版）。条文から年齢の条件を取り出して加工したのは、この作品の作者です。",
+          "@language": "ja"
+        },
+        {
+          "@value": "データは CC BY 4.0（https://creativecommons.org/licenses/by/4.0/）。",
+          "@language": "ja"
+        },
+        {
+          "@value": "プログラムは MIT。",
+          "@language": "ja"
+        }
+      ],
+      "dcterms:description": {
+        "@value": "法律の本則だけ。附則・別表・政令・省令・「成年」のように歳の字を使わない書き方は入っていない。",
+        "@language": "ja"
+      },
+      "schema:name": {
+        "@value": "児童福祉法",
+        "@language": "ja"
+      },
+      "schema:mainEntity": {
+        "@id": "https://driedsandwich.github.io/jp-law-ages/2027-01-01/law/322AC0000000164#legislation"
+      }
+    },
+    {
+      "@id": "https://driedsandwich.github.io/jp-law-ages/2027-01-01/law/322AC0000000164#legislation",
+      "@type": "schema:Legislation",
+      "schema:legislationIdentifier": "322AC0000000164",
+      "schema:url": {
+        "@id": "https://driedsandwich.github.io/jp-law-ages/2027-01-01/law/322AC0000000164"
+      },
+      "schema:name": {
+        "@value": "児童福祉法",
+        "@language": "ja"
+      },
+      "schema:identifier": "昭和二十二年法律第百六十四号",
+      "schema:version": "322AC0000000164_20261225_506AC0000000069",
+      "eli:first_date_entry_in_force": {
+        "@value": "2026-12-25",
+        "@type": "xsd:date"
+      }
+    },
+    {
+      "@id": "https://driedsandwich.github.io/jp-law-ages/2027-01-01/law/322AC0000000164.json",
+      "@type": "dcat:Distribution",
+      "dcterms:source": {
+        "@id": "https://laws.e-gov.go.jp/"
+      },
+      "dcterms:license": {
+        "@id": "https://creativecommons.org/licenses/by/4.0/"
+      },
+      "dcterms:rights": [
+        {
+          "@value": "出典：e-Gov 法令検索（https://laws.e-gov.go.jp/）の法令データ、公共データ利用規約（第1.0版）。条文から年齢の条件を取り出して加工したのは、この作品の作者です。",
+          "@language": "ja"
+        },
+        {
+          "@value": "データは CC BY 4.0（https://creativecommons.org/licenses/by/4.0/）。",
+          "@language": "ja"
+        },
+        {
+          "@value": "プログラムは MIT。",
+          "@language": "ja"
+        }
+      ],
+      "dcterms:description": {
+        "@value": "法律の本則だけ。附則・別表・政令・省令・「成年」のように歳の字を使わない書き方は入っていない。",
+        "@language": "ja"
+      },
+      "dcterms:title": {
+        "@value": "JSON",
+        "@language": "ja"
+      },
+      "dcat:downloadURL": {
+        "@id": "https://driedsandwich.github.io/jp-law-ages/2027-01-01/law/322AC0000000164.json"
+      },
+      "dcat:mediaType": {
+        "@id": "https://www.iana.org/assignments/media-types/application/json"
+      }
+    },
+    {
+      "@id": "https://driedsandwich.github.io/jp-law-ages/2027-01-01/law/322AC0000000164.jsonld",
+      "@type": "dcat:Distribution",
+      "dcterms:source": {
+        "@id": "https://laws.e-gov.go.jp/"
+      },
+      "dcterms:license": {
+        "@id": "https://creativecommons.org/licenses/by/4.0/"
+      },
+      "dcterms:rights": [
+        {
+          "@value": "出典：e-Gov 法令検索（https://laws.e-gov.go.jp/）の法令データ、公共データ利用規約（第1.0版）。条文から年齢の条件を取り出して加工したのは、この作品の作者です。",
+          "@language": "ja"
+        },
+        {
+          "@value": "データは CC BY 4.0（https://creativecommons.org/licenses/by/4.0/）。",
+          "@language": "ja"
+        },
+        {
+          "@value": "プログラムは MIT。",
+          "@language": "ja"
+        }
+      ],
+      "dcterms:description": {
+        "@value": "法律の本則だけ。附則・別表・政令・省令・「成年」のように歳の字を使わない書き方は入っていない。",
+        "@language": "ja"
+      },
+      "dcterms:title": {
+        "@value": "JSON-LD",
+        "@language": "ja"
+      },
+      "dcat:downloadURL": {
+        "@id": "https://driedsandwich.github.io/jp-law-ages/2027-01-01/law/322AC0000000164.jsonld"
+      },
+      "dcat:mediaType": {
+        "@id": "https://www.iana.org/assignments/media-types/application/ld+json"
+      }
+    },
+    {
+      "@id": "https://driedsandwich.github.io/jp-law-ages/2027-01-01/law/322AC0000000164.ttl",
+      "@type": "dcat:Distribution",
+      "dcterms:source": {
+        "@id": "https://laws.e-gov.go.jp/"
+      },
+      "dcterms:license": {
+        "@id": "https://creativecommons.org/licenses/by/4.0/"
+      },
+      "dcterms:rights": [
+        {
+          "@value": "出典：e-Gov 法令検索（https://laws.e-gov.go.jp/）の法令データ、公共データ利用規約（第1.0版）。条文から年齢の条件を取り出して加工したのは、この作品の作者です。",
+          "@language": "ja"
+        },
+        {
+          "@value": "データは CC BY 4.0（https://creativecommons.org/licenses/by/4.0/）。",
+          "@language": "ja"
+        },
+        {
+          "@value": "プログラムは MIT。",
+          "@language": "ja"
+        }
+      ],
+      "dcterms:description": {
+        "@value": "法律の本則だけ。附則・別表・政令・省令・「成年」のように歳の字を使わない書き方は入っていない。",
+        "@language": "ja"
+      },
+      "dcterms:title": {
+        "@value": "Turtle",
+        "@language": "ja"
+      },
+      "dcat:downloadURL": {
+        "@id": "https://driedsandwich.github.io/jp-law-ages/2027-01-01/law/322AC0000000164.ttl"
+      },
+      "dcat:mediaType": {
+        "@id": "https://www.iana.org/assignments/media-types/text/turtle"
+      }
+    },
+    {
+      "@id": "https://driedsandwich.github.io/jp-law-ages/ns#relations",
+      "@type": "skos:ConceptScheme",
+      "skos:prefLabel": {
+        "@value": "比べ方",
+        "@language": "ja"
+      },
+      "skos:definition": {
+        "@value": "比べ方は条文の文言の型による分類です。誕生日の前日に年齢に達するかなど、法的な当てはめはしていません。",
+        "@language": "ja"
+      }
+    },
+    {
+      "@id": "https://driedsandwich.github.io/jp-law-ages/ns#lessThan",
+      "@type": "skos:Concept",
+      "skos:prefLabel": {
+        "@value": "未満・満たない",
+        "@language": "ja"
+      },
+      "skos:notation": "lessThan",
+      "skos:inScheme": {
+        "@id": "https://driedsandwich.github.io/jp-law-ages/ns#relations"
+      }
+    },
+    {
+      "@id": "https://driedsandwich.github.io/jp-law-ages/ns#atLeast",
+      "@type": "skos:Concept",
+      "skos:prefLabel": {
+        "@value": "以上",
+        "@language": "ja"
+      },
+      "skos:notation": "atLeast",
+      "skos:inScheme": {
+        "@id": "https://driedsandwich.github.io/jp-law-ages/ns#relations"
+      }
+    },
+    {
+      "@id": "https://driedsandwich.github.io/jp-law-ages/ns#reached",
+      "@type": "skos:Concept",
+      "skos:prefLabel": {
+        "@value": "達した・達するまで",
+        "@language": "ja"
+      },
+      "skos:notation": "reached",
+      "skos:inScheme": {
+        "@id": "https://driedsandwich.github.io/jp-law-ages/ns#relations"
+      }
+    },
+    {
+      "@id": "https://driedsandwich.github.io/jp-law-ages/ns#fiscalYearEndAfterReaching",
+      "@type": "skos:Concept",
+      "skos:prefLabel": {
+        "@value": "達した日より後の最初の三月三十一日まで",
+        "@language": "ja"
+      },
+      "skos:notation": "fiscalYearEndAfterReaching",
+      "skos:inScheme": {
+        "@id": "https://driedsandwich.github.io/jp-law-ages/ns#relations"
+      }
+    },
+    {
+      "@id": "https://driedsandwich.github.io/jp-law-ages/ns#turning",
+      "@type": "skos:Concept",
+      "skos:prefLabel": {
+        "@value": "その年のうちに達する",
+        "@language": "ja"
+      },
+      "skos:notation": "turning",
+      "skos:inScheme": {
+        "@id": "https://driedsandwich.github.io/jp-law-ages/ns#relations"
+      }
+    },
+    {
+      "@id": "https://driedsandwich.github.io/jp-law-ages/ns#atMost",
+      "@type": "skos:Concept",
+      "skos:prefLabel": {
+        "@value": "以下",
+        "@language": "ja"
+      },
+      "skos:notation": "atMost",
+      "skos:inScheme": {
+        "@id": "https://driedsandwich.github.io/jp-law-ages/ns#relations"
+      }
+    },
+    {
+      "@id": "https://driedsandwich.github.io/jp-law-ages/ns#exact",
+      "@type": "skos:Concept",
+      "skos:prefLabel": {
+        "@value": "ちょうど",
+        "@language": "ja"
+      },
+      "skos:notation": "exact",
+      "skos:inScheme": {
+        "@id": "https://driedsandwich.github.io/jp-law-ages/ns#relations"
+      }
+    },
+    {
+      "@id": "https://driedsandwich.github.io/jp-law-ages/ns#moreThan",
+      "@type": "skos:Concept",
+      "skos:prefLabel": {
+        "@value": "超える",
+        "@language": "ja"
+      },
+      "skos:notation": "moreThan",
+      "skos:inScheme": {
+        "@id": "https://driedsandwich.github.io/jp-law-ages/ns#relations"
+      }
+    },
+    {
+      "@id": "https://driedsandwich.github.io/jp-law-ages/ns#upTo",
+      "@type": "skos:Concept",
+      "skos:prefLabel": {
+        "@value": "まで",
+        "@language": "ja"
+      },
+      "skos:notation": "upTo",
+      "skos:inScheme": {
+        "@id": "https://driedsandwich.github.io/jp-law-ages/ns#relations"
+      }
+    },
+    {
+      "@id": "https://driedsandwich.github.io/jp-law-ages/ns#unclassified",
+      "@type": "skos:Concept",
+      "skos:prefLabel": {
+        "@value": "決められない",
+        "@language": "ja"
+      },
+      "skos:notation": "unclassified",
+      "skos:inScheme": {
+        "@id": "https://driedsandwich.github.io/jp-law-ages/ns#relations"
+      }
+    },
+    {
+      "@id": "https://driedsandwich.github.io/jp-law-ages/2027-01-01/law/322AC0000000164#a4-p1-n1",
+      "@type": [
+        "ns:AgeCondition",
+        "oa:Annotation"
+      ],
+      "schema:isPartOf": {
+        "@id": "https://driedsandwich.github.io/jp-law-ages/2027-01-01/law/322AC0000000164#legislation"
+      },
+      "schema:identifier": 125,
+      "schema:position": 1,
+      "ns:article": "4",
+      "ns:paragraph": "1",
+      "ns:inTable": false,
+      "ns:years": 18,
+      "ns:months": 0,
+      "ns:fullAge": true,
+      "ns:relation": {
+        "@id": "https://driedsandwich.github.io/jp-law-ages/ns#lessThan"
+      },
+      "ns:exceptionInSentence": false,
+      "ns:aiWho": "者",
+      "ns:aiFor": "児童の定義",
+      "ns:checked": "agreed",
+      "ns:apiElement": "MainProvision-Article_4-Paragraph_1",
+      "ns:sourceAnchor": "Mp-Ch_1-Se_2-At_4-Pr_1",
+      "dcterms:source": {
+        "@id": "https://laws.e-gov.go.jp/law/322AC0000000164/20261225_506AC0000000069#Mp-Ch_1-Se_2-At_4-Pr_1"
+      },
+      "prov:wasDerivedFrom": {
+        "@id": "https://laws.e-gov.go.jp/api/2/law_data/322AC0000000164_20261225_506AC0000000069?elm=MainProvision-Article_4-Paragraph_1"
+      },
+      "schema:duration": {
+        "@value": "P18Y",
+        "@type": "xsd:duration"
+      },
+      "oa:hasTarget": {
+        "@type": "oa:SpecificResource",
+        "oa:hasSource": {
+          "@type": "schema:CreativeWork",
+          "schema:text": {
+            "@value": "この法律で、児童とは、満十八歳に満たない者をいい、児童を左のように分ける。",
+            "@language": "ja"
+          },
+          "dcterms:source": {
+            "@id": "https://laws.e-gov.go.jp/law/322AC0000000164/20261225_506AC0000000069#Mp-Ch_1-Se_2-At_4-Pr_1"
+          }
+        },
+        "oa:hasSelector": [
+          {
+            "@type": "oa:TextQuoteSelector",
+            "oa:exact": "満十八歳",
+            "oa:prefix": "この法律で、児童とは、",
+            "oa:suffix": "に満たない者をいい、児童を左のように分ける。"
+          },
+          {
+            "@type": "oa:TextPositionSelector",
+            "oa:start": 11,
+            "oa:end": 15
+          }
+        ]
+      }
+    },
+    {
+      "@id": "https://driedsandwich.github.io/jp-law-ages/2027-01-01/law/322AC0000000164#a4-p1-i1-n1",
+      "@type": [
+        "ns:AgeCondition",
+        "oa:Annotation"
+      ],
+      "schema:isPartOf": {
+        "@id": "https://driedsandwich.github.io/jp-law-ages/2027-01-01/law/322AC0000000164#legislation"
+      },
+      "schema:identifier": 126,
+      "schema:position": 1,
+      "ns:article": "4",
+      "ns:paragraph": "1",
+      "ns:item": "1",
+      "ns:inTable": false,
+      "ns:years": 1,
+      "ns:months": 0,
+      "ns:fullAge": true,
+      "ns:relation": {
+        "@id": "https://driedsandwich.github.io/jp-law-ages/ns#lessThan"
+      },
+      "ns:exceptionInSentence": false,
+      "ns:aiWho": "者",
+      "ns:aiFor": "児童の区分",
+      "ns:checked": "agreed",
+      "ns:apiElement": "MainProvision-Article_4-Paragraph_1-Item_1",
+      "ns:sourceAnchor": "Mp-Ch_1-Se_2-At_4-Pr_1-It_1",
+      "ns:readWithParent": {
+        "@list": [
+          "for"
+        ]
+      },
+      "dcterms:source": {
+        "@id": "https://laws.e-gov.go.jp/law/322AC0000000164/20261225_506AC0000000069#Mp-Ch_1-Se_2-At_4-Pr_1-It_1"
+      },
+      "prov:wasDerivedFrom": {
+        "@id": "https://laws.e-gov.go.jp/api/2/law_data/322AC0000000164_20261225_506AC0000000069?elm=MainProvision-Article_4-Paragraph_1-Item_1"
+      },
+      "schema:duration": {
+        "@value": "P1Y",
+        "@type": "xsd:duration"
+      },
+      "oa:hasTarget": {
+        "@type": "oa:SpecificResource",
+        "oa:hasSource": {
+          "@type": "schema:CreativeWork",
+          "schema:text": {
+            "@value": "満一歳に満たない者",
+            "@language": "ja"
+          },
+          "dcterms:source": {
+            "@id": "https://laws.e-gov.go.jp/law/322AC0000000164/20261225_506AC0000000069#Mp-Ch_1-Se_2-At_4-Pr_1-It_1"
+          }
+        },
+        "oa:hasSelector": [
+          {
+            "@type": "oa:TextQuoteSelector",
+            "oa:exact": "満一歳",
+            "oa:suffix": "に満たない者"
+          },
+          {
+            "@type": "oa:TextPositionSelector",
+            "oa:start": 0,
+            "oa:end": 3
+          }
+        ]
+      }
+    },
+    {
+      "@id": "https://driedsandwich.github.io/jp-law-ages/2027-01-01/law/322AC0000000164#a4-p1-i2-n1",
+      "@type": [
+        "ns:AgeCondition",
+        "oa:Annotation"
+      ],
+      "schema:isPartOf": {
+        "@id": "https://driedsandwich.github.io/jp-law-ages/2027-01-01/law/322AC0000000164#legislation"
+      },
+      "schema:identifier": 127,
+      "schema:position": 1,
+      "ns:article": "4",
+      "ns:paragraph": "1",
+      "ns:item": "2",
+      "ns:inTable": false,
+      "ns:years": 1,
+      "ns:months": 0,
+      "ns:fullAge": true,
+      "ns:relation": {
+        "@id": "https://driedsandwich.github.io/jp-law-ages/ns#atLeast"
+      },
+      "ns:exceptionInSentence": false,
+      "ns:aiWho": "者",
+      "ns:aiFor": "児童の区分",
+      "ns:checked": "agreed",
+      "ns:apiElement": "MainProvision-Article_4-Paragraph_1-Item_2",
+      "ns:sourceAnchor": "Mp-Ch_1-Se_2-At_4-Pr_1-It_2",
+      "ns:readWithParent": {
+        "@list": [
+          "for"
+        ]
+      },
+      "dcterms:source": {
+        "@id": "https://laws.e-gov.go.jp/law/322AC0000000164/20261225_506AC0000000069#Mp-Ch_1-Se_2-At_4-Pr_1-It_2"
+      },
+      "prov:wasDerivedFrom": {
+        "@id": "https://laws.e-gov.go.jp/api/2/law_data/322AC0000000164_20261225_506AC0000000069?elm=MainProvision-Article_4-Paragraph_1-Item_2"
+      },
+      "schema:duration": {
+        "@value": "P1Y",
+        "@type": "xsd:duration"
+      },
+      "oa:hasTarget": {
+        "@type": "oa:SpecificResource",
+        "oa:hasSource": {
+          "@type": "schema:CreativeWork",
+          "schema:text": {
+            "@value": "満一歳から、小学校就学の始期に達するまでの者",
+            "@language": "ja"
+          },
+          "dcterms:source": {
+            "@id": "https://laws.e-gov.go.jp/law/322AC0000000164/20261225_506AC0000000069#Mp-Ch_1-Se_2-At_4-Pr_1-It_2"
+          }
+        },
+        "oa:hasSelector": [
+          {
+            "@type": "oa:TextQuoteSelector",
+            "oa:exact": "満一歳",
+            "oa:suffix": "から、小学校就学の始期に達するまでの者"
+          },
+          {
+            "@type": "oa:TextPositionSelector",
+            "oa:start": 0,
+            "oa:end": 3
+          }
+        ]
+      }
+    },
+    {
+      "@id": "https://driedsandwich.github.io/jp-law-ages/2027-01-01/law/322AC0000000164#a4-p1-i3-n1",
+      "@type": [
+        "ns:AgeCondition",
+        "oa:Annotation"
+      ],
+      "schema:isPartOf": {
+        "@id": "https://driedsandwich.github.io/jp-law-ages/2027-01-01/law/322AC0000000164#legislation"
+      },
+      "schema:identifier": 128,
+      "schema:position": 1,
+      "ns:article": "4",
+      "ns:paragraph": "1",
+      "ns:item": "3",
+      "ns:inTable": false,
+      "ns:years": 18,
+      "ns:months": 0,
+      "ns:fullAge": true,
+      "ns:relation": {
+        "@id": "https://driedsandwich.github.io/jp-law-ages/ns#lessThan"
+      },
+      "ns:exceptionInSentence": false,
+      "ns:aiWho": "者",
+      "ns:aiFor": "児童の区分",
+      "ns:checked": "agreed",
+      "ns:apiElement": "MainProvision-Article_4-Paragraph_1-Item_3",
+      "ns:sourceAnchor": "Mp-Ch_1-Se_2-At_4-Pr_1-It_3",
+      "ns:readWithParent": {
+        "@list": [
+          "for"
+        ]
+      },
+      "dcterms:source": {
+        "@id": "https://laws.e-gov.go.jp/law/322AC0000000164/20261225_506AC0000000069#Mp-Ch_1-Se_2-At_4-Pr_1-It_3"
+      },
+      "prov:wasDerivedFrom": {
+        "@id": "https://laws.e-gov.go.jp/api/2/law_data/322AC0000000164_20261225_506AC0000000069?elm=MainProvision-Article_4-Paragraph_1-Item_3"
+      },
+      "schema:duration": {
+        "@value": "P18Y",
+        "@type": "xsd:duration"
+      },
+      "oa:hasTarget": {
+        "@type": "oa:SpecificResource",
+        "oa:hasSource": {
+          "@type": "schema:CreativeWork",
+          "schema:text": {
+            "@value": "小学校就学の始期から、満十八歳に達するまでの者",
+            "@language": "ja"
+          },
+          "dcterms:source": {
+            "@id": "https://laws.e-gov.go.jp/law/322AC0000000164/20261225_506AC0000000069#Mp-Ch_1-Se_2-At_4-Pr_1-It_3"
+          }
+        },
+        "oa:hasSelector": [
+          {
+            "@type": "oa:TextQuoteSelector",
+            "oa:exact": "満十八歳",
+            "oa:prefix": "小学校就学の始期から、",
+            "oa:suffix": "に達するまでの者"
+          },
+          {
+            "@type": "oa:TextPositionSelector",
+            "oa:start": 11,
+            "oa:end": 15
+          }
+        ]
+      }
+    },
+    {
+      "@id": "https://driedsandwich.github.io/jp-law-ages/2027-01-01/law/322AC0000000164#a6_2-p1-n1",
+      "@type": [
+        "ns:AgeCondition",
+        "oa:Annotation"
+      ],
+      "schema:isPartOf": {
+        "@id": "https://driedsandwich.github.io/jp-law-ages/2027-01-01/law/322AC0000000164#legislation"
+      },
+      "schema:identifier": 129,
+      "schema:position": 1,
+      "ns:article": "6_2",
+      "ns:paragraph": "1",
+      "ns:inTable": false,
+      "ns:years": 20,
+      "ns:months": 0,
+      "ns:fullAge": true,
+      "ns:relation": {
+        "@id": "https://driedsandwich.github.io/jp-law-ages/ns#lessThan"
+      },
+      "ns:exceptionInSentence": false,
+      "ns:aiWho": "児童以外の者",
+      "ns:aiFor": "小児慢性特定疾病の定義における児童以外の患者の範囲",
+      "ns:checked": "agreed",
+      "ns:apiElement": "MainProvision-Article_6_2-Paragraph_1",
+      "ns:sourceAnchor": "Mp-Ch_1-Se_2-At_6_2-Pr_1",
+      "dcterms:source": {
+        "@id": "https://laws.e-gov.go.jp/law/322AC0000000164/20261225_506AC0000000069#Mp-Ch_1-Se_2-At_6_2-Pr_1"
+      },
+      "prov:wasDerivedFrom": {
+        "@id": "https://laws.e-gov.go.jp/api/2/law_data/322AC0000000164_20261225_506AC0000000069?elm=MainProvision-Article_6_2-Paragraph_1"
+      },
+      "schema:duration": {
+        "@value": "P20Y",
+        "@type": "xsd:duration"
+      },
+      "oa:hasTarget": {
+        "@type": "oa:SpecificResource",
+        "oa:hasSource": {
+          "@type": "schema:CreativeWork",
+          "schema:text": {
+            "@value": "この法律で、小児慢性特定疾病とは、児童又は児童以外の満二十歳に満たない者（以下「児童等」という。）が当該疾病にかかつていることにより、長期にわたり療養を必要とし、及びその生命に危険が及ぶおそれがあるものであつて、療養のために多額の費用を要するものとして厚生労働大臣が社会保障審議会の意見を聴いて定める疾病をいう。",
+            "@language": "ja"
+          },
+          "dcterms:source": {
+            "@id": "https://laws.e-gov.go.jp/law/322AC0000000164/20261225_506AC0000000069#Mp-Ch_1-Se_2-At_6_2-Pr_1"
+          }
+        },
+        "oa:hasSelector": [
+          {
+            "@type": "oa:TextQuoteSelector",
+            "oa:exact": "満二十歳",
+            "oa:prefix": "法律で、小児慢性特定疾病とは、児童又は児童以外の",
+            "oa:suffix": "に満たない者（以下「児童等」という。）が当該疾病"
+          },
+          {
+            "@type": "oa:TextPositionSelector",
+            "oa:start": 26,
+            "oa:end": 30
+          }
+        ]
+      }
+    },
+    {
+      "@id": "https://driedsandwich.github.io/jp-law-ages/2027-01-01/law/322AC0000000164#a6_2-p2-i2-n1",
+      "@type": [
+        "ns:AgeCondition",
+        "oa:Annotation"
+      ],
+      "schema:isPartOf": {
+        "@id": "https://driedsandwich.github.io/jp-law-ages/2027-01-01/law/322AC0000000164#legislation"
+      },
+      "schema:identifier": 130,
+      "schema:position": 1,
+      "ns:article": "6_2",
+      "ns:paragraph": "2",
+      "ns:item": "2",
+      "ns:inTable": false,
+      "ns:years": 20,
+      "ns:months": 0,
+      "ns:fullAge": true,
+      "ns:relation": {
+        "@id": "https://driedsandwich.github.io/jp-law-ages/ns#lessThan"
+      },
+      "ns:exceptionInSentence": false,
+      "ns:aiWho": "児童以外の者",
+      "ns:aiFor": "成年患者の範囲",
+      "ns:checked": "agreed",
+      "ns:apiElement": "MainProvision-Article_6_2-Paragraph_2-Item_2",
+      "ns:sourceAnchor": "Mp-Ch_1-Se_2-At_6_2-Pr_2-It_2",
+      "dcterms:source": {
+        "@id": "https://laws.e-gov.go.jp/law/322AC0000000164/20261225_506AC0000000069#Mp-Ch_1-Se_2-At_6_2-Pr_2-It_2"
+      },
+      "prov:wasDerivedFrom": {
+        "@id": "https://laws.e-gov.go.jp/api/2/law_data/322AC0000000164_20261225_506AC0000000069?elm=MainProvision-Article_6_2-Paragraph_2-Item_2"
+      },
+      "schema:duration": {
+        "@value": "P20Y",
+        "@type": "xsd:duration"
+      },
+      "oa:hasTarget": {
+        "@type": "oa:SpecificResource",
+        "oa:hasSource": {
+          "@type": "schema:CreativeWork",
+          "schema:text": {
+            "@value": "指定小児慢性特定疾病医療機関に通い、又は入院する小児慢性特定疾病にかかつている児童以外の満二十歳に満たない者（政令で定めるものに限る。以下「成年患者」という。）",
+            "@language": "ja"
+          },
+          "dcterms:source": {
+            "@id": "https://laws.e-gov.go.jp/law/322AC0000000164/20261225_506AC0000000069#Mp-Ch_1-Se_2-At_6_2-Pr_2-It_2"
+          }
+        },
+        "oa:hasSelector": [
+          {
+            "@type": "oa:TextQuoteSelector",
+            "oa:exact": "満二十歳",
+            "oa:prefix": "入院する小児慢性特定疾病にかかつている児童以外の",
+            "oa:suffix": "に満たない者（政令で定めるものに限る。以下「成年"
+          },
+          {
+            "@type": "oa:TextPositionSelector",
+            "oa:start": 44,
+            "oa:end": 48
+          }
+        ]
+      }
+    },
+    {
+      "@id": "https://driedsandwich.github.io/jp-law-ages/2027-01-01/law/322AC0000000164#a6_3-p1-i1-n1",
+      "@type": [
+        "ns:AgeCondition",
+        "oa:Annotation"
+      ],
+      "schema:isPartOf": {
+        "@id": "https://driedsandwich.github.io/jp-law-ages/2027-01-01/law/322AC0000000164#legislation"
+      },
+      "schema:identifier": 131,
+      "schema:position": 1,
+      "ns:article": "6_3",
+      "ns:paragraph": "1",
+      "ns:item": "1",
+      "ns:inTable": false,
+      "ns:years": 20,
+      "ns:months": 0,
+      "ns:fullAge": true,
+      "ns:relation": {
+        "@id": "https://driedsandwich.github.io/jp-law-ages/ns#lessThan"
+      },
+      "ns:exceptionInSentence": false,
+      "ns:aiWho": "児童以外の者",
+      "ns:aiFor": "満二十歳未満義務教育終了児童等の範囲",
+      "ns:checked": "agreed",
+      "ns:apiElement": "MainProvision-Article_6_3-Paragraph_1-Item_1",
+      "ns:sourceAnchor": "Mp-Ch_1-Se_2-At_6_3-Pr_1-It_1",
+      "dcterms:source": {
+        "@id": "https://laws.e-gov.go.jp/law/322AC0000000164/20261225_506AC0000000069#Mp-Ch_1-Se_2-At_6_3-Pr_1-It_1"
+      },
+      "prov:wasDerivedFrom": {
+        "@id": "https://laws.e-gov.go.jp/api/2/law_data/322AC0000000164_20261225_506AC0000000069?elm=MainProvision-Article_6_3-Paragraph_1-Item_1"
+      },
+      "schema:duration": {
+        "@value": "P20Y",
+        "@type": "xsd:duration"
+      },
+      "oa:hasTarget": {
+        "@type": "oa:SpecificResource",
+        "oa:hasSource": {
+          "@type": "schema:CreativeWork",
+          "schema:text": {
+            "@value": "義務教育を終了した児童又は児童以外の満二十歳に満たない者であつて、措置解除者等（第二十七条第一項第三号に規定する措置（政令で定めるものに限る。）を解除された者その他政令で定める者をいう。以下同じ。）であるもの（以下「満二十歳未満義務教育終了児童等」という。）",
+            "@language": "ja"
+          },
+          "dcterms:source": {
+            "@id": "https://laws.e-gov.go.jp/law/322AC0000000164/20261225_506AC0000000069#Mp-Ch_1-Se_2-At_6_3-Pr_1-It_1"
+          }
+        },
+        "oa:hasSelector": [
+          {
+            "@type": "oa:TextQuoteSelector",
+            "oa:exact": "満二十歳",
+            "oa:prefix": "義務教育を終了した児童又は児童以外の",
+            "oa:suffix": "に満たない者であつて、措置解除者等（第二十七条第"
+          },
+          {
+            "@type": "oa:TextPositionSelector",
+            "oa:start": 18,
+            "oa:end": 22
+          }
+        ]
+      }
+    },
+    {
+      "@id": "https://driedsandwich.github.io/jp-law-ages/2027-01-01/law/322AC0000000164#a6_3-p1-i2-n1",
+      "@type": [
+        "ns:AgeCondition",
+        "oa:Annotation"
+      ],
+      "schema:isPartOf": {
+        "@id": "https://driedsandwich.github.io/jp-law-ages/2027-01-01/law/322AC0000000164#legislation"
+      },
+      "schema:identifier": 133,
+      "schema:position": 1,
+      "ns:article": "6_3",
+      "ns:paragraph": "1",
+      "ns:item": "2",
+      "ns:inTable": false,
+      "ns:years": 20,
+      "ns:months": 0,
+      "ns:fullAge": true,
+      "ns:relation": {
+        "@id": "https://driedsandwich.github.io/jp-law-ages/ns#atLeast"
+      },
+      "ns:exceptionInSentence": false,
+      "ns:aiWho": "措置解除者等",
+      "ns:aiFor": "児童自立生活援助の実施が必要と認められる者の範囲",
+      "ns:checked": "agreed",
+      "ns:apiElement": "MainProvision-Article_6_3-Paragraph_1-Item_2",
+      "ns:sourceAnchor": "Mp-Ch_1-Se_2-At_6_3-Pr_1-It_2",
+      "dcterms:source": {
+        "@id": "https://laws.e-gov.go.jp/law/322AC0000000164/20261225_506AC0000000069#Mp-Ch_1-Se_2-At_6_3-Pr_1-It_2"
+      },
+      "prov:wasDerivedFrom": {
+        "@id": "https://laws.e-gov.go.jp/api/2/law_data/322AC0000000164_20261225_506AC0000000069?elm=MainProvision-Article_6_3-Paragraph_1-Item_2"
+      },
+      "schema:duration": {
+        "@value": "P20Y",
+        "@type": "xsd:duration"
+      },
+      "oa:hasTarget": {
+        "@type": "oa:SpecificResource",
+        "oa:hasSource": {
+          "@type": "schema:CreativeWork",
+          "schema:text": {
+            "@value": "満二十歳以上の措置解除者等であつて政令で定めるもののうち、学校教育法第五十条に規定する高等学校の生徒であること、同法第八十三条に規定する大学の学生であることその他の政令で定めるやむを得ない事情により児童自立生活援助の実施が必要であると都道府県知事が認めたもの",
+            "@language": "ja"
+          },
+          "dcterms:source": {
+            "@id": "https://laws.e-gov.go.jp/law/322AC0000000164/20261225_506AC0000000069#Mp-Ch_1-Se_2-At_6_3-Pr_1-It_2"
+          }
+        },
+        "oa:hasSelector": [
+          {
+            "@type": "oa:TextQuoteSelector",
+            "oa:exact": "満二十歳",
+            "oa:suffix": "以上の措置解除者等であつて政令で定めるもののうち"
+          },
+          {
+            "@type": "oa:TextPositionSelector",
+            "oa:start": 0,
+            "oa:end": 4
+          }
+        ]
+      }
+    },
+    {
+      "@id": "https://driedsandwich.github.io/jp-law-ages/2027-01-01/law/322AC0000000164#a6_3-p7-i1-n1",
+      "@type": [
+        "ns:AgeCondition",
+        "oa:Annotation"
+      ],
+      "schema:isPartOf": {
+        "@id": "https://driedsandwich.github.io/jp-law-ages/2027-01-01/law/322AC0000000164#legislation"
+      },
+      "schema:identifier": 134,
+      "schema:position": 1,
+      "ns:article": "6_3",
+      "ns:paragraph": "7",
+      "ns:item": "1",
+      "ns:inTable": false,
+      "ns:years": 3,
+      "ns:months": 0,
+      "ns:fullAge": true,
+      "ns:relation": {
+        "@id": "https://driedsandwich.github.io/jp-law-ages/ns#atLeast"
+      },
+      "ns:exceptionInSentence": true,
+      "ns:aiWho": "幼児",
+      "ns:aiFor": "保育の定義から除かれる教育の対象",
+      "ns:checked": "agreed",
+      "ns:apiElement": "MainProvision-Article_6_3-Paragraph_7-Item_1",
+      "ns:sourceAnchor": "Mp-Ch_1-Se_2-At_6_3-Pr_7-It_1",
+      "dcterms:source": {
+        "@id": "https://laws.e-gov.go.jp/law/322AC0000000164/20261225_506AC0000000069#Mp-Ch_1-Se_2-At_6_3-Pr_7-It_1"
+      },
+      "prov:wasDerivedFrom": {
+        "@id": "https://laws.e-gov.go.jp/api/2/law_data/322AC0000000164_20261225_506AC0000000069?elm=MainProvision-Article_6_3-Paragraph_7-Item_1"
+      },
+      "schema:duration": {
+        "@value": "P3Y",
+        "@type": "xsd:duration"
+      },
+      "oa:hasTarget": {
+        "@type": "oa:SpecificResource",
+        "oa:hasSource": {
+          "@type": "schema:CreativeWork",
+          "schema:text": {
+            "@value": "家庭において保育（養護及び教育（第三十九条の二第一項に規定する満三歳以上の幼児に対する教育を除く。）を行うことをいう。以下同じ。）を受けることが一時的に困難となつた乳児又は幼児",
+            "@language": "ja"
+          },
+          "dcterms:source": {
+            "@id": "https://laws.e-gov.go.jp/law/322AC0000000164/20261225_506AC0000000069#Mp-Ch_1-Se_2-At_6_3-Pr_7-It_1"
+          }
+        },
+        "oa:hasSelector": [
+          {
+            "@type": "oa:TextQuoteSelector",
+            "oa:exact": "満三歳",
+            "oa:prefix": "育（養護及び教育（第三十九条の二第一項に規定する",
+            "oa:suffix": "以上の幼児に対する教育を除く。）を行うことをいう"
+          },
+          {
+            "@type": "oa:TextPositionSelector",
+            "oa:start": 31,
+            "oa:end": 34
+          }
+        ]
+      }
+    },
+    {
+      "@id": "https://driedsandwich.github.io/jp-law-ages/2027-01-01/law/322AC0000000164#a6_3-p9-i1-n1",
+      "@type": [
+        "ns:AgeCondition",
+        "oa:Annotation"
+      ],
+      "schema:isPartOf": {
+        "@id": "https://driedsandwich.github.io/jp-law-ages/2027-01-01/law/322AC0000000164#legislation"
+      },
+      "schema:identifier": 135,
+      "schema:position": 1,
+      "ns:article": "6_3",
+      "ns:paragraph": "9",
+      "ns:item": "1",
+      "ns:inTable": false,
+      "ns:years": 3,
+      "ns:months": 0,
+      "ns:fullAge": true,
+      "ns:relation": {
+        "@id": "https://driedsandwich.github.io/jp-law-ages/ns#lessThan"
+      },
+      "ns:exceptionInSentence": true,
+      "ns:aiWho": "保育を必要とする乳児・幼児",
+      "ns:aiFor": "家庭的保育者の居宅その他の場所で行う保育事業の対象",
+      "ns:checked": "agreed",
+      "ns:apiElement": "MainProvision-Article_6_3-Paragraph_9-Item_1",
+      "ns:sourceAnchor": "Mp-Ch_1-Se_2-At_6_3-Pr_9-It_1",
+      "dcterms:source": {
+        "@id": "https://laws.e-gov.go.jp/law/322AC0000000164/20261225_506AC0000000069#Mp-Ch_1-Se_2-At_6_3-Pr_9-It_1"
+      },
+      "prov:wasDerivedFrom": {
+        "@id": "https://laws.e-gov.go.jp/api/2/law_data/322AC0000000164_20261225_506AC0000000069?elm=MainProvision-Article_6_3-Paragraph_9-Item_1"
+      },
+      "schema:duration": {
+        "@value": "P3Y",
+        "@type": "xsd:duration"
+      },
+      "oa:hasTarget": {
+        "@type": "oa:SpecificResource",
+        "oa:hasSource": {
+          "@type": "schema:CreativeWork",
+          "schema:text": {
+            "@value": "子ども・子育て支援法（平成二十四年法律第六十五号）第十九条第二号の内閣府令で定める事由により家庭において必要な保育を受けることが困難である乳児又は幼児（以下「保育を必要とする乳児・幼児」という。）であつて満三歳未満のものについて、家庭的保育者（市町村長が行う研修を修了した保育士その他の内閣府令で定める者であつて、当該保育を必要とする乳児・幼児の保育を行う者として市町村長が適当と認めるものをいう。以下同じ。）の居宅その他の場所（当該保育を必要とする乳児・幼児の居宅を除く。）において、家庭的保育者による保育を行う事業（利用定員が五人以下であるものに限る。次号において同じ。）",
+            "@language": "ja"
+          },
+          "dcterms:source": {
+            "@id": "https://laws.e-gov.go.jp/law/322AC0000000164/20261225_506AC0000000069#Mp-Ch_1-Se_2-At_6_3-Pr_9-It_1"
+          }
+        },
+        "oa:hasSelector": [
+          {
+            "@type": "oa:TextQuoteSelector",
+            "oa:exact": "満三歳",
+            "oa:prefix": "「保育を必要とする乳児・幼児」という。）であつて",
+            "oa:suffix": "未満のものについて、家庭的保育者（市町村長が行う"
+          },
+          {
+            "@type": "oa:TextPositionSelector",
+            "oa:start": 102,
+            "oa:end": 105
+          }
+        ]
+      }
+    },
+    {
+      "@id": "https://driedsandwich.github.io/jp-law-ages/2027-01-01/law/322AC0000000164#a6_3-p9-i2-n1",
+      "@type": [
+        "ns:AgeCondition",
+        "oa:Annotation"
+      ],
+      "schema:isPartOf": {
+        "@id": "https://driedsandwich.github.io/jp-law-ages/2027-01-01/law/322AC0000000164#legislation"
+      },
+      "schema:identifier": 136,
+      "schema:position": 1,
+      "ns:article": "6_3",
+      "ns:paragraph": "9",
+      "ns:item": "2",
+      "ns:inTable": false,
+      "ns:years": 3,
+      "ns:months": 0,
+      "ns:fullAge": true,
+      "ns:relation": {
+        "@id": "https://driedsandwich.github.io/jp-law-ages/ns#atLeast"
+      },
+      "ns:exceptionInSentence": true,
+      "ns:aiWho": "幼児",
+      "ns:aiFor": "整備状況を勘案する保育体制の対象",
+      "ns:checked": "agreed",
+      "ns:apiElement": "MainProvision-Article_6_3-Paragraph_9-Item_2",
+      "ns:sourceAnchor": "Mp-Ch_1-Se_2-At_6_3-Pr_9-It_2",
+      "dcterms:source": {
+        "@id": "https://laws.e-gov.go.jp/law/322AC0000000164/20261225_506AC0000000069#Mp-Ch_1-Se_2-At_6_3-Pr_9-It_2"
+      },
+      "prov:wasDerivedFrom": {
+        "@id": "https://laws.e-gov.go.jp/api/2/law_data/322AC0000000164_20261225_506AC0000000069?elm=MainProvision-Article_6_3-Paragraph_9-Item_2"
+      },
+      "schema:duration": {
+        "@value": "P3Y",
+        "@type": "xsd:duration"
+      },
+      "oa:hasTarget": {
+        "@type": "oa:SpecificResource",
+        "oa:hasSource": {
+          "@type": "schema:CreativeWork",
+          "schema:text": {
+            "@value": "満三歳以上の幼児に係る保育の体制の整備の状況その他の地域の事情を勘案して、保育が必要と認められる児童であつて満三歳以上のものについて、家庭的保育者の居宅その他の場所（当該保育が必要と認められる児童の居宅を除く。）において、家庭的保育者による保育を行う事業",
+            "@language": "ja"
+          },
+          "dcterms:source": {
+            "@id": "https://laws.e-gov.go.jp/law/322AC0000000164/20261225_506AC0000000069#Mp-Ch_1-Se_2-At_6_3-Pr_9-It_2"
+          }
+        },
+        "oa:hasSelector": [
+          {
+            "@type": "oa:TextQuoteSelector",
+            "oa:exact": "満三歳",
+            "oa:suffix": "以上の幼児に係る保育の体制の整備の状況その他の地"
+          },
+          {
+            "@type": "oa:TextPositionSelector",
+            "oa:start": 0,
+            "oa:end": 3
+          }
+        ]
+      }
+    },
+    {
+      "@id": "https://driedsandwich.github.io/jp-law-ages/2027-01-01/law/322AC0000000164#a6_3-p9-i2-n2",
+      "@type": [
+        "ns:AgeCondition",
+        "oa:Annotation"
+      ],
+      "schema:isPartOf": {
+        "@id": "https://driedsandwich.github.io/jp-law-ages/2027-01-01/law/322AC0000000164#legislation"
+      },
+      "schema:identifier": 137,
+      "schema:position": 2,
+      "ns:article": "6_3",
+      "ns:paragraph": "9",
+      "ns:item": "2",
+      "ns:inTable": false,
+      "ns:years": 3,
+      "ns:months": 0,
+      "ns:fullAge": true,
+      "ns:relation": {
+        "@id": "https://driedsandwich.github.io/jp-law-ages/ns#atLeast"
+      },
+      "ns:exceptionInSentence": true,
+      "ns:aiWho": "保育が必要と認められる児童",
+      "ns:aiFor": "家庭的保育者の居宅その他の場所で行う保育事業の対象",
+      "ns:checked": "agreed",
+      "ns:apiElement": "MainProvision-Article_6_3-Paragraph_9-Item_2",
+      "ns:sourceAnchor": "Mp-Ch_1-Se_2-At_6_3-Pr_9-It_2",
+      "dcterms:source": {
+        "@id": "https://laws.e-gov.go.jp/law/322AC0000000164/20261225_506AC0000000069#Mp-Ch_1-Se_2-At_6_3-Pr_9-It_2"
+      },
+      "prov:wasDerivedFrom": {
+        "@id": "https://laws.e-gov.go.jp/api/2/law_data/322AC0000000164_20261225_506AC0000000069?elm=MainProvision-Article_6_3-Paragraph_9-Item_2"
+      },
+      "schema:duration": {
+        "@value": "P3Y",
+        "@type": "xsd:duration"
+      },
+      "oa:hasTarget": {
+        "@type": "oa:SpecificResource",
+        "oa:hasSource": {
+          "@type": "schema:CreativeWork",
+          "schema:text": {
+            "@value": "満三歳以上の幼児に係る保育の体制の整備の状況その他の地域の事情を勘案して、保育が必要と認められる児童であつて満三歳以上のものについて、家庭的保育者の居宅その他の場所（当該保育が必要と認められる児童の居宅を除く。）において、家庭的保育者による保育を行う事業",
+            "@language": "ja"
+          },
+          "dcterms:source": {
+            "@id": "https://laws.e-gov.go.jp/law/322AC0000000164/20261225_506AC0000000069#Mp-Ch_1-Se_2-At_6_3-Pr_9-It_2"
+          }
+        },
+        "oa:hasSelector": [
+          {
+            "@type": "oa:TextQuoteSelector",
+            "oa:exact": "満三歳",
+            "oa:prefix": "情を勘案して、保育が必要と認められる児童であつて",
+            "oa:suffix": "以上のものについて、家庭的保育者の居宅その他の場"
+          },
+          {
+            "@type": "oa:TextPositionSelector",
+            "oa:start": 54,
+            "oa:end": 57
+          }
+        ]
+      }
+    },
+    {
+      "@id": "https://driedsandwich.github.io/jp-law-ages/2027-01-01/law/322AC0000000164#a6_3-p10-i1-n1",
+      "@type": [
+        "ns:AgeCondition",
+        "oa:Annotation"
+      ],
+      "schema:isPartOf": {
+        "@id": "https://driedsandwich.github.io/jp-law-ages/2027-01-01/law/322AC0000000164#legislation"
+      },
+      "schema:identifier": 138,
+      "schema:position": 1,
+      "ns:article": "6_3",
+      "ns:paragraph": "10",
+      "ns:item": "1",
+      "ns:inTable": false,
+      "ns:years": 3,
+      "ns:months": 0,
+      "ns:fullAge": true,
+      "ns:relation": {
+        "@id": "https://driedsandwich.github.io/jp-law-ages/ns#lessThan"
+      },
+      "ns:exceptionInSentence": false,
+      "ns:aiWho": "保育を必要とする乳児・幼児",
+      "ns:aiFor": "利用定員が六人以上十九人以下の施設で行う保育事業の対象",
+      "ns:checked": "agreed",
+      "ns:apiElement": "MainProvision-Article_6_3-Paragraph_10-Item_1",
+      "ns:sourceAnchor": "Mp-Ch_1-Se_2-At_6_3-Pr_10-It_1",
+      "dcterms:source": {
+        "@id": "https://laws.e-gov.go.jp/law/322AC0000000164/20261225_506AC0000000069#Mp-Ch_1-Se_2-At_6_3-Pr_10-It_1"
+      },
+      "prov:wasDerivedFrom": {
+        "@id": "https://laws.e-gov.go.jp/api/2/law_data/322AC0000000164_20261225_506AC0000000069?elm=MainProvision-Article_6_3-Paragraph_10-Item_1"
+      },
+      "schema:duration": {
+        "@value": "P3Y",
+        "@type": "xsd:duration"
+      },
+      "oa:hasTarget": {
+        "@type": "oa:SpecificResource",
+        "oa:hasSource": {
+          "@type": "schema:CreativeWork",
+          "schema:text": {
+            "@value": "保育を必要とする乳児・幼児であつて満三歳未満のものについて、当該保育を必要とする乳児・幼児を保育することを目的とする施設（利用定員が六人以上十九人以下であるものに限る。）において、保育を行う事業",
+            "@language": "ja"
+          },
+          "dcterms:source": {
+            "@id": "https://laws.e-gov.go.jp/law/322AC0000000164/20261225_506AC0000000069#Mp-Ch_1-Se_2-At_6_3-Pr_10-It_1"
+          }
+        },
+        "oa:hasSelector": [
+          {
+            "@type": "oa:TextQuoteSelector",
+            "oa:exact": "満三歳",
+            "oa:prefix": "保育を必要とする乳児・幼児であつて",
+            "oa:suffix": "未満のものについて、当該保育を必要とする乳児・幼"
+          },
+          {
+            "@type": "oa:TextPositionSelector",
+            "oa:start": 17,
+            "oa:end": 20
+          }
+        ]
+      }
+    },
+    {
+      "@id": "https://driedsandwich.github.io/jp-law-ages/2027-01-01/law/322AC0000000164#a6_3-p10-i2-n1",
+      "@type": [
+        "ns:AgeCondition",
+        "oa:Annotation"
+      ],
+      "schema:isPartOf": {
+        "@id": "https://driedsandwich.github.io/jp-law-ages/2027-01-01/law/322AC0000000164#legislation"
+      },
+      "schema:identifier": 139,
+      "schema:position": 1,
+      "ns:article": "6_3",
+      "ns:paragraph": "10",
+      "ns:item": "2",
+      "ns:inTable": false,
+      "ns:years": 3,
+      "ns:months": 0,
+      "ns:fullAge": true,
+      "ns:relation": {
+        "@id": "https://driedsandwich.github.io/jp-law-ages/ns#atLeast"
+      },
+      "ns:exceptionInSentence": false,
+      "ns:aiWho": "幼児",
+      "ns:aiFor": "整備状況を勘案する保育体制の対象",
+      "ns:checked": "agreed",
+      "ns:apiElement": "MainProvision-Article_6_3-Paragraph_10-Item_2",
+      "ns:sourceAnchor": "Mp-Ch_1-Se_2-At_6_3-Pr_10-It_2",
+      "dcterms:source": {
+        "@id": "https://laws.e-gov.go.jp/law/322AC0000000164/20261225_506AC0000000069#Mp-Ch_1-Se_2-At_6_3-Pr_10-It_2"
+      },
+      "prov:wasDerivedFrom": {
+        "@id": "https://laws.e-gov.go.jp/api/2/law_data/322AC0000000164_20261225_506AC0000000069?elm=MainProvision-Article_6_3-Paragraph_10-Item_2"
+      },
+      "schema:duration": {
+        "@value": "P3Y",
+        "@type": "xsd:duration"
+      },
+      "oa:hasTarget": {
+        "@type": "oa:SpecificResource",
+        "oa:hasSource": {
+          "@type": "schema:CreativeWork",
+          "schema:text": {
+            "@value": "満三歳以上の幼児に係る保育の体制の整備の状況その他の地域の事情を勘案して、保育が必要と認められる児童であつて満三歳以上のものについて、前号に規定する施設において、保育を行う事業",
+            "@language": "ja"
+          },
+          "dcterms:source": {
+            "@id": "https://laws.e-gov.go.jp/law/322AC0000000164/20261225_506AC0000000069#Mp-Ch_1-Se_2-At_6_3-Pr_10-It_2"
+          }
+        },
+        "oa:hasSelector": [
+          {
+            "@type": "oa:TextQuoteSelector",
+            "oa:exact": "満三歳",
+            "oa:suffix": "以上の幼児に係る保育の体制の整備の状況その他の地"
+          },
+          {
+            "@type": "oa:TextPositionSelector",
+            "oa:start": 0,
+            "oa:end": 3
+          }
+        ]
+      }
+    },
+    {
+      "@id": "https://driedsandwich.github.io/jp-law-ages/2027-01-01/law/322AC0000000164#a6_3-p10-i2-n2",
+      "@type": [
+        "ns:AgeCondition",
+        "oa:Annotation"
+      ],
+      "schema:isPartOf": {
+        "@id": "https://driedsandwich.github.io/jp-law-ages/2027-01-01/law/322AC0000000164#legislation"
+      },
+      "schema:identifier": 140,
+      "schema:position": 2,
+      "ns:article": "6_3",
+      "ns:paragraph": "10",
+      "ns:item": "2",
+      "ns:inTable": false,
+      "ns:years": 3,
+      "ns:months": 0,
+      "ns:fullAge": true,
+      "ns:relation": {
+        "@id": "https://driedsandwich.github.io/jp-law-ages/ns#atLeast"
+      },
+      "ns:exceptionInSentence": false,
+      "ns:aiWho": "保育が必要と認められる児童",
+      "ns:aiFor": "前号に規定する施設で行う保育事業の対象",
+      "ns:checked": "agreed",
+      "ns:apiElement": "MainProvision-Article_6_3-Paragraph_10-Item_2",
+      "ns:sourceAnchor": "Mp-Ch_1-Se_2-At_6_3-Pr_10-It_2",
+      "dcterms:source": {
+        "@id": "https://laws.e-gov.go.jp/law/322AC0000000164/20261225_506AC0000000069#Mp-Ch_1-Se_2-At_6_3-Pr_10-It_2"
+      },
+      "prov:wasDerivedFrom": {
+        "@id": "https://laws.e-gov.go.jp/api/2/law_data/322AC0000000164_20261225_506AC0000000069?elm=MainProvision-Article_6_3-Paragraph_10-Item_2"
+      },
+      "schema:duration": {
+        "@value": "P3Y",
+        "@type": "xsd:duration"
+      },
+      "oa:hasTarget": {
+        "@type": "oa:SpecificResource",
+        "oa:hasSource": {
+          "@type": "schema:CreativeWork",
+          "schema:text": {
+            "@value": "満三歳以上の幼児に係る保育の体制の整備の状況その他の地域の事情を勘案して、保育が必要と認められる児童であつて満三歳以上のものについて、前号に規定する施設において、保育を行う事業",
+            "@language": "ja"
+          },
+          "dcterms:source": {
+            "@id": "https://laws.e-gov.go.jp/law/322AC0000000164/20261225_506AC0000000069#Mp-Ch_1-Se_2-At_6_3-Pr_10-It_2"
+          }
+        },
+        "oa:hasSelector": [
+          {
+            "@type": "oa:TextQuoteSelector",
+            "oa:exact": "満三歳",
+            "oa:prefix": "情を勘案して、保育が必要と認められる児童であつて",
+            "oa:suffix": "以上のものについて、前号に規定する施設において、"
+          },
+          {
+            "@type": "oa:TextPositionSelector",
+            "oa:start": 54,
+            "oa:end": 57
+          }
+        ]
+      }
+    },
+    {
+      "@id": "https://driedsandwich.github.io/jp-law-ages/2027-01-01/law/322AC0000000164#a6_3-p10-i3-n1",
+      "@type": [
+        "ns:AgeCondition",
+        "oa:Annotation"
+      ],
+      "schema:isPartOf": {
+        "@id": "https://driedsandwich.github.io/jp-law-ages/2027-01-01/law/322AC0000000164#legislation"
+      },
+      "schema:identifier": 141,
+      "schema:position": 1,
+      "ns:article": "6_3",
+      "ns:paragraph": "10",
+      "ns:item": "3",
+      "ns:inTable": false,
+      "ns:years": 3,
+      "ns:months": 0,
+      "ns:fullAge": true,
+      "ns:relation": {
+        "@id": "https://driedsandwich.github.io/jp-law-ages/ns#atLeast"
+      },
+      "ns:exceptionInSentence": false,
+      "ns:aiWho": "保育を必要とする児童",
+      "ns:aiFor": "利用定員が六人以上十九人以下の施設で行う保育事業の対象",
+      "ns:checked": "agreed",
+      "ns:apiElement": "MainProvision-Article_6_3-Paragraph_10-Item_3",
+      "ns:sourceAnchor": "Mp-Ch_1-Se_2-At_6_3-Pr_10-It_3",
+      "dcterms:source": {
+        "@id": "https://laws.e-gov.go.jp/law/322AC0000000164/20261225_506AC0000000069#Mp-Ch_1-Se_2-At_6_3-Pr_10-It_3"
+      },
+      "prov:wasDerivedFrom": {
+        "@id": "https://laws.e-gov.go.jp/api/2/law_data/322AC0000000164_20261225_506AC0000000069?elm=MainProvision-Article_6_3-Paragraph_10-Item_3"
+      },
+      "schema:duration": {
+        "@value": "P3Y",
+        "@type": "xsd:duration"
+      },
+      "oa:hasTarget": {
+        "@type": "oa:SpecificResource",
+        "oa:hasSource": {
+          "@type": "schema:CreativeWork",
+          "schema:text": {
+            "@value": "保育を必要とする児童であつて満三歳以上のものについて、当該保育を必要とする児童を保育することを目的とする施設（利用定員が六人以上十九人以下であるものに限る。）において、保育を行う事業",
+            "@language": "ja"
+          },
+          "dcterms:source": {
+            "@id": "https://laws.e-gov.go.jp/law/322AC0000000164/20261225_506AC0000000069#Mp-Ch_1-Se_2-At_6_3-Pr_10-It_3"
+          }
+        },
+        "oa:hasSelector": [
+          {
+            "@type": "oa:TextQuoteSelector",
+            "oa:exact": "満三歳",
+            "oa:prefix": "保育を必要とする児童であつて",
+            "oa:suffix": "以上のものについて、当該保育を必要とする児童を保"
+          },
+          {
+            "@type": "oa:TextPositionSelector",
+            "oa:start": 14,
+            "oa:end": 17
+          }
+        ]
+      }
+    },
+    {
+      "@id": "https://driedsandwich.github.io/jp-law-ages/2027-01-01/law/322AC0000000164#a6_3-p11-i1-n1",
+      "@type": [
+        "ns:AgeCondition",
+        "oa:Annotation"
+      ],
+      "schema:isPartOf": {
+        "@id": "https://driedsandwich.github.io/jp-law-ages/2027-01-01/law/322AC0000000164#legislation"
+      },
+      "schema:identifier": 142,
+      "schema:position": 1,
+      "ns:article": "6_3",
+      "ns:paragraph": "11",
+      "ns:item": "1",
+      "ns:inTable": false,
+      "ns:years": 3,
+      "ns:months": 0,
+      "ns:fullAge": true,
+      "ns:relation": {
+        "@id": "https://driedsandwich.github.io/jp-law-ages/ns#lessThan"
+      },
+      "ns:exceptionInSentence": false,
+      "ns:aiWho": "保育を必要とする乳児・幼児",
+      "ns:aiFor": "乳児・幼児の居宅で家庭的保育者が行う保育事業の対象",
+      "ns:checked": "agreed",
+      "ns:apiElement": "MainProvision-Article_6_3-Paragraph_11-Item_1",
+      "ns:sourceAnchor": "Mp-Ch_1-Se_2-At_6_3-Pr_11-It_1",
+      "dcterms:source": {
+        "@id": "https://laws.e-gov.go.jp/law/322AC0000000164/20261225_506AC0000000069#Mp-Ch_1-Se_2-At_6_3-Pr_11-It_1"
+      },
+      "prov:wasDerivedFrom": {
+        "@id": "https://laws.e-gov.go.jp/api/2/law_data/322AC0000000164_20261225_506AC0000000069?elm=MainProvision-Article_6_3-Paragraph_11-Item_1"
+      },
+      "schema:duration": {
+        "@value": "P3Y",
+        "@type": "xsd:duration"
+      },
+      "oa:hasTarget": {
+        "@type": "oa:SpecificResource",
+        "oa:hasSource": {
+          "@type": "schema:CreativeWork",
+          "schema:text": {
+            "@value": "保育を必要とする乳児・幼児であつて満三歳未満のものについて、当該保育を必要とする乳児・幼児の居宅において家庭的保育者による保育を行う事業",
+            "@language": "ja"
+          },
+          "dcterms:source": {
+            "@id": "https://laws.e-gov.go.jp/law/322AC0000000164/20261225_506AC0000000069#Mp-Ch_1-Se_2-At_6_3-Pr_11-It_1"
+          }
+        },
+        "oa:hasSelector": [
+          {
+            "@type": "oa:TextQuoteSelector",
+            "oa:exact": "満三歳",
+            "oa:prefix": "保育を必要とする乳児・幼児であつて",
+            "oa:suffix": "未満のものについて、当該保育を必要とする乳児・幼"
+          },
+          {
+            "@type": "oa:TextPositionSelector",
+            "oa:start": 17,
+            "oa:end": 20
+          }
+        ]
+      }
+    },
+    {
+      "@id": "https://driedsandwich.github.io/jp-law-ages/2027-01-01/law/322AC0000000164#a6_3-p11-i2-n1",
+      "@type": [
+        "ns:AgeCondition",
+        "oa:Annotation"
+      ],
+      "schema:isPartOf": {
+        "@id": "https://driedsandwich.github.io/jp-law-ages/2027-01-01/law/322AC0000000164#legislation"
+      },
+      "schema:identifier": 143,
+      "schema:position": 1,
+      "ns:article": "6_3",
+      "ns:paragraph": "11",
+      "ns:item": "2",
+      "ns:inTable": false,
+      "ns:years": 3,
+      "ns:months": 0,
+      "ns:fullAge": true,
+      "ns:relation": {
+        "@id": "https://driedsandwich.github.io/jp-law-ages/ns#atLeast"
+      },
+      "ns:exceptionInSentence": false,
+      "ns:aiWho": "幼児",
+      "ns:aiFor": "整備状況を勘案する保育体制の対象",
+      "ns:checked": "agreed",
+      "ns:apiElement": "MainProvision-Article_6_3-Paragraph_11-Item_2",
+      "ns:sourceAnchor": "Mp-Ch_1-Se_2-At_6_3-Pr_11-It_2",
+      "dcterms:source": {
+        "@id": "https://laws.e-gov.go.jp/law/322AC0000000164/20261225_506AC0000000069#Mp-Ch_1-Se_2-At_6_3-Pr_11-It_2"
+      },
+      "prov:wasDerivedFrom": {
+        "@id": "https://laws.e-gov.go.jp/api/2/law_data/322AC0000000164_20261225_506AC0000000069?elm=MainProvision-Article_6_3-Paragraph_11-Item_2"
+      },
+      "schema:duration": {
+        "@value": "P3Y",
+        "@type": "xsd:duration"
+      },
+      "oa:hasTarget": {
+        "@type": "oa:SpecificResource",
+        "oa:hasSource": {
+          "@type": "schema:CreativeWork",
+          "schema:text": {
+            "@value": "満三歳以上の幼児に係る保育の体制の整備の状況その他の地域の事情を勘案して、保育が必要と認められる児童であつて満三歳以上のものについて、当該保育が必要と認められる児童の居宅において家庭的保育者による保育を行う事業",
+            "@language": "ja"
+          },
+          "dcterms:source": {
+            "@id": "https://laws.e-gov.go.jp/law/322AC0000000164/20261225_506AC0000000069#Mp-Ch_1-Se_2-At_6_3-Pr_11-It_2"
+          }
+        },
+        "oa:hasSelector": [
+          {
+            "@type": "oa:TextQuoteSelector",
+            "oa:exact": "満三歳",
+            "oa:suffix": "以上の幼児に係る保育の体制の整備の状況その他の地"
+          },
+          {
+            "@type": "oa:TextPositionSelector",
+            "oa:start": 0,
+            "oa:end": 3
+          }
+        ]
+      }
+    },
+    {
+      "@id": "https://driedsandwich.github.io/jp-law-ages/2027-01-01/law/322AC0000000164#a6_3-p11-i2-n2",
+      "@type": [
+        "ns:AgeCondition",
+        "oa:Annotation"
+      ],
+      "schema:isPartOf": {
+        "@id": "https://driedsandwich.github.io/jp-law-ages/2027-01-01/law/322AC0000000164#legislation"
+      },
+      "schema:identifier": 144,
+      "schema:position": 2,
+      "ns:article": "6_3",
+      "ns:paragraph": "11",
+      "ns:item": "2",
+      "ns:inTable": false,
+      "ns:years": 3,
+      "ns:months": 0,
+      "ns:fullAge": true,
+      "ns:relation": {
+        "@id": "https://driedsandwich.github.io/jp-law-ages/ns#atLeast"
+      },
+      "ns:exceptionInSentence": false,
+      "ns:aiWho": "保育が必要と認められる児童",
+      "ns:aiFor": "児童の居宅で家庭的保育者が行う保育事業の対象",
+      "ns:checked": "agreed",
+      "ns:apiElement": "MainProvision-Article_6_3-Paragraph_11-Item_2",
+      "ns:sourceAnchor": "Mp-Ch_1-Se_2-At_6_3-Pr_11-It_2",
+      "dcterms:source": {
+        "@id": "https://laws.e-gov.go.jp/law/322AC0000000164/20261225_506AC0000000069#Mp-Ch_1-Se_2-At_6_3-Pr_11-It_2"
+      },
+      "prov:wasDerivedFrom": {
+        "@id": "https://laws.e-gov.go.jp/api/2/law_data/322AC0000000164_20261225_506AC0000000069?elm=MainProvision-Article_6_3-Paragraph_11-Item_2"
+      },
+      "schema:duration": {
+        "@value": "P3Y",
+        "@type": "xsd:duration"
+      },
+      "oa:hasTarget": {
+        "@type": "oa:SpecificResource",
+        "oa:hasSource": {
+          "@type": "schema:CreativeWork",
+          "schema:text": {
+            "@value": "満三歳以上の幼児に係る保育の体制の整備の状況その他の地域の事情を勘案して、保育が必要と認められる児童であつて満三歳以上のものについて、当該保育が必要と認められる児童の居宅において家庭的保育者による保育を行う事業",
+            "@language": "ja"
+          },
+          "dcterms:source": {
+            "@id": "https://laws.e-gov.go.jp/law/322AC0000000164/20261225_506AC0000000069#Mp-Ch_1-Se_2-At_6_3-Pr_11-It_2"
+          }
+        },
+        "oa:hasSelector": [
+          {
+            "@type": "oa:TextQuoteSelector",
+            "oa:exact": "満三歳",
+            "oa:prefix": "情を勘案して、保育が必要と認められる児童であつて",
+            "oa:suffix": "以上のものについて、当該保育が必要と認められる児"
+          },
+          {
+            "@type": "oa:TextPositionSelector",
+            "oa:start": 54,
+            "oa:end": 57
+          }
+        ]
+      }
+    },
+    {
+      "@id": "https://driedsandwich.github.io/jp-law-ages/2027-01-01/law/322AC0000000164#a6_3-p12-i1-n1",
+      "@type": [
+        "ns:AgeCondition",
+        "oa:Annotation"
+      ],
+      "schema:isPartOf": {
+        "@id": "https://driedsandwich.github.io/jp-law-ages/2027-01-01/law/322AC0000000164#legislation"
+      },
+      "schema:identifier": 145,
+      "schema:position": 1,
+      "ns:article": "6_3",
+      "ns:paragraph": "12",
+      "ns:item": "1",
+      "ns:inTable": false,
+      "ns:years": 3,
+      "ns:months": 0,
+      "ns:fullAge": true,
+      "ns:relation": {
+        "@id": "https://driedsandwich.github.io/jp-law-ages/ns#lessThan"
+      },
+      "ns:exceptionInSentence": false,
+      "ns:aiWho": "保育を必要とする乳児・幼児",
+      "ns:aiFor": "次に掲げる施設で行う保育事業の対象",
+      "ns:checked": "agreed",
+      "ns:apiElement": "MainProvision-Article_6_3-Paragraph_12-Item_1",
+      "ns:sourceAnchor": "Mp-Ch_1-Se_2-At_6_3-Pr_12-It_1",
+      "dcterms:source": {
+        "@id": "https://laws.e-gov.go.jp/law/322AC0000000164/20261225_506AC0000000069#Mp-Ch_1-Se_2-At_6_3-Pr_12-It_1"
+      },
+      "prov:wasDerivedFrom": {
+        "@id": "https://laws.e-gov.go.jp/api/2/law_data/322AC0000000164_20261225_506AC0000000069?elm=MainProvision-Article_6_3-Paragraph_12-Item_1"
+      },
+      "schema:duration": {
+        "@value": "P3Y",
+        "@type": "xsd:duration"
+      },
+      "oa:hasTarget": {
+        "@type": "oa:SpecificResource",
+        "oa:hasSource": {
+          "@type": "schema:CreativeWork",
+          "schema:text": {
+            "@value": "保育を必要とする乳児・幼児であつて満三歳未満のものについて、次に掲げる施設において、保育を行う事業",
+            "@language": "ja"
+          },
+          "dcterms:source": {
+            "@id": "https://laws.e-gov.go.jp/law/322AC0000000164/20261225_506AC0000000069#Mp-Ch_1-Se_2-At_6_3-Pr_12-It_1"
+          }
+        },
+        "oa:hasSelector": [
+          {
+            "@type": "oa:TextQuoteSelector",
+            "oa:exact": "満三歳",
+            "oa:prefix": "保育を必要とする乳児・幼児であつて",
+            "oa:suffix": "未満のものについて、次に掲げる施設において、保育"
+          },
+          {
+            "@type": "oa:TextPositionSelector",
+            "oa:start": 17,
+            "oa:end": 20
+          }
+        ]
+      }
+    },
+    {
+      "@id": "https://driedsandwich.github.io/jp-law-ages/2027-01-01/law/322AC0000000164#a6_3-p12-i2-n1",
+      "@type": [
+        "ns:AgeCondition",
+        "oa:Annotation"
+      ],
+      "schema:isPartOf": {
+        "@id": "https://driedsandwich.github.io/jp-law-ages/2027-01-01/law/322AC0000000164#legislation"
+      },
+      "schema:identifier": 146,
+      "schema:position": 1,
+      "ns:article": "6_3",
+      "ns:paragraph": "12",
+      "ns:item": "2",
+      "ns:inTable": false,
+      "ns:years": 3,
+      "ns:months": 0,
+      "ns:fullAge": true,
+      "ns:relation": {
+        "@id": "https://driedsandwich.github.io/jp-law-ages/ns#atLeast"
+      },
+      "ns:exceptionInSentence": false,
+      "ns:aiWho": "幼児",
+      "ns:aiFor": "整備状況を勘案する保育体制の対象",
+      "ns:checked": "agreed",
+      "ns:apiElement": "MainProvision-Article_6_3-Paragraph_12-Item_2",
+      "ns:sourceAnchor": "Mp-Ch_1-Se_2-At_6_3-Pr_12-It_2",
+      "dcterms:source": {
+        "@id": "https://laws.e-gov.go.jp/law/322AC0000000164/20261225_506AC0000000069#Mp-Ch_1-Se_2-At_6_3-Pr_12-It_2"
+      },
+      "prov:wasDerivedFrom": {
+        "@id": "https://laws.e-gov.go.jp/api/2/law_data/322AC0000000164_20261225_506AC0000000069?elm=MainProvision-Article_6_3-Paragraph_12-Item_2"
+      },
+      "schema:duration": {
+        "@value": "P3Y",
+        "@type": "xsd:duration"
+      },
+      "oa:hasTarget": {
+        "@type": "oa:SpecificResource",
+        "oa:hasSource": {
+          "@type": "schema:CreativeWork",
+          "schema:text": {
+            "@value": "満三歳以上の幼児に係る保育の体制の整備の状況その他の地域の事情を勘案して、保育が必要と認められる児童であつて満三歳以上のものについて、前号に規定する施設において、保育を行う事業",
+            "@language": "ja"
+          },
+          "dcterms:source": {
+            "@id": "https://laws.e-gov.go.jp/law/322AC0000000164/20261225_506AC0000000069#Mp-Ch_1-Se_2-At_6_3-Pr_12-It_2"
+          }
+        },
+        "oa:hasSelector": [
+          {
+            "@type": "oa:TextQuoteSelector",
+            "oa:exact": "満三歳",
+            "oa:suffix": "以上の幼児に係る保育の体制の整備の状況その他の地"
+          },
+          {
+            "@type": "oa:TextPositionSelector",
+            "oa:start": 0,
+            "oa:end": 3
+          }
+        ]
+      }
+    },
+    {
+      "@id": "https://driedsandwich.github.io/jp-law-ages/2027-01-01/law/322AC0000000164#a6_3-p12-i2-n2",
+      "@type": [
+        "ns:AgeCondition",
+        "oa:Annotation"
+      ],
+      "schema:isPartOf": {
+        "@id": "https://driedsandwich.github.io/jp-law-ages/2027-01-01/law/322AC0000000164#legislation"
+      },
+      "schema:identifier": 147,
+      "schema:position": 2,
+      "ns:article": "6_3",
+      "ns:paragraph": "12",
+      "ns:item": "2",
+      "ns:inTable": false,
+      "ns:years": 3,
+      "ns:months": 0,
+      "ns:fullAge": true,
+      "ns:relation": {
+        "@id": "https://driedsandwich.github.io/jp-law-ages/ns#atLeast"
+      },
+      "ns:exceptionInSentence": false,
+      "ns:aiWho": "保育が必要と認められる児童",
+      "ns:aiFor": "前号に規定する施設で行う保育事業の対象",
+      "ns:checked": "agreed",
+      "ns:apiElement": "MainProvision-Article_6_3-Paragraph_12-Item_2",
+      "ns:sourceAnchor": "Mp-Ch_1-Se_2-At_6_3-Pr_12-It_2",
+      "dcterms:source": {
+        "@id": "https://laws.e-gov.go.jp/law/322AC0000000164/20261225_506AC0000000069#Mp-Ch_1-Se_2-At_6_3-Pr_12-It_2"
+      },
+      "prov:wasDerivedFrom": {
+        "@id": "https://laws.e-gov.go.jp/api/2/law_data/322AC0000000164_20261225_506AC0000000069?elm=MainProvision-Article_6_3-Paragraph_12-Item_2"
+      },
+      "schema:duration": {
+        "@value": "P3Y",
+        "@type": "xsd:duration"
+      },
+      "oa:hasTarget": {
+        "@type": "oa:SpecificResource",
+        "oa:hasSource": {
+          "@type": "schema:CreativeWork",
+          "schema:text": {
+            "@value": "満三歳以上の幼児に係る保育の体制の整備の状況その他の地域の事情を勘案して、保育が必要と認められる児童であつて満三歳以上のものについて、前号に規定する施設において、保育を行う事業",
+            "@language": "ja"
+          },
+          "dcterms:source": {
+            "@id": "https://laws.e-gov.go.jp/law/322AC0000000164/20261225_506AC0000000069#Mp-Ch_1-Se_2-At_6_3-Pr_12-It_2"
+          }
+        },
+        "oa:hasSelector": [
+          {
+            "@type": "oa:TextQuoteSelector",
+            "oa:exact": "満三歳",
+            "oa:prefix": "情を勘案して、保育が必要と認められる児童であつて",
+            "oa:suffix": "以上のものについて、前号に規定する施設において、"
+          },
+          {
+            "@type": "oa:TextPositionSelector",
+            "oa:start": 54,
+            "oa:end": 57
+          }
+        ]
+      }
+    },
+    {
+      "@id": "https://driedsandwich.github.io/jp-law-ages/2027-01-01/law/322AC0000000164#a6_3-p23-n1",
+      "@type": [
+        "ns:AgeCondition",
+        "oa:Annotation"
+      ],
+      "schema:isPartOf": {
+        "@id": "https://driedsandwich.github.io/jp-law-ages/2027-01-01/law/322AC0000000164#legislation"
+      },
+      "schema:identifier": 148,
+      "schema:position": 1,
+      "ns:article": "6_3",
+      "ns:paragraph": "23",
+      "ns:inTable": false,
+      "ns:years": 3,
+      "ns:months": 0,
+      "ns:fullAge": true,
+      "ns:relation": {
+        "@id": "https://driedsandwich.github.io/jp-law-ages/ns#lessThan"
+      },
+      "ns:exceptionInSentence": true,
+      "ns:aiWho": "乳児又は幼児",
+      "ns:aiFor": "乳児等通園支援事業の対象",
+      "ns:checked": "agreed",
+      "ns:apiElement": "MainProvision-Article_6_3-Paragraph_23",
+      "ns:sourceAnchor": "Mp-Ch_1-Se_2-At_6_3-Pr_23",
+      "dcterms:source": {
+        "@id": "https://laws.e-gov.go.jp/law/322AC0000000164/20261225_506AC0000000069#Mp-Ch_1-Se_2-At_6_3-Pr_23"
+      },
+      "prov:wasDerivedFrom": {
+        "@id": "https://laws.e-gov.go.jp/api/2/law_data/322AC0000000164_20261225_506AC0000000069?elm=MainProvision-Article_6_3-Paragraph_23"
+      },
+      "schema:duration": {
+        "@value": "P3Y",
+        "@type": "xsd:duration"
+      },
+      "oa:hasTarget": {
+        "@type": "oa:SpecificResource",
+        "oa:hasSource": {
+          "@type": "schema:CreativeWork",
+          "schema:text": {
+            "@value": "この法律で、乳児等通園支援事業とは、内閣府令で定めるところにより、保育所その他の内閣府令で定める施設において、乳児又は幼児であつて満三歳未満のもの（保育所に入所しているものその他の内閣府令で定めるものを除く。）に適切な遊び及び生活の場を与えるとともに、当該乳児又は幼児及びその保護者の心身の状況及び養育環境を把握するための当該保護者との面談並びに当該保護者に対する子育てについての情報の提供、助言その他の援助を行う事業をいう。",
+            "@language": "ja"
+          },
+          "dcterms:source": {
+            "@id": "https://laws.e-gov.go.jp/law/322AC0000000164/20261225_506AC0000000069#Mp-Ch_1-Se_2-At_6_3-Pr_23"
+          }
+        },
+        "oa:hasSelector": [
+          {
+            "@type": "oa:TextQuoteSelector",
+            "oa:exact": "満三歳",
+            "oa:prefix": "閣府令で定める施設において、乳児又は幼児であつて",
+            "oa:suffix": "未満のもの（保育所に入所しているものその他の内閣"
+          },
+          {
+            "@type": "oa:TextPositionSelector",
+            "oa:start": 65,
+            "oa:end": 68
+          }
+        ]
+      }
+    },
+    {
+      "@id": "https://driedsandwich.github.io/jp-law-ages/2027-01-01/law/322AC0000000164#a19-p3-n1",
+      "@type": [
+        "ns:AgeCondition",
+        "oa:Annotation"
+      ],
+      "schema:isPartOf": {
+        "@id": "https://driedsandwich.github.io/jp-law-ages/2027-01-01/law/322AC0000000164#legislation"
+      },
+      "schema:identifier": 149,
+      "schema:position": 1,
+      "ns:article": "19",
+      "ns:paragraph": "3",
+      "ns:inTable": false,
+      "ns:years": 15,
+      "ns:months": 0,
+      "ns:fullAge": false,
+      "ns:relation": {
+        "@id": "https://driedsandwich.github.io/jp-law-ages/ns#lessThan"
+      },
+      "ns:exceptionInSentence": false,
+      "ns:aiWho": "身体に障害のある児童",
+      "ns:aiFor": "報告規定で児童に代わり手帳の交付を受けた保護者とする",
+      "ns:checked": "agreed",
+      "ns:apiElement": "MainProvision-Article_19-Paragraph_3",
+      "ns:sourceAnchor": "Mp-Ch_2-Se_1-Ss_1-At_19-Pr_3",
+      "dcterms:source": {
+        "@id": "https://laws.e-gov.go.jp/law/322AC0000000164/20261225_506AC0000000069#Mp-Ch_2-Se_1-Ss_1-At_19-Pr_3"
+      },
+      "prov:wasDerivedFrom": {
+        "@id": "https://laws.e-gov.go.jp/api/2/law_data/322AC0000000164_20261225_506AC0000000069?elm=MainProvision-Article_19-Paragraph_3"
+      },
+      "schema:duration": {
+        "@value": "P15Y",
+        "@type": "xsd:duration"
+      },
+      "oa:hasTarget": {
+        "@type": "oa:SpecificResource",
+        "oa:hasSource": {
+          "@type": "schema:CreativeWork",
+          "schema:text": {
+            "@value": "保健所長は、身体障害者福祉法（昭和二十四年法律第二百八十三号）第十五条第四項の規定により身体障害者手帳の交付を受けた児童（身体に障害のある十五歳未満の児童については、身体障害者手帳の交付を受けたその保護者とする。以下同じ。）につき、同法第十六条第二項第一号又は第二号に掲げる事由があると認めるときは、その旨を都道府県知事に報告しなければならない。",
+            "@language": "ja"
+          },
+          "dcterms:source": {
+            "@id": "https://laws.e-gov.go.jp/law/322AC0000000164/20261225_506AC0000000069#Mp-Ch_2-Se_1-Ss_1-At_19-Pr_3"
+          }
+        },
+        "oa:hasSelector": [
+          {
+            "@type": "oa:TextQuoteSelector",
+            "oa:exact": "十五歳",
+            "oa:prefix": "体障害者手帳の交付を受けた児童（身体に障害のある",
+            "oa:suffix": "未満の児童については、身体障害者手帳の交付を受け"
+          },
+          {
+            "@type": "oa:TextPositionSelector",
+            "oa:start": 69,
+            "oa:end": 72
+          }
+        ]
+      }
+    },
+    {
+      "@id": "https://driedsandwich.github.io/jp-law-ages/2027-01-01/law/322AC0000000164#a19_22-p4-n1",
+      "@type": [
+        "ns:AgeCondition",
+        "oa:Annotation"
+      ],
+      "schema:isPartOf": {
+        "@id": "https://driedsandwich.github.io/jp-law-ages/2027-01-01/law/322AC0000000164#legislation"
+      },
+      "schema:identifier": 150,
+      "schema:position": 1,
+      "ns:article": "19_22",
+      "ns:paragraph": "4",
+      "ns:inTable": false,
+      "ns:years": 20,
+      "ns:months": 0,
+      "ns:fullAge": true,
+      "ns:relation": {
+        "@id": "https://driedsandwich.github.io/jp-law-ages/ns#lessThan"
+      },
+      "ns:exceptionInSentence": false,
+      "ns:aiWho": "児童以外の者",
+      "ns:aiFor": "小児慢性特定疾病要支援者証明事業の対象",
+      "ns:checked": "agreed",
+      "ns:apiElement": "MainProvision-Article_19_22-Paragraph_4",
+      "ns:sourceAnchor": "Mp-Ch_2-Se_1-Ss_2-Di_3-At_19_22-Pr_4",
+      "dcterms:source": {
+        "@id": "https://laws.e-gov.go.jp/law/322AC0000000164/20261225_506AC0000000069#Mp-Ch_2-Se_1-Ss_2-Di_3-At_19_22-Pr_4"
+      },
+      "prov:wasDerivedFrom": {
+        "@id": "https://laws.e-gov.go.jp/api/2/law_data/322AC0000000164_20261225_506AC0000000069?elm=MainProvision-Article_19_22-Paragraph_4"
+      },
+      "schema:duration": {
+        "@value": "P20Y",
+        "@type": "xsd:duration"
+      },
+      "oa:hasTarget": {
+        "@type": "oa:SpecificResource",
+        "oa:hasSource": {
+          "@type": "schema:CreativeWork",
+          "schema:text": {
+            "@value": "都道府県は、前三項に規定する事業のほか、小児慢性特定疾病にかかつている児童等が、地域における自立した日常生活の支援のための施策を円滑に利用できるようにするため、小児慢性特定疾病要支援者証明事業（小児慢性特定疾病にかかつている児童の保護者又は小児慢性特定疾病にかかつている児童以外の満二十歳に満たない者のうち厚生労働省令で定める者に対し、小児慢性特定疾病にかかつている児童等が小児慢性特定疾病にかかつている旨その他の厚生労働省令で定める事項を書面その他の厚生労働省令で定める方法により証明する事業をいう。）を行うよう努めるものとする。",
+            "@language": "ja"
+          },
+          "dcterms:source": {
+            "@id": "https://laws.e-gov.go.jp/law/322AC0000000164/20261225_506AC0000000069#Mp-Ch_2-Se_1-Ss_2-Di_3-At_19_22-Pr_4"
+          }
+        },
+        "oa:hasSelector": [
+          {
+            "@type": "oa:TextQuoteSelector",
+            "oa:exact": "満二十歳",
+            "oa:prefix": "護者又は小児慢性特定疾病にかかつている児童以外の",
+            "oa:suffix": "に満たない者のうち厚生労働省令で定める者に対し、"
+          },
+          {
+            "@type": "oa:TextPositionSelector",
+            "oa:start": 140,
+            "oa:end": 144
+          }
+        ]
+      }
+    },
+    {
+      "@id": "https://driedsandwich.github.io/jp-law-ages/2027-01-01/law/322AC0000000164#a21_5_13-p1-n1",
+      "@type": [
+        "ns:AgeCondition",
+        "oa:Annotation"
+      ],
+      "schema:isPartOf": {
+        "@id": "https://driedsandwich.github.io/jp-law-ages/2027-01-01/law/322AC0000000164#legislation"
+      },
+      "schema:identifier": 151,
+      "schema:position": 1,
+      "ns:article": "21_5_13",
+      "ns:paragraph": "1",
+      "ns:inTable": false,
+      "ns:years": 18,
+      "ns:months": 0,
+      "ns:fullAge": true,
+      "ns:relation": {
+        "@id": "https://driedsandwich.github.io/jp-law-ages/ns#reached"
+      },
+      "ns:exceptionInSentence": false,
+      "ns:aiWho": "当該通所者",
+      "ns:aiFor": "到達後も放課後等デイサービスの給付費を継続支給できる",
+      "ns:checked": "agreed",
+      "ns:apiElement": "MainProvision-Article_21_5_13-Paragraph_1",
+      "ns:sourceAnchor": "Mp-Ch_2-Se_2-Ss_1-At_21_5_13-Pr_1",
+      "dcterms:source": {
+        "@id": "https://laws.e-gov.go.jp/law/322AC0000000164/20261225_506AC0000000069#Mp-Ch_2-Se_2-Ss_1-At_21_5_13-Pr_1"
+      },
+      "prov:wasDerivedFrom": {
+        "@id": "https://laws.e-gov.go.jp/api/2/law_data/322AC0000000164_20261225_506AC0000000069?elm=MainProvision-Article_21_5_13-Paragraph_1"
+      },
+      "schema:duration": {
+        "@value": "P18Y",
+        "@type": "xsd:duration"
+      },
+      "oa:hasTarget": {
+        "@type": "oa:SpecificResource",
+        "oa:hasSource": {
+          "@type": "schema:CreativeWork",
+          "schema:text": {
+            "@value": "市町村は、第二十一条の五の三第一項、第二十一条の五の四第一項又は前条第一項の規定にかかわらず、放課後等デイサービスを受けている障害児（以下この項において「通所者」という。）について、引き続き放課後等デイサービスを受けなければその福祉を損なうおそれがあると認めるときは、当該通所者が満十八歳に達した後においても、当該通所者からの申請により、当該通所者が満二十歳に達するまで、内閣府令で定めるところにより、引き続き放課後等デイサービスに係る障害児通所給付費、特例障害児通所給付費又は高額障害児通所給付費（次項において「放課後等デイサービス障害児通所給付費等」という。）を支給することができる。",
+            "@language": "ja"
+          },
+          "dcterms:source": {
+            "@id": "https://laws.e-gov.go.jp/law/322AC0000000164/20261225_506AC0000000069#Mp-Ch_2-Se_2-Ss_1-At_21_5_13-Pr_1"
+          }
+        },
+        "oa:hasSelector": [
+          {
+            "@type": "oa:TextQuoteSelector",
+            "oa:exact": "満十八歳",
+            "oa:prefix": "を損なうおそれがあると認めるときは、当該通所者が",
+            "oa:suffix": "に達した後においても、当該通所者からの申請により"
+          },
+          {
+            "@type": "oa:TextPositionSelector",
+            "oa:start": 140,
+            "oa:end": 144
+          }
+        ]
+      }
+    },
+    {
+      "@id": "https://driedsandwich.github.io/jp-law-ages/2027-01-01/law/322AC0000000164#a21_5_13-p1-n2",
+      "@type": [
+        "ns:AgeCondition",
+        "oa:Annotation"
+      ],
+      "schema:isPartOf": {
+        "@id": "https://driedsandwich.github.io/jp-law-ages/2027-01-01/law/322AC0000000164#legislation"
+      },
+      "schema:identifier": 152,
+      "schema:position": 2,
+      "ns:article": "21_5_13",
+      "ns:paragraph": "1",
+      "ns:inTable": false,
+      "ns:years": 20,
+      "ns:months": 0,
+      "ns:fullAge": true,
+      "ns:relation": {
+        "@id": "https://driedsandwich.github.io/jp-law-ages/ns#lessThan"
+      },
+      "ns:exceptionInSentence": false,
+      "ns:aiWho": "当該通所者",
+      "ns:aiFor": "放課後等デイサービスの給付費の継続支給期限",
+      "ns:checked": "agreed",
+      "ns:apiElement": "MainProvision-Article_21_5_13-Paragraph_1",
+      "ns:sourceAnchor": "Mp-Ch_2-Se_2-Ss_1-At_21_5_13-Pr_1",
+      "dcterms:source": {
+        "@id": "https://laws.e-gov.go.jp/law/322AC0000000164/20261225_506AC0000000069#Mp-Ch_2-Se_2-Ss_1-At_21_5_13-Pr_1"
+      },
+      "prov:wasDerivedFrom": {
+        "@id": "https://laws.e-gov.go.jp/api/2/law_data/322AC0000000164_20261225_506AC0000000069?elm=MainProvision-Article_21_5_13-Paragraph_1"
+      },
+      "schema:duration": {
+        "@value": "P20Y",
+        "@type": "xsd:duration"
+      },
+      "oa:hasTarget": {
+        "@type": "oa:SpecificResource",
+        "oa:hasSource": {
+          "@type": "schema:CreativeWork",
+          "schema:text": {
+            "@value": "市町村は、第二十一条の五の三第一項、第二十一条の五の四第一項又は前条第一項の規定にかかわらず、放課後等デイサービスを受けている障害児（以下この項において「通所者」という。）について、引き続き放課後等デイサービスを受けなければその福祉を損なうおそれがあると認めるときは、当該通所者が満十八歳に達した後においても、当該通所者からの申請により、当該通所者が満二十歳に達するまで、内閣府令で定めるところにより、引き続き放課後等デイサービスに係る障害児通所給付費、特例障害児通所給付費又は高額障害児通所給付費（次項において「放課後等デイサービス障害児通所給付費等」という。）を支給することができる。",
+            "@language": "ja"
+          },
+          "dcterms:source": {
+            "@id": "https://laws.e-gov.go.jp/law/322AC0000000164/20261225_506AC0000000069#Mp-Ch_2-Se_2-Ss_1-At_21_5_13-Pr_1"
+          }
+        },
+        "oa:hasSelector": [
+          {
+            "@type": "oa:TextQuoteSelector",
+            "oa:exact": "満二十歳",
+            "oa:prefix": "いても、当該通所者からの申請により、当該通所者が",
+            "oa:suffix": "に達するまで、内閣府令で定めるところにより、引き"
+          },
+          {
+            "@type": "oa:TextPositionSelector",
+            "oa:start": 175,
+            "oa:end": 179
+          }
+        ]
+      }
+    },
+    {
+      "@id": "https://driedsandwich.github.io/jp-law-ages/2027-01-01/law/322AC0000000164#a24_24-p1-n1",
+      "@type": [
+        "ns:AgeCondition",
+        "oa:Annotation"
+      ],
+      "schema:isPartOf": {
+        "@id": "https://driedsandwich.github.io/jp-law-ages/2027-01-01/law/322AC0000000164#legislation"
+      },
+      "schema:identifier": 153,
+      "schema:position": 1,
+      "ns:article": "24_24",
+      "ns:paragraph": "1",
+      "ns:inTable": false,
+      "ns:years": 18,
+      "ns:months": 0,
+      "ns:fullAge": true,
+      "ns:relation": {
+        "@id": "https://driedsandwich.github.io/jp-law-ages/ns#reached"
+      },
+      "ns:exceptionInSentence": false,
+      "ns:aiWho": "当該入所者",
+      "ns:aiFor": "到達後も障害児入所給付費等を継続支給できる",
+      "ns:checked": "agreed",
+      "ns:apiElement": "MainProvision-Article_24_24-Paragraph_1",
+      "ns:sourceAnchor": "Mp-Ch_2-Se_4-Ss_5-At_24_24-Pr_1",
+      "dcterms:source": {
+        "@id": "https://laws.e-gov.go.jp/law/322AC0000000164/20261225_506AC0000000069#Mp-Ch_2-Se_4-Ss_5-At_24_24-Pr_1"
+      },
+      "prov:wasDerivedFrom": {
+        "@id": "https://laws.e-gov.go.jp/api/2/law_data/322AC0000000164_20261225_506AC0000000069?elm=MainProvision-Article_24_24-Paragraph_1"
+      },
+      "schema:duration": {
+        "@value": "P18Y",
+        "@type": "xsd:duration"
+      },
+      "oa:hasTarget": {
+        "@type": "oa:SpecificResource",
+        "oa:hasSource": {
+          "@type": "schema:CreativeWork",
+          "schema:text": {
+            "@value": "都道府県は、第二十四条の二第一項、第二十四条の六第一項、第二十四条の七第一項又は第二十四条の二十第一項の規定にかかわらず、内閣府令で定める指定障害児入所施設等に入所等をした障害児（以下この項において「入所者」という。）について、引き続き指定入所支援を受けなければその福祉を損なうおそれがあると認めるときは、当該入所者が満十八歳に達した後においても、当該入所者からの申請により、当該入所者が満二十歳に達するまで、内閣府令で定めるところにより、引き続き第五十条第六号の三に規定する障害児入所給付費等（次項及び第三項において「障害児入所給付費等」という。）を支給することができる。",
+            "@language": "ja"
+          },
+          "dcterms:source": {
+            "@id": "https://laws.e-gov.go.jp/law/322AC0000000164/20261225_506AC0000000069#Mp-Ch_2-Se_4-Ss_5-At_24_24-Pr_1"
+          }
+        },
+        "oa:hasSelector": [
+          {
+            "@type": "oa:TextQuoteSelector",
+            "oa:exact": "満十八歳",
+            "oa:prefix": "を損なうおそれがあると認めるときは、当該入所者が",
+            "oa:suffix": "に達した後においても、当該入所者からの申請により"
+          },
+          {
+            "@type": "oa:TextPositionSelector",
+            "oa:start": 159,
+            "oa:end": 163
+          }
+        ]
+      }
+    },
+    {
+      "@id": "https://driedsandwich.github.io/jp-law-ages/2027-01-01/law/322AC0000000164#a24_24-p1-n2",
+      "@type": [
+        "ns:AgeCondition",
+        "oa:Annotation"
+      ],
+      "schema:isPartOf": {
+        "@id": "https://driedsandwich.github.io/jp-law-ages/2027-01-01/law/322AC0000000164#legislation"
+      },
+      "schema:identifier": 154,
+      "schema:position": 2,
+      "ns:article": "24_24",
+      "ns:paragraph": "1",
+      "ns:inTable": false,
+      "ns:years": 20,
+      "ns:months": 0,
+      "ns:fullAge": true,
+      "ns:relation": {
+        "@id": "https://driedsandwich.github.io/jp-law-ages/ns#lessThan"
+      },
+      "ns:exceptionInSentence": false,
+      "ns:aiWho": "当該入所者",
+      "ns:aiFor": "障害児入所給付費等の継続支給期限",
+      "ns:checked": "agreed",
+      "ns:apiElement": "MainProvision-Article_24_24-Paragraph_1",
+      "ns:sourceAnchor": "Mp-Ch_2-Se_4-Ss_5-At_24_24-Pr_1",
+      "dcterms:source": {
+        "@id": "https://laws.e-gov.go.jp/law/322AC0000000164/20261225_506AC0000000069#Mp-Ch_2-Se_4-Ss_5-At_24_24-Pr_1"
+      },
+      "prov:wasDerivedFrom": {
+        "@id": "https://laws.e-gov.go.jp/api/2/law_data/322AC0000000164_20261225_506AC0000000069?elm=MainProvision-Article_24_24-Paragraph_1"
+      },
+      "schema:duration": {
+        "@value": "P20Y",
+        "@type": "xsd:duration"
+      },
+      "oa:hasTarget": {
+        "@type": "oa:SpecificResource",
+        "oa:hasSource": {
+          "@type": "schema:CreativeWork",
+          "schema:text": {
+            "@value": "都道府県は、第二十四条の二第一項、第二十四条の六第一項、第二十四条の七第一項又は第二十四条の二十第一項の規定にかかわらず、内閣府令で定める指定障害児入所施設等に入所等をした障害児（以下この項において「入所者」という。）について、引き続き指定入所支援を受けなければその福祉を損なうおそれがあると認めるときは、当該入所者が満十八歳に達した後においても、当該入所者からの申請により、当該入所者が満二十歳に達するまで、内閣府令で定めるところにより、引き続き第五十条第六号の三に規定する障害児入所給付費等（次項及び第三項において「障害児入所給付費等」という。）を支給することができる。",
+            "@language": "ja"
+          },
+          "dcterms:source": {
+            "@id": "https://laws.e-gov.go.jp/law/322AC0000000164/20261225_506AC0000000069#Mp-Ch_2-Se_4-Ss_5-At_24_24-Pr_1"
+          }
+        },
+        "oa:hasSelector": [
+          {
+            "@type": "oa:TextQuoteSelector",
+            "oa:exact": "満二十歳",
+            "oa:prefix": "いても、当該入所者からの申請により、当該入所者が",
+            "oa:suffix": "に達するまで、内閣府令で定めるところにより、引き"
+          },
+          {
+            "@type": "oa:TextPositionSelector",
+            "oa:start": 194,
+            "oa:end": 198
+          }
+        ]
+      }
+    },
+    {
+      "@id": "https://driedsandwich.github.io/jp-law-ages/2027-01-01/law/322AC0000000164#a24_24-p2-n1",
+      "@type": [
+        "ns:AgeCondition",
+        "oa:Annotation"
+      ],
+      "schema:isPartOf": {
+        "@id": "https://driedsandwich.github.io/jp-law-ages/2027-01-01/law/322AC0000000164#legislation"
+      },
+      "schema:identifier": 155,
+      "schema:position": 1,
+      "ns:article": "24_24",
+      "ns:paragraph": "2",
+      "ns:inTable": false,
+      "ns:years": 20,
+      "ns:months": 0,
+      "ns:fullAge": true,
+      "ns:relation": {
+        "@id": "https://driedsandwich.github.io/jp-law-ages/ns#reached"
+      },
+      "ns:exceptionInSentence": false,
+      "ns:aiWho": "障害児入所給付費等の支給を受けている者",
+      "ns:aiFor": "到達後も指定入所支援がなければ福祉を損なうおそれの判断",
+      "ns:checked": "agreed",
+      "ns:apiElement": "MainProvision-Article_24_24-Paragraph_2",
+      "ns:sourceAnchor": "Mp-Ch_2-Se_4-Ss_5-At_24_24-Pr_2",
+      "dcterms:source": {
+        "@id": "https://laws.e-gov.go.jp/law/322AC0000000164/20261225_506AC0000000069#Mp-Ch_2-Se_4-Ss_5-At_24_24-Pr_2"
+      },
+      "prov:wasDerivedFrom": {
+        "@id": "https://laws.e-gov.go.jp/api/2/law_data/322AC0000000164_20261225_506AC0000000069?elm=MainProvision-Article_24_24-Paragraph_2"
+      },
+      "schema:duration": {
+        "@value": "P20Y",
+        "@type": "xsd:duration"
+      },
+      "oa:hasTarget": {
+        "@type": "oa:SpecificResource",
+        "oa:hasSource": {
+          "@type": "schema:CreativeWork",
+          "schema:text": {
+            "@value": "都道府県は、前項の規定にかかわらず、同項の規定により障害児入所給付費等の支給を受けている者であつて、障害福祉サービスその他のサービスを利用しつつ自立した日常生活又は社会生活を営むことが著しく困難なものとして内閣府令で定める者について、満二十歳に到達してもなお引き続き指定入所支援を受けなければその福祉を損なうおそれがあると認めるときは、当該者が満二十歳に達した後においても、当該者からの申請により、当該者が満二十三歳に達するまで、内閣府令で定めるところにより、引き続き障害児入所給付費等を支給することができる。",
+            "@language": "ja"
+          },
+          "dcterms:source": {
+            "@id": "https://laws.e-gov.go.jp/law/322AC0000000164/20261225_506AC0000000069#Mp-Ch_2-Se_4-Ss_5-At_24_24-Pr_2"
+          }
+        },
+        "oa:hasSelector": [
+          {
+            "@type": "oa:TextQuoteSelector",
+            "oa:exact": "満二十歳",
+            "oa:prefix": "しく困難なものとして内閣府令で定める者について、",
+            "oa:suffix": "に到達してもなお引き続き指定入所支援を受けなけれ"
+          },
+          {
+            "@type": "oa:TextPositionSelector",
+            "oa:start": 117,
+            "oa:end": 121
+          }
+        ]
+      }
+    },
+    {
+      "@id": "https://driedsandwich.github.io/jp-law-ages/2027-01-01/law/322AC0000000164#a24_24-p2-n2",
+      "@type": [
+        "ns:AgeCondition",
+        "oa:Annotation"
+      ],
+      "schema:isPartOf": {
+        "@id": "https://driedsandwich.github.io/jp-law-ages/2027-01-01/law/322AC0000000164#legislation"
+      },
+      "schema:identifier": 156,
+      "schema:position": 2,
+      "ns:article": "24_24",
+      "ns:paragraph": "2",
+      "ns:inTable": false,
+      "ns:years": 20,
+      "ns:months": 0,
+      "ns:fullAge": true,
+      "ns:relation": {
+        "@id": "https://driedsandwich.github.io/jp-law-ages/ns#reached"
+      },
+      "ns:exceptionInSentence": false,
+      "ns:aiWho": "当該者",
+      "ns:aiFor": "到達後も障害児入所給付費等を継続支給できる",
+      "ns:checked": "agreed",
+      "ns:apiElement": "MainProvision-Article_24_24-Paragraph_2",
+      "ns:sourceAnchor": "Mp-Ch_2-Se_4-Ss_5-At_24_24-Pr_2",
+      "dcterms:source": {
+        "@id": "https://laws.e-gov.go.jp/law/322AC0000000164/20261225_506AC0000000069#Mp-Ch_2-Se_4-Ss_5-At_24_24-Pr_2"
+      },
+      "prov:wasDerivedFrom": {
+        "@id": "https://laws.e-gov.go.jp/api/2/law_data/322AC0000000164_20261225_506AC0000000069?elm=MainProvision-Article_24_24-Paragraph_2"
+      },
+      "schema:duration": {
+        "@value": "P20Y",
+        "@type": "xsd:duration"
+      },
+      "oa:hasTarget": {
+        "@type": "oa:SpecificResource",
+        "oa:hasSource": {
+          "@type": "schema:CreativeWork",
+          "schema:text": {
+            "@value": "都道府県は、前項の規定にかかわらず、同項の規定により障害児入所給付費等の支給を受けている者であつて、障害福祉サービスその他のサービスを利用しつつ自立した日常生活又は社会生活を営むことが著しく困難なものとして内閣府令で定める者について、満二十歳に到達してもなお引き続き指定入所支援を受けなければその福祉を損なうおそれがあると認めるときは、当該者が満二十歳に達した後においても、当該者からの申請により、当該者が満二十三歳に達するまで、内閣府令で定めるところにより、引き続き障害児入所給付費等を支給することができる。",
+            "@language": "ja"
+          },
+          "dcterms:source": {
+            "@id": "https://laws.e-gov.go.jp/law/322AC0000000164/20261225_506AC0000000069#Mp-Ch_2-Se_4-Ss_5-At_24_24-Pr_2"
+          }
+        },
+        "oa:hasSelector": [
+          {
+            "@type": "oa:TextQuoteSelector",
+            "oa:exact": "満二十歳",
+            "oa:prefix": "福祉を損なうおそれがあると認めるときは、当該者が",
+            "oa:suffix": "に達した後においても、当該者からの申請により、当"
+          },
+          {
+            "@type": "oa:TextPositionSelector",
+            "oa:start": 172,
+            "oa:end": 176
+          }
+        ]
+      }
+    },
+    {
+      "@id": "https://driedsandwich.github.io/jp-law-ages/2027-01-01/law/322AC0000000164#a24_24-p2-n3",
+      "@type": [
+        "ns:AgeCondition",
+        "oa:Annotation"
+      ],
+      "schema:isPartOf": {
+        "@id": "https://driedsandwich.github.io/jp-law-ages/2027-01-01/law/322AC0000000164#legislation"
+      },
+      "schema:identifier": 157,
+      "schema:position": 3,
+      "ns:article": "24_24",
+      "ns:paragraph": "2",
+      "ns:inTable": false,
+      "ns:years": 23,
+      "ns:months": 0,
+      "ns:fullAge": true,
+      "ns:relation": {
+        "@id": "https://driedsandwich.github.io/jp-law-ages/ns#lessThan"
+      },
+      "ns:exceptionInSentence": false,
+      "ns:aiWho": "当該者",
+      "ns:aiFor": "障害児入所給付費等の継続支給期限",
+      "ns:checked": "agreed",
+      "ns:apiElement": "MainProvision-Article_24_24-Paragraph_2",
+      "ns:sourceAnchor": "Mp-Ch_2-Se_4-Ss_5-At_24_24-Pr_2",
+      "dcterms:source": {
+        "@id": "https://laws.e-gov.go.jp/law/322AC0000000164/20261225_506AC0000000069#Mp-Ch_2-Se_4-Ss_5-At_24_24-Pr_2"
+      },
+      "prov:wasDerivedFrom": {
+        "@id": "https://laws.e-gov.go.jp/api/2/law_data/322AC0000000164_20261225_506AC0000000069?elm=MainProvision-Article_24_24-Paragraph_2"
+      },
+      "schema:duration": {
+        "@value": "P23Y",
+        "@type": "xsd:duration"
+      },
+      "oa:hasTarget": {
+        "@type": "oa:SpecificResource",
+        "oa:hasSource": {
+          "@type": "schema:CreativeWork",
+          "schema:text": {
+            "@value": "都道府県は、前項の規定にかかわらず、同項の規定により障害児入所給付費等の支給を受けている者であつて、障害福祉サービスその他のサービスを利用しつつ自立した日常生活又は社会生活を営むことが著しく困難なものとして内閣府令で定める者について、満二十歳に到達してもなお引き続き指定入所支援を受けなければその福祉を損なうおそれがあると認めるときは、当該者が満二十歳に達した後においても、当該者からの申請により、当該者が満二十三歳に達するまで、内閣府令で定めるところにより、引き続き障害児入所給付費等を支給することができる。",
+            "@language": "ja"
+          },
+          "dcterms:source": {
+            "@id": "https://laws.e-gov.go.jp/law/322AC0000000164/20261225_506AC0000000069#Mp-Ch_2-Se_4-Ss_5-At_24_24-Pr_2"
+          }
+        },
+        "oa:hasSelector": [
+          {
+            "@type": "oa:TextQuoteSelector",
+            "oa:exact": "満二十三歳",
+            "oa:prefix": "た後においても、当該者からの申請により、当該者が",
+            "oa:suffix": "に達するまで、内閣府令で定めるところにより、引き"
+          },
+          {
+            "@type": "oa:TextPositionSelector",
+            "oa:start": 203,
+            "oa:end": 208
+          }
+        ]
+      }
+    },
+    {
+      "@id": "https://driedsandwich.github.io/jp-law-ages/2027-01-01/law/322AC0000000164#a25-p1-n1",
+      "@type": [
+        "ns:AgeCondition",
+        "oa:Annotation"
+      ],
+      "schema:isPartOf": {
+        "@id": "https://driedsandwich.github.io/jp-law-ages/2027-01-01/law/322AC0000000164#legislation"
+      },
+      "schema:identifier": 158,
+      "schema:position": 1,
+      "ns:article": "25",
+      "ns:paragraph": "1",
+      "ns:inTable": false,
+      "ns:years": 14,
+      "ns:months": 0,
+      "ns:fullAge": true,
+      "ns:relation": {
+        "@id": "https://driedsandwich.github.io/jp-law-ages/ns#atLeast"
+      },
+      "ns:exceptionInSentence": true,
+      "ns:aiWho": "罪を犯した児童",
+      "ns:aiFor": "罪を犯した児童についての例外",
+      "ns:checked": "agreed",
+      "ns:apiElement": "MainProvision-Article_25-Paragraph_1",
+      "ns:sourceAnchor": "Mp-Ch_2-Se_6-At_25-Pr_1",
+      "dcterms:source": {
+        "@id": "https://laws.e-gov.go.jp/law/322AC0000000164/20261225_506AC0000000069#Mp-Ch_2-Se_6-At_25-Pr_1"
+      },
+      "prov:wasDerivedFrom": {
+        "@id": "https://laws.e-gov.go.jp/api/2/law_data/322AC0000000164_20261225_506AC0000000069?elm=MainProvision-Article_25-Paragraph_1"
+      },
+      "schema:duration": {
+        "@value": "P14Y",
+        "@type": "xsd:duration"
+      },
+      "oa:hasTarget": {
+        "@type": "oa:SpecificResource",
+        "oa:hasSource": {
+          "@type": "schema:CreativeWork",
+          "schema:text": {
+            "@value": "ただし、罪を犯した満十四歳以上の児童については、この限りでない。",
+            "@language": "ja"
+          },
+          "dcterms:source": {
+            "@id": "https://laws.e-gov.go.jp/law/322AC0000000164/20261225_506AC0000000069#Mp-Ch_2-Se_6-At_25-Pr_1"
+          }
+        },
+        "oa:hasSelector": [
+          {
+            "@type": "oa:TextQuoteSelector",
+            "oa:exact": "満十四歳",
+            "oa:prefix": "ただし、罪を犯した",
+            "oa:suffix": "以上の児童については、この限りでない。"
+          },
+          {
+            "@type": "oa:TextPositionSelector",
+            "oa:start": 9,
+            "oa:end": 13
+          }
+        ]
+      }
+    },
+    {
+      "@id": "https://driedsandwich.github.io/jp-law-ages/2027-01-01/law/322AC0000000164#a31-p1-n1",
+      "@type": [
+        "ns:AgeCondition",
+        "oa:Annotation"
+      ],
+      "schema:isPartOf": {
+        "@id": "https://driedsandwich.github.io/jp-law-ages/2027-01-01/law/322AC0000000164#legislation"
+      },
+      "schema:identifier": 159,
+      "schema:position": 1,
+      "ns:article": "31",
+      "ns:paragraph": "1",
+      "ns:inTable": false,
+      "ns:years": 20,
+      "ns:months": 0,
+      "ns:fullAge": true,
+      "ns:relation": {
+        "@id": "https://driedsandwich.github.io/jp-law-ages/ns#lessThan"
+      },
+      "ns:exceptionInSentence": false,
+      "ns:aiWho": "児童",
+      "ns:aiFor": "母子生活支援施設で引き続き保護できる期間",
+      "ns:checked": "agreed",
+      "ns:apiElement": "MainProvision-Article_31-Paragraph_1",
+      "ns:sourceAnchor": "Mp-Ch_2-Se_6-At_31-Pr_1",
+      "dcterms:source": {
+        "@id": "https://laws.e-gov.go.jp/law/322AC0000000164/20261225_506AC0000000069#Mp-Ch_2-Se_6-At_31-Pr_1"
+      },
+      "prov:wasDerivedFrom": {
+        "@id": "https://laws.e-gov.go.jp/api/2/law_data/322AC0000000164_20261225_506AC0000000069?elm=MainProvision-Article_31-Paragraph_1"
+      },
+      "schema:duration": {
+        "@value": "P20Y",
+        "@type": "xsd:duration"
+      },
+      "oa:hasTarget": {
+        "@type": "oa:SpecificResource",
+        "oa:hasSource": {
+          "@type": "schema:CreativeWork",
+          "schema:text": {
+            "@value": "都道府県等は、第二十三条第一項本文の規定により母子生活支援施設に入所した児童については、その保護者から申込みがあり、かつ、必要があると認めるときは、満二十歳に達するまで、引き続きその者を母子生活支援施設において保護することができる。",
+            "@language": "ja"
+          },
+          "dcterms:source": {
+            "@id": "https://laws.e-gov.go.jp/law/322AC0000000164/20261225_506AC0000000069#Mp-Ch_2-Se_6-At_31-Pr_1"
+          }
+        },
+        "oa:hasSelector": [
+          {
+            "@type": "oa:TextQuoteSelector",
+            "oa:exact": "満二十歳",
+            "oa:prefix": "ら申込みがあり、かつ、必要があると認めるときは、",
+            "oa:suffix": "に達するまで、引き続きその者を母子生活支援施設に"
+          },
+          {
+            "@type": "oa:TextPositionSelector",
+            "oa:start": 74,
+            "oa:end": 78
+          }
+        ]
+      }
+    },
+    {
+      "@id": "https://driedsandwich.github.io/jp-law-ages/2027-01-01/law/322AC0000000164#a31-p2-n1",
+      "@type": [
+        "ns:AgeCondition",
+        "oa:Annotation"
+      ],
+      "schema:isPartOf": {
+        "@id": "https://driedsandwich.github.io/jp-law-ages/2027-01-01/law/322AC0000000164#legislation"
+      },
+      "schema:identifier": 160,
+      "schema:position": 1,
+      "ns:article": "31",
+      "ns:paragraph": "2",
+      "ns:inTable": false,
+      "ns:years": 20,
+      "ns:months": 0,
+      "ns:fullAge": true,
+      "ns:relation": {
+        "@id": "https://driedsandwich.github.io/jp-law-ages/ns#lessThan"
+      },
+      "ns:exceptionInSentence": false,
+      "ns:aiWho": "児童",
+      "ns:aiFor": "委託の継続、施設への在所又は措置の変更が可能な期間",
+      "ns:checked": "agreed",
+      "ns:apiElement": "MainProvision-Article_31-Paragraph_2",
+      "ns:sourceAnchor": "Mp-Ch_2-Se_6-At_31-Pr_2",
+      "dcterms:source": {
+        "@id": "https://laws.e-gov.go.jp/law/322AC0000000164/20261225_506AC0000000069#Mp-Ch_2-Se_6-At_31-Pr_2"
+      },
+      "prov:wasDerivedFrom": {
+        "@id": "https://laws.e-gov.go.jp/api/2/law_data/322AC0000000164_20261225_506AC0000000069?elm=MainProvision-Article_31-Paragraph_2"
+      },
+      "schema:duration": {
+        "@value": "P20Y",
+        "@type": "xsd:duration"
+      },
+      "oa:hasTarget": {
+        "@type": "oa:SpecificResource",
+        "oa:hasSource": {
+          "@type": "schema:CreativeWork",
+          "schema:text": {
+            "@value": "都道府県は、第二十七条第一項第三号の規定により小規模住居型児童養育事業を行う者若しくは里親に委託され、又は児童養護施設、障害児入所施設（第四十二条第一号に規定する福祉型障害児入所施設に限る。次条第一項において同じ。）、児童心理治療施設若しくは児童自立支援施設に入所した児童については満二十歳に達するまで、引き続き第二十七条第一項第三号の規定による委託を継続し、若しくはその者をこれらの児童福祉施設に在所させ、又はこれらの措置を相互に変更する措置を採ることができる。",
+            "@language": "ja"
+          },
+          "dcterms:source": {
+            "@id": "https://laws.e-gov.go.jp/law/322AC0000000164/20261225_506AC0000000069#Mp-Ch_2-Se_6-At_31-Pr_2"
+          }
+        },
+        "oa:hasSelector": [
+          {
+            "@type": "oa:TextQuoteSelector",
+            "oa:exact": "満二十歳",
+            "oa:prefix": "若しくは児童自立支援施設に入所した児童については",
+            "oa:suffix": "に達するまで、引き続き第二十七条第一項第三号の規"
+          },
+          {
+            "@type": "oa:TextPositionSelector",
+            "oa:start": 141,
+            "oa:end": 145
+          }
+        ]
+      }
+    },
+    {
+      "@id": "https://driedsandwich.github.io/jp-law-ages/2027-01-01/law/322AC0000000164#a31-p3-n1",
+      "@type": [
+        "ns:AgeCondition",
+        "oa:Annotation"
+      ],
+      "schema:isPartOf": {
+        "@id": "https://driedsandwich.github.io/jp-law-ages/2027-01-01/law/322AC0000000164#legislation"
+      },
+      "schema:identifier": 161,
+      "schema:position": 1,
+      "ns:article": "31",
+      "ns:paragraph": "3",
+      "ns:inTable": false,
+      "ns:years": 20,
+      "ns:months": 0,
+      "ns:fullAge": true,
+      "ns:relation": {
+        "@id": "https://driedsandwich.github.io/jp-law-ages/ns#lessThan"
+      },
+      "ns:exceptionInSentence": false,
+      "ns:aiWho": "児童若しくは重症心身障害児",
+      "ns:aiFor": "施設への在所、委託の継続又は措置の変更が可能な期間",
+      "ns:checked": "agreed",
+      "ns:apiElement": "MainProvision-Article_31-Paragraph_3",
+      "ns:sourceAnchor": "Mp-Ch_2-Se_6-At_31-Pr_3",
+      "dcterms:source": {
+        "@id": "https://laws.e-gov.go.jp/law/322AC0000000164/20261225_506AC0000000069#Mp-Ch_2-Se_6-At_31-Pr_3"
+      },
+      "prov:wasDerivedFrom": {
+        "@id": "https://laws.e-gov.go.jp/api/2/law_data/322AC0000000164_20261225_506AC0000000069?elm=MainProvision-Article_31-Paragraph_3"
+      },
+      "schema:duration": {
+        "@value": "P20Y",
+        "@type": "xsd:duration"
+      },
+      "oa:hasTarget": {
+        "@type": "oa:SpecificResource",
+        "oa:hasSource": {
+          "@type": "schema:CreativeWork",
+          "schema:text": {
+            "@value": "都道府県は、第二十七条第一項第三号の規定により障害児入所施設（第四十二条第二号に規定する医療型障害児入所施設に限る。次条第二項において同じ。）に入所した児童又は第二十七条第二項の規定による委託により指定発達支援医療機関に入院した肢体不自由のある児童若しくは重症心身障害児については満二十歳に達するまで、引き続きその者をこれらの児童福祉施設に在所させ、若しくは同項の規定による委託を継続し、又はこれらの措置を相互に変更する措置を採ることができる。",
+            "@language": "ja"
+          },
+          "dcterms:source": {
+            "@id": "https://laws.e-gov.go.jp/law/322AC0000000164/20261225_506AC0000000069#Mp-Ch_2-Se_6-At_31-Pr_3"
+          }
+        },
+        "oa:hasSelector": [
+          {
+            "@type": "oa:TextQuoteSelector",
+            "oa:exact": "満二十歳",
+            "oa:prefix": "不自由のある児童若しくは重症心身障害児については",
+            "oa:suffix": "に達するまで、引き続きその者をこれらの児童福祉施"
+          },
+          {
+            "@type": "oa:TextPositionSelector",
+            "oa:start": 140,
+            "oa:end": 144
+          }
+        ]
+      }
+    },
+    {
+      "@id": "https://driedsandwich.github.io/jp-law-ages/2027-01-01/law/322AC0000000164#a31-p4-n1",
+      "@type": [
+        "ns:AgeCondition",
+        "oa:Annotation"
+      ],
+      "schema:isPartOf": {
+        "@id": "https://driedsandwich.github.io/jp-law-ages/2027-01-01/law/322AC0000000164#legislation"
+      },
+      "schema:identifier": 162,
+      "schema:position": 1,
+      "ns:article": "31",
+      "ns:paragraph": "4",
+      "ns:inTable": false,
+      "ns:years": 20,
+      "ns:months": 0,
+      "ns:fullAge": true,
+      "ns:relation": {
+        "@id": "https://driedsandwich.github.io/jp-law-ages/ns#lessThan"
+      },
+      "ns:exceptionInSentence": false,
+      "ns:aiWho": "児童以外の者",
+      "ns:aiFor": "措置を採ることができる延長者の要件",
+      "ns:checked": "agreed",
+      "ns:apiElement": "MainProvision-Article_31-Paragraph_4",
+      "ns:sourceAnchor": "Mp-Ch_2-Se_6-At_31-Pr_4",
+      "dcterms:source": {
+        "@id": "https://laws.e-gov.go.jp/law/322AC0000000164/20261225_506AC0000000069#Mp-Ch_2-Se_6-At_31-Pr_4"
+      },
+      "prov:wasDerivedFrom": {
+        "@id": "https://laws.e-gov.go.jp/api/2/law_data/322AC0000000164_20261225_506AC0000000069?elm=MainProvision-Article_31-Paragraph_4"
+      },
+      "schema:duration": {
+        "@value": "P20Y",
+        "@type": "xsd:duration"
+      },
+      "oa:hasTarget": {
+        "@type": "oa:SpecificResource",
+        "oa:hasSource": {
+          "@type": "schema:CreativeWork",
+          "schema:text": {
+            "@value": "都道府県は、延長者（児童以外の満二十歳に満たない者のうち、次の各号のいずれかに該当するものをいう。）について、第二十七条第一項第一号から第三号まで又は第二項の措置を採ることができる。",
+            "@language": "ja"
+          },
+          "dcterms:source": {
+            "@id": "https://laws.e-gov.go.jp/law/322AC0000000164/20261225_506AC0000000069#Mp-Ch_2-Se_6-At_31-Pr_4"
+          }
+        },
+        "oa:hasSelector": [
+          {
+            "@type": "oa:TextQuoteSelector",
+            "oa:exact": "満二十歳",
+            "oa:prefix": "都道府県は、延長者（児童以外の",
+            "oa:suffix": "に満たない者のうち、次の各号のいずれかに該当する"
+          },
+          {
+            "@type": "oa:TextPositionSelector",
+            "oa:start": 15,
+            "oa:end": 19
+          }
+        ]
+      }
+    },
+    {
+      "@id": "https://driedsandwich.github.io/jp-law-ages/2027-01-01/law/322AC0000000164#a31_2-p1-n1",
+      "@type": [
+        "ns:AgeCondition",
+        "oa:Annotation"
+      ],
+      "schema:isPartOf": {
+        "@id": "https://driedsandwich.github.io/jp-law-ages/2027-01-01/law/322AC0000000164#legislation"
+      },
+      "schema:identifier": 163,
+      "schema:position": 1,
+      "ns:article": "31_2",
+      "ns:paragraph": "1",
+      "ns:inTable": false,
+      "ns:years": 20,
+      "ns:months": 0,
+      "ns:fullAge": true,
+      "ns:relation": {
+        "@id": "https://driedsandwich.github.io/jp-law-ages/ns#reached"
+      },
+      "ns:exceptionInSentence": false,
+      "ns:aiWho": "当該者",
+      "ns:aiFor": "到達後も在所させなければ福祉を損なうおそれの判断",
+      "ns:checked": "agreed",
+      "ns:apiElement": "MainProvision-Article_31_2-Paragraph_1",
+      "ns:sourceAnchor": "Mp-Ch_2-Se_6-At_31_2-Pr_1",
+      "dcterms:source": {
+        "@id": "https://laws.e-gov.go.jp/law/322AC0000000164/20261225_506AC0000000069#Mp-Ch_2-Se_6-At_31_2-Pr_1"
+      },
+      "prov:wasDerivedFrom": {
+        "@id": "https://laws.e-gov.go.jp/api/2/law_data/322AC0000000164_20261225_506AC0000000069?elm=MainProvision-Article_31_2-Paragraph_1"
+      },
+      "schema:duration": {
+        "@value": "P20Y",
+        "@type": "xsd:duration"
+      },
+      "oa:hasTarget": {
+        "@type": "oa:SpecificResource",
+        "oa:hasSource": {
+          "@type": "schema:CreativeWork",
+          "schema:text": {
+            "@value": "都道府県は、前条第二項の規定にかかわらず、同項の規定により障害児入所施設に在所している者であつて、障害福祉サービスその他のサービスを利用しつつ自立した日常生活又は社会生活を営むことが著しく困難なものとして内閣府令で定める者について、満二十歳に到達してもなお引き続き在所させる措置を採らなければその福祉を損なうおそれがあると認めるときは、当該者が満二十三歳に達するまで、引き続き当該者を障害児入所施設に在所させる措置を採ることができる。",
+            "@language": "ja"
+          },
+          "dcterms:source": {
+            "@id": "https://laws.e-gov.go.jp/law/322AC0000000164/20261225_506AC0000000069#Mp-Ch_2-Se_6-At_31_2-Pr_1"
+          }
+        },
+        "oa:hasSelector": [
+          {
+            "@type": "oa:TextQuoteSelector",
+            "oa:exact": "満二十歳",
+            "oa:prefix": "しく困難なものとして内閣府令で定める者について、",
+            "oa:suffix": "に到達してもなお引き続き在所させる措置を採らなけ"
+          },
+          {
+            "@type": "oa:TextPositionSelector",
+            "oa:start": 116,
+            "oa:end": 120
+          }
+        ]
+      }
+    },
+    {
+      "@id": "https://driedsandwich.github.io/jp-law-ages/2027-01-01/law/322AC0000000164#a31_2-p1-n2",
+      "@type": [
+        "ns:AgeCondition",
+        "oa:Annotation"
+      ],
+      "schema:isPartOf": {
+        "@id": "https://driedsandwich.github.io/jp-law-ages/2027-01-01/law/322AC0000000164#legislation"
+      },
+      "schema:identifier": 164,
+      "schema:position": 2,
+      "ns:article": "31_2",
+      "ns:paragraph": "1",
+      "ns:inTable": false,
+      "ns:years": 23,
+      "ns:months": 0,
+      "ns:fullAge": true,
+      "ns:relation": {
+        "@id": "https://driedsandwich.github.io/jp-law-ages/ns#lessThan"
+      },
+      "ns:exceptionInSentence": false,
+      "ns:aiWho": "当該者",
+      "ns:aiFor": "障害児入所施設に引き続き在所させられる期間",
+      "ns:checked": "agreed",
+      "ns:apiElement": "MainProvision-Article_31_2-Paragraph_1",
+      "ns:sourceAnchor": "Mp-Ch_2-Se_6-At_31_2-Pr_1",
+      "dcterms:source": {
+        "@id": "https://laws.e-gov.go.jp/law/322AC0000000164/20261225_506AC0000000069#Mp-Ch_2-Se_6-At_31_2-Pr_1"
+      },
+      "prov:wasDerivedFrom": {
+        "@id": "https://laws.e-gov.go.jp/api/2/law_data/322AC0000000164_20261225_506AC0000000069?elm=MainProvision-Article_31_2-Paragraph_1"
+      },
+      "schema:duration": {
+        "@value": "P23Y",
+        "@type": "xsd:duration"
+      },
+      "oa:hasTarget": {
+        "@type": "oa:SpecificResource",
+        "oa:hasSource": {
+          "@type": "schema:CreativeWork",
+          "schema:text": {
+            "@value": "都道府県は、前条第二項の規定にかかわらず、同項の規定により障害児入所施設に在所している者であつて、障害福祉サービスその他のサービスを利用しつつ自立した日常生活又は社会生活を営むことが著しく困難なものとして内閣府令で定める者について、満二十歳に到達してもなお引き続き在所させる措置を採らなければその福祉を損なうおそれがあると認めるときは、当該者が満二十三歳に達するまで、引き続き当該者を障害児入所施設に在所させる措置を採ることができる。",
+            "@language": "ja"
+          },
+          "dcterms:source": {
+            "@id": "https://laws.e-gov.go.jp/law/322AC0000000164/20261225_506AC0000000069#Mp-Ch_2-Se_6-At_31_2-Pr_1"
+          }
+        },
+        "oa:hasSelector": [
+          {
+            "@type": "oa:TextQuoteSelector",
+            "oa:exact": "満二十三歳",
+            "oa:prefix": "福祉を損なうおそれがあると認めるときは、当該者が",
+            "oa:suffix": "に達するまで、引き続き当該者を障害児入所施設に在"
+          },
+          {
+            "@type": "oa:TextPositionSelector",
+            "oa:start": 172,
+            "oa:end": 177
+          }
+        ]
+      }
+    },
+    {
+      "@id": "https://driedsandwich.github.io/jp-law-ages/2027-01-01/law/322AC0000000164#a31_2-p2-n1",
+      "@type": [
+        "ns:AgeCondition",
+        "oa:Annotation"
+      ],
+      "schema:isPartOf": {
+        "@id": "https://driedsandwich.github.io/jp-law-ages/2027-01-01/law/322AC0000000164#legislation"
+      },
+      "schema:identifier": 165,
+      "schema:position": 1,
+      "ns:article": "31_2",
+      "ns:paragraph": "2",
+      "ns:inTable": false,
+      "ns:years": 20,
+      "ns:months": 0,
+      "ns:fullAge": true,
+      "ns:relation": {
+        "@id": "https://driedsandwich.github.io/jp-law-ages/ns#reached"
+      },
+      "ns:exceptionInSentence": false,
+      "ns:aiWho": "当該者",
+      "ns:aiFor": "到達後も在所又は入院させなければ福祉を損なうおそれの判断",
+      "ns:checked": "agreed",
+      "ns:apiElement": "MainProvision-Article_31_2-Paragraph_2",
+      "ns:sourceAnchor": "Mp-Ch_2-Se_6-At_31_2-Pr_2",
+      "dcterms:source": {
+        "@id": "https://laws.e-gov.go.jp/law/322AC0000000164/20261225_506AC0000000069#Mp-Ch_2-Se_6-At_31_2-Pr_2"
+      },
+      "prov:wasDerivedFrom": {
+        "@id": "https://laws.e-gov.go.jp/api/2/law_data/322AC0000000164_20261225_506AC0000000069?elm=MainProvision-Article_31_2-Paragraph_2"
+      },
+      "schema:duration": {
+        "@value": "P20Y",
+        "@type": "xsd:duration"
+      },
+      "oa:hasTarget": {
+        "@type": "oa:SpecificResource",
+        "oa:hasSource": {
+          "@type": "schema:CreativeWork",
+          "schema:text": {
+            "@value": "都道府県は、前条第三項の規定にかかわらず、同項の規定により障害児入所施設に在所している者又は委託を継続して指定発達支援医療機関に入院している肢体不自由のある者若しくは重度の知的障害及び重度の肢体不自由が重複している者であつて、障害福祉サービスその他のサービスを利用しつつ自立した日常生活又は社会生活を営むことが著しく困難なものとして内閣府令で定める者について、満二十歳に到達してもなお引き続き在所又は入院させる措置を採らなければその福祉を損なうおそれがあると認めるときは、当該者が満二十三歳に達するまで、引き続き当該者をこれらの施設に在所させ、若しくは同項の規定による委託を継続し、又はこれらの措置を相互に変更する措置を採ることができる。",
+            "@language": "ja"
+          },
+          "dcterms:source": {
+            "@id": "https://laws.e-gov.go.jp/law/322AC0000000164/20261225_506AC0000000069#Mp-Ch_2-Se_6-At_31_2-Pr_2"
+          }
+        },
+        "oa:hasSelector": [
+          {
+            "@type": "oa:TextQuoteSelector",
+            "oa:exact": "満二十歳",
+            "oa:prefix": "しく困難なものとして内閣府令で定める者について、",
+            "oa:suffix": "に到達してもなお引き続き在所又は入院させる措置を"
+          },
+          {
+            "@type": "oa:TextPositionSelector",
+            "oa:start": 180,
+            "oa:end": 184
+          }
+        ]
+      }
+    },
+    {
+      "@id": "https://driedsandwich.github.io/jp-law-ages/2027-01-01/law/322AC0000000164#a31_2-p2-n2",
+      "@type": [
+        "ns:AgeCondition",
+        "oa:Annotation"
+      ],
+      "schema:isPartOf": {
+        "@id": "https://driedsandwich.github.io/jp-law-ages/2027-01-01/law/322AC0000000164#legislation"
+      },
+      "schema:identifier": 166,
+      "schema:position": 2,
+      "ns:article": "31_2",
+      "ns:paragraph": "2",
+      "ns:inTable": false,
+      "ns:years": 23,
+      "ns:months": 0,
+      "ns:fullAge": true,
+      "ns:relation": {
+        "@id": "https://driedsandwich.github.io/jp-law-ages/ns#lessThan"
+      },
+      "ns:exceptionInSentence": false,
+      "ns:aiWho": "当該者",
+      "ns:aiFor": "在所、委託継続又は措置の変更が可能な期間",
+      "ns:checked": "agreed",
+      "ns:apiElement": "MainProvision-Article_31_2-Paragraph_2",
+      "ns:sourceAnchor": "Mp-Ch_2-Se_6-At_31_2-Pr_2",
+      "dcterms:source": {
+        "@id": "https://laws.e-gov.go.jp/law/322AC0000000164/20261225_506AC0000000069#Mp-Ch_2-Se_6-At_31_2-Pr_2"
+      },
+      "prov:wasDerivedFrom": {
+        "@id": "https://laws.e-gov.go.jp/api/2/law_data/322AC0000000164_20261225_506AC0000000069?elm=MainProvision-Article_31_2-Paragraph_2"
+      },
+      "schema:duration": {
+        "@value": "P23Y",
+        "@type": "xsd:duration"
+      },
+      "oa:hasTarget": {
+        "@type": "oa:SpecificResource",
+        "oa:hasSource": {
+          "@type": "schema:CreativeWork",
+          "schema:text": {
+            "@value": "都道府県は、前条第三項の規定にかかわらず、同項の規定により障害児入所施設に在所している者又は委託を継続して指定発達支援医療機関に入院している肢体不自由のある者若しくは重度の知的障害及び重度の肢体不自由が重複している者であつて、障害福祉サービスその他のサービスを利用しつつ自立した日常生活又は社会生活を営むことが著しく困難なものとして内閣府令で定める者について、満二十歳に到達してもなお引き続き在所又は入院させる措置を採らなければその福祉を損なうおそれがあると認めるときは、当該者が満二十三歳に達するまで、引き続き当該者をこれらの施設に在所させ、若しくは同項の規定による委託を継続し、又はこれらの措置を相互に変更する措置を採ることができる。",
+            "@language": "ja"
+          },
+          "dcterms:source": {
+            "@id": "https://laws.e-gov.go.jp/law/322AC0000000164/20261225_506AC0000000069#Mp-Ch_2-Se_6-At_31_2-Pr_2"
+          }
+        },
+        "oa:hasSelector": [
+          {
+            "@type": "oa:TextQuoteSelector",
+            "oa:exact": "満二十三歳",
+            "oa:prefix": "福祉を損なうおそれがあると認めるときは、当該者が",
+            "oa:suffix": "に達するまで、引き続き当該者をこれらの施設に在所"
+          },
+          {
+            "@type": "oa:TextPositionSelector",
+            "oa:start": 240,
+            "oa:end": 245
+          }
+        ]
+      }
+    },
+    {
+      "@id": "https://driedsandwich.github.io/jp-law-ages/2027-01-01/law/322AC0000000164#a33-p17-n1",
+      "@type": [
+        "ns:AgeCondition",
+        "oa:Annotation"
+      ],
+      "schema:isPartOf": {
+        "@id": "https://driedsandwich.github.io/jp-law-ages/2027-01-01/law/322AC0000000164#legislation"
+      },
+      "schema:identifier": 167,
+      "schema:position": 1,
+      "ns:article": "33",
+      "ns:paragraph": "17",
+      "ns:inTable": false,
+      "ns:years": 20,
+      "ns:months": 0,
+      "ns:fullAge": true,
+      "ns:relation": {
+        "@id": "https://driedsandwich.github.io/jp-law-ages/ns#lessThan"
+      },
+      "ns:exceptionInSentence": false,
+      "ns:aiWho": "一時保護が行われた児童",
+      "ns:aiFor": "一時保護を引き続き行い又は行わせられる期間",
+      "ns:checked": "agreed",
+      "ns:apiElement": "MainProvision-Article_33-Paragraph_17",
+      "ns:sourceAnchor": "Mp-Ch_2-Se_6-At_33-Pr_17",
+      "dcterms:source": {
+        "@id": "https://laws.e-gov.go.jp/law/322AC0000000164/20261225_506AC0000000069#Mp-Ch_2-Se_6-At_33-Pr_17"
+      },
+      "prov:wasDerivedFrom": {
+        "@id": "https://laws.e-gov.go.jp/api/2/law_data/322AC0000000164_20261225_506AC0000000069?elm=MainProvision-Article_33-Paragraph_17"
+      },
+      "schema:duration": {
+        "@value": "P20Y",
+        "@type": "xsd:duration"
+      },
+      "oa:hasTarget": {
+        "@type": "oa:SpecificResource",
+        "oa:hasSource": {
+          "@type": "schema:CreativeWork",
+          "schema:text": {
+            "@value": "児童相談所長は、特に必要があると認めるときは、第一項の規定により一時保護が行われた児童については満二十歳に達するまでの間、次に掲げる措置を採るに至るまで、引き続き一時保護を行い、又は一時保護を行わせることができる。",
+            "@language": "ja"
+          },
+          "dcterms:source": {
+            "@id": "https://laws.e-gov.go.jp/law/322AC0000000164/20261225_506AC0000000069#Mp-Ch_2-Se_6-At_33-Pr_17"
+          }
+        },
+        "oa:hasSelector": [
+          {
+            "@type": "oa:TextQuoteSelector",
+            "oa:exact": "満二十歳",
+            "oa:prefix": "一項の規定により一時保護が行われた児童については",
+            "oa:suffix": "に達するまでの間、次に掲げる措置を採るに至るまで"
+          },
+          {
+            "@type": "oa:TextPositionSelector",
+            "oa:start": 48,
+            "oa:end": 52
+          }
+        ]
+      }
+    },
+    {
+      "@id": "https://driedsandwich.github.io/jp-law-ages/2027-01-01/law/322AC0000000164#a33-p17-i2-n1",
+      "@type": [
+        "ns:AgeCondition",
+        "oa:Annotation"
+      ],
+      "schema:isPartOf": {
+        "@id": "https://driedsandwich.github.io/jp-law-ages/2027-01-01/law/322AC0000000164#legislation"
+      },
+      "schema:identifier": 168,
+      "schema:position": 1,
+      "ns:article": "33",
+      "ns:paragraph": "17",
+      "ns:item": "2",
+      "ns:inTable": false,
+      "ns:years": 20,
+      "ns:months": 0,
+      "ns:fullAge": true,
+      "ns:relation": {
+        "@id": "https://driedsandwich.github.io/jp-law-ages/ns#lessThan"
+      },
+      "ns:exceptionInSentence": false,
+      "ns:aiWho": "義務教育終了児童等",
+      "ns:aiFor": "実施が適当と認められ知事に報告される対象",
+      "ns:checked": "agreed",
+      "ns:apiElement": "MainProvision-Article_33-Paragraph_17-Item_2",
+      "ns:sourceAnchor": "Mp-Ch_2-Se_6-At_33-Pr_17-It_2",
+      "dcterms:source": {
+        "@id": "https://laws.e-gov.go.jp/law/322AC0000000164/20261225_506AC0000000069#Mp-Ch_2-Se_6-At_33-Pr_17-It_2"
+      },
+      "prov:wasDerivedFrom": {
+        "@id": "https://laws.e-gov.go.jp/api/2/law_data/322AC0000000164_20261225_506AC0000000069?elm=MainProvision-Article_33-Paragraph_17-Item_2"
+      },
+      "schema:duration": {
+        "@value": "P20Y",
+        "@type": "xsd:duration"
+      },
+      "oa:hasTarget": {
+        "@type": "oa:SpecificResource",
+        "oa:hasSource": {
+          "@type": "schema:CreativeWork",
+          "schema:text": {
+            "@value": "児童自立生活援助の実施又は社会的養護自立支援拠点事業の実施が適当であると認める満二十歳未満義務教育終了児童等は、これをその実施に係る都道府県知事に報告すること。",
+            "@language": "ja"
+          },
+          "dcterms:source": {
+            "@id": "https://laws.e-gov.go.jp/law/322AC0000000164/20261225_506AC0000000069#Mp-Ch_2-Se_6-At_33-Pr_17-It_2"
+          }
+        },
+        "oa:hasSelector": [
+          {
+            "@type": "oa:TextQuoteSelector",
+            "oa:exact": "満二十歳",
+            "oa:prefix": "的養護自立支援拠点事業の実施が適当であると認める",
+            "oa:suffix": "未満義務教育終了児童等は、これをその実施に係る都"
+          },
+          {
+            "@type": "oa:TextPositionSelector",
+            "oa:start": 39,
+            "oa:end": 43
+          }
+        ]
+      }
+    },
+    {
+      "@id": "https://driedsandwich.github.io/jp-law-ages/2027-01-01/law/322AC0000000164#a33-p18-n1",
+      "@type": [
+        "ns:AgeCondition",
+        "oa:Annotation"
+      ],
+      "schema:isPartOf": {
+        "@id": "https://driedsandwich.github.io/jp-law-ages/2027-01-01/law/322AC0000000164#legislation"
+      },
+      "schema:identifier": 169,
+      "schema:position": 1,
+      "ns:article": "33",
+      "ns:paragraph": "18",
+      "ns:inTable": false,
+      "ns:years": 20,
+      "ns:months": 0,
+      "ns:fullAge": true,
+      "ns:relation": {
+        "@id": "https://driedsandwich.github.io/jp-law-ages/ns#lessThan"
+      },
+      "ns:exceptionInSentence": true,
+      "ns:aiWho": "一時保護が行われた児童",
+      "ns:aiFor": "一時保護を引き続き行わせ又は委託させられる期間",
+      "ns:checked": "agreed",
+      "ns:apiElement": "MainProvision-Article_33-Paragraph_18",
+      "ns:sourceAnchor": "Mp-Ch_2-Se_6-At_33-Pr_18",
+      "dcterms:source": {
+        "@id": "https://laws.e-gov.go.jp/law/322AC0000000164/20261225_506AC0000000069#Mp-Ch_2-Se_6-At_33-Pr_18"
+      },
+      "prov:wasDerivedFrom": {
+        "@id": "https://laws.e-gov.go.jp/api/2/law_data/322AC0000000164_20261225_506AC0000000069?elm=MainProvision-Article_33-Paragraph_18"
+      },
+      "schema:duration": {
+        "@value": "P20Y",
+        "@type": "xsd:duration"
+      },
+      "oa:hasTarget": {
+        "@type": "oa:SpecificResource",
+        "oa:hasSource": {
+          "@type": "schema:CreativeWork",
+          "schema:text": {
+            "@value": "都道府県知事は、特に必要があると認めるときは、第二項の規定により一時保護が行われた児童については満二十歳に達するまでの間、第三十一条第四項の規定による措置（第二十八条第四項の規定による勧告を受けて採る指導措置を除く。第二十項において同じ。）を採るに至るまで、児童相談所長をして、引き続き一時保護を行わせ、又は一時保護を行うことを委託させることができる。",
+            "@language": "ja"
+          },
+          "dcterms:source": {
+            "@id": "https://laws.e-gov.go.jp/law/322AC0000000164/20261225_506AC0000000069#Mp-Ch_2-Se_6-At_33-Pr_18"
+          }
+        },
+        "oa:hasSelector": [
+          {
+            "@type": "oa:TextQuoteSelector",
+            "oa:exact": "満二十歳",
+            "oa:prefix": "二項の規定により一時保護が行われた児童については",
+            "oa:suffix": "に達するまでの間、第三十一条第四項の規定による措"
+          },
+          {
+            "@type": "oa:TextPositionSelector",
+            "oa:start": 48,
+            "oa:end": 52
+          }
+        ]
+      }
+    },
+    {
+      "@id": "https://driedsandwich.github.io/jp-law-ages/2027-01-01/law/322AC0000000164#a33-p19-n1",
+      "@type": [
+        "ns:AgeCondition",
+        "oa:Annotation"
+      ],
+      "schema:isPartOf": {
+        "@id": "https://driedsandwich.github.io/jp-law-ages/2027-01-01/law/322AC0000000164#legislation"
+      },
+      "schema:identifier": 170,
+      "schema:position": 1,
+      "ns:article": "33",
+      "ns:paragraph": "19",
+      "ns:inTable": false,
+      "ns:years": 20,
+      "ns:months": 0,
+      "ns:fullAge": true,
+      "ns:relation": {
+        "@id": "https://driedsandwich.github.io/jp-law-ages/ns#lessThan"
+      },
+      "ns:exceptionInSentence": false,
+      "ns:aiWho": "児童以外の者",
+      "ns:aiFor": "一時保護を行うことができる保護延長者の要件",
+      "ns:checked": "agreed",
+      "ns:apiElement": "MainProvision-Article_33-Paragraph_19",
+      "ns:sourceAnchor": "Mp-Ch_2-Se_6-At_33-Pr_19",
+      "dcterms:source": {
+        "@id": "https://laws.e-gov.go.jp/law/322AC0000000164/20261225_506AC0000000069#Mp-Ch_2-Se_6-At_33-Pr_19"
+      },
+      "prov:wasDerivedFrom": {
+        "@id": "https://laws.e-gov.go.jp/api/2/law_data/322AC0000000164_20261225_506AC0000000069?elm=MainProvision-Article_33-Paragraph_19"
+      },
+      "schema:duration": {
+        "@value": "P20Y",
+        "@type": "xsd:duration"
+      },
+      "oa:hasTarget": {
+        "@type": "oa:SpecificResource",
+        "oa:hasSource": {
+          "@type": "schema:CreativeWork",
+          "schema:text": {
+            "@value": "児童相談所長は、特に必要があると認めるときは、第十七項各号に掲げる措置を採るに至るまで、保護延長者（児童以外の満二十歳に満たない者のうち、第三十一条第二項から第四項までの規定による措置が採られているものをいう。以下この条において同じ。）の安全を迅速に確保し適切な保護を図るため、又は保護延長者の心身の状況、その置かれている環境その他の状況を把握するため、保護延長者の一時保護を行い、又は登録一時保護委託者等に委託して、当該一時保護を行わせることができる。",
+            "@language": "ja"
+          },
+          "dcterms:source": {
+            "@id": "https://laws.e-gov.go.jp/law/322AC0000000164/20261225_506AC0000000069#Mp-Ch_2-Se_6-At_33-Pr_19"
+          }
+        },
+        "oa:hasSelector": [
+          {
+            "@type": "oa:TextQuoteSelector",
+            "oa:exact": "満二十歳",
+            "oa:prefix": "げる措置を採るに至るまで、保護延長者（児童以外の",
+            "oa:suffix": "に満たない者のうち、第三十一条第二項から第四項ま"
+          },
+          {
+            "@type": "oa:TextPositionSelector",
+            "oa:start": 55,
+            "oa:end": 59
+          }
+        ]
+      }
+    },
+    {
+      "@id": "https://driedsandwich.github.io/jp-law-ages/2027-01-01/law/322AC0000000164#a33_6-p4-n1",
+      "@type": [
+        "ns:AgeCondition",
+        "oa:Annotation"
+      ],
+      "schema:isPartOf": {
+        "@id": "https://driedsandwich.github.io/jp-law-ages/2027-01-01/law/322AC0000000164#legislation"
+      },
+      "schema:identifier": 171,
+      "schema:position": 1,
+      "ns:article": "33_6",
+      "ns:paragraph": "4",
+      "ns:inTable": false,
+      "ns:years": 20,
+      "ns:months": 0,
+      "ns:fullAge": true,
+      "ns:relation": {
+        "@id": "https://driedsandwich.github.io/jp-law-ages/ns#lessThan"
+      },
+      "ns:exceptionInSentence": false,
+      "ns:aiWho": "義務教育終了児童等",
+      "ns:aiFor": "児童自立生活援助の実施の申込みを勧奨する対象",
+      "ns:checked": "agreed",
+      "ns:apiElement": "MainProvision-Article_33_6-Paragraph_4",
+      "ns:sourceAnchor": "Mp-Ch_2-Se_6-At_33_6-Pr_4",
+      "dcterms:source": {
+        "@id": "https://laws.e-gov.go.jp/law/322AC0000000164/20261225_506AC0000000069#Mp-Ch_2-Se_6-At_33_6-Pr_4"
+      },
+      "prov:wasDerivedFrom": {
+        "@id": "https://laws.e-gov.go.jp/api/2/law_data/322AC0000000164_20261225_506AC0000000069?elm=MainProvision-Article_33_6-Paragraph_4"
+      },
+      "schema:duration": {
+        "@value": "P20Y",
+        "@type": "xsd:duration"
+      },
+      "oa:hasTarget": {
+        "@type": "oa:SpecificResource",
+        "oa:hasSource": {
+          "@type": "schema:CreativeWork",
+          "schema:text": {
+            "@value": "都道府県は、第二十五条の七第一項第三号若しくは第二項第四号、第二十五条の八第四号若しくは第二十六条第一項第六号の規定による報告を受けた児童又は第三十三条第十七項第二号の規定による報告を受けた満二十歳未満義務教育終了児童等について、必要があると認めるときは、これらの者に対し、児童自立生活援助の実施の申込みを勧奨しなければならない。",
+            "@language": "ja"
+          },
+          "dcterms:source": {
+            "@id": "https://laws.e-gov.go.jp/law/322AC0000000164/20261225_506AC0000000069#Mp-Ch_2-Se_6-At_33_6-Pr_4"
+          }
+        },
+        "oa:hasSelector": [
+          {
+            "@type": "oa:TextQuoteSelector",
+            "oa:exact": "満二十歳",
+            "oa:prefix": "第三十三条第十七項第二号の規定による報告を受けた",
+            "oa:suffix": "未満義務教育終了児童等について、必要があると認め"
+          },
+          {
+            "@type": "oa:TextPositionSelector",
+            "oa:start": 95,
+            "oa:end": 99
+          }
+        ]
+      }
+    },
+    {
+      "@id": "https://driedsandwich.github.io/jp-law-ages/2027-01-01/law/322AC0000000164#a33_6_3-p1-n1",
+      "@type": [
+        "ns:AgeCondition",
+        "oa:Annotation"
+      ],
+      "schema:isPartOf": {
+        "@id": "https://driedsandwich.github.io/jp-law-ages/2027-01-01/law/322AC0000000164#legislation"
+      },
+      "schema:identifier": 172,
+      "schema:position": 1,
+      "ns:article": "33_6_3",
+      "ns:paragraph": "1",
+      "ns:inTable": false,
+      "ns:years": 20,
+      "ns:months": 0,
+      "ns:fullAge": true,
+      "ns:relation": {
+        "@id": "https://driedsandwich.github.io/jp-law-ages/ns#lessThan"
+      },
+      "ns:exceptionInSentence": false,
+      "ns:aiWho": "義務教育終了児童等",
+      "ns:aiFor": "社会的養護自立支援拠点事業の利用を勧奨する対象",
+      "ns:checked": "agreed",
+      "ns:apiElement": "MainProvision-Article_33_6_3-Paragraph_1",
+      "ns:sourceAnchor": "Mp-Ch_2-Se_6-At_33_6_3-Pr_1",
+      "dcterms:source": {
+        "@id": "https://laws.e-gov.go.jp/law/322AC0000000164/20261225_506AC0000000069#Mp-Ch_2-Se_6-At_33_6_3-Pr_1"
+      },
+      "prov:wasDerivedFrom": {
+        "@id": "https://laws.e-gov.go.jp/api/2/law_data/322AC0000000164_20261225_506AC0000000069?elm=MainProvision-Article_33_6_3-Paragraph_1"
+      },
+      "schema:duration": {
+        "@value": "P20Y",
+        "@type": "xsd:duration"
+      },
+      "oa:hasTarget": {
+        "@type": "oa:SpecificResource",
+        "oa:hasSource": {
+          "@type": "schema:CreativeWork",
+          "schema:text": {
+            "@value": "社会的養護自立支援拠点事業を行う都道府県は、第二十五条の七第一項第三号若しくは第二項第四号、第二十五条の八第四号若しくは第二十六条第一項第六号の規定による報告を受けた児童又は第三十三条第十七項第二号の規定による報告を受けた満二十歳未満義務教育終了児童等について、必要があると認めるときは、これらの者に対し、社会的養護自立支援拠点事業の利用を勧奨しなければならない。",
+            "@language": "ja"
+          },
+          "dcterms:source": {
+            "@id": "https://laws.e-gov.go.jp/law/322AC0000000164/20261225_506AC0000000069#Mp-Ch_2-Se_6-At_33_6_3-Pr_1"
+          }
+        },
+        "oa:hasSelector": [
+          {
+            "@type": "oa:TextQuoteSelector",
+            "oa:exact": "満二十歳",
+            "oa:prefix": "第三十三条第十七項第二号の規定による報告を受けた",
+            "oa:suffix": "未満義務教育終了児童等について、必要があると認め"
+          },
+          {
+            "@type": "oa:TextPositionSelector",
+            "oa:start": 111,
+            "oa:end": 115
+          }
+        ]
+      }
+    },
+    {
+      "@id": "https://driedsandwich.github.io/jp-law-ages/2027-01-01/law/322AC0000000164#a34-p1-i3-n1",
+      "@type": [
+        "ns:AgeCondition",
+        "oa:Annotation"
+      ],
+      "schema:isPartOf": {
+        "@id": "https://driedsandwich.github.io/jp-law-ages/2027-01-01/law/322AC0000000164#legislation"
+      },
+      "schema:identifier": 173,
+      "schema:position": 1,
+      "ns:article": "34",
+      "ns:paragraph": "1",
+      "ns:item": "3",
+      "ns:inTable": false,
+      "ns:years": 15,
+      "ns:months": 0,
+      "ns:fullAge": true,
+      "ns:relation": {
+        "@id": "https://driedsandwich.github.io/jp-law-ages/ns#lessThan"
+      },
+      "ns:exceptionInSentence": false,
+      "ns:aiWho": "児童",
+      "ns:aiFor": "公衆の娯楽のためにかるわざ又は曲馬をさせる対象",
+      "ns:checked": "agreed",
+      "ns:apiElement": "MainProvision-Article_34-Paragraph_1-Item_3",
+      "ns:sourceAnchor": "Mp-Ch_2-Se_10-At_34-Pr_1-It_3",
+      "dcterms:source": {
+        "@id": "https://laws.e-gov.go.jp/law/322AC0000000164/20261225_506AC0000000069#Mp-Ch_2-Se_10-At_34-Pr_1-It_3"
+      },
+      "prov:wasDerivedFrom": {
+        "@id": "https://laws.e-gov.go.jp/api/2/law_data/322AC0000000164_20261225_506AC0000000069?elm=MainProvision-Article_34-Paragraph_1-Item_3"
+      },
+      "schema:duration": {
+        "@value": "P15Y",
+        "@type": "xsd:duration"
+      },
+      "oa:hasTarget": {
+        "@type": "oa:SpecificResource",
+        "oa:hasSource": {
+          "@type": "schema:CreativeWork",
+          "schema:text": {
+            "@value": "公衆の娯楽を目的として、満十五歳に満たない児童にかるわざ又は曲馬をさせる行為",
+            "@language": "ja"
+          },
+          "dcterms:source": {
+            "@id": "https://laws.e-gov.go.jp/law/322AC0000000164/20261225_506AC0000000069#Mp-Ch_2-Se_10-At_34-Pr_1-It_3"
+          }
+        },
+        "oa:hasSelector": [
+          {
+            "@type": "oa:TextQuoteSelector",
+            "oa:exact": "満十五歳",
+            "oa:prefix": "公衆の娯楽を目的として、",
+            "oa:suffix": "に満たない児童にかるわざ又は曲馬をさせる行為"
+          },
+          {
+            "@type": "oa:TextPositionSelector",
+            "oa:start": 12,
+            "oa:end": 16
+          }
+        ]
+      }
+    },
+    {
+      "@id": "https://driedsandwich.github.io/jp-law-ages/2027-01-01/law/322AC0000000164#a34-p1-i4-n1",
+      "@type": [
+        "ns:AgeCondition",
+        "oa:Annotation"
+      ],
+      "schema:isPartOf": {
+        "@id": "https://driedsandwich.github.io/jp-law-ages/2027-01-01/law/322AC0000000164#legislation"
+      },
+      "schema:identifier": 174,
+      "schema:position": 1,
+      "ns:article": "34",
+      "ns:paragraph": "1",
+      "ns:item": "4",
+      "ns:inTable": false,
+      "ns:years": 15,
+      "ns:months": 0,
+      "ns:fullAge": true,
+      "ns:relation": {
+        "@id": "https://driedsandwich.github.io/jp-law-ages/ns#lessThan"
+      },
+      "ns:exceptionInSentence": false,
+      "ns:aiWho": "児童",
+      "ns:aiFor": "戸々や道路等で歌謡、遊芸等を業務としてさせる対象",
+      "ns:checked": "agreed",
+      "ns:apiElement": "MainProvision-Article_34-Paragraph_1-Item_4",
+      "ns:sourceAnchor": "Mp-Ch_2-Se_10-At_34-Pr_1-It_4",
+      "dcterms:source": {
+        "@id": "https://laws.e-gov.go.jp/law/322AC0000000164/20261225_506AC0000000069#Mp-Ch_2-Se_10-At_34-Pr_1-It_4"
+      },
+      "prov:wasDerivedFrom": {
+        "@id": "https://laws.e-gov.go.jp/api/2/law_data/322AC0000000164_20261225_506AC0000000069?elm=MainProvision-Article_34-Paragraph_1-Item_4"
+      },
+      "schema:duration": {
+        "@value": "P15Y",
+        "@type": "xsd:duration"
+      },
+      "oa:hasTarget": {
+        "@type": "oa:SpecificResource",
+        "oa:hasSource": {
+          "@type": "schema:CreativeWork",
+          "schema:text": {
+            "@value": "満十五歳に満たない児童に戸々について、又は道路その他これに準ずる場所で歌謡、遊芸その他の演技を業務としてさせる行為",
+            "@language": "ja"
+          },
+          "dcterms:source": {
+            "@id": "https://laws.e-gov.go.jp/law/322AC0000000164/20261225_506AC0000000069#Mp-Ch_2-Se_10-At_34-Pr_1-It_4"
+          }
+        },
+        "oa:hasSelector": [
+          {
+            "@type": "oa:TextQuoteSelector",
+            "oa:exact": "満十五歳",
+            "oa:suffix": "に満たない児童に戸々について、又は道路その他これ"
+          },
+          {
+            "@type": "oa:TextPositionSelector",
+            "oa:start": 0,
+            "oa:end": 4
+          }
+        ]
+      }
+    },
+    {
+      "@id": "https://driedsandwich.github.io/jp-law-ages/2027-01-01/law/322AC0000000164#a34-p1-i4_3-n1",
+      "@type": [
+        "ns:AgeCondition",
+        "oa:Annotation"
+      ],
+      "schema:isPartOf": {
+        "@id": "https://driedsandwich.github.io/jp-law-ages/2027-01-01/law/322AC0000000164#legislation"
+      },
+      "schema:identifier": 175,
+      "schema:position": 1,
+      "ns:article": "34",
+      "ns:paragraph": "1",
+      "ns:item": "4_3",
+      "ns:inTable": false,
+      "ns:years": 15,
+      "ns:months": 0,
+      "ns:fullAge": true,
+      "ns:relation": {
+        "@id": "https://driedsandwich.github.io/jp-law-ages/ns#lessThan"
+      },
+      "ns:exceptionInSentence": false,
+      "ns:aiWho": "児童",
+      "ns:aiFor": "業務のために指定の営業を営む場所に立ち入らせる対象",
+      "ns:checked": "agreed",
+      "ns:apiElement": "MainProvision-Article_34-Paragraph_1-Item_4_3",
+      "ns:sourceAnchor": "Mp-Ch_2-Se_10-At_34-Pr_1-It_4_3",
+      "dcterms:source": {
+        "@id": "https://laws.e-gov.go.jp/law/322AC0000000164/20261225_506AC0000000069#Mp-Ch_2-Se_10-At_34-Pr_1-It_4_3"
+      },
+      "prov:wasDerivedFrom": {
+        "@id": "https://laws.e-gov.go.jp/api/2/law_data/322AC0000000164_20261225_506AC0000000069?elm=MainProvision-Article_34-Paragraph_1-Item_4_3"
+      },
+      "schema:duration": {
+        "@value": "P15Y",
+        "@type": "xsd:duration"
+      },
+      "oa:hasTarget": {
+        "@type": "oa:SpecificResource",
+        "oa:hasSource": {
+          "@type": "schema:CreativeWork",
+          "schema:text": {
+            "@value": "戸々について、又は道路その他これに準ずる場所で物品の販売、配布、展示若しくは拾集又は役務の提供を業務として行う満十五歳に満たない児童を、当該業務を行うために、風俗営業等の規制及び業務の適正化等に関する法律（昭和二十三年法律第百二十二号）第二条第四項の接待飲食等営業、同条第六項の店舗型性風俗特殊営業及び同条第九項の店舗型電話異性紹介営業に該当する営業を営む場所に立ち入らせる行為",
+            "@language": "ja"
+          },
+          "dcterms:source": {
+            "@id": "https://laws.e-gov.go.jp/law/322AC0000000164/20261225_506AC0000000069#Mp-Ch_2-Se_10-At_34-Pr_1-It_4_3"
+          }
+        },
+        "oa:hasSelector": [
+          {
+            "@type": "oa:TextQuoteSelector",
+            "oa:exact": "満十五歳",
+            "oa:prefix": "、展示若しくは拾集又は役務の提供を業務として行う",
+            "oa:suffix": "に満たない児童を、当該業務を行うために、風俗営業"
+          },
+          {
+            "@type": "oa:TextPositionSelector",
+            "oa:start": 55,
+            "oa:end": 59
+          }
+        ]
+      }
+    },
+    {
+      "@id": "https://driedsandwich.github.io/jp-law-ages/2027-01-01/law/322AC0000000164#a34-p1-i5-n1",
+      "@type": [
+        "ns:AgeCondition",
+        "oa:Annotation"
+      ],
+      "schema:isPartOf": {
+        "@id": "https://driedsandwich.github.io/jp-law-ages/2027-01-01/law/322AC0000000164#legislation"
+      },
+      "schema:identifier": 176,
+      "schema:position": 1,
+      "ns:article": "34",
+      "ns:paragraph": "1",
+      "ns:item": "5",
+      "ns:inTable": false,
+      "ns:years": 15,
+      "ns:months": 0,
+      "ns:fullAge": true,
+      "ns:relation": {
+        "@id": "https://driedsandwich.github.io/jp-law-ages/ns#lessThan"
+      },
+      "ns:exceptionInSentence": false,
+      "ns:aiWho": "児童",
+      "ns:aiFor": "酒席に侍する行為を業務としてさせる対象",
+      "ns:checked": "agreed",
+      "ns:apiElement": "MainProvision-Article_34-Paragraph_1-Item_5",
+      "ns:sourceAnchor": "Mp-Ch_2-Se_10-At_34-Pr_1-It_5",
+      "dcterms:source": {
+        "@id": "https://laws.e-gov.go.jp/law/322AC0000000164/20261225_506AC0000000069#Mp-Ch_2-Se_10-At_34-Pr_1-It_5"
+      },
+      "prov:wasDerivedFrom": {
+        "@id": "https://laws.e-gov.go.jp/api/2/law_data/322AC0000000164_20261225_506AC0000000069?elm=MainProvision-Article_34-Paragraph_1-Item_5"
+      },
+      "schema:duration": {
+        "@value": "P15Y",
+        "@type": "xsd:duration"
+      },
+      "oa:hasTarget": {
+        "@type": "oa:SpecificResource",
+        "oa:hasSource": {
+          "@type": "schema:CreativeWork",
+          "schema:text": {
+            "@value": "満十五歳に満たない児童に酒席に侍する行為を業務としてさせる行為",
+            "@language": "ja"
+          },
+          "dcterms:source": {
+            "@id": "https://laws.e-gov.go.jp/law/322AC0000000164/20261225_506AC0000000069#Mp-Ch_2-Se_10-At_34-Pr_1-It_5"
+          }
+        },
+        "oa:hasSelector": [
+          {
+            "@type": "oa:TextQuoteSelector",
+            "oa:exact": "満十五歳",
+            "oa:suffix": "に満たない児童に酒席に侍する行為を業務としてさせ"
+          },
+          {
+            "@type": "oa:TextPositionSelector",
+            "oa:start": 0,
+            "oa:end": 4
+          }
+        ]
+      }
+    },
+    {
+      "@id": "https://driedsandwich.github.io/jp-law-ages/2027-01-01/law/322AC0000000164#a39_2-p1-n1",
+      "@type": [
+        "ns:AgeCondition",
+        "oa:Annotation"
+      ],
+      "schema:isPartOf": {
+        "@id": "https://driedsandwich.github.io/jp-law-ages/2027-01-01/law/322AC0000000164#legislation"
+      },
+      "schema:identifier": 180,
+      "schema:position": 1,
+      "ns:article": "39_2",
+      "ns:paragraph": "1",
+      "ns:inTable": false,
+      "ns:years": 3,
+      "ns:months": 0,
+      "ns:fullAge": true,
+      "ns:relation": {
+        "@id": "https://driedsandwich.github.io/jp-law-ages/ns#atLeast"
+      },
+      "ns:exceptionInSentence": false,
+      "ns:aiWho": "幼児",
+      "ns:aiFor": "幼保連携型認定こども園で教育を受ける対象",
+      "ns:checked": "agreed",
+      "ns:apiElement": "MainProvision-Article_39_2-Paragraph_1",
+      "ns:sourceAnchor": "Mp-Ch_3-At_39_2-Pr_1",
+      "dcterms:source": {
+        "@id": "https://laws.e-gov.go.jp/law/322AC0000000164/20261225_506AC0000000069#Mp-Ch_3-At_39_2-Pr_1"
+      },
+      "prov:wasDerivedFrom": {
+        "@id": "https://laws.e-gov.go.jp/api/2/law_data/322AC0000000164_20261225_506AC0000000069?elm=MainProvision-Article_39_2-Paragraph_1"
+      },
+      "schema:duration": {
+        "@value": "P3Y",
+        "@type": "xsd:duration"
+      },
+      "oa:hasTarget": {
+        "@type": "oa:SpecificResource",
+        "oa:hasSource": {
+          "@type": "schema:CreativeWork",
+          "schema:text": {
+            "@value": "幼保連携型認定こども園は、義務教育及びその後の教育の基礎を培うものとしての満三歳以上の幼児に対する教育（教育基本法（平成十八年法律第百二十号）第六条第一項に規定する法律に定める学校において行われる教育をいう。）及び保育を必要とする乳児・幼児に対する保育を一体的に行い、これらの乳児又は幼児の健やかな成長が図られるよう適当な環境を与えて、その心身の発達を助長することを目的とする施設とする。",
+            "@language": "ja"
+          },
+          "dcterms:source": {
+            "@id": "https://laws.e-gov.go.jp/law/322AC0000000164/20261225_506AC0000000069#Mp-Ch_3-At_39_2-Pr_1"
+          }
+        },
+        "oa:hasSelector": [
+          {
+            "@type": "oa:TextQuoteSelector",
+            "oa:exact": "満三歳",
+            "oa:prefix": "義務教育及びその後の教育の基礎を培うものとしての",
+            "oa:suffix": "以上の幼児に対する教育（教育基本法（平成十八年法"
+          },
+          {
+            "@type": "oa:TextPositionSelector",
+            "oa:start": 37,
+            "oa:end": 40
+          }
+        ]
+      }
+    }
+  ]
+}

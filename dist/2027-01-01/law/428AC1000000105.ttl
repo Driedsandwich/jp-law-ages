@@ -1,0 +1,206 @@
+@prefix schema: <https://schema.org/> .
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix dcat: <http://www.w3.org/ns/dcat#> .
+@prefix prov: <http://www.w3.org/ns/prov#> .
+@prefix oa: <http://www.w3.org/ns/oa#> .
+@prefix skos: <http://www.w3.org/2004/02/skos/core#> .
+@prefix eli: <http://data.europa.eu/eli/ontology#> .
+@prefix rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+@prefix sh: <http://www.w3.org/ns/shacl#> .
+@prefix ns: <https://driedsandwich.github.io/jp-law-ages/ns#> .
+
+<https://driedsandwich.github.io/jp-law-ages/2027-01-01/law/428AC1000000105>
+  a schema:WebPage ;
+  dcterms:source <https://laws.e-gov.go.jp/> ;
+  dcterms:license <https://creativecommons.org/licenses/by/4.0/> ;
+  dcterms:rights "出典：e-Gov 法令検索（https://laws.e-gov.go.jp/）の法令データ、公共データ利用規約（第1.0版）。条文から年齢の条件を取り出して加工したのは、この作品の作者です。"@ja, "データは CC BY 4.0（https://creativecommons.org/licenses/by/4.0/）。"@ja, "プログラムは MIT。"@ja ;
+  dcterms:description "法律の本則だけ。附則・別表・政令・省令・「成年」のように歳の字を使わない書き方は入っていない。"@ja ;
+  schema:name "義務教育の段階における普通教育に相当する教育の機会の確保等に関する法律"@ja ;
+  schema:mainEntity <https://driedsandwich.github.io/jp-law-ages/2027-01-01/law/428AC1000000105#legislation> .
+
+<https://driedsandwich.github.io/jp-law-ages/2027-01-01/law/428AC1000000105#legislation>
+  a schema:Legislation ;
+  schema:legislationIdentifier "428AC1000000105" ;
+  schema:url <https://driedsandwich.github.io/jp-law-ages/2027-01-01/law/428AC1000000105> ;
+  schema:name "義務教育の段階における普通教育に相当する教育の機会の確保等に関する法律"@ja ;
+  schema:identifier "平成二十八年法律第百五号" ;
+  schema:version "428AC1000000105_20230401_504AC0000000076" ;
+  eli:first_date_entry_in_force "2023-04-01"^^xsd:date .
+
+<https://driedsandwich.github.io/jp-law-ages/2027-01-01/law/428AC1000000105.json>
+  a dcat:Distribution ;
+  dcterms:source <https://laws.e-gov.go.jp/> ;
+  dcterms:license <https://creativecommons.org/licenses/by/4.0/> ;
+  dcterms:rights "出典：e-Gov 法令検索（https://laws.e-gov.go.jp/）の法令データ、公共データ利用規約（第1.0版）。条文から年齢の条件を取り出して加工したのは、この作品の作者です。"@ja, "データは CC BY 4.0（https://creativecommons.org/licenses/by/4.0/）。"@ja, "プログラムは MIT。"@ja ;
+  dcterms:description "法律の本則だけ。附則・別表・政令・省令・「成年」のように歳の字を使わない書き方は入っていない。"@ja ;
+  dcterms:title "JSON"@ja ;
+  dcat:downloadURL <https://driedsandwich.github.io/jp-law-ages/2027-01-01/law/428AC1000000105.json> ;
+  dcat:mediaType <https://www.iana.org/assignments/media-types/application/json> .
+
+<https://driedsandwich.github.io/jp-law-ages/2027-01-01/law/428AC1000000105.jsonld>
+  a dcat:Distribution ;
+  dcterms:source <https://laws.e-gov.go.jp/> ;
+  dcterms:license <https://creativecommons.org/licenses/by/4.0/> ;
+  dcterms:rights "出典：e-Gov 法令検索（https://laws.e-gov.go.jp/）の法令データ、公共データ利用規約（第1.0版）。条文から年齢の条件を取り出して加工したのは、この作品の作者です。"@ja, "データは CC BY 4.0（https://creativecommons.org/licenses/by/4.0/）。"@ja, "プログラムは MIT。"@ja ;
+  dcterms:description "法律の本則だけ。附則・別表・政令・省令・「成年」のように歳の字を使わない書き方は入っていない。"@ja ;
+  dcterms:title "JSON-LD"@ja ;
+  dcat:downloadURL <https://driedsandwich.github.io/jp-law-ages/2027-01-01/law/428AC1000000105.jsonld> ;
+  dcat:mediaType <https://www.iana.org/assignments/media-types/application/ld+json> .
+
+<https://driedsandwich.github.io/jp-law-ages/2027-01-01/law/428AC1000000105.ttl>
+  a dcat:Distribution ;
+  dcterms:source <https://laws.e-gov.go.jp/> ;
+  dcterms:license <https://creativecommons.org/licenses/by/4.0/> ;
+  dcterms:rights "出典：e-Gov 法令検索（https://laws.e-gov.go.jp/）の法令データ、公共データ利用規約（第1.0版）。条文から年齢の条件を取り出して加工したのは、この作品の作者です。"@ja, "データは CC BY 4.0（https://creativecommons.org/licenses/by/4.0/）。"@ja, "プログラムは MIT。"@ja ;
+  dcterms:description "法律の本則だけ。附則・別表・政令・省令・「成年」のように歳の字を使わない書き方は入っていない。"@ja ;
+  dcterms:title "Turtle"@ja ;
+  dcat:downloadURL <https://driedsandwich.github.io/jp-law-ages/2027-01-01/law/428AC1000000105.ttl> ;
+  dcat:mediaType <https://www.iana.org/assignments/media-types/text/turtle> .
+
+<https://driedsandwich.github.io/jp-law-ages/ns#relations>
+  a skos:ConceptScheme ;
+  skos:prefLabel "比べ方"@ja ;
+  skos:definition "比べ方は条文の文言の型による分類です。誕生日の前日に年齢に達するかなど、法的な当てはめはしていません。"@ja .
+
+<https://driedsandwich.github.io/jp-law-ages/ns#lessThan>
+  a skos:Concept ;
+  skos:prefLabel "未満・満たない"@ja ;
+  skos:notation "lessThan" ;
+  skos:inScheme <https://driedsandwich.github.io/jp-law-ages/ns#relations> .
+
+<https://driedsandwich.github.io/jp-law-ages/ns#atLeast>
+  a skos:Concept ;
+  skos:prefLabel "以上"@ja ;
+  skos:notation "atLeast" ;
+  skos:inScheme <https://driedsandwich.github.io/jp-law-ages/ns#relations> .
+
+<https://driedsandwich.github.io/jp-law-ages/ns#reached>
+  a skos:Concept ;
+  skos:prefLabel "達した・達するまで"@ja ;
+  skos:notation "reached" ;
+  skos:inScheme <https://driedsandwich.github.io/jp-law-ages/ns#relations> .
+
+<https://driedsandwich.github.io/jp-law-ages/ns#fiscalYearEndAfterReaching>
+  a skos:Concept ;
+  skos:prefLabel "達した日より後の最初の三月三十一日まで"@ja ;
+  skos:notation "fiscalYearEndAfterReaching" ;
+  skos:inScheme <https://driedsandwich.github.io/jp-law-ages/ns#relations> .
+
+<https://driedsandwich.github.io/jp-law-ages/ns#turning>
+  a skos:Concept ;
+  skos:prefLabel "その年のうちに達する"@ja ;
+  skos:notation "turning" ;
+  skos:inScheme <https://driedsandwich.github.io/jp-law-ages/ns#relations> .
+
+<https://driedsandwich.github.io/jp-law-ages/ns#atMost>
+  a skos:Concept ;
+  skos:prefLabel "以下"@ja ;
+  skos:notation "atMost" ;
+  skos:inScheme <https://driedsandwich.github.io/jp-law-ages/ns#relations> .
+
+<https://driedsandwich.github.io/jp-law-ages/ns#exact>
+  a skos:Concept ;
+  skos:prefLabel "ちょうど"@ja ;
+  skos:notation "exact" ;
+  skos:inScheme <https://driedsandwich.github.io/jp-law-ages/ns#relations> .
+
+<https://driedsandwich.github.io/jp-law-ages/ns#moreThan>
+  a skos:Concept ;
+  skos:prefLabel "超える"@ja ;
+  skos:notation "moreThan" ;
+  skos:inScheme <https://driedsandwich.github.io/jp-law-ages/ns#relations> .
+
+<https://driedsandwich.github.io/jp-law-ages/ns#upTo>
+  a skos:Concept ;
+  skos:prefLabel "まで"@ja ;
+  skos:notation "upTo" ;
+  skos:inScheme <https://driedsandwich.github.io/jp-law-ages/ns#relations> .
+
+<https://driedsandwich.github.io/jp-law-ages/ns#unclassified>
+  a skos:Concept ;
+  skos:prefLabel "決められない"@ja ;
+  skos:notation "unclassified" ;
+  skos:inScheme <https://driedsandwich.github.io/jp-law-ages/ns#relations> .
+
+<https://driedsandwich.github.io/jp-law-ages/2027-01-01/law/428AC1000000105#a14-p1-n1>
+  a ns:AgeCondition, oa:Annotation ;
+  schema:isPartOf <https://driedsandwich.github.io/jp-law-ages/2027-01-01/law/428AC1000000105#legislation> ;
+  schema:identifier 2609 ;
+  schema:position 1 ;
+  ns:article "14" ;
+  ns:paragraph "1" ;
+  ns:inTable false ;
+  ns:years 6 ;
+  ns:months 0 ;
+  ns:fullAge true ;
+  ns:relation <https://driedsandwich.github.io/jp-law-ages/ns#reached> ;
+  ns:exceptionInSentence false ;
+  ns:aiWho "その者" ;
+  ns:aiFor "学齢期の始期を定める基準日" ;
+  ns:checked "agreed" ;
+  ns:apiElement "MainProvision-Article_14-Paragraph_1" ;
+  ns:sourceAnchor "Mp-Ch_4-At_14-Pr_1" ;
+  dcterms:source <https://laws.e-gov.go.jp/law/428AC1000000105/20230401_504AC0000000076#Mp-Ch_4-At_14-Pr_1> ;
+  prov:wasDerivedFrom <https://laws.e-gov.go.jp/api/2/law_data/428AC1000000105_20230401_504AC0000000076?elm=MainProvision-Article_14-Paragraph_1> ;
+  schema:duration "P6Y"^^xsd:duration ;
+  oa:hasTarget [
+    a oa:SpecificResource ;
+    oa:hasSource [
+      a schema:CreativeWork ;
+      schema:text "地方公共団体は、学齢期を経過した者（その者の満六歳に達した日の翌日以後における最初の学年の初めから満十五歳に達した日の属する学年の終わりまでの期間を経過した者をいう。次条第二項第三号において同じ。）であって学校における就学の機会が提供されなかったもののうちにその機会の提供を希望する者が多く存在することを踏まえ、夜間その他特別な時間において授業を行う学校における就学の機会の提供その他の必要な措置を講ずるものとする。"@ja ;
+      dcterms:source <https://laws.e-gov.go.jp/law/428AC1000000105/20230401_504AC0000000076#Mp-Ch_4-At_14-Pr_1>
+    ] ;
+    oa:hasSelector [
+      a oa:TextQuoteSelector ;
+      oa:exact "満六歳" ;
+      oa:prefix "地方公共団体は、学齢期を経過した者（その者の" ;
+      oa:suffix "に達した日の翌日以後における最初の学年の初めから"
+    ], [
+      a oa:TextPositionSelector ;
+      oa:start 22 ;
+      oa:end 25
+    ]
+  ] .
+
+<https://driedsandwich.github.io/jp-law-ages/2027-01-01/law/428AC1000000105#a14-p1-n2>
+  a ns:AgeCondition, oa:Annotation ;
+  schema:isPartOf <https://driedsandwich.github.io/jp-law-ages/2027-01-01/law/428AC1000000105#legislation> ;
+  schema:identifier 2610 ;
+  schema:position 2 ;
+  ns:article "14" ;
+  ns:paragraph "1" ;
+  ns:inTable false ;
+  ns:years 15 ;
+  ns:months 0 ;
+  ns:fullAge true ;
+  ns:relation <https://driedsandwich.github.io/jp-law-ages/ns#fiscalYearEndAfterReaching> ;
+  ns:exceptionInSentence false ;
+  ns:aiWho "その者" ;
+  ns:aiFor "学齢期の終期" ;
+  ns:checked "agreed" ;
+  ns:apiElement "MainProvision-Article_14-Paragraph_1" ;
+  ns:sourceAnchor "Mp-Ch_4-At_14-Pr_1" ;
+  dcterms:source <https://laws.e-gov.go.jp/law/428AC1000000105/20230401_504AC0000000076#Mp-Ch_4-At_14-Pr_1> ;
+  prov:wasDerivedFrom <https://laws.e-gov.go.jp/api/2/law_data/428AC1000000105_20230401_504AC0000000076?elm=MainProvision-Article_14-Paragraph_1> ;
+  schema:duration "P15Y"^^xsd:duration ;
+  oa:hasTarget [
+    a oa:SpecificResource ;
+    oa:hasSource [
+      a schema:CreativeWork ;
+      schema:text "地方公共団体は、学齢期を経過した者（その者の満六歳に達した日の翌日以後における最初の学年の初めから満十五歳に達した日の属する学年の終わりまでの期間を経過した者をいう。次条第二項第三号において同じ。）であって学校における就学の機会が提供されなかったもののうちにその機会の提供を希望する者が多く存在することを踏まえ、夜間その他特別な時間において授業を行う学校における就学の機会の提供その他の必要な措置を講ずるものとする。"@ja ;
+      dcterms:source <https://laws.e-gov.go.jp/law/428AC1000000105/20230401_504AC0000000076#Mp-Ch_4-At_14-Pr_1>
+    ] ;
+    oa:hasSelector [
+      a oa:TextQuoteSelector ;
+      oa:exact "満十五歳" ;
+      oa:prefix "に達した日の翌日以後における最初の学年の初めから" ;
+      oa:suffix "に達した日の属する学年の終わりまでの期間を経過し"
+    ], [
+      a oa:TextPositionSelector ;
+      oa:start 49 ;
+      oa:end 53
+    ]
+  ] .
+

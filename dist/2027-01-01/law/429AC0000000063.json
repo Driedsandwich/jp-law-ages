@@ -1,0 +1,55 @@
+{
+  "metadata": {
+    "reference_date": "2027-01-01",
+    "attribution": "出典：e-Gov 法令検索（https://laws.e-gov.go.jp/）の法令データ、公共データ利用規約（第1.0版）。条文から年齢の条件を取り出して加工したのは、この作品の作者です。",
+    "source_site": "https://laws.e-gov.go.jp/",
+    "data_license": "https://creativecommons.org/licenses/by/4.0/",
+    "data_notice": "データは CC BY 4.0（https://creativecommons.org/licenses/by/4.0/）。",
+    "scope": "法律の本則だけ。附則・別表・政令・省令・「成年」のように歳の字を使わない書き方は入っていない。",
+    "program_license": "https://opensource.org/license/mit",
+    "program_notice": "プログラムは MIT。"
+  },
+  "law": {
+    "law_id": "429AC0000000063",
+    "law": "天皇の退位等に関する皇室典範特例法",
+    "law_num": "平成二十九年法律第六十三号",
+    "in_force_since": "20190613",
+    "revision": "429AC0000000063_20190613_501AC0000000010",
+    "count": 1,
+    "url": "https://driedsandwich.github.io/jp-law-ages/2027-01-01/law/429AC0000000063"
+  },
+  "conditions": [
+    {
+      "no": 2612,
+      "law_id": "429AC0000000063",
+      "law": "天皇の退位等に関する皇室典範特例法",
+      "law_num": "平成二十九年法律第六十三号",
+      "in_force_since": "20190613",
+      "article": "1",
+      "paragraph": "1",
+      "in_table": false,
+      "age": 57,
+      "months": 0,
+      "age_text": "五十七歳",
+      "full_age": false,
+      "relation": "turning",
+      "start": 245,
+      "end": 249,
+      "sentence": "この法律は、天皇陛下が、昭和六十四年一月七日の御即位以来二十八年を超える長期にわたり、国事行為のほか、全国各地への御訪問、被災地のお見舞いをはじめとする象徴としての公的な御活動に精励してこられた中、八十三歳と御高齢になられ、今後これらの御活動を天皇として自ら続けられることが困難となることを深く案じておられること、これに対し、国民は、御高齢に至るまでこれらの御活動に精励されている天皇陛下を深く敬愛し、この天皇陛下のお気持ちを理解し、これに共感していること、さらに、皇嗣である皇太子殿下は、五十七歳となられ、これまで国事行為の臨時代行等の御公務に長期にわたり精勤されておられることという現下の状況に鑑み、皇室典範（昭和二十二年法律第三号）第四条の規定の特例として、天皇陛下の退位及び皇嗣の即位を実現するとともに、天皇陛下の退位後の地位その他の退位に伴い必要となる事項を定めるものとする。",
+      "role": "condition",
+      "exception_in_sentence": false,
+      "who": "皇嗣である皇太子殿下",
+      "for": "退位及び皇嗣の即位を実現する特例の背景",
+      "checked": "agreed",
+      "source": "https://laws.e-gov.go.jp/law/429AC0000000063/20190613_501AC0000000010#Mp-At_1-Pr_1",
+      "elm": "MainProvision-Article_1-Paragraph_1",
+      "revision": "429AC0000000063_20190613_501AC0000000010",
+      "anchor": "Mp-At_1-Pr_1",
+      "place_order": 2,
+      "fragment": "a1-p1-n2",
+      "uri": "https://driedsandwich.github.io/jp-law-ages/2027-01-01/law/429AC0000000063#a1-p1-n2",
+      "duration": "P57Y",
+      "api_url": "https://laws.e-gov.go.jp/api/2/law_data/429AC0000000063_20190613_501AC0000000010?elm=MainProvision-Article_1-Paragraph_1"
+    }
+  ]
+}

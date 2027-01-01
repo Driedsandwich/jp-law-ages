@@ -1,0 +1,3292 @@
+{
+  "@context": {
+    "schema": "https://schema.org/",
+    "dcterms": "http://purl.org/dc/terms/",
+    "dcat": "http://www.w3.org/ns/dcat#",
+    "prov": "http://www.w3.org/ns/prov#",
+    "oa": "http://www.w3.org/ns/oa#",
+    "skos": "http://www.w3.org/2004/02/skos/core#",
+    "eli": "http://data.europa.eu/eli/ontology#",
+    "rdf": "http://www.w3.org/1999/02/22-rdf-syntax-ns#",
+    "rdfs": "http://www.w3.org/2000/01/rdf-schema#",
+    "xsd": "http://www.w3.org/2001/XMLSchema#",
+    "sh": "http://www.w3.org/ns/shacl#",
+    "ns": "https://driedsandwich.github.io/jp-law-ages/ns#"
+  },
+  "@graph": [
+    {
+      "@id": "https://driedsandwich.github.io/jp-law-ages/2027-01-01/law/423AC0000000107",
+      "@type": "schema:WebPage",
+      "dcterms:source": {
+        "@id": "https://laws.e-gov.go.jp/"
+      },
+      "dcterms:license": {
+        "@id": "https://creativecommons.org/licenses/by/4.0/"
+      },
+      "dcterms:rights": [
+        {
+          "@value": "出典：e-Gov 法令検索（https://laws.e-gov.go.jp/）の法令データ、公共データ利用規約（第1.0版）。条文から年齢の条件を取り出して加工したのは、この作品の作者です。",
+          "@language": "ja"
+        },
+        {
+          "@value": "データは CC BY 4.0（https://creativecommons.org/licenses/by/4.0/）。",
+          "@language": "ja"
+        },
+        {
+          "@value": "プログラムは MIT。",
+          "@language": "ja"
+        }
+      ],
+      "dcterms:description": {
+        "@value": "法律の本則だけ。附則・別表・政令・省令・「成年」のように歳の字を使わない書き方は入っていない。",
+        "@language": "ja"
+      },
+      "schema:name": {
+        "@value": "平成二十三年度における子ども手当の支給等に関する特別措置法",
+        "@language": "ja"
+      },
+      "schema:mainEntity": {
+        "@id": "https://driedsandwich.github.io/jp-law-ages/2027-01-01/law/423AC0000000107#legislation"
+      }
+    },
+    {
+      "@id": "https://driedsandwich.github.io/jp-law-ages/2027-01-01/law/423AC0000000107#legislation",
+      "@type": "schema:Legislation",
+      "schema:legislationIdentifier": "423AC0000000107",
+      "schema:url": {
+        "@id": "https://driedsandwich.github.io/jp-law-ages/2027-01-01/law/423AC0000000107"
+      },
+      "schema:name": {
+        "@value": "平成二十三年度における子ども手当の支給等に関する特別措置法",
+        "@language": "ja"
+      },
+      "schema:identifier": "平成二十三年法律第百七号",
+      "schema:version": "423AC0000000107_20250601_504AC0000000068",
+      "eli:first_date_entry_in_force": {
+        "@value": "2025-06-01",
+        "@type": "xsd:date"
+      }
+    },
+    {
+      "@id": "https://driedsandwich.github.io/jp-law-ages/2027-01-01/law/423AC0000000107.json",
+      "@type": "dcat:Distribution",
+      "dcterms:source": {
+        "@id": "https://laws.e-gov.go.jp/"
+      },
+      "dcterms:license": {
+        "@id": "https://creativecommons.org/licenses/by/4.0/"
+      },
+      "dcterms:rights": [
+        {
+          "@value": "出典：e-Gov 法令検索（https://laws.e-gov.go.jp/）の法令データ、公共データ利用規約（第1.0版）。条文から年齢の条件を取り出して加工したのは、この作品の作者です。",
+          "@language": "ja"
+        },
+        {
+          "@value": "データは CC BY 4.0（https://creativecommons.org/licenses/by/4.0/）。",
+          "@language": "ja"
+        },
+        {
+          "@value": "プログラムは MIT。",
+          "@language": "ja"
+        }
+      ],
+      "dcterms:description": {
+        "@value": "法律の本則だけ。附則・別表・政令・省令・「成年」のように歳の字を使わない書き方は入っていない。",
+        "@language": "ja"
+      },
+      "dcterms:title": {
+        "@value": "JSON",
+        "@language": "ja"
+      },
+      "dcat:downloadURL": {
+        "@id": "https://driedsandwich.github.io/jp-law-ages/2027-01-01/law/423AC0000000107.json"
+      },
+      "dcat:mediaType": {
+        "@id": "https://www.iana.org/assignments/media-types/application/json"
+      }
+    },
+    {
+      "@id": "https://driedsandwich.github.io/jp-law-ages/2027-01-01/law/423AC0000000107.jsonld",
+      "@type": "dcat:Distribution",
+      "dcterms:source": {
+        "@id": "https://laws.e-gov.go.jp/"
+      },
+      "dcterms:license": {
+        "@id": "https://creativecommons.org/licenses/by/4.0/"
+      },
+      "dcterms:rights": [
+        {
+          "@value": "出典：e-Gov 法令検索（https://laws.e-gov.go.jp/）の法令データ、公共データ利用規約（第1.0版）。条文から年齢の条件を取り出して加工したのは、この作品の作者です。",
+          "@language": "ja"
+        },
+        {
+          "@value": "データは CC BY 4.0（https://creativecommons.org/licenses/by/4.0/）。",
+          "@language": "ja"
+        },
+        {
+          "@value": "プログラムは MIT。",
+          "@language": "ja"
+        }
+      ],
+      "dcterms:description": {
+        "@value": "法律の本則だけ。附則・別表・政令・省令・「成年」のように歳の字を使わない書き方は入っていない。",
+        "@language": "ja"
+      },
+      "dcterms:title": {
+        "@value": "JSON-LD",
+        "@language": "ja"
+      },
+      "dcat:downloadURL": {
+        "@id": "https://driedsandwich.github.io/jp-law-ages/2027-01-01/law/423AC0000000107.jsonld"
+      },
+      "dcat:mediaType": {
+        "@id": "https://www.iana.org/assignments/media-types/application/ld+json"
+      }
+    },
+    {
+      "@id": "https://driedsandwich.github.io/jp-law-ages/2027-01-01/law/423AC0000000107.ttl",
+      "@type": "dcat:Distribution",
+      "dcterms:source": {
+        "@id": "https://laws.e-gov.go.jp/"
+      },
+      "dcterms:license": {
+        "@id": "https://creativecommons.org/licenses/by/4.0/"
+      },
+      "dcterms:rights": [
+        {
+          "@value": "出典：e-Gov 法令検索（https://laws.e-gov.go.jp/）の法令データ、公共データ利用規約（第1.0版）。条文から年齢の条件を取り出して加工したのは、この作品の作者です。",
+          "@language": "ja"
+        },
+        {
+          "@value": "データは CC BY 4.0（https://creativecommons.org/licenses/by/4.0/）。",
+          "@language": "ja"
+        },
+        {
+          "@value": "プログラムは MIT。",
+          "@language": "ja"
+        }
+      ],
+      "dcterms:description": {
+        "@value": "法律の本則だけ。附則・別表・政令・省令・「成年」のように歳の字を使わない書き方は入っていない。",
+        "@language": "ja"
+      },
+      "dcterms:title": {
+        "@value": "Turtle",
+        "@language": "ja"
+      },
+      "dcat:downloadURL": {
+        "@id": "https://driedsandwich.github.io/jp-law-ages/2027-01-01/law/423AC0000000107.ttl"
+      },
+      "dcat:mediaType": {
+        "@id": "https://www.iana.org/assignments/media-types/text/turtle"
+      }
+    },
+    {
+      "@id": "https://driedsandwich.github.io/jp-law-ages/ns#relations",
+      "@type": "skos:ConceptScheme",
+      "skos:prefLabel": {
+        "@value": "比べ方",
+        "@language": "ja"
+      },
+      "skos:definition": {
+        "@value": "比べ方は条文の文言の型による分類です。誕生日の前日に年齢に達するかなど、法的な当てはめはしていません。",
+        "@language": "ja"
+      }
+    },
+    {
+      "@id": "https://driedsandwich.github.io/jp-law-ages/ns#lessThan",
+      "@type": "skos:Concept",
+      "skos:prefLabel": {
+        "@value": "未満・満たない",
+        "@language": "ja"
+      },
+      "skos:notation": "lessThan",
+      "skos:inScheme": {
+        "@id": "https://driedsandwich.github.io/jp-law-ages/ns#relations"
+      }
+    },
+    {
+      "@id": "https://driedsandwich.github.io/jp-law-ages/ns#atLeast",
+      "@type": "skos:Concept",
+      "skos:prefLabel": {
+        "@value": "以上",
+        "@language": "ja"
+      },
+      "skos:notation": "atLeast",
+      "skos:inScheme": {
+        "@id": "https://driedsandwich.github.io/jp-law-ages/ns#relations"
+      }
+    },
+    {
+      "@id": "https://driedsandwich.github.io/jp-law-ages/ns#reached",
+      "@type": "skos:Concept",
+      "skos:prefLabel": {
+        "@value": "達した・達するまで",
+        "@language": "ja"
+      },
+      "skos:notation": "reached",
+      "skos:inScheme": {
+        "@id": "https://driedsandwich.github.io/jp-law-ages/ns#relations"
+      }
+    },
+    {
+      "@id": "https://driedsandwich.github.io/jp-law-ages/ns#fiscalYearEndAfterReaching",
+      "@type": "skos:Concept",
+      "skos:prefLabel": {
+        "@value": "達した日より後の最初の三月三十一日まで",
+        "@language": "ja"
+      },
+      "skos:notation": "fiscalYearEndAfterReaching",
+      "skos:inScheme": {
+        "@id": "https://driedsandwich.github.io/jp-law-ages/ns#relations"
+      }
+    },
+    {
+      "@id": "https://driedsandwich.github.io/jp-law-ages/ns#turning",
+      "@type": "skos:Concept",
+      "skos:prefLabel": {
+        "@value": "その年のうちに達する",
+        "@language": "ja"
+      },
+      "skos:notation": "turning",
+      "skos:inScheme": {
+        "@id": "https://driedsandwich.github.io/jp-law-ages/ns#relations"
+      }
+    },
+    {
+      "@id": "https://driedsandwich.github.io/jp-law-ages/ns#atMost",
+      "@type": "skos:Concept",
+      "skos:prefLabel": {
+        "@value": "以下",
+        "@language": "ja"
+      },
+      "skos:notation": "atMost",
+      "skos:inScheme": {
+        "@id": "https://driedsandwich.github.io/jp-law-ages/ns#relations"
+      }
+    },
+    {
+      "@id": "https://driedsandwich.github.io/jp-law-ages/ns#exact",
+      "@type": "skos:Concept",
+      "skos:prefLabel": {
+        "@value": "ちょうど",
+        "@language": "ja"
+      },
+      "skos:notation": "exact",
+      "skos:inScheme": {
+        "@id": "https://driedsandwich.github.io/jp-law-ages/ns#relations"
+      }
+    },
+    {
+      "@id": "https://driedsandwich.github.io/jp-law-ages/ns#moreThan",
+      "@type": "skos:Concept",
+      "skos:prefLabel": {
+        "@value": "超える",
+        "@language": "ja"
+      },
+      "skos:notation": "moreThan",
+      "skos:inScheme": {
+        "@id": "https://driedsandwich.github.io/jp-law-ages/ns#relations"
+      }
+    },
+    {
+      "@id": "https://driedsandwich.github.io/jp-law-ages/ns#upTo",
+      "@type": "skos:Concept",
+      "skos:prefLabel": {
+        "@value": "まで",
+        "@language": "ja"
+      },
+      "skos:notation": "upTo",
+      "skos:inScheme": {
+        "@id": "https://driedsandwich.github.io/jp-law-ages/ns#relations"
+      }
+    },
+    {
+      "@id": "https://driedsandwich.github.io/jp-law-ages/ns#unclassified",
+      "@type": "skos:Concept",
+      "skos:prefLabel": {
+        "@value": "決められない",
+        "@language": "ja"
+      },
+      "skos:notation": "unclassified",
+      "skos:inScheme": {
+        "@id": "https://driedsandwich.github.io/jp-law-ages/ns#relations"
+      }
+    },
+    {
+      "@id": "https://driedsandwich.github.io/jp-law-ages/2027-01-01/law/423AC0000000107#a3-p1-n1",
+      "@type": [
+        "ns:AgeCondition",
+        "oa:Annotation"
+      ],
+      "schema:isPartOf": {
+        "@id": "https://driedsandwich.github.io/jp-law-ages/2027-01-01/law/423AC0000000107#legislation"
+      },
+      "schema:identifier": 2426,
+      "schema:position": 1,
+      "ns:article": "3",
+      "ns:paragraph": "1",
+      "ns:inTable": false,
+      "ns:years": 18,
+      "ns:months": 0,
+      "ns:fullAge": false,
+      "ns:relation": {
+        "@id": "https://driedsandwich.github.io/jp-law-ages/ns#fiscalYearEndAfterReaching"
+      },
+      "ns:exceptionInSentence": false,
+      "ns:aiWho": "者",
+      "ns:aiFor": "この法律における「子ども」の年齢範囲",
+      "ns:checked": "agreed",
+      "ns:apiElement": "MainProvision-Article_3-Paragraph_1",
+      "ns:sourceAnchor": "Mp-Ch_1-At_3-Pr_1",
+      "dcterms:source": {
+        "@id": "https://laws.e-gov.go.jp/law/423AC0000000107/20250601_504AC0000000068#Mp-Ch_1-At_3-Pr_1"
+      },
+      "prov:wasDerivedFrom": {
+        "@id": "https://laws.e-gov.go.jp/api/2/law_data/423AC0000000107_20250601_504AC0000000068?elm=MainProvision-Article_3-Paragraph_1"
+      },
+      "schema:duration": {
+        "@value": "P18Y",
+        "@type": "xsd:duration"
+      },
+      "oa:hasTarget": {
+        "@type": "oa:SpecificResource",
+        "oa:hasSource": {
+          "@type": "schema:CreativeWork",
+          "schema:text": {
+            "@value": "この法律において「子ども」とは、十八歳に達する日以後の最初の三月三十一日までの間にある者であって、日本国内に住所を有するもの又は留学その他の内閣府令で定める理由により日本国内に住所を有しないものをいう。",
+            "@language": "ja"
+          },
+          "dcterms:source": {
+            "@id": "https://laws.e-gov.go.jp/law/423AC0000000107/20250601_504AC0000000068#Mp-Ch_1-At_3-Pr_1"
+          }
+        },
+        "oa:hasSelector": [
+          {
+            "@type": "oa:TextQuoteSelector",
+            "oa:exact": "十八歳",
+            "oa:prefix": "この法律において「子ども」とは、",
+            "oa:suffix": "に達する日以後の最初の三月三十一日までの間にある"
+          },
+          {
+            "@type": "oa:TextPositionSelector",
+            "oa:start": 16,
+            "oa:end": 19
+          }
+        ]
+      }
+    },
+    {
+      "@id": "https://driedsandwich.github.io/jp-law-ages/2027-01-01/law/423AC0000000107#a4-p1-i1-s1-n1",
+      "@type": [
+        "ns:AgeCondition",
+        "oa:Annotation"
+      ],
+      "schema:isPartOf": {
+        "@id": "https://driedsandwich.github.io/jp-law-ages/2027-01-01/law/423AC0000000107#legislation"
+      },
+      "schema:identifier": 2427,
+      "schema:position": 1,
+      "ns:article": "4",
+      "ns:paragraph": "1",
+      "ns:item": "1",
+      "ns:subitem1": "1",
+      "ns:inTable": false,
+      "ns:years": 15,
+      "ns:months": 0,
+      "ns:fullAge": false,
+      "ns:relation": {
+        "@id": "https://driedsandwich.github.io/jp-law-ages/ns#fiscalYearEndAfterReaching"
+      },
+      "ns:exceptionInSentence": true,
+      "ns:aiWho": "子ども",
+      "ns:aiFor": "「中学校修了前の子ども」の範囲",
+      "ns:checked": "agreed",
+      "ns:apiElement": "MainProvision-Article_4-Paragraph_1-Item_1",
+      "ns:sourceAnchor": "Mp-Ch_2-At_4-Pr_1-It_1",
+      "dcterms:source": {
+        "@id": "https://laws.e-gov.go.jp/law/423AC0000000107/20250601_504AC0000000068#Mp-Ch_2-At_4-Pr_1-It_1"
+      },
+      "prov:wasDerivedFrom": {
+        "@id": "https://laws.e-gov.go.jp/api/2/law_data/423AC0000000107_20250601_504AC0000000068?elm=MainProvision-Article_4-Paragraph_1-Item_1"
+      },
+      "schema:duration": {
+        "@value": "P15Y",
+        "@type": "xsd:duration"
+      },
+      "oa:hasTarget": {
+        "@type": "oa:SpecificResource",
+        "oa:hasSource": {
+          "@type": "schema:CreativeWork",
+          "schema:text": {
+            "@value": "十五歳に達する日以後の最初の三月三十一日までの間にある子ども（施設入所等子どもを除く。以下この条及び次条において「中学校修了前の子ども」という。）",
+            "@language": "ja"
+          },
+          "dcterms:source": {
+            "@id": "https://laws.e-gov.go.jp/law/423AC0000000107/20250601_504AC0000000068#Mp-Ch_2-At_4-Pr_1-It_1"
+          }
+        },
+        "oa:hasSelector": [
+          {
+            "@type": "oa:TextQuoteSelector",
+            "oa:exact": "十五歳",
+            "oa:suffix": "に達する日以後の最初の三月三十一日までの間にある"
+          },
+          {
+            "@type": "oa:TextPositionSelector",
+            "oa:start": 0,
+            "oa:end": 3
+          }
+        ]
+      }
+    },
+    {
+      "@id": "https://driedsandwich.github.io/jp-law-ages/2027-01-01/law/423AC0000000107#a4-p1-i4-n1",
+      "@type": [
+        "ns:AgeCondition",
+        "oa:Annotation"
+      ],
+      "schema:isPartOf": {
+        "@id": "https://driedsandwich.github.io/jp-law-ages/2027-01-01/law/423AC0000000107#legislation"
+      },
+      "schema:identifier": 2428,
+      "schema:position": 1,
+      "ns:article": "4",
+      "ns:paragraph": "1",
+      "ns:item": "4",
+      "ns:inTable": false,
+      "ns:years": 15,
+      "ns:months": 0,
+      "ns:fullAge": false,
+      "ns:relation": {
+        "@id": "https://driedsandwich.github.io/jp-law-ages/ns#fiscalYearEndAfterReaching"
+      },
+      "ns:exceptionInSentence": false,
+      "ns:aiWho": "施設入所等子ども",
+      "ns:aiFor": "「中学校修了前の施設入所等子ども」の範囲",
+      "ns:checked": "agreed",
+      "ns:apiElement": "MainProvision-Article_4-Paragraph_1-Item_4",
+      "ns:sourceAnchor": "Mp-Ch_2-At_4-Pr_1-It_4",
+      "dcterms:source": {
+        "@id": "https://laws.e-gov.go.jp/law/423AC0000000107/20250601_504AC0000000068#Mp-Ch_2-At_4-Pr_1-It_4"
+      },
+      "prov:wasDerivedFrom": {
+        "@id": "https://laws.e-gov.go.jp/api/2/law_data/423AC0000000107_20250601_504AC0000000068?elm=MainProvision-Article_4-Paragraph_1-Item_4"
+      },
+      "schema:duration": {
+        "@value": "P15Y",
+        "@type": "xsd:duration"
+      },
+      "oa:hasTarget": {
+        "@type": "oa:SpecificResource",
+        "oa:hasSource": {
+          "@type": "schema:CreativeWork",
+          "schema:text": {
+            "@value": "十五歳に達する日以後の最初の三月三十一日までの間にある施設入所等子ども（以下「中学校修了前の施設入所等子ども」という。）が委託されている小規模住居型児童養育事業を行う者若しくは里親又は中学校修了前の施設入所等子どもが入所している児童福祉施設、障害者支援施設、旧身体障害者更生援護施設等、のぞみの園、救護施設、更生施設、日常生活支援住居施設若しくは婦人保護施設（以下「児童福祉施設等」という。）の設置者",
+            "@language": "ja"
+          },
+          "dcterms:source": {
+            "@id": "https://laws.e-gov.go.jp/law/423AC0000000107/20250601_504AC0000000068#Mp-Ch_2-At_4-Pr_1-It_4"
+          }
+        },
+        "oa:hasSelector": [
+          {
+            "@type": "oa:TextQuoteSelector",
+            "oa:exact": "十五歳",
+            "oa:suffix": "に達する日以後の最初の三月三十一日までの間にある"
+          },
+          {
+            "@type": "oa:TextPositionSelector",
+            "oa:start": 0,
+            "oa:end": 3
+          }
+        ]
+      }
+    },
+    {
+      "@id": "https://driedsandwich.github.io/jp-law-ages/2027-01-01/law/423AC0000000107#a5-p1-i1-s1-n1",
+      "@type": [
+        "ns:AgeCondition",
+        "oa:Annotation"
+      ],
+      "schema:isPartOf": {
+        "@id": "https://driedsandwich.github.io/jp-law-ages/2027-01-01/law/423AC0000000107#legislation"
+      },
+      "schema:identifier": 2429,
+      "schema:position": 1,
+      "ns:article": "5",
+      "ns:paragraph": "1",
+      "ns:item": "1",
+      "ns:subitem1": "1",
+      "ns:inTable": false,
+      "ns:years": 3,
+      "ns:months": 0,
+      "ns:fullAge": false,
+      "ns:relation": {
+        "@id": "https://driedsandwich.github.io/jp-law-ages/ns#lessThan"
+      },
+      "ns:exceptionInSentence": true,
+      "ns:aiWho": "支給要件子ども",
+      "ns:aiFor": "支給要件子どもの全てが属する区分の一つ",
+      "ns:checked": "agreed",
+      "ns:apiElement": "MainProvision-Article_5-Paragraph_1-Item_1",
+      "ns:sourceAnchor": "Mp-Ch_2-At_5-Pr_1-It_1",
+      "dcterms:source": {
+        "@id": "https://laws.e-gov.go.jp/law/423AC0000000107/20250601_504AC0000000068#Mp-Ch_2-At_5-Pr_1-It_1"
+      },
+      "prov:wasDerivedFrom": {
+        "@id": "https://laws.e-gov.go.jp/api/2/law_data/423AC0000000107_20250601_504AC0000000068?elm=MainProvision-Article_5-Paragraph_1-Item_1"
+      },
+      "schema:duration": {
+        "@value": "P3Y",
+        "@type": "xsd:duration"
+      },
+      "oa:hasTarget": {
+        "@type": "oa:SpecificResource",
+        "oa:hasSource": {
+          "@type": "schema:CreativeWork",
+          "schema:text": {
+            "@value": "次条の認定を受けた受給資格に係る支給要件子どもの全てが三歳に満たない子ども（施設入所等子どもを除き、月の初日に生まれた子どもについては、出生の日から三年を経過しない子どもとする。以下この号において同じ。）、三歳以上の子ども（月の初日に生まれた子どもについては、出生の日から三年を経過した子どもとする。第十八条第一項第四号及び第五号において同じ。）であって十二歳に達する日以後の最初の三月三十一日までの間にある者（施設入所等子どもを除く。以下この号において「三歳以上小学校修了前の子ども」という。）又は十二歳に達する日以後の最初の三月三十一日を経過した子どもであって十五歳に達する日以後の最初の三月三十一日までの間にある者（施設入所等子どもを除く。以下この号において「小学校修了後中学校修了前の子ども」という。）である場合",
+            "@language": "ja"
+          },
+          "dcterms:source": {
+            "@id": "https://laws.e-gov.go.jp/law/423AC0000000107/20250601_504AC0000000068#Mp-Ch_2-At_5-Pr_1-It_1"
+          }
+        },
+        "oa:hasSelector": [
+          {
+            "@type": "oa:TextQuoteSelector",
+            "oa:exact": "三歳",
+            "oa:prefix": "認定を受けた受給資格に係る支給要件子どもの全てが",
+            "oa:suffix": "に満たない子ども（施設入所等子どもを除き、月の初"
+          },
+          {
+            "@type": "oa:TextPositionSelector",
+            "oa:start": 27,
+            "oa:end": 29
+          }
+        ]
+      }
+    },
+    {
+      "@id": "https://driedsandwich.github.io/jp-law-ages/2027-01-01/law/423AC0000000107#a5-p1-i1-s1-n2",
+      "@type": [
+        "ns:AgeCondition",
+        "oa:Annotation"
+      ],
+      "schema:isPartOf": {
+        "@id": "https://driedsandwich.github.io/jp-law-ages/2027-01-01/law/423AC0000000107#legislation"
+      },
+      "schema:identifier": 2430,
+      "schema:position": 2,
+      "ns:article": "5",
+      "ns:paragraph": "1",
+      "ns:item": "1",
+      "ns:subitem1": "1",
+      "ns:inTable": false,
+      "ns:years": 3,
+      "ns:months": 0,
+      "ns:fullAge": false,
+      "ns:relation": {
+        "@id": "https://driedsandwich.github.io/jp-law-ages/ns#atLeast"
+      },
+      "ns:exceptionInSentence": true,
+      "ns:aiWho": "子ども",
+      "ns:aiFor": "「三歳以上小学校修了前の子ども」の下限",
+      "ns:checked": "agreed",
+      "ns:apiElement": "MainProvision-Article_5-Paragraph_1-Item_1",
+      "ns:sourceAnchor": "Mp-Ch_2-At_5-Pr_1-It_1",
+      "dcterms:source": {
+        "@id": "https://laws.e-gov.go.jp/law/423AC0000000107/20250601_504AC0000000068#Mp-Ch_2-At_5-Pr_1-It_1"
+      },
+      "prov:wasDerivedFrom": {
+        "@id": "https://laws.e-gov.go.jp/api/2/law_data/423AC0000000107_20250601_504AC0000000068?elm=MainProvision-Article_5-Paragraph_1-Item_1"
+      },
+      "schema:duration": {
+        "@value": "P3Y",
+        "@type": "xsd:duration"
+      },
+      "oa:hasTarget": {
+        "@type": "oa:SpecificResource",
+        "oa:hasSource": {
+          "@type": "schema:CreativeWork",
+          "schema:text": {
+            "@value": "次条の認定を受けた受給資格に係る支給要件子どもの全てが三歳に満たない子ども（施設入所等子どもを除き、月の初日に生まれた子どもについては、出生の日から三年を経過しない子どもとする。以下この号において同じ。）、三歳以上の子ども（月の初日に生まれた子どもについては、出生の日から三年を経過した子どもとする。第十八条第一項第四号及び第五号において同じ。）であって十二歳に達する日以後の最初の三月三十一日までの間にある者（施設入所等子どもを除く。以下この号において「三歳以上小学校修了前の子ども」という。）又は十二歳に達する日以後の最初の三月三十一日を経過した子どもであって十五歳に達する日以後の最初の三月三十一日までの間にある者（施設入所等子どもを除く。以下この号において「小学校修了後中学校修了前の子ども」という。）である場合",
+            "@language": "ja"
+          },
+          "dcterms:source": {
+            "@id": "https://laws.e-gov.go.jp/law/423AC0000000107/20250601_504AC0000000068#Mp-Ch_2-At_5-Pr_1-It_1"
+          }
+        },
+        "oa:hasSelector": [
+          {
+            "@type": "oa:TextQuoteSelector",
+            "oa:exact": "三歳",
+            "oa:prefix": "しない子どもとする。以下この号において同じ。）、",
+            "oa:suffix": "以上の子ども（月の初日に生まれた子どもについては"
+          },
+          {
+            "@type": "oa:TextPositionSelector",
+            "oa:start": 103,
+            "oa:end": 105
+          }
+        ]
+      }
+    },
+    {
+      "@id": "https://driedsandwich.github.io/jp-law-ages/2027-01-01/law/423AC0000000107#a5-p1-i1-s1-n3",
+      "@type": [
+        "ns:AgeCondition",
+        "oa:Annotation"
+      ],
+      "schema:isPartOf": {
+        "@id": "https://driedsandwich.github.io/jp-law-ages/2027-01-01/law/423AC0000000107#legislation"
+      },
+      "schema:identifier": 2431,
+      "schema:position": 3,
+      "ns:article": "5",
+      "ns:paragraph": "1",
+      "ns:item": "1",
+      "ns:subitem1": "1",
+      "ns:inTable": false,
+      "ns:years": 12,
+      "ns:months": 0,
+      "ns:fullAge": false,
+      "ns:relation": {
+        "@id": "https://driedsandwich.github.io/jp-law-ages/ns#fiscalYearEndAfterReaching"
+      },
+      "ns:exceptionInSentence": true,
+      "ns:aiWho": "子ども",
+      "ns:aiFor": "「三歳以上小学校修了前の子ども」の上限",
+      "ns:checked": "agreed",
+      "ns:apiElement": "MainProvision-Article_5-Paragraph_1-Item_1",
+      "ns:sourceAnchor": "Mp-Ch_2-At_5-Pr_1-It_1",
+      "dcterms:source": {
+        "@id": "https://laws.e-gov.go.jp/law/423AC0000000107/20250601_504AC0000000068#Mp-Ch_2-At_5-Pr_1-It_1"
+      },
+      "prov:wasDerivedFrom": {
+        "@id": "https://laws.e-gov.go.jp/api/2/law_data/423AC0000000107_20250601_504AC0000000068?elm=MainProvision-Article_5-Paragraph_1-Item_1"
+      },
+      "schema:duration": {
+        "@value": "P12Y",
+        "@type": "xsd:duration"
+      },
+      "oa:hasTarget": {
+        "@type": "oa:SpecificResource",
+        "oa:hasSource": {
+          "@type": "schema:CreativeWork",
+          "schema:text": {
+            "@value": "次条の認定を受けた受給資格に係る支給要件子どもの全てが三歳に満たない子ども（施設入所等子どもを除き、月の初日に生まれた子どもについては、出生の日から三年を経過しない子どもとする。以下この号において同じ。）、三歳以上の子ども（月の初日に生まれた子どもについては、出生の日から三年を経過した子どもとする。第十八条第一項第四号及び第五号において同じ。）であって十二歳に達する日以後の最初の三月三十一日までの間にある者（施設入所等子どもを除く。以下この号において「三歳以上小学校修了前の子ども」という。）又は十二歳に達する日以後の最初の三月三十一日を経過した子どもであって十五歳に達する日以後の最初の三月三十一日までの間にある者（施設入所等子どもを除く。以下この号において「小学校修了後中学校修了前の子ども」という。）である場合",
+            "@language": "ja"
+          },
+          "dcterms:source": {
+            "@id": "https://laws.e-gov.go.jp/law/423AC0000000107/20250601_504AC0000000068#Mp-Ch_2-At_5-Pr_1-It_1"
+          }
+        },
+        "oa:hasSelector": [
+          {
+            "@type": "oa:TextQuoteSelector",
+            "oa:exact": "十二歳",
+            "oa:prefix": "条第一項第四号及び第五号において同じ。）であって",
+            "oa:suffix": "に達する日以後の最初の三月三十一日までの間にある"
+          },
+          {
+            "@type": "oa:TextPositionSelector",
+            "oa:start": 177,
+            "oa:end": 180
+          }
+        ]
+      }
+    },
+    {
+      "@id": "https://driedsandwich.github.io/jp-law-ages/2027-01-01/law/423AC0000000107#a5-p1-i1-s1-n5",
+      "@type": [
+        "ns:AgeCondition",
+        "oa:Annotation"
+      ],
+      "schema:isPartOf": {
+        "@id": "https://driedsandwich.github.io/jp-law-ages/2027-01-01/law/423AC0000000107#legislation"
+      },
+      "schema:identifier": 2433,
+      "schema:position": 5,
+      "ns:article": "5",
+      "ns:paragraph": "1",
+      "ns:item": "1",
+      "ns:subitem1": "1",
+      "ns:inTable": false,
+      "ns:years": 12,
+      "ns:months": 0,
+      "ns:fullAge": false,
+      "ns:relation": {
+        "@id": "https://driedsandwich.github.io/jp-law-ages/ns#fiscalYearEndAfterReaching"
+      },
+      "ns:exceptionInSentence": true,
+      "ns:aiWho": "子ども",
+      "ns:aiFor": "「小学校修了後中学校修了前の子ども」の下限",
+      "ns:checked": "agreed",
+      "ns:apiElement": "MainProvision-Article_5-Paragraph_1-Item_1",
+      "ns:sourceAnchor": "Mp-Ch_2-At_5-Pr_1-It_1",
+      "dcterms:source": {
+        "@id": "https://laws.e-gov.go.jp/law/423AC0000000107/20250601_504AC0000000068#Mp-Ch_2-At_5-Pr_1-It_1"
+      },
+      "prov:wasDerivedFrom": {
+        "@id": "https://laws.e-gov.go.jp/api/2/law_data/423AC0000000107_20250601_504AC0000000068?elm=MainProvision-Article_5-Paragraph_1-Item_1"
+      },
+      "schema:duration": {
+        "@value": "P12Y",
+        "@type": "xsd:duration"
+      },
+      "oa:hasTarget": {
+        "@type": "oa:SpecificResource",
+        "oa:hasSource": {
+          "@type": "schema:CreativeWork",
+          "schema:text": {
+            "@value": "次条の認定を受けた受給資格に係る支給要件子どもの全てが三歳に満たない子ども（施設入所等子どもを除き、月の初日に生まれた子どもについては、出生の日から三年を経過しない子どもとする。以下この号において同じ。）、三歳以上の子ども（月の初日に生まれた子どもについては、出生の日から三年を経過した子どもとする。第十八条第一項第四号及び第五号において同じ。）であって十二歳に達する日以後の最初の三月三十一日までの間にある者（施設入所等子どもを除く。以下この号において「三歳以上小学校修了前の子ども」という。）又は十二歳に達する日以後の最初の三月三十一日を経過した子どもであって十五歳に達する日以後の最初の三月三十一日までの間にある者（施設入所等子どもを除く。以下この号において「小学校修了後中学校修了前の子ども」という。）である場合",
+            "@language": "ja"
+          },
+          "dcterms:source": {
+            "@id": "https://laws.e-gov.go.jp/law/423AC0000000107/20250601_504AC0000000068#Mp-Ch_2-At_5-Pr_1-It_1"
+          }
+        },
+        "oa:hasSelector": [
+          {
+            "@type": "oa:TextQuoteSelector",
+            "oa:exact": "十二歳",
+            "oa:prefix": "て「三歳以上小学校修了前の子ども」という。）又は",
+            "oa:suffix": "に達する日以後の最初の三月三十一日を経過した子ど"
+          },
+          {
+            "@type": "oa:TextPositionSelector",
+            "oa:start": 250,
+            "oa:end": 253
+          }
+        ]
+      }
+    },
+    {
+      "@id": "https://driedsandwich.github.io/jp-law-ages/2027-01-01/law/423AC0000000107#a5-p1-i1-s1-n6",
+      "@type": [
+        "ns:AgeCondition",
+        "oa:Annotation"
+      ],
+      "schema:isPartOf": {
+        "@id": "https://driedsandwich.github.io/jp-law-ages/2027-01-01/law/423AC0000000107#legislation"
+      },
+      "schema:identifier": 2434,
+      "schema:position": 6,
+      "ns:article": "5",
+      "ns:paragraph": "1",
+      "ns:item": "1",
+      "ns:subitem1": "1",
+      "ns:inTable": false,
+      "ns:years": 15,
+      "ns:months": 0,
+      "ns:fullAge": false,
+      "ns:relation": {
+        "@id": "https://driedsandwich.github.io/jp-law-ages/ns#fiscalYearEndAfterReaching"
+      },
+      "ns:exceptionInSentence": true,
+      "ns:aiWho": "子ども",
+      "ns:aiFor": "「小学校修了後中学校修了前の子ども」の上限",
+      "ns:checked": "agreed",
+      "ns:apiElement": "MainProvision-Article_5-Paragraph_1-Item_1",
+      "ns:sourceAnchor": "Mp-Ch_2-At_5-Pr_1-It_1",
+      "dcterms:source": {
+        "@id": "https://laws.e-gov.go.jp/law/423AC0000000107/20250601_504AC0000000068#Mp-Ch_2-At_5-Pr_1-It_1"
+      },
+      "prov:wasDerivedFrom": {
+        "@id": "https://laws.e-gov.go.jp/api/2/law_data/423AC0000000107_20250601_504AC0000000068?elm=MainProvision-Article_5-Paragraph_1-Item_1"
+      },
+      "schema:duration": {
+        "@value": "P15Y",
+        "@type": "xsd:duration"
+      },
+      "oa:hasTarget": {
+        "@type": "oa:SpecificResource",
+        "oa:hasSource": {
+          "@type": "schema:CreativeWork",
+          "schema:text": {
+            "@value": "次条の認定を受けた受給資格に係る支給要件子どもの全てが三歳に満たない子ども（施設入所等子どもを除き、月の初日に生まれた子どもについては、出生の日から三年を経過しない子どもとする。以下この号において同じ。）、三歳以上の子ども（月の初日に生まれた子どもについては、出生の日から三年を経過した子どもとする。第十八条第一項第四号及び第五号において同じ。）であって十二歳に達する日以後の最初の三月三十一日までの間にある者（施設入所等子どもを除く。以下この号において「三歳以上小学校修了前の子ども」という。）又は十二歳に達する日以後の最初の三月三十一日を経過した子どもであって十五歳に達する日以後の最初の三月三十一日までの間にある者（施設入所等子どもを除く。以下この号において「小学校修了後中学校修了前の子ども」という。）である場合",
+            "@language": "ja"
+          },
+          "dcterms:source": {
+            "@id": "https://laws.e-gov.go.jp/law/423AC0000000107/20250601_504AC0000000068#Mp-Ch_2-At_5-Pr_1-It_1"
+          }
+        },
+        "oa:hasSelector": [
+          {
+            "@type": "oa:TextQuoteSelector",
+            "oa:exact": "十五歳",
+            "oa:prefix": "以後の最初の三月三十一日を経過した子どもであって",
+            "oa:suffix": "に達する日以後の最初の三月三十一日までの間にある"
+          },
+          {
+            "@type": "oa:TextPositionSelector",
+            "oa:start": 282,
+            "oa:end": 285
+          }
+        ]
+      }
+    },
+    {
+      "@id": "https://driedsandwich.github.io/jp-law-ages/2027-01-01/law/423AC0000000107#a5-p1-i1-s1-t1-n1",
+      "@type": [
+        "ns:AgeCondition",
+        "oa:Annotation"
+      ],
+      "schema:isPartOf": {
+        "@id": "https://driedsandwich.github.io/jp-law-ages/2027-01-01/law/423AC0000000107#legislation"
+      },
+      "schema:identifier": 2435,
+      "schema:position": 1,
+      "ns:article": "5",
+      "ns:paragraph": "1",
+      "ns:item": "1",
+      "ns:subitem1": "1",
+      "ns:subitem2": "1",
+      "ns:inTable": false,
+      "ns:years": 3,
+      "ns:months": 0,
+      "ns:fullAge": false,
+      "ns:relation": {
+        "@id": "https://driedsandwich.github.io/jp-law-ages/ns#lessThan"
+      },
+      "ns:exceptionInSentence": false,
+      "ns:aiWho": "支給要件子ども",
+      "ns:aiFor": "支給要件子どもの全てが属する二区分の一つ",
+      "ns:checked": "agreed",
+      "ns:apiElement": "MainProvision-Article_5-Paragraph_1-Item_1",
+      "ns:sourceAnchor": "Mp-Ch_2-At_5-Pr_1-It_1",
+      "dcterms:source": {
+        "@id": "https://laws.e-gov.go.jp/law/423AC0000000107/20250601_504AC0000000068#Mp-Ch_2-At_5-Pr_1-It_1"
+      },
+      "prov:wasDerivedFrom": {
+        "@id": "https://laws.e-gov.go.jp/api/2/law_data/423AC0000000107_20250601_504AC0000000068?elm=MainProvision-Article_5-Paragraph_1-Item_1"
+      },
+      "schema:duration": {
+        "@value": "P3Y",
+        "@type": "xsd:duration"
+      },
+      "oa:hasTarget": {
+        "@type": "oa:SpecificResource",
+        "oa:hasSource": {
+          "@type": "schema:CreativeWork",
+          "schema:text": {
+            "@value": "当該支給要件子どもの全てが三歳に満たない子ども又は三歳以上小学校修了前の子どもである場合",
+            "@language": "ja"
+          },
+          "dcterms:source": {
+            "@id": "https://laws.e-gov.go.jp/law/423AC0000000107/20250601_504AC0000000068#Mp-Ch_2-At_5-Pr_1-It_1"
+          }
+        },
+        "oa:hasSelector": [
+          {
+            "@type": "oa:TextQuoteSelector",
+            "oa:exact": "三歳",
+            "oa:prefix": "当該支給要件子どもの全てが",
+            "oa:suffix": "に満たない子ども又は三歳以上小学校修了前の子ども"
+          },
+          {
+            "@type": "oa:TextPositionSelector",
+            "oa:start": 13,
+            "oa:end": 15
+          }
+        ]
+      }
+    },
+    {
+      "@id": "https://driedsandwich.github.io/jp-law-ages/2027-01-01/law/423AC0000000107#a5-p1-i1-s1-t1-n3",
+      "@type": [
+        "ns:AgeCondition",
+        "oa:Annotation"
+      ],
+      "schema:isPartOf": {
+        "@id": "https://driedsandwich.github.io/jp-law-ages/2027-01-01/law/423AC0000000107#legislation"
+      },
+      "schema:identifier": 2437,
+      "schema:position": 3,
+      "ns:article": "5",
+      "ns:paragraph": "1",
+      "ns:item": "1",
+      "ns:subitem1": "1",
+      "ns:subitem2": "1",
+      "ns:inTable": false,
+      "ns:years": 3,
+      "ns:months": 0,
+      "ns:fullAge": false,
+      "ns:relation": {
+        "@id": "https://driedsandwich.github.io/jp-law-ages/ns#lessThan"
+      },
+      "ns:exceptionInSentence": false,
+      "ns:aiWho": "支給要件子ども",
+      "ns:aiFor": "支給要件子どもの全てが三歳に満たない場合",
+      "ns:checked": "agreed",
+      "ns:apiElement": "MainProvision-Article_5-Paragraph_1-Item_1",
+      "ns:sourceAnchor": "Mp-Ch_2-At_5-Pr_1-It_1",
+      "dcterms:source": {
+        "@id": "https://laws.e-gov.go.jp/law/423AC0000000107/20250601_504AC0000000068#Mp-Ch_2-At_5-Pr_1-It_1"
+      },
+      "prov:wasDerivedFrom": {
+        "@id": "https://laws.e-gov.go.jp/api/2/law_data/423AC0000000107_20250601_504AC0000000068?elm=MainProvision-Article_5-Paragraph_1-Item_1"
+      },
+      "schema:duration": {
+        "@value": "P3Y",
+        "@type": "xsd:duration"
+      },
+      "oa:hasTarget": {
+        "@type": "oa:SpecificResource",
+        "oa:hasSource": {
+          "@type": "schema:CreativeWork",
+          "schema:text": {
+            "@value": "当該支給要件子どもの全てが三歳に満たない子どもである場合",
+            "@language": "ja"
+          },
+          "dcterms:source": {
+            "@id": "https://laws.e-gov.go.jp/law/423AC0000000107/20250601_504AC0000000068#Mp-Ch_2-At_5-Pr_1-It_1"
+          }
+        },
+        "oa:hasSelector": [
+          {
+            "@type": "oa:TextQuoteSelector",
+            "oa:exact": "三歳",
+            "oa:prefix": "当該支給要件子どもの全てが",
+            "oa:suffix": "に満たない子どもである場合"
+          },
+          {
+            "@type": "oa:TextPositionSelector",
+            "oa:start": 13,
+            "oa:end": 15
+          }
+        ]
+      }
+    },
+    {
+      "@id": "https://driedsandwich.github.io/jp-law-ages/2027-01-01/law/423AC0000000107#a5-p1-i1-s1-t1-n4",
+      "@type": [
+        "ns:AgeCondition",
+        "oa:Annotation"
+      ],
+      "schema:isPartOf": {
+        "@id": "https://driedsandwich.github.io/jp-law-ages/2027-01-01/law/423AC0000000107#legislation"
+      },
+      "schema:identifier": 2438,
+      "schema:position": 4,
+      "ns:article": "5",
+      "ns:paragraph": "1",
+      "ns:item": "1",
+      "ns:subitem1": "1",
+      "ns:subitem2": "1",
+      "ns:inTable": false,
+      "ns:years": 3,
+      "ns:months": 0,
+      "ns:fullAge": false,
+      "ns:relation": {
+        "@id": "https://driedsandwich.github.io/jp-law-ages/ns#lessThan"
+      },
+      "ns:exceptionInSentence": false,
+      "ns:aiWho": "子ども",
+      "ns:aiFor": "一万五千円に乗じる子どもの数",
+      "ns:checked": "agreed",
+      "ns:apiElement": "MainProvision-Article_5-Paragraph_1-Item_1",
+      "ns:sourceAnchor": "Mp-Ch_2-At_5-Pr_1-It_1",
+      "dcterms:source": {
+        "@id": "https://laws.e-gov.go.jp/law/423AC0000000107/20250601_504AC0000000068#Mp-Ch_2-At_5-Pr_1-It_1"
+      },
+      "prov:wasDerivedFrom": {
+        "@id": "https://laws.e-gov.go.jp/api/2/law_data/423AC0000000107_20250601_504AC0000000068?elm=MainProvision-Article_5-Paragraph_1-Item_1"
+      },
+      "schema:duration": {
+        "@value": "P3Y",
+        "@type": "xsd:duration"
+      },
+      "oa:hasTarget": {
+        "@type": "oa:SpecificResource",
+        "oa:hasSource": {
+          "@type": "schema:CreativeWork",
+          "schema:text": {
+            "@value": "一万五千円に当該三歳に満たない子どもの数を乗じて得た額",
+            "@language": "ja"
+          },
+          "dcterms:source": {
+            "@id": "https://laws.e-gov.go.jp/law/423AC0000000107/20250601_504AC0000000068#Mp-Ch_2-At_5-Pr_1-It_1"
+          }
+        },
+        "oa:hasSelector": [
+          {
+            "@type": "oa:TextQuoteSelector",
+            "oa:exact": "三歳",
+            "oa:prefix": "一万五千円に当該",
+            "oa:suffix": "に満たない子どもの数を乗じて得た額"
+          },
+          {
+            "@type": "oa:TextPositionSelector",
+            "oa:start": 8,
+            "oa:end": 10
+          }
+        ]
+      }
+    },
+    {
+      "@id": "https://driedsandwich.github.io/jp-law-ages/2027-01-01/law/423AC0000000107#a5-p1-i1-s1-t1-n6",
+      "@type": [
+        "ns:AgeCondition",
+        "oa:Annotation"
+      ],
+      "schema:isPartOf": {
+        "@id": "https://driedsandwich.github.io/jp-law-ages/2027-01-01/law/423AC0000000107#legislation"
+      },
+      "schema:identifier": 2440,
+      "schema:position": 6,
+      "ns:article": "5",
+      "ns:paragraph": "1",
+      "ns:item": "1",
+      "ns:subitem1": "1",
+      "ns:subitem2": "1",
+      "ns:inTable": false,
+      "ns:years": 3,
+      "ns:months": 0,
+      "ns:fullAge": false,
+      "ns:relation": {
+        "@id": "https://driedsandwich.github.io/jp-law-ages/ns#lessThan"
+      },
+      "ns:exceptionInSentence": false,
+      "ns:aiWho": "子ども",
+      "ns:aiFor": "一万五千円に乗じる子どもの数",
+      "ns:checked": "agreed",
+      "ns:apiElement": "MainProvision-Article_5-Paragraph_1-Item_1",
+      "ns:sourceAnchor": "Mp-Ch_2-At_5-Pr_1-It_1",
+      "dcterms:source": {
+        "@id": "https://laws.e-gov.go.jp/law/423AC0000000107/20250601_504AC0000000068#Mp-Ch_2-At_5-Pr_1-It_1"
+      },
+      "prov:wasDerivedFrom": {
+        "@id": "https://laws.e-gov.go.jp/api/2/law_data/423AC0000000107_20250601_504AC0000000068?elm=MainProvision-Article_5-Paragraph_1-Item_1"
+      },
+      "schema:duration": {
+        "@value": "P3Y",
+        "@type": "xsd:duration"
+      },
+      "oa:hasTarget": {
+        "@type": "oa:SpecificResource",
+        "oa:hasSource": {
+          "@type": "schema:CreativeWork",
+          "schema:text": {
+            "@value": "一万五千円に当該三歳に満たない子どもの数を乗じて得た額と、一万円に当該三歳以上小学校修了前の子どもの数を乗じて得た額とを合算した額",
+            "@language": "ja"
+          },
+          "dcterms:source": {
+            "@id": "https://laws.e-gov.go.jp/law/423AC0000000107/20250601_504AC0000000068#Mp-Ch_2-At_5-Pr_1-It_1"
+          }
+        },
+        "oa:hasSelector": [
+          {
+            "@type": "oa:TextQuoteSelector",
+            "oa:exact": "三歳",
+            "oa:prefix": "一万五千円に当該",
+            "oa:suffix": "に満たない子どもの数を乗じて得た額と、一万円に当"
+          },
+          {
+            "@type": "oa:TextPositionSelector",
+            "oa:start": 8,
+            "oa:end": 10
+          }
+        ]
+      }
+    },
+    {
+      "@id": "https://driedsandwich.github.io/jp-law-ages/2027-01-01/law/423AC0000000107#a5-p1-i1-s1-t1-n9",
+      "@type": [
+        "ns:AgeCondition",
+        "oa:Annotation"
+      ],
+      "schema:isPartOf": {
+        "@id": "https://driedsandwich.github.io/jp-law-ages/2027-01-01/law/423AC0000000107#legislation"
+      },
+      "schema:identifier": 2443,
+      "schema:position": 9,
+      "ns:article": "5",
+      "ns:paragraph": "1",
+      "ns:item": "1",
+      "ns:subitem1": "1",
+      "ns:subitem2": "1",
+      "ns:inTable": false,
+      "ns:years": 3,
+      "ns:months": 0,
+      "ns:fullAge": false,
+      "ns:relation": {
+        "@id": "https://driedsandwich.github.io/jp-law-ages/ns#lessThan"
+      },
+      "ns:exceptionInSentence": false,
+      "ns:aiWho": "子ども",
+      "ns:aiFor": "一万五千円に乗じる子どもの数",
+      "ns:checked": "agreed",
+      "ns:apiElement": "MainProvision-Article_5-Paragraph_1-Item_1",
+      "ns:sourceAnchor": "Mp-Ch_2-At_5-Pr_1-It_1",
+      "dcterms:source": {
+        "@id": "https://laws.e-gov.go.jp/law/423AC0000000107/20250601_504AC0000000068#Mp-Ch_2-At_5-Pr_1-It_1"
+      },
+      "prov:wasDerivedFrom": {
+        "@id": "https://laws.e-gov.go.jp/api/2/law_data/423AC0000000107_20250601_504AC0000000068?elm=MainProvision-Article_5-Paragraph_1-Item_1"
+      },
+      "schema:duration": {
+        "@value": "P3Y",
+        "@type": "xsd:duration"
+      },
+      "oa:hasTarget": {
+        "@type": "oa:SpecificResource",
+        "oa:hasSource": {
+          "@type": "schema:CreativeWork",
+          "schema:text": {
+            "@value": "一万五千円に当該三歳に満たない子どもの数を乗じて得た額と、一万五千円に当該三歳以上小学校修了前の子どもの数を乗じて得た額から一万円を控除して得た額とを合算した額",
+            "@language": "ja"
+          },
+          "dcterms:source": {
+            "@id": "https://laws.e-gov.go.jp/law/423AC0000000107/20250601_504AC0000000068#Mp-Ch_2-At_5-Pr_1-It_1"
+          }
+        },
+        "oa:hasSelector": [
+          {
+            "@type": "oa:TextQuoteSelector",
+            "oa:exact": "三歳",
+            "oa:prefix": "一万五千円に当該",
+            "oa:suffix": "に満たない子どもの数を乗じて得た額と、一万五千円"
+          },
+          {
+            "@type": "oa:TextPositionSelector",
+            "oa:start": 8,
+            "oa:end": 10
+          }
+        ]
+      }
+    },
+    {
+      "@id": "https://driedsandwich.github.io/jp-law-ages/2027-01-01/law/423AC0000000107#a5-p1-i1-s1-t2-n1",
+      "@type": [
+        "ns:AgeCondition",
+        "oa:Annotation"
+      ],
+      "schema:isPartOf": {
+        "@id": "https://driedsandwich.github.io/jp-law-ages/2027-01-01/law/423AC0000000107#legislation"
+      },
+      "schema:identifier": 2445,
+      "schema:position": 1,
+      "ns:article": "5",
+      "ns:paragraph": "1",
+      "ns:item": "1",
+      "ns:subitem1": "1",
+      "ns:subitem2": "2",
+      "ns:inTable": false,
+      "ns:years": 3,
+      "ns:months": 0,
+      "ns:fullAge": false,
+      "ns:relation": {
+        "@id": "https://driedsandwich.github.io/jp-law-ages/ns#lessThan"
+      },
+      "ns:exceptionInSentence": false,
+      "ns:aiWho": "支給要件子ども",
+      "ns:aiFor": "支給要件子どもの全てが属する二区分の一つ",
+      "ns:checked": "agreed",
+      "ns:apiElement": "MainProvision-Article_5-Paragraph_1-Item_1",
+      "ns:sourceAnchor": "Mp-Ch_2-At_5-Pr_1-It_1",
+      "dcterms:source": {
+        "@id": "https://laws.e-gov.go.jp/law/423AC0000000107/20250601_504AC0000000068#Mp-Ch_2-At_5-Pr_1-It_1"
+      },
+      "prov:wasDerivedFrom": {
+        "@id": "https://laws.e-gov.go.jp/api/2/law_data/423AC0000000107_20250601_504AC0000000068?elm=MainProvision-Article_5-Paragraph_1-Item_1"
+      },
+      "schema:duration": {
+        "@value": "P3Y",
+        "@type": "xsd:duration"
+      },
+      "oa:hasTarget": {
+        "@type": "oa:SpecificResource",
+        "oa:hasSource": {
+          "@type": "schema:CreativeWork",
+          "schema:text": {
+            "@value": "当該支給要件子どもの全てが三歳に満たない子ども又は小学校修了後中学校修了前の子どもである場合",
+            "@language": "ja"
+          },
+          "dcterms:source": {
+            "@id": "https://laws.e-gov.go.jp/law/423AC0000000107/20250601_504AC0000000068#Mp-Ch_2-At_5-Pr_1-It_1"
+          }
+        },
+        "oa:hasSelector": [
+          {
+            "@type": "oa:TextQuoteSelector",
+            "oa:exact": "三歳",
+            "oa:prefix": "当該支給要件子どもの全てが",
+            "oa:suffix": "に満たない子ども又は小学校修了後中学校修了前の子"
+          },
+          {
+            "@type": "oa:TextPositionSelector",
+            "oa:start": 13,
+            "oa:end": 15
+          }
+        ]
+      }
+    },
+    {
+      "@id": "https://driedsandwich.github.io/jp-law-ages/2027-01-01/law/423AC0000000107#a5-p1-i1-s1-t2-n2",
+      "@type": [
+        "ns:AgeCondition",
+        "oa:Annotation"
+      ],
+      "schema:isPartOf": {
+        "@id": "https://driedsandwich.github.io/jp-law-ages/2027-01-01/law/423AC0000000107#legislation"
+      },
+      "schema:identifier": 2446,
+      "schema:position": 2,
+      "ns:article": "5",
+      "ns:paragraph": "1",
+      "ns:item": "1",
+      "ns:subitem1": "1",
+      "ns:subitem2": "2",
+      "ns:inTable": false,
+      "ns:years": 3,
+      "ns:months": 0,
+      "ns:fullAge": false,
+      "ns:relation": {
+        "@id": "https://driedsandwich.github.io/jp-law-ages/ns#lessThan"
+      },
+      "ns:exceptionInSentence": false,
+      "ns:aiWho": "子ども",
+      "ns:aiFor": "一万五千円に乗じる子どもの数",
+      "ns:checked": "agreed",
+      "ns:apiElement": "MainProvision-Article_5-Paragraph_1-Item_1",
+      "ns:sourceAnchor": "Mp-Ch_2-At_5-Pr_1-It_1",
+      "dcterms:source": {
+        "@id": "https://laws.e-gov.go.jp/law/423AC0000000107/20250601_504AC0000000068#Mp-Ch_2-At_5-Pr_1-It_1"
+      },
+      "prov:wasDerivedFrom": {
+        "@id": "https://laws.e-gov.go.jp/api/2/law_data/423AC0000000107_20250601_504AC0000000068?elm=MainProvision-Article_5-Paragraph_1-Item_1"
+      },
+      "schema:duration": {
+        "@value": "P3Y",
+        "@type": "xsd:duration"
+      },
+      "oa:hasTarget": {
+        "@type": "oa:SpecificResource",
+        "oa:hasSource": {
+          "@type": "schema:CreativeWork",
+          "schema:text": {
+            "@value": "一万五千円に当該三歳に満たない子どもの数を乗じて得た額と、一万円に当該小学校修了後中学校修了前の子どもの数を乗じて得た額とを合算した額",
+            "@language": "ja"
+          },
+          "dcterms:source": {
+            "@id": "https://laws.e-gov.go.jp/law/423AC0000000107/20250601_504AC0000000068#Mp-Ch_2-At_5-Pr_1-It_1"
+          }
+        },
+        "oa:hasSelector": [
+          {
+            "@type": "oa:TextQuoteSelector",
+            "oa:exact": "三歳",
+            "oa:prefix": "一万五千円に当該",
+            "oa:suffix": "に満たない子どもの数を乗じて得た額と、一万円に当"
+          },
+          {
+            "@type": "oa:TextPositionSelector",
+            "oa:start": 8,
+            "oa:end": 10
+          }
+        ]
+      }
+    },
+    {
+      "@id": "https://driedsandwich.github.io/jp-law-ages/2027-01-01/law/423AC0000000107#a5-p1-i1-s1-t2-n4",
+      "@type": [
+        "ns:AgeCondition",
+        "oa:Annotation"
+      ],
+      "schema:isPartOf": {
+        "@id": "https://driedsandwich.github.io/jp-law-ages/2027-01-01/law/423AC0000000107#legislation"
+      },
+      "schema:identifier": 2448,
+      "schema:position": 4,
+      "ns:article": "5",
+      "ns:paragraph": "1",
+      "ns:item": "1",
+      "ns:subitem1": "1",
+      "ns:subitem2": "2",
+      "ns:inTable": false,
+      "ns:years": 3,
+      "ns:months": 0,
+      "ns:fullAge": false,
+      "ns:relation": {
+        "@id": "https://driedsandwich.github.io/jp-law-ages/ns#lessThan"
+      },
+      "ns:exceptionInSentence": false,
+      "ns:aiWho": "子ども",
+      "ns:aiFor": "一万五千円に乗じる子どもの数",
+      "ns:checked": "agreed",
+      "ns:apiElement": "MainProvision-Article_5-Paragraph_1-Item_1",
+      "ns:sourceAnchor": "Mp-Ch_2-At_5-Pr_1-It_1",
+      "dcterms:source": {
+        "@id": "https://laws.e-gov.go.jp/law/423AC0000000107/20250601_504AC0000000068#Mp-Ch_2-At_5-Pr_1-It_1"
+      },
+      "prov:wasDerivedFrom": {
+        "@id": "https://laws.e-gov.go.jp/api/2/law_data/423AC0000000107_20250601_504AC0000000068?elm=MainProvision-Article_5-Paragraph_1-Item_1"
+      },
+      "schema:duration": {
+        "@value": "P3Y",
+        "@type": "xsd:duration"
+      },
+      "oa:hasTarget": {
+        "@type": "oa:SpecificResource",
+        "oa:hasSource": {
+          "@type": "schema:CreativeWork",
+          "schema:text": {
+            "@value": "一万五千円に当該三歳に満たない子どもの数を乗じて得た額、一万五千円に当該三歳以上小学校修了前の子どもの数を乗じて得た額から五千円を控除して得た額及び一万円に当該小学校修了後中学校修了前の子どもの数を乗じて得た額を合算した額",
+            "@language": "ja"
+          },
+          "dcterms:source": {
+            "@id": "https://laws.e-gov.go.jp/law/423AC0000000107/20250601_504AC0000000068#Mp-Ch_2-At_5-Pr_1-It_1"
+          }
+        },
+        "oa:hasSelector": [
+          {
+            "@type": "oa:TextQuoteSelector",
+            "oa:exact": "三歳",
+            "oa:prefix": "一万五千円に当該",
+            "oa:suffix": "に満たない子どもの数を乗じて得た額、一万五千円に"
+          },
+          {
+            "@type": "oa:TextPositionSelector",
+            "oa:start": 8,
+            "oa:end": 10
+          }
+        ]
+      }
+    },
+    {
+      "@id": "https://driedsandwich.github.io/jp-law-ages/2027-01-01/law/423AC0000000107#a5-p1-i1-s1-t3-n1",
+      "@type": [
+        "ns:AgeCondition",
+        "oa:Annotation"
+      ],
+      "schema:isPartOf": {
+        "@id": "https://driedsandwich.github.io/jp-law-ages/2027-01-01/law/423AC0000000107#legislation"
+      },
+      "schema:identifier": 2450,
+      "schema:position": 1,
+      "ns:article": "5",
+      "ns:paragraph": "1",
+      "ns:item": "1",
+      "ns:subitem1": "1",
+      "ns:subitem2": "3",
+      "ns:inTable": false,
+      "ns:years": 3,
+      "ns:months": 0,
+      "ns:fullAge": false,
+      "ns:relation": {
+        "@id": "https://driedsandwich.github.io/jp-law-ages/ns#lessThan"
+      },
+      "ns:exceptionInSentence": false,
+      "ns:aiWho": "子ども",
+      "ns:aiFor": "一万五千円に乗じる子どもの数",
+      "ns:checked": "agreed",
+      "ns:apiElement": "MainProvision-Article_5-Paragraph_1-Item_1",
+      "ns:sourceAnchor": "Mp-Ch_2-At_5-Pr_1-It_1",
+      "dcterms:source": {
+        "@id": "https://laws.e-gov.go.jp/law/423AC0000000107/20250601_504AC0000000068#Mp-Ch_2-At_5-Pr_1-It_1"
+      },
+      "prov:wasDerivedFrom": {
+        "@id": "https://laws.e-gov.go.jp/api/2/law_data/423AC0000000107_20250601_504AC0000000068?elm=MainProvision-Article_5-Paragraph_1-Item_1"
+      },
+      "schema:duration": {
+        "@value": "P3Y",
+        "@type": "xsd:duration"
+      },
+      "oa:hasTarget": {
+        "@type": "oa:SpecificResource",
+        "oa:hasSource": {
+          "@type": "schema:CreativeWork",
+          "schema:text": {
+            "@value": "一万五千円に当該三歳に満たない子どもの数を乗じて得た額、一万五千円に当該三歳以上小学校修了前の子どもの数を乗じて得た額及び一万円に当該小学校修了後中学校修了前の子どもの数を乗じて得た額を合算した額",
+            "@language": "ja"
+          },
+          "dcterms:source": {
+            "@id": "https://laws.e-gov.go.jp/law/423AC0000000107/20250601_504AC0000000068#Mp-Ch_2-At_5-Pr_1-It_1"
+          }
+        },
+        "oa:hasSelector": [
+          {
+            "@type": "oa:TextQuoteSelector",
+            "oa:exact": "三歳",
+            "oa:prefix": "一万五千円に当該",
+            "oa:suffix": "に満たない子どもの数を乗じて得た額、一万五千円に"
+          },
+          {
+            "@type": "oa:TextPositionSelector",
+            "oa:start": 8,
+            "oa:end": 10
+          }
+        ]
+      }
+    },
+    {
+      "@id": "https://driedsandwich.github.io/jp-law-ages/2027-01-01/law/423AC0000000107#a5-p1-i1-s2-n1",
+      "@type": [
+        "ns:AgeCondition",
+        "oa:Annotation"
+      ],
+      "schema:isPartOf": {
+        "@id": "https://driedsandwich.github.io/jp-law-ages/2027-01-01/law/423AC0000000107#legislation"
+      },
+      "schema:identifier": 2452,
+      "schema:position": 1,
+      "ns:article": "5",
+      "ns:paragraph": "1",
+      "ns:item": "1",
+      "ns:subitem1": "2",
+      "ns:inTable": false,
+      "ns:years": 15,
+      "ns:months": 0,
+      "ns:fullAge": false,
+      "ns:relation": {
+        "@id": "https://driedsandwich.github.io/jp-law-ages/ns#fiscalYearEndAfterReaching"
+      },
+      "ns:exceptionInSentence": false,
+      "ns:aiWho": "支給要件子ども",
+      "ns:aiFor": "該当する三月三十一日を経過した子どもがいるか",
+      "ns:checked": "agreed",
+      "ns:apiElement": "MainProvision-Article_5-Paragraph_1-Item_1",
+      "ns:sourceAnchor": "Mp-Ch_2-At_5-Pr_1-It_1",
+      "dcterms:source": {
+        "@id": "https://laws.e-gov.go.jp/law/423AC0000000107/20250601_504AC0000000068#Mp-Ch_2-At_5-Pr_1-It_1"
+      },
+      "prov:wasDerivedFrom": {
+        "@id": "https://laws.e-gov.go.jp/api/2/law_data/423AC0000000107_20250601_504AC0000000068?elm=MainProvision-Article_5-Paragraph_1-Item_1"
+      },
+      "schema:duration": {
+        "@value": "P15Y",
+        "@type": "xsd:duration"
+      },
+      "oa:hasTarget": {
+        "@type": "oa:SpecificResource",
+        "oa:hasSource": {
+          "@type": "schema:CreativeWork",
+          "schema:text": {
+            "@value": "次条の認定を受けた受給資格に係る支給要件子どものうちに十五歳に達する日以後の最初の三月三十一日を経過した子どもがいる場合",
+            "@language": "ja"
+          },
+          "dcterms:source": {
+            "@id": "https://laws.e-gov.go.jp/law/423AC0000000107/20250601_504AC0000000068#Mp-Ch_2-At_5-Pr_1-It_1"
+          }
+        },
+        "oa:hasSelector": [
+          {
+            "@type": "oa:TextQuoteSelector",
+            "oa:exact": "十五歳",
+            "oa:prefix": "認定を受けた受給資格に係る支給要件子どものうちに",
+            "oa:suffix": "に達する日以後の最初の三月三十一日を経過した子ど"
+          },
+          {
+            "@type": "oa:TextPositionSelector",
+            "oa:start": 27,
+            "oa:end": 30
+          }
+        ]
+      }
+    },
+    {
+      "@id": "https://driedsandwich.github.io/jp-law-ages/2027-01-01/law/423AC0000000107#a5-p1-i1-s2-t1-n1",
+      "@type": [
+        "ns:AgeCondition",
+        "oa:Annotation"
+      ],
+      "schema:isPartOf": {
+        "@id": "https://driedsandwich.github.io/jp-law-ages/2027-01-01/law/423AC0000000107#legislation"
+      },
+      "schema:identifier": 2453,
+      "schema:position": 1,
+      "ns:article": "5",
+      "ns:paragraph": "1",
+      "ns:item": "1",
+      "ns:subitem1": "2",
+      "ns:subitem2": "1",
+      "ns:inTable": false,
+      "ns:years": 15,
+      "ns:months": 0,
+      "ns:fullAge": false,
+      "ns:relation": {
+        "@id": "https://driedsandwich.github.io/jp-law-ages/ns#fiscalYearEndAfterReaching"
+      },
+      "ns:exceptionInSentence": false,
+      "ns:aiWho": "子ども",
+      "ns:aiFor": "一人いるかを数える子どもの範囲",
+      "ns:checked": "agreed",
+      "ns:apiElement": "MainProvision-Article_5-Paragraph_1-Item_1",
+      "ns:sourceAnchor": "Mp-Ch_2-At_5-Pr_1-It_1",
+      "dcterms:source": {
+        "@id": "https://laws.e-gov.go.jp/law/423AC0000000107/20250601_504AC0000000068#Mp-Ch_2-At_5-Pr_1-It_1"
+      },
+      "prov:wasDerivedFrom": {
+        "@id": "https://laws.e-gov.go.jp/api/2/law_data/423AC0000000107_20250601_504AC0000000068?elm=MainProvision-Article_5-Paragraph_1-Item_1"
+      },
+      "schema:duration": {
+        "@value": "P15Y",
+        "@type": "xsd:duration"
+      },
+      "oa:hasTarget": {
+        "@type": "oa:SpecificResource",
+        "oa:hasSource": {
+          "@type": "schema:CreativeWork",
+          "schema:text": {
+            "@value": "当該十五歳に達する日以後の最初の三月三十一日を経過した子どもが一人いる場合",
+            "@language": "ja"
+          },
+          "dcterms:source": {
+            "@id": "https://laws.e-gov.go.jp/law/423AC0000000107/20250601_504AC0000000068#Mp-Ch_2-At_5-Pr_1-It_1"
+          }
+        },
+        "oa:hasSelector": [
+          {
+            "@type": "oa:TextQuoteSelector",
+            "oa:exact": "十五歳",
+            "oa:prefix": "当該",
+            "oa:suffix": "に達する日以後の最初の三月三十一日を経過した子ど"
+          },
+          {
+            "@type": "oa:TextPositionSelector",
+            "oa:start": 2,
+            "oa:end": 5
+          }
+        ]
+      }
+    },
+    {
+      "@id": "https://driedsandwich.github.io/jp-law-ages/2027-01-01/law/423AC0000000107#a5-p1-i1-s2-t1-n2",
+      "@type": [
+        "ns:AgeCondition",
+        "oa:Annotation"
+      ],
+      "schema:isPartOf": {
+        "@id": "https://driedsandwich.github.io/jp-law-ages/2027-01-01/law/423AC0000000107#legislation"
+      },
+      "schema:identifier": 2454,
+      "schema:position": 2,
+      "ns:article": "5",
+      "ns:paragraph": "1",
+      "ns:item": "1",
+      "ns:subitem1": "2",
+      "ns:subitem2": "1",
+      "ns:inTable": false,
+      "ns:years": 3,
+      "ns:months": 0,
+      "ns:fullAge": false,
+      "ns:relation": {
+        "@id": "https://driedsandwich.github.io/jp-law-ages/ns#lessThan"
+      },
+      "ns:exceptionInSentence": false,
+      "ns:aiWho": "支給要件子ども",
+      "ns:aiFor": "支給要件子どもの全てが属する三区分の一つ",
+      "ns:checked": "agreed",
+      "ns:apiElement": "MainProvision-Article_5-Paragraph_1-Item_1",
+      "ns:sourceAnchor": "Mp-Ch_2-At_5-Pr_1-It_1",
+      "dcterms:source": {
+        "@id": "https://laws.e-gov.go.jp/law/423AC0000000107/20250601_504AC0000000068#Mp-Ch_2-At_5-Pr_1-It_1"
+      },
+      "prov:wasDerivedFrom": {
+        "@id": "https://laws.e-gov.go.jp/api/2/law_data/423AC0000000107_20250601_504AC0000000068?elm=MainProvision-Article_5-Paragraph_1-Item_1"
+      },
+      "schema:duration": {
+        "@value": "P3Y",
+        "@type": "xsd:duration"
+      },
+      "oa:hasTarget": {
+        "@type": "oa:SpecificResource",
+        "oa:hasSource": {
+          "@type": "schema:CreativeWork",
+          "schema:text": {
+            "@value": "当該支給要件子どもの全てが三歳に満たない子ども、三歳以上小学校修了前の子ども又は十五歳に達する日以後の最初の三月三十一日を経過した子どもである場合",
+            "@language": "ja"
+          },
+          "dcterms:source": {
+            "@id": "https://laws.e-gov.go.jp/law/423AC0000000107/20250601_504AC0000000068#Mp-Ch_2-At_5-Pr_1-It_1"
+          }
+        },
+        "oa:hasSelector": [
+          {
+            "@type": "oa:TextQuoteSelector",
+            "oa:exact": "三歳",
+            "oa:prefix": "当該支給要件子どもの全てが",
+            "oa:suffix": "に満たない子ども、三歳以上小学校修了前の子ども又"
+          },
+          {
+            "@type": "oa:TextPositionSelector",
+            "oa:start": 13,
+            "oa:end": 15
+          }
+        ]
+      }
+    },
+    {
+      "@id": "https://driedsandwich.github.io/jp-law-ages/2027-01-01/law/423AC0000000107#a5-p1-i1-s2-t1-n4",
+      "@type": [
+        "ns:AgeCondition",
+        "oa:Annotation"
+      ],
+      "schema:isPartOf": {
+        "@id": "https://driedsandwich.github.io/jp-law-ages/2027-01-01/law/423AC0000000107#legislation"
+      },
+      "schema:identifier": 2456,
+      "schema:position": 4,
+      "ns:article": "5",
+      "ns:paragraph": "1",
+      "ns:item": "1",
+      "ns:subitem1": "2",
+      "ns:subitem2": "1",
+      "ns:inTable": false,
+      "ns:years": 15,
+      "ns:months": 0,
+      "ns:fullAge": false,
+      "ns:relation": {
+        "@id": "https://driedsandwich.github.io/jp-law-ages/ns#fiscalYearEndAfterReaching"
+      },
+      "ns:exceptionInSentence": false,
+      "ns:aiWho": "支給要件子ども",
+      "ns:aiFor": "支給要件子どもの全てが属する三区分の一つ",
+      "ns:checked": "agreed",
+      "ns:apiElement": "MainProvision-Article_5-Paragraph_1-Item_1",
+      "ns:sourceAnchor": "Mp-Ch_2-At_5-Pr_1-It_1",
+      "dcterms:source": {
+        "@id": "https://laws.e-gov.go.jp/law/423AC0000000107/20250601_504AC0000000068#Mp-Ch_2-At_5-Pr_1-It_1"
+      },
+      "prov:wasDerivedFrom": {
+        "@id": "https://laws.e-gov.go.jp/api/2/law_data/423AC0000000107_20250601_504AC0000000068?elm=MainProvision-Article_5-Paragraph_1-Item_1"
+      },
+      "schema:duration": {
+        "@value": "P15Y",
+        "@type": "xsd:duration"
+      },
+      "oa:hasTarget": {
+        "@type": "oa:SpecificResource",
+        "oa:hasSource": {
+          "@type": "schema:CreativeWork",
+          "schema:text": {
+            "@value": "当該支給要件子どもの全てが三歳に満たない子ども、三歳以上小学校修了前の子ども又は十五歳に達する日以後の最初の三月三十一日を経過した子どもである場合",
+            "@language": "ja"
+          },
+          "dcterms:source": {
+            "@id": "https://laws.e-gov.go.jp/law/423AC0000000107/20250601_504AC0000000068#Mp-Ch_2-At_5-Pr_1-It_1"
+          }
+        },
+        "oa:hasSelector": [
+          {
+            "@type": "oa:TextQuoteSelector",
+            "oa:exact": "十五歳",
+            "oa:prefix": "満たない子ども、三歳以上小学校修了前の子ども又は",
+            "oa:suffix": "に達する日以後の最初の三月三十一日を経過した子ど"
+          },
+          {
+            "@type": "oa:TextPositionSelector",
+            "oa:start": 40,
+            "oa:end": 43
+          }
+        ]
+      }
+    },
+    {
+      "@id": "https://driedsandwich.github.io/jp-law-ages/2027-01-01/law/423AC0000000107#a5-p1-i1-s2-t1-n5",
+      "@type": [
+        "ns:AgeCondition",
+        "oa:Annotation"
+      ],
+      "schema:isPartOf": {
+        "@id": "https://driedsandwich.github.io/jp-law-ages/2027-01-01/law/423AC0000000107#legislation"
+      },
+      "schema:identifier": 2457,
+      "schema:position": 5,
+      "ns:article": "5",
+      "ns:paragraph": "1",
+      "ns:item": "1",
+      "ns:subitem1": "2",
+      "ns:subitem2": "1",
+      "ns:inTable": false,
+      "ns:years": 3,
+      "ns:months": 0,
+      "ns:fullAge": false,
+      "ns:relation": {
+        "@id": "https://driedsandwich.github.io/jp-law-ages/ns#lessThan"
+      },
+      "ns:exceptionInSentence": false,
+      "ns:aiWho": "子ども",
+      "ns:aiFor": "一万五千円に乗じる子どもの数",
+      "ns:checked": "agreed",
+      "ns:apiElement": "MainProvision-Article_5-Paragraph_1-Item_1",
+      "ns:sourceAnchor": "Mp-Ch_2-At_5-Pr_1-It_1",
+      "dcterms:source": {
+        "@id": "https://laws.e-gov.go.jp/law/423AC0000000107/20250601_504AC0000000068#Mp-Ch_2-At_5-Pr_1-It_1"
+      },
+      "prov:wasDerivedFrom": {
+        "@id": "https://laws.e-gov.go.jp/api/2/law_data/423AC0000000107_20250601_504AC0000000068?elm=MainProvision-Article_5-Paragraph_1-Item_1"
+      },
+      "schema:duration": {
+        "@value": "P3Y",
+        "@type": "xsd:duration"
+      },
+      "oa:hasTarget": {
+        "@type": "oa:SpecificResource",
+        "oa:hasSource": {
+          "@type": "schema:CreativeWork",
+          "schema:text": {
+            "@value": "一万五千円に当該三歳に満たない子どもの数を乗じて得た額と、一万五千円に当該三歳以上小学校修了前の子どもの数を乗じて得た額から五千円を控除して得た額（当該支給要件子どものうちに三歳以上小学校修了前の子どもがいない場合には、零とする。）とを合算した額",
+            "@language": "ja"
+          },
+          "dcterms:source": {
+            "@id": "https://laws.e-gov.go.jp/law/423AC0000000107/20250601_504AC0000000068#Mp-Ch_2-At_5-Pr_1-It_1"
+          }
+        },
+        "oa:hasSelector": [
+          {
+            "@type": "oa:TextQuoteSelector",
+            "oa:exact": "三歳",
+            "oa:prefix": "一万五千円に当該",
+            "oa:suffix": "に満たない子どもの数を乗じて得た額と、一万五千円"
+          },
+          {
+            "@type": "oa:TextPositionSelector",
+            "oa:start": 8,
+            "oa:end": 10
+          }
+        ]
+      }
+    },
+    {
+      "@id": "https://driedsandwich.github.io/jp-law-ages/2027-01-01/law/423AC0000000107#a5-p1-i1-s2-t1-n8",
+      "@type": [
+        "ns:AgeCondition",
+        "oa:Annotation"
+      ],
+      "schema:isPartOf": {
+        "@id": "https://driedsandwich.github.io/jp-law-ages/2027-01-01/law/423AC0000000107#legislation"
+      },
+      "schema:identifier": 2460,
+      "schema:position": 8,
+      "ns:article": "5",
+      "ns:paragraph": "1",
+      "ns:item": "1",
+      "ns:subitem1": "2",
+      "ns:subitem2": "1",
+      "ns:inTable": false,
+      "ns:years": 3,
+      "ns:months": 0,
+      "ns:fullAge": false,
+      "ns:relation": {
+        "@id": "https://driedsandwich.github.io/jp-law-ages/ns#lessThan"
+      },
+      "ns:exceptionInSentence": false,
+      "ns:aiWho": "子ども",
+      "ns:aiFor": "一万五千円に乗じる子どもの数",
+      "ns:checked": "agreed",
+      "ns:apiElement": "MainProvision-Article_5-Paragraph_1-Item_1",
+      "ns:sourceAnchor": "Mp-Ch_2-At_5-Pr_1-It_1",
+      "dcterms:source": {
+        "@id": "https://laws.e-gov.go.jp/law/423AC0000000107/20250601_504AC0000000068#Mp-Ch_2-At_5-Pr_1-It_1"
+      },
+      "prov:wasDerivedFrom": {
+        "@id": "https://laws.e-gov.go.jp/api/2/law_data/423AC0000000107_20250601_504AC0000000068?elm=MainProvision-Article_5-Paragraph_1-Item_1"
+      },
+      "schema:duration": {
+        "@value": "P3Y",
+        "@type": "xsd:duration"
+      },
+      "oa:hasTarget": {
+        "@type": "oa:SpecificResource",
+        "oa:hasSource": {
+          "@type": "schema:CreativeWork",
+          "schema:text": {
+            "@value": "一万五千円に当該三歳に満たない子どもの数を乗じて得た額、一万五千円に当該三歳以上小学校修了前の子どもの数を乗じて得た額及び一万円に当該小学校修了後中学校修了前の子どもの数を乗じて得た額を合算した額",
+            "@language": "ja"
+          },
+          "dcterms:source": {
+            "@id": "https://laws.e-gov.go.jp/law/423AC0000000107/20250601_504AC0000000068#Mp-Ch_2-At_5-Pr_1-It_1"
+          }
+        },
+        "oa:hasSelector": [
+          {
+            "@type": "oa:TextQuoteSelector",
+            "oa:exact": "三歳",
+            "oa:prefix": "一万五千円に当該",
+            "oa:suffix": "に満たない子どもの数を乗じて得た額、一万五千円に"
+          },
+          {
+            "@type": "oa:TextPositionSelector",
+            "oa:start": 8,
+            "oa:end": 10
+          }
+        ]
+      }
+    },
+    {
+      "@id": "https://driedsandwich.github.io/jp-law-ages/2027-01-01/law/423AC0000000107#a5-p1-i1-s2-t2-n1",
+      "@type": [
+        "ns:AgeCondition",
+        "oa:Annotation"
+      ],
+      "schema:isPartOf": {
+        "@id": "https://driedsandwich.github.io/jp-law-ages/2027-01-01/law/423AC0000000107#legislation"
+      },
+      "schema:identifier": 2462,
+      "schema:position": 1,
+      "ns:article": "5",
+      "ns:paragraph": "1",
+      "ns:item": "1",
+      "ns:subitem1": "2",
+      "ns:subitem2": "2",
+      "ns:inTable": false,
+      "ns:years": 15,
+      "ns:months": 0,
+      "ns:fullAge": false,
+      "ns:relation": {
+        "@id": "https://driedsandwich.github.io/jp-law-ages/ns#fiscalYearEndAfterReaching"
+      },
+      "ns:exceptionInSentence": false,
+      "ns:aiWho": "子ども",
+      "ns:aiFor": "二人以上いるかを数える子どもの範囲",
+      "ns:checked": "agreed",
+      "ns:apiElement": "MainProvision-Article_5-Paragraph_1-Item_1",
+      "ns:sourceAnchor": "Mp-Ch_2-At_5-Pr_1-It_1",
+      "dcterms:source": {
+        "@id": "https://laws.e-gov.go.jp/law/423AC0000000107/20250601_504AC0000000068#Mp-Ch_2-At_5-Pr_1-It_1"
+      },
+      "prov:wasDerivedFrom": {
+        "@id": "https://laws.e-gov.go.jp/api/2/law_data/423AC0000000107_20250601_504AC0000000068?elm=MainProvision-Article_5-Paragraph_1-Item_1"
+      },
+      "schema:duration": {
+        "@value": "P15Y",
+        "@type": "xsd:duration"
+      },
+      "oa:hasTarget": {
+        "@type": "oa:SpecificResource",
+        "oa:hasSource": {
+          "@type": "schema:CreativeWork",
+          "schema:text": {
+            "@value": "当該十五歳に達する日以後の最初の三月三十一日を経過した子どもが二人以上いる場合",
+            "@language": "ja"
+          },
+          "dcterms:source": {
+            "@id": "https://laws.e-gov.go.jp/law/423AC0000000107/20250601_504AC0000000068#Mp-Ch_2-At_5-Pr_1-It_1"
+          }
+        },
+        "oa:hasSelector": [
+          {
+            "@type": "oa:TextQuoteSelector",
+            "oa:exact": "十五歳",
+            "oa:prefix": "当該",
+            "oa:suffix": "に達する日以後の最初の三月三十一日を経過した子ど"
+          },
+          {
+            "@type": "oa:TextPositionSelector",
+            "oa:start": 2,
+            "oa:end": 5
+          }
+        ]
+      }
+    },
+    {
+      "@id": "https://driedsandwich.github.io/jp-law-ages/2027-01-01/law/423AC0000000107#a5-p1-i1-s2-t2-n2",
+      "@type": [
+        "ns:AgeCondition",
+        "oa:Annotation"
+      ],
+      "schema:isPartOf": {
+        "@id": "https://driedsandwich.github.io/jp-law-ages/2027-01-01/law/423AC0000000107#legislation"
+      },
+      "schema:identifier": 2463,
+      "schema:position": 2,
+      "ns:article": "5",
+      "ns:paragraph": "1",
+      "ns:item": "1",
+      "ns:subitem1": "2",
+      "ns:subitem2": "2",
+      "ns:inTable": false,
+      "ns:years": 3,
+      "ns:months": 0,
+      "ns:fullAge": false,
+      "ns:relation": {
+        "@id": "https://driedsandwich.github.io/jp-law-ages/ns#lessThan"
+      },
+      "ns:exceptionInSentence": false,
+      "ns:aiWho": "子ども",
+      "ns:aiFor": "一万五千円に乗じる子どもの数",
+      "ns:checked": "agreed",
+      "ns:apiElement": "MainProvision-Article_5-Paragraph_1-Item_1",
+      "ns:sourceAnchor": "Mp-Ch_2-At_5-Pr_1-It_1",
+      "dcterms:source": {
+        "@id": "https://laws.e-gov.go.jp/law/423AC0000000107/20250601_504AC0000000068#Mp-Ch_2-At_5-Pr_1-It_1"
+      },
+      "prov:wasDerivedFrom": {
+        "@id": "https://laws.e-gov.go.jp/api/2/law_data/423AC0000000107_20250601_504AC0000000068?elm=MainProvision-Article_5-Paragraph_1-Item_1"
+      },
+      "schema:duration": {
+        "@value": "P3Y",
+        "@type": "xsd:duration"
+      },
+      "oa:hasTarget": {
+        "@type": "oa:SpecificResource",
+        "oa:hasSource": {
+          "@type": "schema:CreativeWork",
+          "schema:text": {
+            "@value": "一万五千円に当該三歳に満たない子どもの数を乗じて得た額、一万五千円に当該三歳以上小学校修了前の子どもの数を乗じて得た額及び一万円に当該小学校修了後中学校修了前の子どもの数を乗じて得た額を合算した額",
+            "@language": "ja"
+          },
+          "dcterms:source": {
+            "@id": "https://laws.e-gov.go.jp/law/423AC0000000107/20250601_504AC0000000068#Mp-Ch_2-At_5-Pr_1-It_1"
+          }
+        },
+        "oa:hasSelector": [
+          {
+            "@type": "oa:TextQuoteSelector",
+            "oa:exact": "三歳",
+            "oa:prefix": "一万五千円に当該",
+            "oa:suffix": "に満たない子どもの数を乗じて得た額、一万五千円に"
+          },
+          {
+            "@type": "oa:TextPositionSelector",
+            "oa:start": 8,
+            "oa:end": 10
+          }
+        ]
+      }
+    },
+    {
+      "@id": "https://driedsandwich.github.io/jp-law-ages/2027-01-01/law/423AC0000000107#a5-p1-i2-n1",
+      "@type": [
+        "ns:AgeCondition",
+        "oa:Annotation"
+      ],
+      "schema:isPartOf": {
+        "@id": "https://driedsandwich.github.io/jp-law-ages/2027-01-01/law/423AC0000000107#legislation"
+      },
+      "schema:identifier": 2465,
+      "schema:position": 1,
+      "ns:article": "5",
+      "ns:paragraph": "1",
+      "ns:item": "2",
+      "ns:inTable": false,
+      "ns:years": 3,
+      "ns:months": 0,
+      "ns:fullAge": false,
+      "ns:relation": {
+        "@id": "https://driedsandwich.github.io/jp-law-ages/ns#lessThan"
+      },
+      "ns:exceptionInSentence": false,
+      "ns:aiWho": "施設入所等子ども",
+      "ns:aiFor": "一万五千円に乗じる施設入所等子どもの数",
+      "ns:checked": "agreed",
+      "ns:apiElement": "MainProvision-Article_5-Paragraph_1-Item_2",
+      "ns:sourceAnchor": "Mp-Ch_2-At_5-Pr_1-It_2",
+      "dcterms:source": {
+        "@id": "https://laws.e-gov.go.jp/law/423AC0000000107/20250601_504AC0000000068#Mp-Ch_2-At_5-Pr_1-It_2"
+      },
+      "prov:wasDerivedFrom": {
+        "@id": "https://laws.e-gov.go.jp/api/2/law_data/423AC0000000107_20250601_504AC0000000068?elm=MainProvision-Article_5-Paragraph_1-Item_2"
+      },
+      "schema:duration": {
+        "@value": "P3Y",
+        "@type": "xsd:duration"
+      },
+      "oa:hasTarget": {
+        "@type": "oa:SpecificResource",
+        "oa:hasSource": {
+          "@type": "schema:CreativeWork",
+          "schema:text": {
+            "@value": "一万五千円に次条の認定を受けた受給資格に係る三歳に満たない施設入所等子ども（月の初日に生まれた施設入所等子どもについては、出生の日から三年を経過しない施設入所等子どもとする。）の数を乗じて得た額と、一万円に当該受給資格に係る三歳以上の施設入所等子ども（月の初日に生まれた施設入所等子どもについては、出生の日から三年を経過した施設入所等子どもとする。）であって十五歳に達する日以後の最初の三月三十一日までの間にある者の数を乗じて得た額とを合算した額",
+            "@language": "ja"
+          },
+          "dcterms:source": {
+            "@id": "https://laws.e-gov.go.jp/law/423AC0000000107/20250601_504AC0000000068#Mp-Ch_2-At_5-Pr_1-It_2"
+          }
+        },
+        "oa:hasSelector": [
+          {
+            "@type": "oa:TextQuoteSelector",
+            "oa:exact": "三歳",
+            "oa:prefix": "一万五千円に次条の認定を受けた受給資格に係る",
+            "oa:suffix": "に満たない施設入所等子ども（月の初日に生まれた施"
+          },
+          {
+            "@type": "oa:TextPositionSelector",
+            "oa:start": 22,
+            "oa:end": 24
+          }
+        ]
+      }
+    },
+    {
+      "@id": "https://driedsandwich.github.io/jp-law-ages/2027-01-01/law/423AC0000000107#a5-p1-i2-n2",
+      "@type": [
+        "ns:AgeCondition",
+        "oa:Annotation"
+      ],
+      "schema:isPartOf": {
+        "@id": "https://driedsandwich.github.io/jp-law-ages/2027-01-01/law/423AC0000000107#legislation"
+      },
+      "schema:identifier": 2466,
+      "schema:position": 2,
+      "ns:article": "5",
+      "ns:paragraph": "1",
+      "ns:item": "2",
+      "ns:inTable": false,
+      "ns:years": 3,
+      "ns:months": 0,
+      "ns:fullAge": false,
+      "ns:relation": {
+        "@id": "https://driedsandwich.github.io/jp-law-ages/ns#atLeast"
+      },
+      "ns:exceptionInSentence": false,
+      "ns:aiWho": "施設入所等子ども",
+      "ns:aiFor": "一万円に乗じる施設入所等子どもの範囲の下限",
+      "ns:checked": "agreed",
+      "ns:apiElement": "MainProvision-Article_5-Paragraph_1-Item_2",
+      "ns:sourceAnchor": "Mp-Ch_2-At_5-Pr_1-It_2",
+      "dcterms:source": {
+        "@id": "https://laws.e-gov.go.jp/law/423AC0000000107/20250601_504AC0000000068#Mp-Ch_2-At_5-Pr_1-It_2"
+      },
+      "prov:wasDerivedFrom": {
+        "@id": "https://laws.e-gov.go.jp/api/2/law_data/423AC0000000107_20250601_504AC0000000068?elm=MainProvision-Article_5-Paragraph_1-Item_2"
+      },
+      "schema:duration": {
+        "@value": "P3Y",
+        "@type": "xsd:duration"
+      },
+      "oa:hasTarget": {
+        "@type": "oa:SpecificResource",
+        "oa:hasSource": {
+          "@type": "schema:CreativeWork",
+          "schema:text": {
+            "@value": "一万五千円に次条の認定を受けた受給資格に係る三歳に満たない施設入所等子ども（月の初日に生まれた施設入所等子どもについては、出生の日から三年を経過しない施設入所等子どもとする。）の数を乗じて得た額と、一万円に当該受給資格に係る三歳以上の施設入所等子ども（月の初日に生まれた施設入所等子どもについては、出生の日から三年を経過した施設入所等子どもとする。）であって十五歳に達する日以後の最初の三月三十一日までの間にある者の数を乗じて得た額とを合算した額",
+            "@language": "ja"
+          },
+          "dcterms:source": {
+            "@id": "https://laws.e-gov.go.jp/law/423AC0000000107/20250601_504AC0000000068#Mp-Ch_2-At_5-Pr_1-It_2"
+          }
+        },
+        "oa:hasSelector": [
+          {
+            "@type": "oa:TextQuoteSelector",
+            "oa:exact": "三歳",
+            "oa:prefix": "の数を乗じて得た額と、一万円に当該受給資格に係る",
+            "oa:suffix": "以上の施設入所等子ども（月の初日に生まれた施設入"
+          },
+          {
+            "@type": "oa:TextPositionSelector",
+            "oa:start": 112,
+            "oa:end": 114
+          }
+        ]
+      }
+    },
+    {
+      "@id": "https://driedsandwich.github.io/jp-law-ages/2027-01-01/law/423AC0000000107#a5-p1-i2-n3",
+      "@type": [
+        "ns:AgeCondition",
+        "oa:Annotation"
+      ],
+      "schema:isPartOf": {
+        "@id": "https://driedsandwich.github.io/jp-law-ages/2027-01-01/law/423AC0000000107#legislation"
+      },
+      "schema:identifier": 2467,
+      "schema:position": 3,
+      "ns:article": "5",
+      "ns:paragraph": "1",
+      "ns:item": "2",
+      "ns:inTable": false,
+      "ns:years": 15,
+      "ns:months": 0,
+      "ns:fullAge": false,
+      "ns:relation": {
+        "@id": "https://driedsandwich.github.io/jp-law-ages/ns#fiscalYearEndAfterReaching"
+      },
+      "ns:exceptionInSentence": false,
+      "ns:aiWho": "施設入所等子ども",
+      "ns:aiFor": "一万円に乗じる施設入所等子どもの範囲の上限",
+      "ns:checked": "agreed",
+      "ns:apiElement": "MainProvision-Article_5-Paragraph_1-Item_2",
+      "ns:sourceAnchor": "Mp-Ch_2-At_5-Pr_1-It_2",
+      "dcterms:source": {
+        "@id": "https://laws.e-gov.go.jp/law/423AC0000000107/20250601_504AC0000000068#Mp-Ch_2-At_5-Pr_1-It_2"
+      },
+      "prov:wasDerivedFrom": {
+        "@id": "https://laws.e-gov.go.jp/api/2/law_data/423AC0000000107_20250601_504AC0000000068?elm=MainProvision-Article_5-Paragraph_1-Item_2"
+      },
+      "schema:duration": {
+        "@value": "P15Y",
+        "@type": "xsd:duration"
+      },
+      "oa:hasTarget": {
+        "@type": "oa:SpecificResource",
+        "oa:hasSource": {
+          "@type": "schema:CreativeWork",
+          "schema:text": {
+            "@value": "一万五千円に次条の認定を受けた受給資格に係る三歳に満たない施設入所等子ども（月の初日に生まれた施設入所等子どもについては、出生の日から三年を経過しない施設入所等子どもとする。）の数を乗じて得た額と、一万円に当該受給資格に係る三歳以上の施設入所等子ども（月の初日に生まれた施設入所等子どもについては、出生の日から三年を経過した施設入所等子どもとする。）であって十五歳に達する日以後の最初の三月三十一日までの間にある者の数を乗じて得た額とを合算した額",
+            "@language": "ja"
+          },
+          "dcterms:source": {
+            "@id": "https://laws.e-gov.go.jp/law/423AC0000000107/20250601_504AC0000000068#Mp-Ch_2-At_5-Pr_1-It_2"
+          }
+        },
+        "oa:hasSelector": [
+          {
+            "@type": "oa:TextQuoteSelector",
+            "oa:exact": "十五歳",
+            "oa:prefix": "三年を経過した施設入所等子どもとする。）であって",
+            "oa:suffix": "に達する日以後の最初の三月三十一日までの間にある"
+          },
+          {
+            "@type": "oa:TextPositionSelector",
+            "oa:start": 179,
+            "oa:end": 182
+          }
+        ]
+      }
+    },
+    {
+      "@id": "https://driedsandwich.github.io/jp-law-ages/2027-01-01/law/423AC0000000107#a11-p1-n1",
+      "@type": [
+        "ns:AgeCondition",
+        "oa:Annotation"
+      ],
+      "schema:isPartOf": {
+        "@id": "https://driedsandwich.github.io/jp-law-ages/2027-01-01/law/423AC0000000107#legislation"
+      },
+      "schema:identifier": 2468,
+      "schema:position": 1,
+      "ns:article": "11",
+      "ns:paragraph": "1",
+      "ns:inTable": false,
+      "ns:years": 15,
+      "ns:months": 0,
+      "ns:fullAge": false,
+      "ns:relation": {
+        "@id": "https://driedsandwich.github.io/jp-law-ages/ns#fiscalYearEndAfterReaching"
+      },
+      "ns:exceptionInSentence": false,
+      "ns:aiWho": "子ども",
+      "ns:aiFor": "未支払の子ども手当を支払うことができる者の範囲",
+      "ns:checked": "agreed",
+      "ns:apiElement": "MainProvision-Article_11-Paragraph_1",
+      "ns:sourceAnchor": "Mp-Ch_2-At_11-Pr_1",
+      "dcterms:source": {
+        "@id": "https://laws.e-gov.go.jp/law/423AC0000000107/20250601_504AC0000000068#Mp-Ch_2-At_11-Pr_1"
+      },
+      "prov:wasDerivedFrom": {
+        "@id": "https://laws.e-gov.go.jp/api/2/law_data/423AC0000000107_20250601_504AC0000000068?elm=MainProvision-Article_11-Paragraph_1"
+      },
+      "schema:duration": {
+        "@value": "P15Y",
+        "@type": "xsd:duration"
+      },
+      "oa:hasTarget": {
+        "@type": "oa:SpecificResource",
+        "oa:hasSource": {
+          "@type": "schema:CreativeWork",
+          "schema:text": {
+            "@value": "子ども手当の一般受給資格者が死亡した場合において、その死亡した者に支払うべき子ども手当で、まだその者に支払っていなかったものがあるときは、その者が監護していた十五歳に達する日以後の最初の三月三十一日までの間にある子ども（以下「中学校修了前の子ども」という。）であった者にその未支払の子ども手当を支払うことができる。",
+            "@language": "ja"
+          },
+          "dcterms:source": {
+            "@id": "https://laws.e-gov.go.jp/law/423AC0000000107/20250601_504AC0000000068#Mp-Ch_2-At_11-Pr_1"
+          }
+        },
+        "oa:hasSelector": [
+          {
+            "@type": "oa:TextQuoteSelector",
+            "oa:exact": "十五歳",
+            "oa:prefix": "いなかったものがあるときは、その者が監護していた",
+            "oa:suffix": "に達する日以後の最初の三月三十一日までの間にある"
+          },
+          {
+            "@type": "oa:TextPositionSelector",
+            "oa:start": 79,
+            "oa:end": 82
+          }
+        ]
+      }
+    },
+    {
+      "@id": "https://driedsandwich.github.io/jp-law-ages/2027-01-01/law/423AC0000000107#a18-p1-i1-n1",
+      "@type": [
+        "ns:AgeCondition",
+        "oa:Annotation"
+      ],
+      "schema:isPartOf": {
+        "@id": "https://driedsandwich.github.io/jp-law-ages/2027-01-01/law/423AC0000000107#legislation"
+      },
+      "schema:identifier": 2469,
+      "schema:position": 1,
+      "ns:article": "18",
+      "ns:paragraph": "1",
+      "ns:item": "1",
+      "ns:inTable": false,
+      "ns:years": 3,
+      "ns:months": 0,
+      "ns:fullAge": false,
+      "ns:relation": {
+        "@id": "https://driedsandwich.github.io/jp-law-ages/ns#lessThan"
+      },
+      "ns:exceptionInSentence": false,
+      "ns:aiWho": "子ども",
+      "ns:aiFor": "費用の対象となる被用者の範囲",
+      "ns:checked": "agreed",
+      "ns:apiElement": "MainProvision-Article_18-Paragraph_1-Item_1",
+      "ns:sourceAnchor": "Mp-Ch_3-At_18-Pr_1-It_1",
+      "dcterms:source": {
+        "@id": "https://laws.e-gov.go.jp/law/423AC0000000107/20250601_504AC0000000068#Mp-Ch_3-At_18-Pr_1-It_1"
+      },
+      "prov:wasDerivedFrom": {
+        "@id": "https://laws.e-gov.go.jp/api/2/law_data/423AC0000000107_20250601_504AC0000000068?elm=MainProvision-Article_18-Paragraph_1-Item_1"
+      },
+      "schema:duration": {
+        "@value": "P3Y",
+        "@type": "xsd:duration"
+      },
+      "oa:hasTarget": {
+        "@type": "oa:SpecificResource",
+        "oa:hasSource": {
+          "@type": "schema:CreativeWork",
+          "schema:text": {
+            "@value": "被用者（旧児童手当法第十八条第一項に規定する被用者をいう。以下同じ。）のうち三歳に満たない子ども（月の初日に生まれた子どもについては、出生の日から三年を経過しない子どもとする。以下この号及び次号において同じ。）であって特定施設入所等子ども（父母に監護されず又はこれと生計を同じくしない施設入所等子どもをいう。以下同じ。）でないものがいるものに対する費用（当該三歳に満たない子どもであって特定施設入所等子どもでないものに係る子ども手当の額に係る部分に限る。）",
+            "@language": "ja"
+          },
+          "dcterms:source": {
+            "@id": "https://laws.e-gov.go.jp/law/423AC0000000107/20250601_504AC0000000068#Mp-Ch_3-At_18-Pr_1-It_1"
+          }
+        },
+        "oa:hasSelector": [
+          {
+            "@type": "oa:TextQuoteSelector",
+            "oa:exact": "三歳",
+            "oa:prefix": "第一項に規定する被用者をいう。以下同じ。）のうち",
+            "oa:suffix": "に満たない子ども（月の初日に生まれた子どもについ"
+          },
+          {
+            "@type": "oa:TextPositionSelector",
+            "oa:start": 38,
+            "oa:end": 40
+          }
+        ]
+      }
+    },
+    {
+      "@id": "https://driedsandwich.github.io/jp-law-ages/2027-01-01/law/423AC0000000107#a18-p1-i1-n2",
+      "@type": [
+        "ns:AgeCondition",
+        "oa:Annotation"
+      ],
+      "schema:isPartOf": {
+        "@id": "https://driedsandwich.github.io/jp-law-ages/2027-01-01/law/423AC0000000107#legislation"
+      },
+      "schema:identifier": 2470,
+      "schema:position": 2,
+      "ns:article": "18",
+      "ns:paragraph": "1",
+      "ns:item": "1",
+      "ns:inTable": false,
+      "ns:years": 3,
+      "ns:months": 0,
+      "ns:fullAge": false,
+      "ns:relation": {
+        "@id": "https://driedsandwich.github.io/jp-law-ages/ns#lessThan"
+      },
+      "ns:exceptionInSentence": false,
+      "ns:aiWho": "子ども",
+      "ns:aiFor": "費用に含める子ども手当の額の範囲",
+      "ns:checked": "agreed",
+      "ns:apiElement": "MainProvision-Article_18-Paragraph_1-Item_1",
+      "ns:sourceAnchor": "Mp-Ch_3-At_18-Pr_1-It_1",
+      "dcterms:source": {
+        "@id": "https://laws.e-gov.go.jp/law/423AC0000000107/20250601_504AC0000000068#Mp-Ch_3-At_18-Pr_1-It_1"
+      },
+      "prov:wasDerivedFrom": {
+        "@id": "https://laws.e-gov.go.jp/api/2/law_data/423AC0000000107_20250601_504AC0000000068?elm=MainProvision-Article_18-Paragraph_1-Item_1"
+      },
+      "schema:duration": {
+        "@value": "P3Y",
+        "@type": "xsd:duration"
+      },
+      "oa:hasTarget": {
+        "@type": "oa:SpecificResource",
+        "oa:hasSource": {
+          "@type": "schema:CreativeWork",
+          "schema:text": {
+            "@value": "被用者（旧児童手当法第十八条第一項に規定する被用者をいう。以下同じ。）のうち三歳に満たない子ども（月の初日に生まれた子どもについては、出生の日から三年を経過しない子どもとする。以下この号及び次号において同じ。）であって特定施設入所等子ども（父母に監護されず又はこれと生計を同じくしない施設入所等子どもをいう。以下同じ。）でないものがいるものに対する費用（当該三歳に満たない子どもであって特定施設入所等子どもでないものに係る子ども手当の額に係る部分に限る。）",
+            "@language": "ja"
+          },
+          "dcterms:source": {
+            "@id": "https://laws.e-gov.go.jp/law/423AC0000000107/20250601_504AC0000000068#Mp-Ch_3-At_18-Pr_1-It_1"
+          }
+        },
+        "oa:hasSelector": [
+          {
+            "@type": "oa:TextQuoteSelector",
+            "oa:exact": "三歳",
+            "oa:prefix": "下同じ。）でないものがいるものに対する費用（当該",
+            "oa:suffix": "に満たない子どもであって特定施設入所等子どもでな"
+          },
+          {
+            "@type": "oa:TextPositionSelector",
+            "oa:start": 179,
+            "oa:end": 181
+          }
+        ]
+      }
+    },
+    {
+      "@id": "https://driedsandwich.github.io/jp-law-ages/2027-01-01/law/423AC0000000107#a18-p1-i2-n1",
+      "@type": [
+        "ns:AgeCondition",
+        "oa:Annotation"
+      ],
+      "schema:isPartOf": {
+        "@id": "https://driedsandwich.github.io/jp-law-ages/2027-01-01/law/423AC0000000107#legislation"
+      },
+      "schema:identifier": 2471,
+      "schema:position": 1,
+      "ns:article": "18",
+      "ns:paragraph": "1",
+      "ns:item": "2",
+      "ns:inTable": false,
+      "ns:years": 3,
+      "ns:months": 0,
+      "ns:fullAge": false,
+      "ns:relation": {
+        "@id": "https://driedsandwich.github.io/jp-law-ages/ns#lessThan"
+      },
+      "ns:exceptionInSentence": true,
+      "ns:aiWho": "子ども",
+      "ns:aiFor": "費用の対象となる被用者等でない者の範囲",
+      "ns:checked": "agreed",
+      "ns:apiElement": "MainProvision-Article_18-Paragraph_1-Item_2",
+      "ns:sourceAnchor": "Mp-Ch_3-At_18-Pr_1-It_2",
+      "dcterms:source": {
+        "@id": "https://laws.e-gov.go.jp/law/423AC0000000107/20250601_504AC0000000068#Mp-Ch_3-At_18-Pr_1-It_2"
+      },
+      "prov:wasDerivedFrom": {
+        "@id": "https://laws.e-gov.go.jp/api/2/law_data/423AC0000000107_20250601_504AC0000000068?elm=MainProvision-Article_18-Paragraph_1-Item_2"
+      },
+      "schema:duration": {
+        "@value": "P3Y",
+        "@type": "xsd:duration"
+      },
+      "oa:hasTarget": {
+        "@type": "oa:SpecificResource",
+        "oa:hasSource": {
+          "@type": "schema:CreativeWork",
+          "schema:text": {
+            "@value": "被用者等でない者（被用者又は公務員（施設等受給資格者である公務員を除く。）でない者をいう。以下同じ。）であって三歳に満たない子ども（特定施設入所等子どもを除く。）がいるものに対する費用（当該三歳に満たない子どもに係る子ども手当の額に係る部分に限る。）",
+            "@language": "ja"
+          },
+          "dcterms:source": {
+            "@id": "https://laws.e-gov.go.jp/law/423AC0000000107/20250601_504AC0000000068#Mp-Ch_3-At_18-Pr_1-It_2"
+          }
+        },
+        "oa:hasSelector": [
+          {
+            "@type": "oa:TextQuoteSelector",
+            "oa:exact": "三歳",
+            "oa:prefix": "員を除く。）でない者をいう。以下同じ。）であって",
+            "oa:suffix": "に満たない子ども（特定施設入所等子どもを除く。）"
+          },
+          {
+            "@type": "oa:TextPositionSelector",
+            "oa:start": 55,
+            "oa:end": 57
+          }
+        ]
+      }
+    },
+    {
+      "@id": "https://driedsandwich.github.io/jp-law-ages/2027-01-01/law/423AC0000000107#a18-p1-i2-n2",
+      "@type": [
+        "ns:AgeCondition",
+        "oa:Annotation"
+      ],
+      "schema:isPartOf": {
+        "@id": "https://driedsandwich.github.io/jp-law-ages/2027-01-01/law/423AC0000000107#legislation"
+      },
+      "schema:identifier": 2472,
+      "schema:position": 2,
+      "ns:article": "18",
+      "ns:paragraph": "1",
+      "ns:item": "2",
+      "ns:inTable": false,
+      "ns:years": 3,
+      "ns:months": 0,
+      "ns:fullAge": false,
+      "ns:relation": {
+        "@id": "https://driedsandwich.github.io/jp-law-ages/ns#lessThan"
+      },
+      "ns:exceptionInSentence": true,
+      "ns:aiWho": "子ども",
+      "ns:aiFor": "費用に含める子ども手当の額の範囲",
+      "ns:checked": "agreed",
+      "ns:apiElement": "MainProvision-Article_18-Paragraph_1-Item_2",
+      "ns:sourceAnchor": "Mp-Ch_3-At_18-Pr_1-It_2",
+      "dcterms:source": {
+        "@id": "https://laws.e-gov.go.jp/law/423AC0000000107/20250601_504AC0000000068#Mp-Ch_3-At_18-Pr_1-It_2"
+      },
+      "prov:wasDerivedFrom": {
+        "@id": "https://laws.e-gov.go.jp/api/2/law_data/423AC0000000107_20250601_504AC0000000068?elm=MainProvision-Article_18-Paragraph_1-Item_2"
+      },
+      "schema:duration": {
+        "@value": "P3Y",
+        "@type": "xsd:duration"
+      },
+      "oa:hasTarget": {
+        "@type": "oa:SpecificResource",
+        "oa:hasSource": {
+          "@type": "schema:CreativeWork",
+          "schema:text": {
+            "@value": "被用者等でない者（被用者又は公務員（施設等受給資格者である公務員を除く。）でない者をいう。以下同じ。）であって三歳に満たない子ども（特定施設入所等子どもを除く。）がいるものに対する費用（当該三歳に満たない子どもに係る子ども手当の額に係る部分に限る。）",
+            "@language": "ja"
+          },
+          "dcterms:source": {
+            "@id": "https://laws.e-gov.go.jp/law/423AC0000000107/20250601_504AC0000000068#Mp-Ch_3-At_18-Pr_1-It_2"
+          }
+        },
+        "oa:hasSelector": [
+          {
+            "@type": "oa:TextQuoteSelector",
+            "oa:exact": "三歳",
+            "oa:prefix": "所等子どもを除く。）がいるものに対する費用（当該",
+            "oa:suffix": "に満たない子どもに係る子ども手当の額に係る部分に"
+          },
+          {
+            "@type": "oa:TextPositionSelector",
+            "oa:start": 95,
+            "oa:end": 97
+          }
+        ]
+      }
+    },
+    {
+      "@id": "https://driedsandwich.github.io/jp-law-ages/2027-01-01/law/423AC0000000107#a18-p1-i3-n1",
+      "@type": [
+        "ns:AgeCondition",
+        "oa:Annotation"
+      ],
+      "schema:isPartOf": {
+        "@id": "https://driedsandwich.github.io/jp-law-ages/2027-01-01/law/423AC0000000107#legislation"
+      },
+      "schema:identifier": 2473,
+      "schema:position": 1,
+      "ns:article": "18",
+      "ns:paragraph": "1",
+      "ns:item": "3",
+      "ns:inTable": false,
+      "ns:years": 3,
+      "ns:months": 0,
+      "ns:fullAge": false,
+      "ns:relation": {
+        "@id": "https://driedsandwich.github.io/jp-law-ages/ns#lessThan"
+      },
+      "ns:exceptionInSentence": false,
+      "ns:aiWho": "特定施設入所等子ども",
+      "ns:aiFor": "費用の対象となる者の範囲",
+      "ns:checked": "agreed",
+      "ns:apiElement": "MainProvision-Article_18-Paragraph_1-Item_3",
+      "ns:sourceAnchor": "Mp-Ch_3-At_18-Pr_1-It_3",
+      "dcterms:source": {
+        "@id": "https://laws.e-gov.go.jp/law/423AC0000000107/20250601_504AC0000000068#Mp-Ch_3-At_18-Pr_1-It_3"
+      },
+      "prov:wasDerivedFrom": {
+        "@id": "https://laws.e-gov.go.jp/api/2/law_data/423AC0000000107_20250601_504AC0000000068?elm=MainProvision-Article_18-Paragraph_1-Item_3"
+      },
+      "schema:duration": {
+        "@value": "P3Y",
+        "@type": "xsd:duration"
+      },
+      "oa:hasTarget": {
+        "@type": "oa:SpecificResource",
+        "oa:hasSource": {
+          "@type": "schema:CreativeWork",
+          "schema:text": {
+            "@value": "三歳に満たない特定施設入所等子ども（月の初日に生まれた特定施設入所等子どもについては、出生の日から三年を経過しない特定施設入所等子どもとする。以下この号において「三歳未満特定施設入所等子ども」という。）がいる者に対する費用（当該三歳未満特定施設入所等子どもに係る子ども手当の額に係る部分に限る。）",
+            "@language": "ja"
+          },
+          "dcterms:source": {
+            "@id": "https://laws.e-gov.go.jp/law/423AC0000000107/20250601_504AC0000000068#Mp-Ch_3-At_18-Pr_1-It_3"
+          }
+        },
+        "oa:hasSelector": [
+          {
+            "@type": "oa:TextQuoteSelector",
+            "oa:exact": "三歳",
+            "oa:suffix": "に満たない特定施設入所等子ども（月の初日に生まれ"
+          },
+          {
+            "@type": "oa:TextPositionSelector",
+            "oa:start": 0,
+            "oa:end": 2
+          }
+        ]
+      }
+    },
+    {
+      "@id": "https://driedsandwich.github.io/jp-law-ages/2027-01-01/law/423AC0000000107#a18-p1-i3-n2",
+      "@type": [
+        "ns:AgeCondition",
+        "oa:Annotation"
+      ],
+      "schema:isPartOf": {
+        "@id": "https://driedsandwich.github.io/jp-law-ages/2027-01-01/law/423AC0000000107#legislation"
+      },
+      "schema:identifier": 2474,
+      "schema:position": 2,
+      "ns:article": "18",
+      "ns:paragraph": "1",
+      "ns:item": "3",
+      "ns:inTable": false,
+      "ns:years": 3,
+      "ns:months": 0,
+      "ns:fullAge": false,
+      "ns:relation": {
+        "@id": "https://driedsandwich.github.io/jp-law-ages/ns#lessThan"
+      },
+      "ns:exceptionInSentence": false,
+      "ns:aiWho": "特定施設入所等子ども",
+      "ns:aiFor": "「三歳未満特定施設入所等子ども」の範囲",
+      "ns:checked": "agreed",
+      "ns:apiElement": "MainProvision-Article_18-Paragraph_1-Item_3",
+      "ns:sourceAnchor": "Mp-Ch_3-At_18-Pr_1-It_3",
+      "dcterms:source": {
+        "@id": "https://laws.e-gov.go.jp/law/423AC0000000107/20250601_504AC0000000068#Mp-Ch_3-At_18-Pr_1-It_3"
+      },
+      "prov:wasDerivedFrom": {
+        "@id": "https://laws.e-gov.go.jp/api/2/law_data/423AC0000000107_20250601_504AC0000000068?elm=MainProvision-Article_18-Paragraph_1-Item_3"
+      },
+      "schema:duration": {
+        "@value": "P3Y",
+        "@type": "xsd:duration"
+      },
+      "oa:hasTarget": {
+        "@type": "oa:SpecificResource",
+        "oa:hasSource": {
+          "@type": "schema:CreativeWork",
+          "schema:text": {
+            "@value": "三歳に満たない特定施設入所等子ども（月の初日に生まれた特定施設入所等子どもについては、出生の日から三年を経過しない特定施設入所等子どもとする。以下この号において「三歳未満特定施設入所等子ども」という。）がいる者に対する費用（当該三歳未満特定施設入所等子どもに係る子ども手当の額に係る部分に限る。）",
+            "@language": "ja"
+          },
+          "dcterms:source": {
+            "@id": "https://laws.e-gov.go.jp/law/423AC0000000107/20250601_504AC0000000068#Mp-Ch_3-At_18-Pr_1-It_3"
+          }
+        },
+        "oa:hasSelector": [
+          {
+            "@type": "oa:TextQuoteSelector",
+            "oa:exact": "三歳",
+            "oa:prefix": "特定施設入所等子どもとする。以下この号において「",
+            "oa:suffix": "未満特定施設入所等子ども」という。）がいる者に対"
+          },
+          {
+            "@type": "oa:TextPositionSelector",
+            "oa:start": 81,
+            "oa:end": 83
+          }
+        ]
+      }
+    },
+    {
+      "@id": "https://driedsandwich.github.io/jp-law-ages/2027-01-01/law/423AC0000000107#a18-p1-i3-n3",
+      "@type": [
+        "ns:AgeCondition",
+        "oa:Annotation"
+      ],
+      "schema:isPartOf": {
+        "@id": "https://driedsandwich.github.io/jp-law-ages/2027-01-01/law/423AC0000000107#legislation"
+      },
+      "schema:identifier": 2475,
+      "schema:position": 3,
+      "ns:article": "18",
+      "ns:paragraph": "1",
+      "ns:item": "3",
+      "ns:inTable": false,
+      "ns:years": 3,
+      "ns:months": 0,
+      "ns:fullAge": false,
+      "ns:relation": {
+        "@id": "https://driedsandwich.github.io/jp-law-ages/ns#lessThan"
+      },
+      "ns:exceptionInSentence": false,
+      "ns:aiWho": "特定施設入所等子ども",
+      "ns:aiFor": "費用に含める子ども手当の額の範囲",
+      "ns:checked": "agreed",
+      "ns:apiElement": "MainProvision-Article_18-Paragraph_1-Item_3",
+      "ns:sourceAnchor": "Mp-Ch_3-At_18-Pr_1-It_3",
+      "dcterms:source": {
+        "@id": "https://laws.e-gov.go.jp/law/423AC0000000107/20250601_504AC0000000068#Mp-Ch_3-At_18-Pr_1-It_3"
+      },
+      "prov:wasDerivedFrom": {
+        "@id": "https://laws.e-gov.go.jp/api/2/law_data/423AC0000000107_20250601_504AC0000000068?elm=MainProvision-Article_18-Paragraph_1-Item_3"
+      },
+      "schema:duration": {
+        "@value": "P3Y",
+        "@type": "xsd:duration"
+      },
+      "oa:hasTarget": {
+        "@type": "oa:SpecificResource",
+        "oa:hasSource": {
+          "@type": "schema:CreativeWork",
+          "schema:text": {
+            "@value": "三歳に満たない特定施設入所等子ども（月の初日に生まれた特定施設入所等子どもについては、出生の日から三年を経過しない特定施設入所等子どもとする。以下この号において「三歳未満特定施設入所等子ども」という。）がいる者に対する費用（当該三歳未満特定施設入所等子どもに係る子ども手当の額に係る部分に限る。）",
+            "@language": "ja"
+          },
+          "dcterms:source": {
+            "@id": "https://laws.e-gov.go.jp/law/423AC0000000107/20250601_504AC0000000068#Mp-Ch_3-At_18-Pr_1-It_3"
+          }
+        },
+        "oa:hasSelector": [
+          {
+            "@type": "oa:TextQuoteSelector",
+            "oa:exact": "三歳",
+            "oa:prefix": "所等子ども」という。）がいる者に対する費用（当該",
+            "oa:suffix": "未満特定施設入所等子どもに係る子ども手当の額に係"
+          },
+          {
+            "@type": "oa:TextPositionSelector",
+            "oa:start": 114,
+            "oa:end": 116
+          }
+        ]
+      }
+    },
+    {
+      "@id": "https://driedsandwich.github.io/jp-law-ages/2027-01-01/law/423AC0000000107#a18-p1-i4-n1",
+      "@type": [
+        "ns:AgeCondition",
+        "oa:Annotation"
+      ],
+      "schema:isPartOf": {
+        "@id": "https://driedsandwich.github.io/jp-law-ages/2027-01-01/law/423AC0000000107#legislation"
+      },
+      "schema:identifier": 2476,
+      "schema:position": 1,
+      "ns:article": "18",
+      "ns:paragraph": "1",
+      "ns:item": "4",
+      "ns:inTable": false,
+      "ns:years": 3,
+      "ns:months": 0,
+      "ns:fullAge": false,
+      "ns:relation": {
+        "@id": "https://driedsandwich.github.io/jp-law-ages/ns#atLeast"
+      },
+      "ns:exceptionInSentence": true,
+      "ns:aiWho": "子ども",
+      "ns:aiFor": "「三歳以上小学校修了前の子ども」の下限",
+      "ns:checked": "agreed",
+      "ns:apiElement": "MainProvision-Article_18-Paragraph_1-Item_4",
+      "ns:sourceAnchor": "Mp-Ch_3-At_18-Pr_1-It_4",
+      "dcterms:source": {
+        "@id": "https://laws.e-gov.go.jp/law/423AC0000000107/20250601_504AC0000000068#Mp-Ch_3-At_18-Pr_1-It_4"
+      },
+      "prov:wasDerivedFrom": {
+        "@id": "https://laws.e-gov.go.jp/api/2/law_data/423AC0000000107_20250601_504AC0000000068?elm=MainProvision-Article_18-Paragraph_1-Item_4"
+      },
+      "schema:duration": {
+        "@value": "P3Y",
+        "@type": "xsd:duration"
+      },
+      "oa:hasTarget": {
+        "@type": "oa:SpecificResource",
+        "oa:hasSource": {
+          "@type": "schema:CreativeWork",
+          "schema:text": {
+            "@value": "三歳以上の子どもであって十二歳に達する日以後の最初の三月三十一日までの間にあるもの（以下「三歳以上小学校修了前の子ども」という。）がいる者に対する費用（当該三歳以上小学校修了前の子どもに係る子ども手当の額に係る部分に限り、次号から第八号までに掲げる費用を除く。）",
+            "@language": "ja"
+          },
+          "dcterms:source": {
+            "@id": "https://laws.e-gov.go.jp/law/423AC0000000107/20250601_504AC0000000068#Mp-Ch_3-At_18-Pr_1-It_4"
+          }
+        },
+        "oa:hasSelector": [
+          {
+            "@type": "oa:TextQuoteSelector",
+            "oa:exact": "三歳",
+            "oa:suffix": "以上の子どもであって十二歳に達する日以後の最初の"
+          },
+          {
+            "@type": "oa:TextPositionSelector",
+            "oa:start": 0,
+            "oa:end": 2
+          }
+        ]
+      }
+    },
+    {
+      "@id": "https://driedsandwich.github.io/jp-law-ages/2027-01-01/law/423AC0000000107#a18-p1-i4-n2",
+      "@type": [
+        "ns:AgeCondition",
+        "oa:Annotation"
+      ],
+      "schema:isPartOf": {
+        "@id": "https://driedsandwich.github.io/jp-law-ages/2027-01-01/law/423AC0000000107#legislation"
+      },
+      "schema:identifier": 2477,
+      "schema:position": 2,
+      "ns:article": "18",
+      "ns:paragraph": "1",
+      "ns:item": "4",
+      "ns:inTable": false,
+      "ns:years": 12,
+      "ns:months": 0,
+      "ns:fullAge": false,
+      "ns:relation": {
+        "@id": "https://driedsandwich.github.io/jp-law-ages/ns#fiscalYearEndAfterReaching"
+      },
+      "ns:exceptionInSentence": true,
+      "ns:aiWho": "子ども",
+      "ns:aiFor": "「三歳以上小学校修了前の子ども」の上限",
+      "ns:checked": "agreed",
+      "ns:apiElement": "MainProvision-Article_18-Paragraph_1-Item_4",
+      "ns:sourceAnchor": "Mp-Ch_3-At_18-Pr_1-It_4",
+      "dcterms:source": {
+        "@id": "https://laws.e-gov.go.jp/law/423AC0000000107/20250601_504AC0000000068#Mp-Ch_3-At_18-Pr_1-It_4"
+      },
+      "prov:wasDerivedFrom": {
+        "@id": "https://laws.e-gov.go.jp/api/2/law_data/423AC0000000107_20250601_504AC0000000068?elm=MainProvision-Article_18-Paragraph_1-Item_4"
+      },
+      "schema:duration": {
+        "@value": "P12Y",
+        "@type": "xsd:duration"
+      },
+      "oa:hasTarget": {
+        "@type": "oa:SpecificResource",
+        "oa:hasSource": {
+          "@type": "schema:CreativeWork",
+          "schema:text": {
+            "@value": "三歳以上の子どもであって十二歳に達する日以後の最初の三月三十一日までの間にあるもの（以下「三歳以上小学校修了前の子ども」という。）がいる者に対する費用（当該三歳以上小学校修了前の子どもに係る子ども手当の額に係る部分に限り、次号から第八号までに掲げる費用を除く。）",
+            "@language": "ja"
+          },
+          "dcterms:source": {
+            "@id": "https://laws.e-gov.go.jp/law/423AC0000000107/20250601_504AC0000000068#Mp-Ch_3-At_18-Pr_1-It_4"
+          }
+        },
+        "oa:hasSelector": [
+          {
+            "@type": "oa:TextQuoteSelector",
+            "oa:exact": "十二歳",
+            "oa:prefix": "三歳以上の子どもであって",
+            "oa:suffix": "に達する日以後の最初の三月三十一日までの間にある"
+          },
+          {
+            "@type": "oa:TextPositionSelector",
+            "oa:start": 12,
+            "oa:end": 15
+          }
+        ]
+      }
+    },
+    {
+      "@id": "https://driedsandwich.github.io/jp-law-ages/2027-01-01/law/423AC0000000107#a18-p1-i5-n1",
+      "@type": [
+        "ns:AgeCondition",
+        "oa:Annotation"
+      ],
+      "schema:isPartOf": {
+        "@id": "https://driedsandwich.github.io/jp-law-ages/2027-01-01/law/423AC0000000107#legislation"
+      },
+      "schema:identifier": 2480,
+      "schema:position": 1,
+      "ns:article": "18",
+      "ns:paragraph": "1",
+      "ns:item": "5",
+      "ns:inTable": false,
+      "ns:years": 3,
+      "ns:months": 0,
+      "ns:fullAge": false,
+      "ns:relation": {
+        "@id": "https://driedsandwich.github.io/jp-law-ages/ns#atLeast"
+      },
+      "ns:exceptionInSentence": true,
+      "ns:aiWho": "子ども",
+      "ns:aiFor": "費用の対象となる者の条件",
+      "ns:checked": "agreed",
+      "ns:apiElement": "MainProvision-Article_18-Paragraph_1-Item_5",
+      "ns:sourceAnchor": "Mp-Ch_3-At_18-Pr_1-It_5",
+      "dcterms:source": {
+        "@id": "https://laws.e-gov.go.jp/law/423AC0000000107/20250601_504AC0000000068#Mp-Ch_3-At_18-Pr_1-It_5"
+      },
+      "prov:wasDerivedFrom": {
+        "@id": "https://laws.e-gov.go.jp/api/2/law_data/423AC0000000107_20250601_504AC0000000068?elm=MainProvision-Article_18-Paragraph_1-Item_5"
+      },
+      "schema:duration": {
+        "@value": "P3Y",
+        "@type": "xsd:duration"
+      },
+      "oa:hasTarget": {
+        "@type": "oa:SpecificResource",
+        "oa:hasSource": {
+          "@type": "schema:CreativeWork",
+          "schema:text": {
+            "@value": "その者に係る三歳以上の子ども（施設入所等子どもを除く。）が全て三歳以上小学校修了前の子どもであり、かつ、当該三歳以上小学校修了前の子どもが三人以上いる者に対する費用（当該三歳以上小学校修了前の子どもの数から二を控除して得た数に一万五千円を乗じて得た額に係る部分に限る。）",
+            "@language": "ja"
+          },
+          "dcterms:source": {
+            "@id": "https://laws.e-gov.go.jp/law/423AC0000000107/20250601_504AC0000000068#Mp-Ch_3-At_18-Pr_1-It_5"
+          }
+        },
+        "oa:hasSelector": [
+          {
+            "@type": "oa:TextQuoteSelector",
+            "oa:exact": "三歳",
+            "oa:prefix": "その者に係る",
+            "oa:suffix": "以上の子ども（施設入所等子どもを除く。）が全て三"
+          },
+          {
+            "@type": "oa:TextPositionSelector",
+            "oa:start": 6,
+            "oa:end": 8
+          }
+        ]
+      }
+    },
+    {
+      "@id": "https://driedsandwich.github.io/jp-law-ages/2027-01-01/law/423AC0000000107#a18-p1-i6-n2",
+      "@type": [
+        "ns:AgeCondition",
+        "oa:Annotation"
+      ],
+      "schema:isPartOf": {
+        "@id": "https://driedsandwich.github.io/jp-law-ages/2027-01-01/law/423AC0000000107#legislation"
+      },
+      "schema:identifier": 2485,
+      "schema:position": 2,
+      "ns:article": "18",
+      "ns:paragraph": "1",
+      "ns:item": "6",
+      "ns:inTable": false,
+      "ns:years": 12,
+      "ns:months": 0,
+      "ns:fullAge": false,
+      "ns:relation": {
+        "@id": "https://driedsandwich.github.io/jp-law-ages/ns#fiscalYearEndAfterReaching"
+      },
+      "ns:exceptionInSentence": true,
+      "ns:aiWho": "子ども",
+      "ns:aiFor": "一人いることを要する小学校修了後の子どもの範囲",
+      "ns:checked": "agreed",
+      "ns:apiElement": "MainProvision-Article_18-Paragraph_1-Item_6",
+      "ns:sourceAnchor": "Mp-Ch_3-At_18-Pr_1-It_6",
+      "dcterms:source": {
+        "@id": "https://laws.e-gov.go.jp/law/423AC0000000107/20250601_504AC0000000068#Mp-Ch_3-At_18-Pr_1-It_6"
+      },
+      "prov:wasDerivedFrom": {
+        "@id": "https://laws.e-gov.go.jp/api/2/law_data/423AC0000000107_20250601_504AC0000000068?elm=MainProvision-Article_18-Paragraph_1-Item_6"
+      },
+      "schema:duration": {
+        "@value": "P12Y",
+        "@type": "xsd:duration"
+      },
+      "oa:hasTarget": {
+        "@type": "oa:SpecificResource",
+        "oa:hasSource": {
+          "@type": "schema:CreativeWork",
+          "schema:text": {
+            "@value": "三歳以上小学校修了前の子ども（施設入所等子どもを除く。）が二人以上あり、かつ、十二歳に達する日以後の最初の三月三十一日を経過した子ども（施設入所等子どもを除く。次号において「小学校修了後高等学校修了前の子ども」という。）が一人いる者に対する費用（当該三歳以上小学校修了前の子どもの数から一を控除して得た数に一万五千円を乗じて得た額に係る部分に限る。）",
+            "@language": "ja"
+          },
+          "dcterms:source": {
+            "@id": "https://laws.e-gov.go.jp/law/423AC0000000107/20250601_504AC0000000068#Mp-Ch_3-At_18-Pr_1-It_6"
+          }
+        },
+        "oa:hasSelector": [
+          {
+            "@type": "oa:TextQuoteSelector",
+            "oa:exact": "十二歳",
+            "oa:prefix": "施設入所等子どもを除く。）が二人以上あり、かつ、",
+            "oa:suffix": "に達する日以後の最初の三月三十一日を経過した子ど"
+          },
+          {
+            "@type": "oa:TextPositionSelector",
+            "oa:start": 39,
+            "oa:end": 42
+          }
+        ]
+      }
+    },
+    {
+      "@id": "https://driedsandwich.github.io/jp-law-ages/2027-01-01/law/423AC0000000107#a18-p1-i8-n1",
+      "@type": [
+        "ns:AgeCondition",
+        "oa:Annotation"
+      ],
+      "schema:isPartOf": {
+        "@id": "https://driedsandwich.github.io/jp-law-ages/2027-01-01/law/423AC0000000107#legislation"
+      },
+      "schema:identifier": 2489,
+      "schema:position": 1,
+      "ns:article": "18",
+      "ns:paragraph": "1",
+      "ns:item": "8",
+      "ns:inTable": false,
+      "ns:years": 3,
+      "ns:months": 0,
+      "ns:fullAge": false,
+      "ns:relation": {
+        "@id": "https://driedsandwich.github.io/jp-law-ages/ns#atLeast"
+      },
+      "ns:exceptionInSentence": false,
+      "ns:aiWho": "特定施設入所等子ども",
+      "ns:aiFor": "費用の対象となる特定施設入所等子どもの下限",
+      "ns:checked": "agreed",
+      "ns:apiElement": "MainProvision-Article_18-Paragraph_1-Item_8",
+      "ns:sourceAnchor": "Mp-Ch_3-At_18-Pr_1-It_8",
+      "dcterms:source": {
+        "@id": "https://laws.e-gov.go.jp/law/423AC0000000107/20250601_504AC0000000068#Mp-Ch_3-At_18-Pr_1-It_8"
+      },
+      "prov:wasDerivedFrom": {
+        "@id": "https://laws.e-gov.go.jp/api/2/law_data/423AC0000000107_20250601_504AC0000000068?elm=MainProvision-Article_18-Paragraph_1-Item_8"
+      },
+      "schema:duration": {
+        "@value": "P3Y",
+        "@type": "xsd:duration"
+      },
+      "oa:hasTarget": {
+        "@type": "oa:SpecificResource",
+        "oa:hasSource": {
+          "@type": "schema:CreativeWork",
+          "schema:text": {
+            "@value": "三歳以上の特定施設入所等子ども（月の初日に生まれた特定施設入所等子どもについては、出生の日から三年を経過した特定施設入所等子どもとする。）であって十二歳に達する日以後の最初の三月三十一日までの間にあるもの（以下この号において「三歳以上小学校修了前特定施設入所等子ども」という。）がいる者に対する費用（当該三歳以上小学校修了前特定施設入所等子どもに係る子ども手当の額に係る部分に限る。）",
+            "@language": "ja"
+          },
+          "dcterms:source": {
+            "@id": "https://laws.e-gov.go.jp/law/423AC0000000107/20250601_504AC0000000068#Mp-Ch_3-At_18-Pr_1-It_8"
+          }
+        },
+        "oa:hasSelector": [
+          {
+            "@type": "oa:TextQuoteSelector",
+            "oa:exact": "三歳",
+            "oa:suffix": "以上の特定施設入所等子ども（月の初日に生まれた特"
+          },
+          {
+            "@type": "oa:TextPositionSelector",
+            "oa:start": 0,
+            "oa:end": 2
+          }
+        ]
+      }
+    },
+    {
+      "@id": "https://driedsandwich.github.io/jp-law-ages/2027-01-01/law/423AC0000000107#a18-p1-i8-n2",
+      "@type": [
+        "ns:AgeCondition",
+        "oa:Annotation"
+      ],
+      "schema:isPartOf": {
+        "@id": "https://driedsandwich.github.io/jp-law-ages/2027-01-01/law/423AC0000000107#legislation"
+      },
+      "schema:identifier": 2490,
+      "schema:position": 2,
+      "ns:article": "18",
+      "ns:paragraph": "1",
+      "ns:item": "8",
+      "ns:inTable": false,
+      "ns:years": 12,
+      "ns:months": 0,
+      "ns:fullAge": false,
+      "ns:relation": {
+        "@id": "https://driedsandwich.github.io/jp-law-ages/ns#fiscalYearEndAfterReaching"
+      },
+      "ns:exceptionInSentence": false,
+      "ns:aiWho": "特定施設入所等子ども",
+      "ns:aiFor": "費用の対象となる特定施設入所等子どもの期限",
+      "ns:checked": "agreed",
+      "ns:apiElement": "MainProvision-Article_18-Paragraph_1-Item_8",
+      "ns:sourceAnchor": "Mp-Ch_3-At_18-Pr_1-It_8",
+      "dcterms:source": {
+        "@id": "https://laws.e-gov.go.jp/law/423AC0000000107/20250601_504AC0000000068#Mp-Ch_3-At_18-Pr_1-It_8"
+      },
+      "prov:wasDerivedFrom": {
+        "@id": "https://laws.e-gov.go.jp/api/2/law_data/423AC0000000107_20250601_504AC0000000068?elm=MainProvision-Article_18-Paragraph_1-Item_8"
+      },
+      "schema:duration": {
+        "@value": "P12Y",
+        "@type": "xsd:duration"
+      },
+      "oa:hasTarget": {
+        "@type": "oa:SpecificResource",
+        "oa:hasSource": {
+          "@type": "schema:CreativeWork",
+          "schema:text": {
+            "@value": "三歳以上の特定施設入所等子ども（月の初日に生まれた特定施設入所等子どもについては、出生の日から三年を経過した特定施設入所等子どもとする。）であって十二歳に達する日以後の最初の三月三十一日までの間にあるもの（以下この号において「三歳以上小学校修了前特定施設入所等子ども」という。）がいる者に対する費用（当該三歳以上小学校修了前特定施設入所等子どもに係る子ども手当の額に係る部分に限る。）",
+            "@language": "ja"
+          },
+          "dcterms:source": {
+            "@id": "https://laws.e-gov.go.jp/law/423AC0000000107/20250601_504AC0000000068#Mp-Ch_3-At_18-Pr_1-It_8"
+          }
+        },
+        "oa:hasSelector": [
+          {
+            "@type": "oa:TextQuoteSelector",
+            "oa:exact": "十二歳",
+            "oa:prefix": "を経過した特定施設入所等子どもとする。）であって",
+            "oa:suffix": "に達する日以後の最初の三月三十一日までの間にある"
+          },
+          {
+            "@type": "oa:TextPositionSelector",
+            "oa:start": 73,
+            "oa:end": 76
+          }
+        ]
+      }
+    },
+    {
+      "@id": "https://driedsandwich.github.io/jp-law-ages/2027-01-01/law/423AC0000000107#a18-p1-i8-n3",
+      "@type": [
+        "ns:AgeCondition",
+        "oa:Annotation"
+      ],
+      "schema:isPartOf": {
+        "@id": "https://driedsandwich.github.io/jp-law-ages/2027-01-01/law/423AC0000000107#legislation"
+      },
+      "schema:identifier": 2491,
+      "schema:position": 3,
+      "ns:article": "18",
+      "ns:paragraph": "1",
+      "ns:item": "8",
+      "ns:inTable": false,
+      "ns:years": 3,
+      "ns:months": 0,
+      "ns:fullAge": false,
+      "ns:relation": {
+        "@id": "https://driedsandwich.github.io/jp-law-ages/ns#atLeast"
+      },
+      "ns:exceptionInSentence": false,
+      "ns:aiWho": "特定施設入所等子ども",
+      "ns:aiFor": "三歳以上小学校修了前特定施設入所等子どもの定義",
+      "ns:checked": "agreed",
+      "ns:apiElement": "MainProvision-Article_18-Paragraph_1-Item_8",
+      "ns:sourceAnchor": "Mp-Ch_3-At_18-Pr_1-It_8",
+      "dcterms:source": {
+        "@id": "https://laws.e-gov.go.jp/law/423AC0000000107/20250601_504AC0000000068#Mp-Ch_3-At_18-Pr_1-It_8"
+      },
+      "prov:wasDerivedFrom": {
+        "@id": "https://laws.e-gov.go.jp/api/2/law_data/423AC0000000107_20250601_504AC0000000068?elm=MainProvision-Article_18-Paragraph_1-Item_8"
+      },
+      "schema:duration": {
+        "@value": "P3Y",
+        "@type": "xsd:duration"
+      },
+      "oa:hasTarget": {
+        "@type": "oa:SpecificResource",
+        "oa:hasSource": {
+          "@type": "schema:CreativeWork",
+          "schema:text": {
+            "@value": "三歳以上の特定施設入所等子ども（月の初日に生まれた特定施設入所等子どもについては、出生の日から三年を経過した特定施設入所等子どもとする。）であって十二歳に達する日以後の最初の三月三十一日までの間にあるもの（以下この号において「三歳以上小学校修了前特定施設入所等子ども」という。）がいる者に対する費用（当該三歳以上小学校修了前特定施設入所等子どもに係る子ども手当の額に係る部分に限る。）",
+            "@language": "ja"
+          },
+          "dcterms:source": {
+            "@id": "https://laws.e-gov.go.jp/law/423AC0000000107/20250601_504AC0000000068#Mp-Ch_3-At_18-Pr_1-It_8"
+          }
+        },
+        "oa:hasSelector": [
+          {
+            "@type": "oa:TextQuoteSelector",
+            "oa:exact": "三歳",
+            "oa:prefix": "三十一日までの間にあるもの（以下この号において「",
+            "oa:suffix": "以上小学校修了前特定施設入所等子ども」という。）"
+          },
+          {
+            "@type": "oa:TextPositionSelector",
+            "oa:start": 113,
+            "oa:end": 115
+          }
+        ]
+      }
+    },
+    {
+      "@id": "https://driedsandwich.github.io/jp-law-ages/2027-01-01/law/423AC0000000107#a18-p1-i8-n4",
+      "@type": [
+        "ns:AgeCondition",
+        "oa:Annotation"
+      ],
+      "schema:isPartOf": {
+        "@id": "https://driedsandwich.github.io/jp-law-ages/2027-01-01/law/423AC0000000107#legislation"
+      },
+      "schema:identifier": 2492,
+      "schema:position": 4,
+      "ns:article": "18",
+      "ns:paragraph": "1",
+      "ns:item": "8",
+      "ns:inTable": false,
+      "ns:years": 3,
+      "ns:months": 0,
+      "ns:fullAge": false,
+      "ns:relation": {
+        "@id": "https://driedsandwich.github.io/jp-law-ages/ns#atLeast"
+      },
+      "ns:exceptionInSentence": false,
+      "ns:aiWho": "特定施設入所等子ども",
+      "ns:aiFor": "費用に含める子ども手当の対象",
+      "ns:checked": "agreed",
+      "ns:apiElement": "MainProvision-Article_18-Paragraph_1-Item_8",
+      "ns:sourceAnchor": "Mp-Ch_3-At_18-Pr_1-It_8",
+      "dcterms:source": {
+        "@id": "https://laws.e-gov.go.jp/law/423AC0000000107/20250601_504AC0000000068#Mp-Ch_3-At_18-Pr_1-It_8"
+      },
+      "prov:wasDerivedFrom": {
+        "@id": "https://laws.e-gov.go.jp/api/2/law_data/423AC0000000107_20250601_504AC0000000068?elm=MainProvision-Article_18-Paragraph_1-Item_8"
+      },
+      "schema:duration": {
+        "@value": "P3Y",
+        "@type": "xsd:duration"
+      },
+      "oa:hasTarget": {
+        "@type": "oa:SpecificResource",
+        "oa:hasSource": {
+          "@type": "schema:CreativeWork",
+          "schema:text": {
+            "@value": "三歳以上の特定施設入所等子ども（月の初日に生まれた特定施設入所等子どもについては、出生の日から三年を経過した特定施設入所等子どもとする。）であって十二歳に達する日以後の最初の三月三十一日までの間にあるもの（以下この号において「三歳以上小学校修了前特定施設入所等子ども」という。）がいる者に対する費用（当該三歳以上小学校修了前特定施設入所等子どもに係る子ども手当の額に係る部分に限る。）",
+            "@language": "ja"
+          },
+          "dcterms:source": {
+            "@id": "https://laws.e-gov.go.jp/law/423AC0000000107/20250601_504AC0000000068#Mp-Ch_3-At_18-Pr_1-It_8"
+          }
+        },
+        "oa:hasSelector": [
+          {
+            "@type": "oa:TextQuoteSelector",
+            "oa:exact": "三歳",
+            "oa:prefix": "所等子ども」という。）がいる者に対する費用（当該",
+            "oa:suffix": "以上小学校修了前特定施設入所等子どもに係る子ども"
+          },
+          {
+            "@type": "oa:TextPositionSelector",
+            "oa:start": 152,
+            "oa:end": 154
+          }
+        ]
+      }
+    },
+    {
+      "@id": "https://driedsandwich.github.io/jp-law-ages/2027-01-01/law/423AC0000000107#a18-p1-i9-n1",
+      "@type": [
+        "ns:AgeCondition",
+        "oa:Annotation"
+      ],
+      "schema:isPartOf": {
+        "@id": "https://driedsandwich.github.io/jp-law-ages/2027-01-01/law/423AC0000000107#legislation"
+      },
+      "schema:identifier": 2493,
+      "schema:position": 1,
+      "ns:article": "18",
+      "ns:paragraph": "1",
+      "ns:item": "9",
+      "ns:inTable": false,
+      "ns:years": 12,
+      "ns:months": 0,
+      "ns:fullAge": false,
+      "ns:relation": {
+        "@id": "https://driedsandwich.github.io/jp-law-ages/ns#fiscalYearEndAfterReaching"
+      },
+      "ns:exceptionInSentence": false,
+      "ns:aiWho": "子ども",
+      "ns:aiFor": "小学校修了後中学校修了前の子どもの範囲の始期",
+      "ns:checked": "agreed",
+      "ns:apiElement": "MainProvision-Article_18-Paragraph_1-Item_9",
+      "ns:sourceAnchor": "Mp-Ch_3-At_18-Pr_1-It_9",
+      "dcterms:source": {
+        "@id": "https://laws.e-gov.go.jp/law/423AC0000000107/20250601_504AC0000000068#Mp-Ch_3-At_18-Pr_1-It_9"
+      },
+      "prov:wasDerivedFrom": {
+        "@id": "https://laws.e-gov.go.jp/api/2/law_data/423AC0000000107_20250601_504AC0000000068?elm=MainProvision-Article_18-Paragraph_1-Item_9"
+      },
+      "schema:duration": {
+        "@value": "P12Y",
+        "@type": "xsd:duration"
+      },
+      "oa:hasTarget": {
+        "@type": "oa:SpecificResource",
+        "oa:hasSource": {
+          "@type": "schema:CreativeWork",
+          "schema:text": {
+            "@value": "十二歳に達する日以後の最初の三月三十一日を経過した子どもであって十五歳に達する日以後の最初の三月三十一日までの間にあるもの（以下この号において「小学校修了後中学校修了前の子ども」という。）がいる者に対する費用（当該小学校修了後中学校修了前の子どもに係る子ども手当の額に係る部分に限る。）",
+            "@language": "ja"
+          },
+          "dcterms:source": {
+            "@id": "https://laws.e-gov.go.jp/law/423AC0000000107/20250601_504AC0000000068#Mp-Ch_3-At_18-Pr_1-It_9"
+          }
+        },
+        "oa:hasSelector": [
+          {
+            "@type": "oa:TextQuoteSelector",
+            "oa:exact": "十二歳",
+            "oa:suffix": "に達する日以後の最初の三月三十一日を経過した子ど"
+          },
+          {
+            "@type": "oa:TextPositionSelector",
+            "oa:start": 0,
+            "oa:end": 3
+          }
+        ]
+      }
+    },
+    {
+      "@id": "https://driedsandwich.github.io/jp-law-ages/2027-01-01/law/423AC0000000107#a18-p1-i9-n2",
+      "@type": [
+        "ns:AgeCondition",
+        "oa:Annotation"
+      ],
+      "schema:isPartOf": {
+        "@id": "https://driedsandwich.github.io/jp-law-ages/2027-01-01/law/423AC0000000107#legislation"
+      },
+      "schema:identifier": 2494,
+      "schema:position": 2,
+      "ns:article": "18",
+      "ns:paragraph": "1",
+      "ns:item": "9",
+      "ns:inTable": false,
+      "ns:years": 15,
+      "ns:months": 0,
+      "ns:fullAge": false,
+      "ns:relation": {
+        "@id": "https://driedsandwich.github.io/jp-law-ages/ns#fiscalYearEndAfterReaching"
+      },
+      "ns:exceptionInSentence": false,
+      "ns:aiWho": "子ども",
+      "ns:aiFor": "小学校修了後中学校修了前の子どもの範囲の終期",
+      "ns:checked": "agreed",
+      "ns:apiElement": "MainProvision-Article_18-Paragraph_1-Item_9",
+      "ns:sourceAnchor": "Mp-Ch_3-At_18-Pr_1-It_9",
+      "dcterms:source": {
+        "@id": "https://laws.e-gov.go.jp/law/423AC0000000107/20250601_504AC0000000068#Mp-Ch_3-At_18-Pr_1-It_9"
+      },
+      "prov:wasDerivedFrom": {
+        "@id": "https://laws.e-gov.go.jp/api/2/law_data/423AC0000000107_20250601_504AC0000000068?elm=MainProvision-Article_18-Paragraph_1-Item_9"
+      },
+      "schema:duration": {
+        "@value": "P15Y",
+        "@type": "xsd:duration"
+      },
+      "oa:hasTarget": {
+        "@type": "oa:SpecificResource",
+        "oa:hasSource": {
+          "@type": "schema:CreativeWork",
+          "schema:text": {
+            "@value": "十二歳に達する日以後の最初の三月三十一日を経過した子どもであって十五歳に達する日以後の最初の三月三十一日までの間にあるもの（以下この号において「小学校修了後中学校修了前の子ども」という。）がいる者に対する費用（当該小学校修了後中学校修了前の子どもに係る子ども手当の額に係る部分に限る。）",
+            "@language": "ja"
+          },
+          "dcterms:source": {
+            "@id": "https://laws.e-gov.go.jp/law/423AC0000000107/20250601_504AC0000000068#Mp-Ch_3-At_18-Pr_1-It_9"
+          }
+        },
+        "oa:hasSelector": [
+          {
+            "@type": "oa:TextQuoteSelector",
+            "oa:exact": "十五歳",
+            "oa:prefix": "以後の最初の三月三十一日を経過した子どもであって",
+            "oa:suffix": "に達する日以後の最初の三月三十一日までの間にある"
+          },
+          {
+            "@type": "oa:TextPositionSelector",
+            "oa:start": 32,
+            "oa:end": 35
+          }
+        ]
+      }
+    }
+  ]
+}

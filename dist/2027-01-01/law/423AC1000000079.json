@@ -1,0 +1,55 @@
+{
+  "metadata": {
+    "reference_date": "2027-01-01",
+    "attribution": "出典：e-Gov 法令検索（https://laws.e-gov.go.jp/）の法令データ、公共データ利用規約（第1.0版）。条文から年齢の条件を取り出して加工したのは、この作品の作者です。",
+    "source_site": "https://laws.e-gov.go.jp/",
+    "data_license": "https://creativecommons.org/licenses/by/4.0/",
+    "data_notice": "データは CC BY 4.0（https://creativecommons.org/licenses/by/4.0/）。",
+    "scope": "法律の本則だけ。附則・別表・政令・省令・「成年」のように歳の字を使わない書き方は入っていない。",
+    "program_license": "https://opensource.org/license/mit",
+    "program_notice": "プログラムは MIT。"
+  },
+  "law": {
+    "law_id": "423AC1000000079",
+    "law": "障害者虐待の防止、障害者の養護者に対する支援等に関する法律",
+    "law_num": "平成二十三年法律第七十九号",
+    "in_force_since": "20251001",
+    "revision": "423AC1000000079_20251001_504AC0000000104",
+    "count": 1,
+    "url": "https://driedsandwich.github.io/jp-law-ages/2027-01-01/law/423AC1000000079"
+  },
+  "conditions": [
+    {
+      "no": 2499,
+      "law_id": "423AC1000000079",
+      "law": "障害者虐待の防止、障害者の養護者に対する支援等に関する法律",
+      "law_num": "平成二十三年法律第七十九号",
+      "in_force_since": "20251001",
+      "article": "7",
+      "paragraph": "1",
+      "in_table": false,
+      "age": 18,
+      "months": 0,
+      "age_text": "十八歳",
+      "full_age": false,
+      "relation": "lessThan",
+      "start": 12,
+      "end": 15,
+      "sentence": "養護者による障害者虐待（十八歳未満の障害者について行われるものを除く。以下この章において同じ。）を受けたと思われる障害者を発見した者は、速やかに、これを市町村に通報しなければならない。",
+      "role": "condition",
+      "exception_in_sentence": true,
+      "who": "障害者",
+      "for": "市町村への通報義務の対象から除く虐待の範囲",
+      "checked": "agreed",
+      "source": "https://laws.e-gov.go.jp/law/423AC1000000079/20251001_504AC0000000104#Mp-Ch_2-At_7-Pr_1",
+      "elm": "MainProvision-Article_7-Paragraph_1",
+      "revision": "423AC1000000079_20251001_504AC0000000104",
+      "anchor": "Mp-Ch_2-At_7-Pr_1",
+      "place_order": 1,
+      "fragment": "a7-p1-n1",
+      "uri": "https://driedsandwich.github.io/jp-law-ages/2027-01-01/law/423AC1000000079#a7-p1-n1",
+      "duration": "P18Y",
+      "api_url": "https://laws.e-gov.go.jp/api/2/law_data/423AC1000000079_20251001_504AC0000000104?elm=MainProvision-Article_7-Paragraph_1"
+    }
+  ]
+}

@@ -1,0 +1,55 @@
+{
+  "metadata": {
+    "reference_date": "2027-01-01",
+    "attribution": "出典：e-Gov 法令検索（https://laws.e-gov.go.jp/）の法令データ、公共データ利用規約（第1.0版）。条文から年齢の条件を取り出して加工したのは、この作品の作者です。",
+    "source_site": "https://laws.e-gov.go.jp/",
+    "data_license": "https://creativecommons.org/licenses/by/4.0/",
+    "data_notice": "データは CC BY 4.0（https://creativecommons.org/licenses/by/4.0/）。",
+    "scope": "法律の本則だけ。附則・別表・政令・省令・「成年」のように歳の字を使わない書き方は入っていない。",
+    "program_license": "https://opensource.org/license/mit",
+    "program_notice": "プログラムは MIT。"
+  },
+  "law": {
+    "law_id": "359AC0000000068",
+    "law": "たばこ事業法",
+    "law_num": "昭和五十九年法律第六十八号",
+    "in_force_since": "20250601",
+    "revision": "359AC0000000068_20250601_504AC0000000068",
+    "count": 1,
+    "url": "https://driedsandwich.github.io/jp-law-ages/2027-01-01/law/359AC0000000068"
+  },
+  "conditions": [
+    {
+      "no": 2037,
+      "law_id": "359AC0000000068",
+      "law": "たばこ事業法",
+      "law_num": "昭和五十九年法律第六十八号",
+      "in_force_since": "20250601",
+      "article": "40",
+      "paragraph": "1",
+      "in_table": false,
+      "age": 20,
+      "months": 0,
+      "age_text": "二十歳",
+      "full_age": false,
+      "relation": "lessThan",
+      "start": 16,
+      "end": 19,
+      "sentence": "製造たばこに係る広告を行う者は、二十歳未満の者の喫煙防止及び製造たばこの消費と健康との関係に配慮するとともに、その広告が過度にわたることがないように努めなければならない。",
+      "role": "condition",
+      "exception_in_sentence": false,
+      "who": "者",
+      "for": "製造たばこの広告で配慮する喫煙防止の対象",
+      "checked": "agreed",
+      "source": "https://laws.e-gov.go.jp/law/359AC0000000068/20250601_504AC0000000068#Mp-Ch_6-At_40-Pr_1",
+      "elm": "MainProvision-Article_40-Paragraph_1",
+      "revision": "359AC0000000068_20250601_504AC0000000068",
+      "anchor": "Mp-Ch_6-At_40-Pr_1",
+      "place_order": 1,
+      "fragment": "a40-p1-n1",
+      "uri": "https://driedsandwich.github.io/jp-law-ages/2027-01-01/law/359AC0000000068#a40-p1-n1",
+      "duration": "P20Y",
+      "api_url": "https://laws.e-gov.go.jp/api/2/law_data/359AC0000000068_20250601_504AC0000000068?elm=MainProvision-Article_40-Paragraph_1"
+    }
+  ]
+}

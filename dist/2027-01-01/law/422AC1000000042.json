@@ -1,0 +1,55 @@
+{
+  "metadata": {
+    "reference_date": "2027-01-01",
+    "attribution": "出典：e-Gov 法令検索（https://laws.e-gov.go.jp/）の法令データ、公共データ利用規約（第1.0版）。条文から年齢の条件を取り出して加工したのは、この作品の作者です。",
+    "source_site": "https://laws.e-gov.go.jp/",
+    "data_license": "https://creativecommons.org/licenses/by/4.0/",
+    "data_notice": "データは CC BY 4.0（https://creativecommons.org/licenses/by/4.0/）。",
+    "scope": "法律の本則だけ。附則・別表・政令・省令・「成年」のように歳の字を使わない書き方は入っていない。",
+    "program_license": "https://opensource.org/license/mit",
+    "program_notice": "プログラムは MIT。"
+  },
+  "law": {
+    "law_id": "422AC1000000042",
+    "law": "ＰＴＡ・青少年教育団体共済法",
+    "law_num": "平成二十二年法律第四十二号",
+    "in_force_since": "20200401",
+    "revision": "422AC1000000042_20200401_429AC0000000045",
+    "count": 1,
+    "url": "https://driedsandwich.github.io/jp-law-ages/2027-01-01/law/422AC1000000042"
+  },
+  "conditions": [
+    {
+      "no": 2389,
+      "law_id": "422AC1000000042",
+      "law": "ＰＴＡ・青少年教育団体共済法",
+      "law_num": "平成二十二年法律第四十二号",
+      "in_force_since": "20200401",
+      "article": "2",
+      "paragraph": "2",
+      "in_table": false,
+      "age": 18,
+      "months": 0,
+      "age_text": "十八歳",
+      "full_age": false,
+      "relation": "atMost",
+      "start": 28,
+      "end": 31,
+      "sentence": "この法律において「青少年教育団体」とは、青少年（おおむね十八歳以下の者をいう。以下同じ。）の体験活動その他青少年の健全な育成を目的とする活動を行う社会教育関係団体（社会教育法（昭和二十四年法律第二百七号）第十条に規定する社会教育関係団体をいう。）又はその連合体をいう。",
+      "role": "condition",
+      "exception_in_sentence": false,
+      "who": "青少年",
+      "for": "青少年の定義",
+      "checked": "agreed",
+      "source": "https://laws.e-gov.go.jp/law/422AC1000000042/20200401_429AC0000000045#Mp-Ch_1-At_2-Pr_2",
+      "elm": "MainProvision-Article_2-Paragraph_2",
+      "revision": "422AC1000000042_20200401_429AC0000000045",
+      "anchor": "Mp-Ch_1-At_2-Pr_2",
+      "place_order": 1,
+      "fragment": "a2-p2-n1",
+      "uri": "https://driedsandwich.github.io/jp-law-ages/2027-01-01/law/422AC1000000042#a2-p2-n1",
+      "duration": "P18Y",
+      "api_url": "https://laws.e-gov.go.jp/api/2/law_data/422AC1000000042_20200401_429AC0000000045?elm=MainProvision-Article_2-Paragraph_2"
+    }
+  ]
+}

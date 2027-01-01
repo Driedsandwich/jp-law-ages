@@ -1,0 +1,55 @@
+{
+  "metadata": {
+    "reference_date": "2027-01-01",
+    "attribution": "出典：e-Gov 法令検索（https://laws.e-gov.go.jp/）の法令データ、公共データ利用規約（第1.0版）。条文から年齢の条件を取り出して加工したのは、この作品の作者です。",
+    "source_site": "https://laws.e-gov.go.jp/",
+    "data_license": "https://creativecommons.org/licenses/by/4.0/",
+    "data_notice": "データは CC BY 4.0（https://creativecommons.org/licenses/by/4.0/）。",
+    "scope": "法律の本則だけ。附則・別表・政令・省令・「成年」のように歳の字を使わない書き方は入っていない。",
+    "program_license": "https://opensource.org/license/mit",
+    "program_notice": "プログラムは MIT。"
+  },
+  "law": {
+    "law_id": "322AC0000000073",
+    "law": "会計検査院法",
+    "law_num": "昭和二十二年法律第七十三号",
+    "in_force_since": "20250601",
+    "revision": "322AC0000000073_20250601_504AC0000000068",
+    "count": 1,
+    "url": "https://driedsandwich.github.io/jp-law-ages/2027-01-01/law/322AC0000000073"
+  },
+  "conditions": [
+    {
+      "no": 122,
+      "law_id": "322AC0000000073",
+      "law": "会計検査院法",
+      "law_num": "昭和二十二年法律第七十三号",
+      "in_force_since": "20250601",
+      "article": "5",
+      "paragraph": "3",
+      "in_table": false,
+      "age": 70,
+      "months": 0,
+      "age_text": "満七十歳",
+      "full_age": true,
+      "relation": "reached",
+      "start": 5,
+      "end": 9,
+      "sentence": "検査官は、満七十歳に達したときは、退官する。",
+      "role": "condition",
+      "exception_in_sentence": false,
+      "who": "検査官",
+      "for": "退官",
+      "checked": "agreed",
+      "source": "https://laws.e-gov.go.jp/law/322AC0000000073/20250601_504AC0000000068#Mp-Ch_1-Se_2-At_5-Pr_3",
+      "elm": "MainProvision-Article_5-Paragraph_3",
+      "revision": "322AC0000000073_20250601_504AC0000000068",
+      "anchor": "Mp-Ch_1-Se_2-At_5-Pr_3",
+      "place_order": 1,
+      "fragment": "a5-p3-n1",
+      "uri": "https://driedsandwich.github.io/jp-law-ages/2027-01-01/law/322AC0000000073#a5-p3-n1",
+      "duration": "P70Y",
+      "api_url": "https://laws.e-gov.go.jp/api/2/law_data/322AC0000000073_20250601_504AC0000000068?elm=MainProvision-Article_5-Paragraph_3"
+    }
+  ]
+}

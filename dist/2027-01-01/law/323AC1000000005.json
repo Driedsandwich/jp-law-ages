@@ -1,0 +1,55 @@
+{
+  "metadata": {
+    "reference_date": "2027-01-01",
+    "attribution": "出典：e-Gov 法令検索（https://laws.e-gov.go.jp/）の法令データ、公共データ利用規約（第1.0版）。条文から年齢の条件を取り出して加工したのは、この作品の作者です。",
+    "source_site": "https://laws.e-gov.go.jp/",
+    "data_license": "https://creativecommons.org/licenses/by/4.0/",
+    "data_notice": "データは CC BY 4.0（https://creativecommons.org/licenses/by/4.0/）。",
+    "scope": "法律の本則だけ。附則・別表・政令・省令・「成年」のように歳の字を使わない書き方は入っていない。",
+    "program_license": "https://opensource.org/license/mit",
+    "program_notice": "プログラムは MIT。"
+  },
+  "law": {
+    "law_id": "323AC1000000005",
+    "law": "国立国会図書館法",
+    "law_num": "昭和二十三年法律第五号",
+    "in_force_since": "20261001",
+    "revision": "323AC1000000005_20261001_508AC1000000049",
+    "count": 1,
+    "url": "https://driedsandwich.github.io/jp-law-ages/2027-01-01/law/323AC1000000005"
+  },
+  "conditions": [
+    {
+      "no": 257,
+      "law_id": "323AC1000000005",
+      "law": "国立国会図書館法",
+      "law_num": "昭和二十三年法律第五号",
+      "in_force_since": "20261001",
+      "article": "22",
+      "paragraph": "1",
+      "in_table": false,
+      "age": 18,
+      "months": 0,
+      "age_text": "十八歳",
+      "full_age": false,
+      "relation": "atMost",
+      "start": 4,
+      "end": 7,
+      "sentence": "おおむね十八歳以下の者が主たる利用者として想定される図書及びその他の図書館資料に関する図書館奉仕を国際的な連携の下に行う支部図書館として、国際子ども図書館を置く。",
+      "role": "condition",
+      "exception_in_sentence": false,
+      "who": "者",
+      "for": "対象となる図書館資料の主たる利用者の想定",
+      "checked": "agreed",
+      "source": "https://laws.e-gov.go.jp/law/323AC1000000005/20261001_508AC1000000049#Mp-Ch_8-At_22-Pr_1",
+      "elm": "MainProvision-Article_22-Paragraph_1",
+      "revision": "323AC1000000005_20261001_508AC1000000049",
+      "anchor": "Mp-Ch_8-At_22-Pr_1",
+      "place_order": 1,
+      "fragment": "a22-p1-n1",
+      "uri": "https://driedsandwich.github.io/jp-law-ages/2027-01-01/law/323AC1000000005#a22-p1-n1",
+      "duration": "P18Y",
+      "api_url": "https://laws.e-gov.go.jp/api/2/law_data/323AC1000000005_20261001_508AC1000000049?elm=MainProvision-Article_22-Paragraph_1"
+    }
+  ]
+}

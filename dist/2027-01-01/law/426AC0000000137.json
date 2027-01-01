@@ -1,0 +1,56 @@
+{
+  "metadata": {
+    "reference_date": "2027-01-01",
+    "attribution": "出典：e-Gov 法令検索（https://laws.e-gov.go.jp/）の法令データ、公共データ利用規約（第1.0版）。条文から年齢の条件を取り出して加工したのは、この作品の作者です。",
+    "source_site": "https://laws.e-gov.go.jp/",
+    "data_license": "https://creativecommons.org/licenses/by/4.0/",
+    "data_notice": "データは CC BY 4.0（https://creativecommons.org/licenses/by/4.0/）。",
+    "scope": "法律の本則だけ。附則・別表・政令・省令・「成年」のように歳の字を使わない書き方は入っていない。",
+    "program_license": "https://opensource.org/license/mit",
+    "program_notice": "プログラムは MIT。"
+  },
+  "law": {
+    "law_id": "426AC0000000137",
+    "law": "専門的知識等を有する有期雇用労働者等に関する特別措置法",
+    "law_num": "平成二十六年法律第百三十七号",
+    "in_force_since": "20150401",
+    "revision": "426AC0000000137_20150401_000000000000000",
+    "count": 1,
+    "url": "https://driedsandwich.github.io/jp-law-ages/2027-01-01/law/426AC0000000137"
+  },
+  "conditions": [
+    {
+      "no": 2601,
+      "law_id": "426AC0000000137",
+      "law": "専門的知識等を有する有期雇用労働者等に関する特別措置法",
+      "law_num": "平成二十六年法律第百三十七号",
+      "in_force_since": "20150401",
+      "article": "2",
+      "paragraph": "3",
+      "item": "2",
+      "in_table": false,
+      "age": 60,
+      "months": 0,
+      "age_text": "六十歳",
+      "full_age": false,
+      "relation": "atLeast",
+      "start": 3,
+      "end": 6,
+      "sentence": "定年（六十歳以上のものに限る。以下同じ。）に達した後引き続いて当該事業主（高年齢者等の雇用の安定等に関する法律（昭和四十六年法律第六十八号）第九条第二項に規定する特殊関係事業主にその定年後に引き続いて雇用される場合にあっては、当該特殊関係事業主。以下同じ。）に雇用される有期雇用労働者",
+      "role": "condition",
+      "exception_in_sentence": false,
+      "who": "有期雇用労働者",
+      "for": "引き続き雇用される有期雇用労働者の定年の下限",
+      "checked": "agreed",
+      "source": "https://laws.e-gov.go.jp/law/426AC0000000137/20150401_000000000000000#Mp-At_2-Pr_3-It_2",
+      "elm": "MainProvision-Article_2-Paragraph_3-Item_2",
+      "revision": "426AC0000000137_20150401_000000000000000",
+      "anchor": "Mp-At_2-Pr_3-It_2",
+      "place_order": 1,
+      "fragment": "a2-p3-i2-n1",
+      "uri": "https://driedsandwich.github.io/jp-law-ages/2027-01-01/law/426AC0000000137#a2-p3-i2-n1",
+      "duration": "P60Y",
+      "api_url": "https://laws.e-gov.go.jp/api/2/law_data/426AC0000000137_20150401_000000000000000?elm=MainProvision-Article_2-Paragraph_3-Item_2"
+    }
+  ]
+}

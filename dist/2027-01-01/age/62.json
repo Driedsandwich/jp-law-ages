@@ -1,0 +1,113 @@
+{
+  "metadata": {
+    "reference_date": "2027-01-01",
+    "attribution": "出典：e-Gov 法令検索（https://laws.e-gov.go.jp/）の法令データ、公共データ利用規約（第1.0版）。条文から年齢の条件を取り出して加工したのは、この作品の作者です。",
+    "source_site": "https://laws.e-gov.go.jp/",
+    "data_license": "https://creativecommons.org/licenses/by/4.0/",
+    "data_notice": "データは CC BY 4.0（https://creativecommons.org/licenses/by/4.0/）。",
+    "scope": "法律の本則だけ。附則・別表・政令・省令・「成年」のように歳の字を使わない書き方は入っていない。",
+    "program_license": "https://opensource.org/license/mit",
+    "program_notice": "プログラムは MIT。"
+  },
+  "age": 62,
+  "count": 2,
+  "by_relation": {
+    "lessThan": 1,
+    "atLeast": 1,
+    "reached": 0,
+    "fiscalYearEndAfterReaching": 0,
+    "turning": 0,
+    "atMost": 0,
+    "exact": 0,
+    "moreThan": 0,
+    "upTo": 0,
+    "unclassified": 0
+  },
+  "url": "https://driedsandwich.github.io/jp-law-ages/2027-01-01/age/62.html",
+  "groups": [
+    {
+      "count": 1,
+      "conditions": [
+        {
+          "no": 2209,
+          "law_id": "413AC0000000088",
+          "law": "確定拠出年金法",
+          "law_num": "平成十三年法律第八十八号",
+          "in_force_since": "20261201",
+          "article": "33",
+          "paragraph": "1",
+          "item": "2",
+          "in_table": false,
+          "age": 62,
+          "months": 0,
+          "age_text": "六十二歳",
+          "full_age": false,
+          "relation": "lessThan",
+          "start": 6,
+          "end": 10,
+          "sentence": "六十一歳以上六十二歳未満の者",
+          "role": "condition",
+          "exception_in_sentence": false,
+          "who": "者",
+          "for": "老齢給付金の支給請求に必要な通算加入者等期間の区分",
+          "checked": "agreed",
+          "source": "https://laws.e-gov.go.jp/law/413AC0000000088/20261201_507AC0000000074#Mp-Ch_2-Se_5-Ss_2-At_33-Pr_1-It_2",
+          "elm": "MainProvision-Article_33-Paragraph_1-Item_2",
+          "revision": "413AC0000000088_20261201_507AC0000000074",
+          "anchor": "Mp-Ch_2-Se_5-Ss_2-At_33-Pr_1-It_2",
+          "read_with_parent": [
+            "for"
+          ],
+          "place_order": 2,
+          "fragment": "a33-p1-i2-n2",
+          "uri": "https://driedsandwich.github.io/jp-law-ages/2027-01-01/law/413AC0000000088#a33-p1-i2-n2",
+          "duration": "P62Y",
+          "api_url": "https://laws.e-gov.go.jp/api/2/law_data/413AC0000000088_20261201_507AC0000000074?elm=MainProvision-Article_33-Paragraph_1-Item_2"
+        }
+      ],
+      "relation": "lessThan"
+    },
+    {
+      "count": 1,
+      "conditions": [
+        {
+          "no": 2210,
+          "law_id": "413AC0000000088",
+          "law": "確定拠出年金法",
+          "law_num": "平成十三年法律第八十八号",
+          "in_force_since": "20261201",
+          "article": "33",
+          "paragraph": "1",
+          "item": "3",
+          "in_table": false,
+          "age": 62,
+          "months": 0,
+          "age_text": "六十二歳",
+          "full_age": false,
+          "relation": "atLeast",
+          "start": 0,
+          "end": 4,
+          "sentence": "六十二歳以上六十三歳未満の者",
+          "role": "condition",
+          "exception_in_sentence": false,
+          "who": "者",
+          "for": "老齢給付金の支給請求に必要な通算加入者等期間の区分",
+          "checked": "agreed",
+          "source": "https://laws.e-gov.go.jp/law/413AC0000000088/20261201_507AC0000000074#Mp-Ch_2-Se_5-Ss_2-At_33-Pr_1-It_3",
+          "elm": "MainProvision-Article_33-Paragraph_1-Item_3",
+          "revision": "413AC0000000088_20261201_507AC0000000074",
+          "anchor": "Mp-Ch_2-Se_5-Ss_2-At_33-Pr_1-It_3",
+          "read_with_parent": [
+            "for"
+          ],
+          "place_order": 1,
+          "fragment": "a33-p1-i3-n1",
+          "uri": "https://driedsandwich.github.io/jp-law-ages/2027-01-01/law/413AC0000000088#a33-p1-i3-n1",
+          "duration": "P62Y",
+          "api_url": "https://laws.e-gov.go.jp/api/2/law_data/413AC0000000088_20261201_507AC0000000074?elm=MainProvision-Article_33-Paragraph_1-Item_3"
+        }
+      ],
+      "relation": "atLeast"
+    }
+  ]
+}

@@ -1,0 +1,71 @@
+{
+  "metadata": {
+    "reference_date": "2027-01-01",
+    "attribution": "出典：e-Gov 法令検索（https://laws.e-gov.go.jp/）の法令データ、公共データ利用規約（第1.0版）。条文から年齢の条件を取り出して加工したのは、この作品の作者です。",
+    "source_site": "https://laws.e-gov.go.jp/",
+    "data_license": "https://creativecommons.org/licenses/by/4.0/",
+    "data_notice": "データは CC BY 4.0（https://creativecommons.org/licenses/by/4.0/）。",
+    "scope": "法律の本則だけ。附則・別表・政令・省令・「成年」のように歳の字を使わない書き方は入っていない。",
+    "program_license": "https://opensource.org/license/mit",
+    "program_notice": "プログラムは MIT。"
+  },
+  "age": 4,
+  "count": 1,
+  "by_relation": {
+    "lessThan": 1,
+    "atLeast": 0,
+    "reached": 0,
+    "fiscalYearEndAfterReaching": 0,
+    "turning": 0,
+    "atMost": 0,
+    "exact": 0,
+    "moreThan": 0,
+    "upTo": 0,
+    "unclassified": 0
+  },
+  "url": "https://driedsandwich.github.io/jp-law-ages/2027-01-01/age/4.html",
+  "groups": [
+    {
+      "count": 1,
+      "conditions": [
+        {
+          "no": 998,
+          "law_id": "340AC0000000141",
+          "law": "母子保健法",
+          "law_num": "昭和四十年法律第百四十一号",
+          "in_force_since": "20261001",
+          "article": "12",
+          "paragraph": "1",
+          "item": "2",
+          "in_table": false,
+          "age": 4,
+          "months": 0,
+          "age_text": "満四歳",
+          "full_age": true,
+          "relation": "lessThan",
+          "start": 6,
+          "end": 9,
+          "sentence": "満三歳を超え満四歳に達しない幼児",
+          "role": "condition",
+          "exception_in_sentence": false,
+          "who": "幼児",
+          "for": "市町村が健康診査を行う対象の上限",
+          "checked": "agreed",
+          "source": "https://laws.e-gov.go.jp/law/340AC0000000141/20261001_507AC0000000087#Mp-Ch_2-At_12-Pr_1-It_2",
+          "elm": "MainProvision-Article_12-Paragraph_1-Item_2",
+          "revision": "340AC0000000141_20261001_507AC0000000087",
+          "anchor": "Mp-Ch_2-At_12-Pr_1-It_2",
+          "read_with_parent": [
+            "for"
+          ],
+          "place_order": 2,
+          "fragment": "a12-p1-i2-n2",
+          "uri": "https://driedsandwich.github.io/jp-law-ages/2027-01-01/law/340AC0000000141#a12-p1-i2-n2",
+          "duration": "P4Y",
+          "api_url": "https://laws.e-gov.go.jp/api/2/law_data/340AC0000000141_20261001_507AC0000000087?elm=MainProvision-Article_12-Paragraph_1-Item_2"
+        }
+      ],
+      "relation": "lessThan"
+    }
+  ]
+}

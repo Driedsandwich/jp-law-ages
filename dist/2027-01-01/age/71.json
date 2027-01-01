@@ -1,0 +1,71 @@
+{
+  "metadata": {
+    "reference_date": "2027-01-01",
+    "attribution": "出典：e-Gov 法令検索（https://laws.e-gov.go.jp/）の法令データ、公共データ利用規約（第1.0版）。条文から年齢の条件を取り出して加工したのは、この作品の作者です。",
+    "source_site": "https://laws.e-gov.go.jp/",
+    "data_license": "https://creativecommons.org/licenses/by/4.0/",
+    "data_notice": "データは CC BY 4.0（https://creativecommons.org/licenses/by/4.0/）。",
+    "scope": "法律の本則だけ。附則・別表・政令・省令・「成年」のように歳の字を使わない書き方は入っていない。",
+    "program_license": "https://opensource.org/license/mit",
+    "program_notice": "プログラムは MIT。"
+  },
+  "age": 71,
+  "count": 1,
+  "by_relation": {
+    "lessThan": 0,
+    "atLeast": 1,
+    "reached": 0,
+    "fiscalYearEndAfterReaching": 0,
+    "turning": 0,
+    "atMost": 0,
+    "exact": 0,
+    "moreThan": 0,
+    "upTo": 0,
+    "unclassified": 0
+  },
+  "url": "https://driedsandwich.github.io/jp-law-ages/2027-01-01/age/71.html",
+  "groups": [
+    {
+      "count": 1,
+      "conditions": [
+        {
+          "no": 804,
+          "law_id": "335AC0000000105",
+          "law": "道路交通法",
+          "law_num": "昭和三十五年法律第百五号",
+          "in_force_since": "20261218",
+          "article": "95_6",
+          "paragraph": "1",
+          "in_table": true,
+          "age": 71,
+          "months": 0,
+          "age_text": "七十一歳",
+          "full_age": false,
+          "relation": "atLeast",
+          "start": 0,
+          "end": 4,
+          "sentence": "七十一歳以上",
+          "role": "condition",
+          "exception_in_sentence": false,
+          "who": "優良運転者及び一般運転者",
+          "for": "免許証及び免許情報記録の有効期間の末日",
+          "checked": "agreed",
+          "source": "https://laws.e-gov.go.jp/law/335AC0000000105/20261218_508AC0000000098#Mp-Ch_6-Se_3-At_95_6-Pr_1",
+          "elm": "MainProvision-Article_95_6-Paragraph_1",
+          "revision": "335AC0000000105_20261218_508AC0000000098",
+          "anchor": "Mp-Ch_6-Se_3-At_95_6-Pr_1",
+          "read_with_parent": [
+            "who",
+            "for"
+          ],
+          "place_order": 3,
+          "fragment": "a95_6-p1-n3",
+          "uri": "https://driedsandwich.github.io/jp-law-ages/2027-01-01/law/335AC0000000105#a95_6-p1-n3",
+          "duration": "P71Y",
+          "api_url": "https://laws.e-gov.go.jp/api/2/law_data/335AC0000000105_20261218_508AC0000000098?elm=MainProvision-Article_95_6-Paragraph_1"
+        }
+      ],
+      "relation": "atLeast"
+    }
+  ]
+}

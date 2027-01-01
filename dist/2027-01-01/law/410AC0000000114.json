@@ -1,0 +1,55 @@
+{
+  "metadata": {
+    "reference_date": "2027-01-01",
+    "attribution": "出典：e-Gov 法令検索（https://laws.e-gov.go.jp/）の法令データ、公共データ利用規約（第1.0版）。条文から年齢の条件を取り出して加工したのは、この作品の作者です。",
+    "source_site": "https://laws.e-gov.go.jp/",
+    "data_license": "https://creativecommons.org/licenses/by/4.0/",
+    "data_notice": "データは CC BY 4.0（https://creativecommons.org/licenses/by/4.0/）。",
+    "scope": "法律の本則だけ。附則・別表・政令・省令・「成年」のように歳の字を使わない書き方は入っていない。",
+    "program_license": "https://opensource.org/license/mit",
+    "program_notice": "プログラムは MIT。"
+  },
+  "law": {
+    "law_id": "410AC0000000114",
+    "law": "感染症の予防及び感染症の患者に対する医療に関する法律",
+    "law_num": "平成十年法律第百十四号",
+    "in_force_since": "20261218",
+    "revision": "410AC0000000114_20261218_508AC0000000098",
+    "count": 1,
+    "url": "https://driedsandwich.github.io/jp-law-ages/2027-01-01/law/410AC0000000114"
+  },
+  "conditions": [
+    {
+      "no": 2190,
+      "law_id": "410AC0000000114",
+      "law": "感染症の予防及び感染症の患者に対する医療に関する法律",
+      "law_num": "平成十年法律第百十四号",
+      "in_force_since": "20261218",
+      "article": "53_3",
+      "paragraph": "2",
+      "in_table": false,
+      "age": 16,
+      "months": 0,
+      "age_text": "十六歳",
+      "full_age": false,
+      "relation": "lessThan",
+      "start": 20,
+      "end": 23,
+      "sentence": "前項の規定により健康診断を受けるべき者が十六歳未満の者又は成年被後見人であるときは、その保護者において、その者に健康診断を受けさせるために必要な措置を講じなければならない。",
+      "role": "condition",
+      "exception_in_sentence": false,
+      "who": "健康診断を受けるべき者",
+      "for": "保護者が健康診断を受けさせるための措置を講じる",
+      "checked": "agreed",
+      "source": "https://laws.e-gov.go.jp/law/410AC0000000114/20261218_508AC0000000098#Mp-Ch_9-At_53_3-Pr_2",
+      "elm": "MainProvision-Article_53_3-Paragraph_2",
+      "revision": "410AC0000000114_20261218_508AC0000000098",
+      "anchor": "Mp-Ch_9-At_53_3-Pr_2",
+      "place_order": 1,
+      "fragment": "a53_3-p2-n1",
+      "uri": "https://driedsandwich.github.io/jp-law-ages/2027-01-01/law/410AC0000000114#a53_3-p2-n1",
+      "duration": "P16Y",
+      "api_url": "https://laws.e-gov.go.jp/api/2/law_data/410AC0000000114_20261218_508AC0000000098?elm=MainProvision-Article_53_3-Paragraph_2"
+    }
+  ]
+}

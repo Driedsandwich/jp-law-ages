@@ -1,0 +1,493 @@
+@prefix schema: <https://schema.org/> .
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix dcat: <http://www.w3.org/ns/dcat#> .
+@prefix prov: <http://www.w3.org/ns/prov#> .
+@prefix oa: <http://www.w3.org/ns/oa#> .
+@prefix skos: <http://www.w3.org/2004/02/skos/core#> .
+@prefix eli: <http://data.europa.eu/eli/ontology#> .
+@prefix rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+@prefix sh: <http://www.w3.org/ns/shacl#> .
+@prefix ns: <https://driedsandwich.github.io/jp-law-ages/ns#> .
+
+<https://driedsandwich.github.io/jp-law-ages/2027-01-01/law/333AC0000000192>
+  a schema:WebPage ;
+  dcterms:source <https://laws.e-gov.go.jp/> ;
+  dcterms:license <https://creativecommons.org/licenses/by/4.0/> ;
+  dcterms:rights "出典：e-Gov 法令検索（https://laws.e-gov.go.jp/）の法令データ、公共データ利用規約（第1.0版）。条文から年齢の条件を取り出して加工したのは、この作品の作者です。"@ja, "データは CC BY 4.0（https://creativecommons.org/licenses/by/4.0/）。"@ja, "プログラムは MIT。"@ja ;
+  dcterms:description "法律の本則だけ。附則・別表・政令・省令・「成年」のように歳の字を使わない書き方は入っていない。"@ja ;
+  schema:name "国民健康保険法"@ja ;
+  schema:mainEntity <https://driedsandwich.github.io/jp-law-ages/2027-01-01/law/333AC0000000192#legislation> .
+
+<https://driedsandwich.github.io/jp-law-ages/2027-01-01/law/333AC0000000192#legislation>
+  a schema:Legislation ;
+  schema:legislationIdentifier "333AC0000000192" ;
+  schema:url <https://driedsandwich.github.io/jp-law-ages/2027-01-01/law/333AC0000000192> ;
+  schema:name "国民健康保険法"@ja ;
+  schema:identifier "昭和三十三年法律第百九十二号" ;
+  schema:version "333AC0000000192_20261001_507AC0000000087" ;
+  eli:first_date_entry_in_force "2026-10-01"^^xsd:date .
+
+<https://driedsandwich.github.io/jp-law-ages/2027-01-01/law/333AC0000000192.json>
+  a dcat:Distribution ;
+  dcterms:source <https://laws.e-gov.go.jp/> ;
+  dcterms:license <https://creativecommons.org/licenses/by/4.0/> ;
+  dcterms:rights "出典：e-Gov 法令検索（https://laws.e-gov.go.jp/）の法令データ、公共データ利用規約（第1.0版）。条文から年齢の条件を取り出して加工したのは、この作品の作者です。"@ja, "データは CC BY 4.0（https://creativecommons.org/licenses/by/4.0/）。"@ja, "プログラムは MIT。"@ja ;
+  dcterms:description "法律の本則だけ。附則・別表・政令・省令・「成年」のように歳の字を使わない書き方は入っていない。"@ja ;
+  dcterms:title "JSON"@ja ;
+  dcat:downloadURL <https://driedsandwich.github.io/jp-law-ages/2027-01-01/law/333AC0000000192.json> ;
+  dcat:mediaType <https://www.iana.org/assignments/media-types/application/json> .
+
+<https://driedsandwich.github.io/jp-law-ages/2027-01-01/law/333AC0000000192.jsonld>
+  a dcat:Distribution ;
+  dcterms:source <https://laws.e-gov.go.jp/> ;
+  dcterms:license <https://creativecommons.org/licenses/by/4.0/> ;
+  dcterms:rights "出典：e-Gov 法令検索（https://laws.e-gov.go.jp/）の法令データ、公共データ利用規約（第1.0版）。条文から年齢の条件を取り出して加工したのは、この作品の作者です。"@ja, "データは CC BY 4.0（https://creativecommons.org/licenses/by/4.0/）。"@ja, "プログラムは MIT。"@ja ;
+  dcterms:description "法律の本則だけ。附則・別表・政令・省令・「成年」のように歳の字を使わない書き方は入っていない。"@ja ;
+  dcterms:title "JSON-LD"@ja ;
+  dcat:downloadURL <https://driedsandwich.github.io/jp-law-ages/2027-01-01/law/333AC0000000192.jsonld> ;
+  dcat:mediaType <https://www.iana.org/assignments/media-types/application/ld+json> .
+
+<https://driedsandwich.github.io/jp-law-ages/2027-01-01/law/333AC0000000192.ttl>
+  a dcat:Distribution ;
+  dcterms:source <https://laws.e-gov.go.jp/> ;
+  dcterms:license <https://creativecommons.org/licenses/by/4.0/> ;
+  dcterms:rights "出典：e-Gov 法令検索（https://laws.e-gov.go.jp/）の法令データ、公共データ利用規約（第1.0版）。条文から年齢の条件を取り出して加工したのは、この作品の作者です。"@ja, "データは CC BY 4.0（https://creativecommons.org/licenses/by/4.0/）。"@ja, "プログラムは MIT。"@ja ;
+  dcterms:description "法律の本則だけ。附則・別表・政令・省令・「成年」のように歳の字を使わない書き方は入っていない。"@ja ;
+  dcterms:title "Turtle"@ja ;
+  dcat:downloadURL <https://driedsandwich.github.io/jp-law-ages/2027-01-01/law/333AC0000000192.ttl> ;
+  dcat:mediaType <https://www.iana.org/assignments/media-types/text/turtle> .
+
+<https://driedsandwich.github.io/jp-law-ages/ns#relations>
+  a skos:ConceptScheme ;
+  skos:prefLabel "比べ方"@ja ;
+  skos:definition "比べ方は条文の文言の型による分類です。誕生日の前日に年齢に達するかなど、法的な当てはめはしていません。"@ja .
+
+<https://driedsandwich.github.io/jp-law-ages/ns#lessThan>
+  a skos:Concept ;
+  skos:prefLabel "未満・満たない"@ja ;
+  skos:notation "lessThan" ;
+  skos:inScheme <https://driedsandwich.github.io/jp-law-ages/ns#relations> .
+
+<https://driedsandwich.github.io/jp-law-ages/ns#atLeast>
+  a skos:Concept ;
+  skos:prefLabel "以上"@ja ;
+  skos:notation "atLeast" ;
+  skos:inScheme <https://driedsandwich.github.io/jp-law-ages/ns#relations> .
+
+<https://driedsandwich.github.io/jp-law-ages/ns#reached>
+  a skos:Concept ;
+  skos:prefLabel "達した・達するまで"@ja ;
+  skos:notation "reached" ;
+  skos:inScheme <https://driedsandwich.github.io/jp-law-ages/ns#relations> .
+
+<https://driedsandwich.github.io/jp-law-ages/ns#fiscalYearEndAfterReaching>
+  a skos:Concept ;
+  skos:prefLabel "達した日より後の最初の三月三十一日まで"@ja ;
+  skos:notation "fiscalYearEndAfterReaching" ;
+  skos:inScheme <https://driedsandwich.github.io/jp-law-ages/ns#relations> .
+
+<https://driedsandwich.github.io/jp-law-ages/ns#turning>
+  a skos:Concept ;
+  skos:prefLabel "その年のうちに達する"@ja ;
+  skos:notation "turning" ;
+  skos:inScheme <https://driedsandwich.github.io/jp-law-ages/ns#relations> .
+
+<https://driedsandwich.github.io/jp-law-ages/ns#atMost>
+  a skos:Concept ;
+  skos:prefLabel "以下"@ja ;
+  skos:notation "atMost" ;
+  skos:inScheme <https://driedsandwich.github.io/jp-law-ages/ns#relations> .
+
+<https://driedsandwich.github.io/jp-law-ages/ns#exact>
+  a skos:Concept ;
+  skos:prefLabel "ちょうど"@ja ;
+  skos:notation "exact" ;
+  skos:inScheme <https://driedsandwich.github.io/jp-law-ages/ns#relations> .
+
+<https://driedsandwich.github.io/jp-law-ages/ns#moreThan>
+  a skos:Concept ;
+  skos:prefLabel "超える"@ja ;
+  skos:notation "moreThan" ;
+  skos:inScheme <https://driedsandwich.github.io/jp-law-ages/ns#relations> .
+
+<https://driedsandwich.github.io/jp-law-ages/ns#upTo>
+  a skos:Concept ;
+  skos:prefLabel "まで"@ja ;
+  skos:notation "upTo" ;
+  skos:inScheme <https://driedsandwich.github.io/jp-law-ages/ns#relations> .
+
+<https://driedsandwich.github.io/jp-law-ages/ns#unclassified>
+  a skos:Concept ;
+  skos:prefLabel "決められない"@ja ;
+  skos:notation "unclassified" ;
+  skos:inScheme <https://driedsandwich.github.io/jp-law-ages/ns#relations> .
+
+<https://driedsandwich.github.io/jp-law-ages/2027-01-01/law/333AC0000000192#a36-p2-i1-n1>
+  a ns:AgeCondition, oa:Annotation ;
+  schema:isPartOf <https://driedsandwich.github.io/jp-law-ages/2027-01-01/law/333AC0000000192#legislation> ;
+  schema:identifier 694 ;
+  schema:position 1 ;
+  ns:article "36" ;
+  ns:paragraph "2" ;
+  ns:item "1" ;
+  ns:inTable false ;
+  ns:years 65 ;
+  ns:months 0 ;
+  ns:fullAge false ;
+  ns:relation <https://driedsandwich.github.io/jp-law-ages/ns#reached> ;
+  ns:exceptionInSentence true ;
+  ns:aiWho "被保険者" ;
+  ns:aiFor "特定長期入院被保険者に該当する時期" ;
+  ns:checked "agreed" ;
+  ns:apiElement "MainProvision-Article_36-Paragraph_2-Item_1" ;
+  ns:sourceAnchor "Mp-Ch_4-Se_1-At_36-Pr_2-It_1" ;
+  dcterms:source <https://laws.e-gov.go.jp/law/333AC0000000192/20261001_507AC0000000087#Mp-Ch_4-Se_1-At_36-Pr_2-It_1> ;
+  prov:wasDerivedFrom <https://laws.e-gov.go.jp/api/2/law_data/333AC0000000192_20261001_507AC0000000087?elm=MainProvision-Article_36-Paragraph_2-Item_1> ;
+  schema:duration "P65Y"^^xsd:duration ;
+  oa:hasTarget [
+    a oa:SpecificResource ;
+    oa:hasSource [
+      a schema:CreativeWork ;
+      schema:text "食事の提供たる療養であつて前項第五号に掲げる療養と併せて行うもの（医療法（昭和二十三年法律第二百五号）第七条第二項第四号に規定する療養病床への入院及びその療養に伴う世話その他の看護であつて、当該療養を受ける際、六十五歳に達する日の属する月の翌月以後である被保険者（以下「特定長期入院被保険者」という。）に係るものを除く。以下「食事療養」という。）"@ja ;
+      dcterms:source <https://laws.e-gov.go.jp/law/333AC0000000192/20261001_507AC0000000087#Mp-Ch_4-Se_1-At_36-Pr_2-It_1>
+    ] ;
+    oa:hasSelector [
+      a oa:TextQuoteSelector ;
+      oa:exact "六十五歳" ;
+      oa:prefix "う世話その他の看護であつて、当該療養を受ける際、" ;
+      oa:suffix "に達する日の属する月の翌月以後である被保険者（以"
+    ], [
+      a oa:TextPositionSelector ;
+      oa:start 105 ;
+      oa:end 109
+    ]
+  ] .
+
+<https://driedsandwich.github.io/jp-law-ages/2027-01-01/law/333AC0000000192#a42-p1-i1-n1>
+  a ns:AgeCondition, oa:Annotation ;
+  schema:isPartOf <https://driedsandwich.github.io/jp-law-ages/2027-01-01/law/333AC0000000192#legislation> ;
+  schema:identifier 695 ;
+  schema:position 1 ;
+  ns:article "42" ;
+  ns:paragraph "1" ;
+  ns:item "1" ;
+  ns:inTable false ;
+  ns:years 6 ;
+  ns:months 0 ;
+  ns:fullAge false ;
+  ns:relation <https://driedsandwich.github.io/jp-law-ages/ns#fiscalYearEndAfterReaching> ;
+  ns:exceptionInSentence false ;
+  ns:aiWho "療養の給付を受ける者" ;
+  ns:aiFor "一部負担金の算定に用いる割合の区分" ;
+  ns:checked "agreed" ;
+  ns:apiElement "MainProvision-Article_42-Paragraph_1-Item_1" ;
+  ns:sourceAnchor "Mp-Ch_4-Se_1-At_42-Pr_1-It_1" ;
+  ns:readWithParent ("who" "for") ;
+  dcterms:source <https://laws.e-gov.go.jp/law/333AC0000000192/20261001_507AC0000000087#Mp-Ch_4-Se_1-At_42-Pr_1-It_1> ;
+  prov:wasDerivedFrom <https://laws.e-gov.go.jp/api/2/law_data/333AC0000000192_20261001_507AC0000000087?elm=MainProvision-Article_42-Paragraph_1-Item_1> ;
+  schema:duration "P6Y"^^xsd:duration ;
+  oa:hasTarget [
+    a oa:SpecificResource ;
+    oa:hasSource [
+      a schema:CreativeWork ;
+      schema:text "六歳に達する日以後の最初の三月三十一日の翌日以後であつて七十歳に達する日の属する月以前である場合"@ja ;
+      dcterms:source <https://laws.e-gov.go.jp/law/333AC0000000192/20261001_507AC0000000087#Mp-Ch_4-Se_1-At_42-Pr_1-It_1>
+    ] ;
+    oa:hasSelector [
+      a oa:TextQuoteSelector ;
+      oa:exact "六歳" ;
+      oa:suffix "に達する日以後の最初の三月三十一日の翌日以後であ"
+    ], [
+      a oa:TextPositionSelector ;
+      oa:start 0 ;
+      oa:end 2
+    ]
+  ] .
+
+<https://driedsandwich.github.io/jp-law-ages/2027-01-01/law/333AC0000000192#a42-p1-i1-n2>
+  a ns:AgeCondition, oa:Annotation ;
+  schema:isPartOf <https://driedsandwich.github.io/jp-law-ages/2027-01-01/law/333AC0000000192#legislation> ;
+  schema:identifier 696 ;
+  schema:position 2 ;
+  ns:article "42" ;
+  ns:paragraph "1" ;
+  ns:item "1" ;
+  ns:inTable false ;
+  ns:years 70 ;
+  ns:months 0 ;
+  ns:fullAge false ;
+  ns:relation <https://driedsandwich.github.io/jp-law-ages/ns#reached> ;
+  ns:exceptionInSentence false ;
+  ns:aiWho "療養の給付を受ける者" ;
+  ns:aiFor "一部負担金の算定に用いる割合の区分" ;
+  ns:checked "agreed" ;
+  ns:apiElement "MainProvision-Article_42-Paragraph_1-Item_1" ;
+  ns:sourceAnchor "Mp-Ch_4-Se_1-At_42-Pr_1-It_1" ;
+  ns:readWithParent ("who" "for") ;
+  dcterms:source <https://laws.e-gov.go.jp/law/333AC0000000192/20261001_507AC0000000087#Mp-Ch_4-Se_1-At_42-Pr_1-It_1> ;
+  prov:wasDerivedFrom <https://laws.e-gov.go.jp/api/2/law_data/333AC0000000192_20261001_507AC0000000087?elm=MainProvision-Article_42-Paragraph_1-Item_1> ;
+  schema:duration "P70Y"^^xsd:duration ;
+  oa:hasTarget [
+    a oa:SpecificResource ;
+    oa:hasSource [
+      a schema:CreativeWork ;
+      schema:text "六歳に達する日以後の最初の三月三十一日の翌日以後であつて七十歳に達する日の属する月以前である場合"@ja ;
+      dcterms:source <https://laws.e-gov.go.jp/law/333AC0000000192/20261001_507AC0000000087#Mp-Ch_4-Se_1-At_42-Pr_1-It_1>
+    ] ;
+    oa:hasSelector [
+      a oa:TextQuoteSelector ;
+      oa:exact "七十歳" ;
+      oa:prefix "する日以後の最初の三月三十一日の翌日以後であつて" ;
+      oa:suffix "に達する日の属する月以前である場合"
+    ], [
+      a oa:TextPositionSelector ;
+      oa:start 28 ;
+      oa:end 31
+    ]
+  ] .
+
+<https://driedsandwich.github.io/jp-law-ages/2027-01-01/law/333AC0000000192#a42-p1-i2-n1>
+  a ns:AgeCondition, oa:Annotation ;
+  schema:isPartOf <https://driedsandwich.github.io/jp-law-ages/2027-01-01/law/333AC0000000192#legislation> ;
+  schema:identifier 697 ;
+  schema:position 1 ;
+  ns:article "42" ;
+  ns:paragraph "1" ;
+  ns:item "2" ;
+  ns:inTable false ;
+  ns:years 6 ;
+  ns:months 0 ;
+  ns:fullAge false ;
+  ns:relation <https://driedsandwich.github.io/jp-law-ages/ns#fiscalYearEndAfterReaching> ;
+  ns:exceptionInSentence false ;
+  ns:aiWho "療養の給付を受ける者" ;
+  ns:aiFor "一部負担金の算定に用いる割合の区分" ;
+  ns:checked "agreed" ;
+  ns:apiElement "MainProvision-Article_42-Paragraph_1-Item_2" ;
+  ns:sourceAnchor "Mp-Ch_4-Se_1-At_42-Pr_1-It_2" ;
+  ns:readWithParent ("who" "for") ;
+  dcterms:source <https://laws.e-gov.go.jp/law/333AC0000000192/20261001_507AC0000000087#Mp-Ch_4-Se_1-At_42-Pr_1-It_2> ;
+  prov:wasDerivedFrom <https://laws.e-gov.go.jp/api/2/law_data/333AC0000000192_20261001_507AC0000000087?elm=MainProvision-Article_42-Paragraph_1-Item_2> ;
+  schema:duration "P6Y"^^xsd:duration ;
+  oa:hasTarget [
+    a oa:SpecificResource ;
+    oa:hasSource [
+      a schema:CreativeWork ;
+      schema:text "六歳に達する日以後の最初の三月三十一日以前である場合"@ja ;
+      dcterms:source <https://laws.e-gov.go.jp/law/333AC0000000192/20261001_507AC0000000087#Mp-Ch_4-Se_1-At_42-Pr_1-It_2>
+    ] ;
+    oa:hasSelector [
+      a oa:TextQuoteSelector ;
+      oa:exact "六歳" ;
+      oa:suffix "に達する日以後の最初の三月三十一日以前である場合"
+    ], [
+      a oa:TextPositionSelector ;
+      oa:start 0 ;
+      oa:end 2
+    ]
+  ] .
+
+<https://driedsandwich.github.io/jp-law-ages/2027-01-01/law/333AC0000000192#a42-p1-i3-n1>
+  a ns:AgeCondition, oa:Annotation ;
+  schema:isPartOf <https://driedsandwich.github.io/jp-law-ages/2027-01-01/law/333AC0000000192#legislation> ;
+  schema:identifier 698 ;
+  schema:position 1 ;
+  ns:article "42" ;
+  ns:paragraph "1" ;
+  ns:item "3" ;
+  ns:inTable false ;
+  ns:years 70 ;
+  ns:months 0 ;
+  ns:fullAge false ;
+  ns:relation <https://driedsandwich.github.io/jp-law-ages/ns#reached> ;
+  ns:exceptionInSentence true ;
+  ns:aiWho "療養の給付を受ける者" ;
+  ns:aiFor "一部負担金の算定に用いる割合の区分" ;
+  ns:checked "agreed" ;
+  ns:apiElement "MainProvision-Article_42-Paragraph_1-Item_3" ;
+  ns:sourceAnchor "Mp-Ch_4-Se_1-At_42-Pr_1-It_3" ;
+  ns:readWithParent ("who" "for") ;
+  dcterms:source <https://laws.e-gov.go.jp/law/333AC0000000192/20261001_507AC0000000087#Mp-Ch_4-Se_1-At_42-Pr_1-It_3> ;
+  prov:wasDerivedFrom <https://laws.e-gov.go.jp/api/2/law_data/333AC0000000192_20261001_507AC0000000087?elm=MainProvision-Article_42-Paragraph_1-Item_3> ;
+  schema:duration "P70Y"^^xsd:duration ;
+  oa:hasTarget [
+    a oa:SpecificResource ;
+    oa:hasSource [
+      a schema:CreativeWork ;
+      schema:text "七十歳に達する日の属する月の翌月以後である場合（次号に掲げる場合を除く。）"@ja ;
+      dcterms:source <https://laws.e-gov.go.jp/law/333AC0000000192/20261001_507AC0000000087#Mp-Ch_4-Se_1-At_42-Pr_1-It_3>
+    ] ;
+    oa:hasSelector [
+      a oa:TextQuoteSelector ;
+      oa:exact "七十歳" ;
+      oa:suffix "に達する日の属する月の翌月以後である場合（次号に"
+    ], [
+      a oa:TextPositionSelector ;
+      oa:start 0 ;
+      oa:end 3
+    ]
+  ] .
+
+<https://driedsandwich.github.io/jp-law-ages/2027-01-01/law/333AC0000000192#a42-p1-i4-n1>
+  a ns:AgeCondition, oa:Annotation ;
+  schema:isPartOf <https://driedsandwich.github.io/jp-law-ages/2027-01-01/law/333AC0000000192#legislation> ;
+  schema:identifier 699 ;
+  schema:position 1 ;
+  ns:article "42" ;
+  ns:paragraph "1" ;
+  ns:item "4" ;
+  ns:inTable false ;
+  ns:years 70 ;
+  ns:months 0 ;
+  ns:fullAge false ;
+  ns:relation <https://driedsandwich.github.io/jp-law-ages/ns#reached> ;
+  ns:exceptionInSentence false ;
+  ns:aiWho "当該療養の給付を受ける者" ;
+  ns:aiFor "世帯の被保険者の所得額を判定する場合の条件" ;
+  ns:checked "agreed" ;
+  ns:apiElement "MainProvision-Article_42-Paragraph_1-Item_4" ;
+  ns:sourceAnchor "Mp-Ch_4-Se_1-At_42-Pr_1-It_4" ;
+  dcterms:source <https://laws.e-gov.go.jp/law/333AC0000000192/20261001_507AC0000000087#Mp-Ch_4-Se_1-At_42-Pr_1-It_4> ;
+  prov:wasDerivedFrom <https://laws.e-gov.go.jp/api/2/law_data/333AC0000000192_20261001_507AC0000000087?elm=MainProvision-Article_42-Paragraph_1-Item_4> ;
+  schema:duration "P70Y"^^xsd:duration ;
+  oa:hasTarget [
+    a oa:SpecificResource ;
+    oa:hasSource [
+      a schema:CreativeWork ;
+      schema:text "七十歳に達する日の属する月の翌月以後である場合であつて、当該療養の給付を受ける者の属する世帯に属する被保険者（七十歳に達する日の属する月の翌月以後である場合に該当する者その他政令で定める者に限る。）について政令の定めるところにより算定した所得の額が政令で定める額以上であるとき"@ja ;
+      dcterms:source <https://laws.e-gov.go.jp/law/333AC0000000192/20261001_507AC0000000087#Mp-Ch_4-Se_1-At_42-Pr_1-It_4>
+    ] ;
+    oa:hasSelector [
+      a oa:TextQuoteSelector ;
+      oa:exact "七十歳" ;
+      oa:suffix "に達する日の属する月の翌月以後である場合であつて"
+    ], [
+      a oa:TextPositionSelector ;
+      oa:start 0 ;
+      oa:end 3
+    ]
+  ] .
+
+<https://driedsandwich.github.io/jp-law-ages/2027-01-01/law/333AC0000000192#a42-p1-i4-n2>
+  a ns:AgeCondition, oa:Annotation ;
+  schema:isPartOf <https://driedsandwich.github.io/jp-law-ages/2027-01-01/law/333AC0000000192#legislation> ;
+  schema:identifier 700 ;
+  schema:position 2 ;
+  ns:article "42" ;
+  ns:paragraph "1" ;
+  ns:item "4" ;
+  ns:inTable false ;
+  ns:years 70 ;
+  ns:months 0 ;
+  ns:fullAge false ;
+  ns:relation <https://driedsandwich.github.io/jp-law-ages/ns#reached> ;
+  ns:exceptionInSentence false ;
+  ns:aiWho "被保険者" ;
+  ns:aiFor "所得額の算定対象となる被保険者の範囲" ;
+  ns:checked "agreed" ;
+  ns:apiElement "MainProvision-Article_42-Paragraph_1-Item_4" ;
+  ns:sourceAnchor "Mp-Ch_4-Se_1-At_42-Pr_1-It_4" ;
+  dcterms:source <https://laws.e-gov.go.jp/law/333AC0000000192/20261001_507AC0000000087#Mp-Ch_4-Se_1-At_42-Pr_1-It_4> ;
+  prov:wasDerivedFrom <https://laws.e-gov.go.jp/api/2/law_data/333AC0000000192_20261001_507AC0000000087?elm=MainProvision-Article_42-Paragraph_1-Item_4> ;
+  schema:duration "P70Y"^^xsd:duration ;
+  oa:hasTarget [
+    a oa:SpecificResource ;
+    oa:hasSource [
+      a schema:CreativeWork ;
+      schema:text "七十歳に達する日の属する月の翌月以後である場合であつて、当該療養の給付を受ける者の属する世帯に属する被保険者（七十歳に達する日の属する月の翌月以後である場合に該当する者その他政令で定める者に限る。）について政令の定めるところにより算定した所得の額が政令で定める額以上であるとき"@ja ;
+      dcterms:source <https://laws.e-gov.go.jp/law/333AC0000000192/20261001_507AC0000000087#Mp-Ch_4-Se_1-At_42-Pr_1-It_4>
+    ] ;
+    oa:hasSelector [
+      a oa:TextQuoteSelector ;
+      oa:exact "七十歳" ;
+      oa:prefix "養の給付を受ける者の属する世帯に属する被保険者（" ;
+      oa:suffix "に達する日の属する月の翌月以後である場合に該当す"
+    ], [
+      a oa:TextPositionSelector ;
+      oa:start 55 ;
+      oa:end 58
+    ]
+  ] .
+
+<https://driedsandwich.github.io/jp-law-ages/2027-01-01/law/333AC0000000192#a54_3-p1-n1>
+  a ns:AgeCondition, oa:Annotation ;
+  schema:isPartOf <https://driedsandwich.github.io/jp-law-ages/2027-01-01/law/333AC0000000192#legislation> ;
+  schema:identifier 701 ;
+  schema:position 1 ;
+  ns:article "54_3" ;
+  ns:paragraph "1" ;
+  ns:inTable false ;
+  ns:years 18 ;
+  ns:months 0 ;
+  ns:fullAge false ;
+  ns:relation <https://driedsandwich.github.io/jp-law-ages/ns#fiscalYearEndAfterReaching> ;
+  ns:exceptionInSentence true ;
+  ns:aiWho "当該世帯に属する被保険者" ;
+  ns:aiFor "特別療養費に切り替える対象からの除外" ;
+  ns:checked "agreed" ;
+  ns:apiElement "MainProvision-Article_54_3-Paragraph_1" ;
+  ns:sourceAnchor "Mp-Ch_4-Se_1-At_54_3-Pr_1" ;
+  dcterms:source <https://laws.e-gov.go.jp/law/333AC0000000192/20261001_507AC0000000087#Mp-Ch_4-Se_1-At_54_3-Pr_1> ;
+  prov:wasDerivedFrom <https://laws.e-gov.go.jp/api/2/law_data/333AC0000000192_20261001_507AC0000000087?elm=MainProvision-Article_54_3-Paragraph_1> ;
+  schema:duration "P18Y"^^xsd:duration ;
+  oa:hasTarget [
+    a oa:SpecificResource ;
+    oa:hasSource [
+      a schema:CreativeWork ;
+      schema:text "市町村及び組合は、保険料を滞納している世帯主（当該市町村の区域内に住所を有する世帯主に限る。）又は組合員（その世帯に属する全ての被保険者が原子爆弾被爆者に対する援護に関する法律（平成六年法律第百十七号）による一般疾病医療費の支給その他厚生労働省令で定める医療に関する給付（以下この項及び第四項において「原爆一般疾病医療費の支給等」という。）を受けることができる世帯主又は組合員を除く。以下この条において「保険料滞納世帯主等」という。）が、当該保険料の納期限から厚生労働省令で定める期間が経過するまでの間に、当該市町村又は組合が当該保険料の納付の勧奨及び当該保険料の納付に係る相談の機会の確保その他厚生労働省令で定める保険料の納付に資する取組（次項並びに第六十三条の二第一項及び第二項において「保険料納付の勧奨等」という。）を行つてもなお当該保険料を納付しない場合においては、当該保険料の滞納につき災害その他の政令で定める特別の事情があると認められる場合を除き、当該世帯に属する被保険者（原爆一般疾病医療費の支給等を受けることができる者及び十八歳に達する日以後の最初の三月三十一日までの間にある者を除く。以下この条（第四項及び第五項を除く。）において同じ。）が保険医療機関等から療養を受けたとき、又は指定訪問看護事業者から指定訪問看護を受けたときは、その療養又は指定訪問看護に要した費用について、療養の給付又は入院時食事療養費等（入院時食事療養費、入院時生活療養費、保険外併用療養費、療養費又は訪問看護療養費をいう。第四項及び第五項において同じ。）の支給（次項及び第五項において「療養の給付等」という。）に代えて、当該保険料滞納世帯主等に対し、特別療養費を支給する。"@ja ;
+      dcterms:source <https://laws.e-gov.go.jp/law/333AC0000000192/20261001_507AC0000000087#Mp-Ch_4-Se_1-At_54_3-Pr_1>
+    ] ;
+    oa:hasSelector [
+      a oa:TextQuoteSelector ;
+      oa:exact "十八歳" ;
+      oa:prefix "一般疾病医療費の支給等を受けることができる者及び" ;
+      oa:suffix "に達する日以後の最初の三月三十一日までの間にある"
+    ], [
+      a oa:TextPositionSelector ;
+      oa:start 469 ;
+      oa:end 472
+    ]
+  ] .
+
+<https://driedsandwich.github.io/jp-law-ages/2027-01-01/law/333AC0000000192#a72_3_2-p1-n1>
+  a ns:AgeCondition, oa:Annotation ;
+  schema:isPartOf <https://driedsandwich.github.io/jp-law-ages/2027-01-01/law/333AC0000000192#legislation> ;
+  schema:identifier 702 ;
+  schema:position 1 ;
+  ns:article "72_3_2" ;
+  ns:paragraph "1" ;
+  ns:inTable false ;
+  ns:years 6 ;
+  ns:months 0 ;
+  ns:fullAge false ;
+  ns:relation <https://driedsandwich.github.io/jp-law-ages/ns#fiscalYearEndAfterReaching> ;
+  ns:exceptionInSentence false ;
+  ns:aiWho "被保険者" ;
+  ns:aiFor "特別会計への繰入額の基礎となる減額の対象" ;
+  ns:checked "agreed" ;
+  ns:apiElement "MainProvision-Article_72_3_2-Paragraph_1" ;
+  ns:sourceAnchor "Mp-Ch_5-At_72_3_2-Pr_1" ;
+  dcterms:source <https://laws.e-gov.go.jp/law/333AC0000000192/20261001_507AC0000000087#Mp-Ch_5-At_72_3_2-Pr_1> ;
+  prov:wasDerivedFrom <https://laws.e-gov.go.jp/api/2/law_data/333AC0000000192_20261001_507AC0000000087?elm=MainProvision-Article_72_3_2-Paragraph_1> ;
+  schema:duration "P6Y"^^xsd:duration ;
+  oa:hasTarget [
+    a oa:SpecificResource ;
+    oa:hasSource [
+      a schema:CreativeWork ;
+      schema:text "市町村は、政令で定めるところにより、一般会計から、六歳に達する日以後の最初の三月三十一日以前である被保険者について条例で定めるところにより行う保険料の減額賦課又は地方税法第七百三条の五第二項に規定する国民健康保険税の減額に基づき被保険者に係る保険料又は同法の規定による国民健康保険税につき減額した額の総額を基礎とし、国民健康保険の財政の状況その他の事情を勘案して政令で定めるところにより算定した額を当該市町村の国民健康保険に関する特別会計に繰り入れなければならない。"@ja ;
+      dcterms:source <https://laws.e-gov.go.jp/law/333AC0000000192/20261001_507AC0000000087#Mp-Ch_5-At_72_3_2-Pr_1>
+    ] ;
+    oa:hasSelector [
+      a oa:TextQuoteSelector ;
+      oa:exact "六歳" ;
+      oa:prefix "町村は、政令で定めるところにより、一般会計から、" ;
+      oa:suffix "に達する日以後の最初の三月三十一日以前である被保"
+    ], [
+      a oa:TextPositionSelector ;
+      oa:start 25 ;
+      oa:end 27
+    ]
+  ] .
+

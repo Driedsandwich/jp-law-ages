@@ -1,0 +1,788 @@
+{
+  "@context": {
+    "schema": "https://schema.org/",
+    "dcterms": "http://purl.org/dc/terms/",
+    "dcat": "http://www.w3.org/ns/dcat#",
+    "prov": "http://www.w3.org/ns/prov#",
+    "oa": "http://www.w3.org/ns/oa#",
+    "skos": "http://www.w3.org/2004/02/skos/core#",
+    "eli": "http://data.europa.eu/eli/ontology#",
+    "rdf": "http://www.w3.org/1999/02/22-rdf-syntax-ns#",
+    "rdfs": "http://www.w3.org/2000/01/rdf-schema#",
+    "xsd": "http://www.w3.org/2001/XMLSchema#",
+    "sh": "http://www.w3.org/ns/shacl#",
+    "ns": "https://driedsandwich.github.io/jp-law-ages/ns#"
+  },
+  "@graph": [
+    {
+      "@id": "https://driedsandwich.github.io/jp-law-ages/2027-01-01/law/425AC0000000048",
+      "@type": "schema:WebPage",
+      "dcterms:source": {
+        "@id": "https://laws.e-gov.go.jp/"
+      },
+      "dcterms:license": {
+        "@id": "https://creativecommons.org/licenses/by/4.0/"
+      },
+      "dcterms:rights": [
+        {
+          "@value": "出典：e-Gov 法令検索（https://laws.e-gov.go.jp/）の法令データ、公共データ利用規約（第1.0版）。条文から年齢の条件を取り出して加工したのは、この作品の作者です。",
+          "@language": "ja"
+        },
+        {
+          "@value": "データは CC BY 4.0（https://creativecommons.org/licenses/by/4.0/）。",
+          "@language": "ja"
+        },
+        {
+          "@value": "プログラムは MIT。",
+          "@language": "ja"
+        }
+      ],
+      "dcterms:description": {
+        "@value": "法律の本則だけ。附則・別表・政令・省令・「成年」のように歳の字を使わない書き方は入っていない。",
+        "@language": "ja"
+      },
+      "schema:name": {
+        "@value": "国際的な子の奪取の民事上の側面に関する条約の実施に関する法律",
+        "@language": "ja"
+      },
+      "schema:mainEntity": {
+        "@id": "https://driedsandwich.github.io/jp-law-ages/2027-01-01/law/425AC0000000048#legislation"
+      }
+    },
+    {
+      "@id": "https://driedsandwich.github.io/jp-law-ages/2027-01-01/law/425AC0000000048#legislation",
+      "@type": "schema:Legislation",
+      "schema:legislationIdentifier": "425AC0000000048",
+      "schema:url": {
+        "@id": "https://driedsandwich.github.io/jp-law-ages/2027-01-01/law/425AC0000000048"
+      },
+      "schema:name": {
+        "@value": "国際的な子の奪取の民事上の側面に関する条約の実施に関する法律",
+        "@language": "ja"
+      },
+      "schema:identifier": "平成二十五年法律第四十八号",
+      "schema:version": "425AC0000000048_20260624_508AC0000000046",
+      "eli:first_date_entry_in_force": {
+        "@value": "2026-06-24",
+        "@type": "xsd:date"
+      }
+    },
+    {
+      "@id": "https://driedsandwich.github.io/jp-law-ages/2027-01-01/law/425AC0000000048.json",
+      "@type": "dcat:Distribution",
+      "dcterms:source": {
+        "@id": "https://laws.e-gov.go.jp/"
+      },
+      "dcterms:license": {
+        "@id": "https://creativecommons.org/licenses/by/4.0/"
+      },
+      "dcterms:rights": [
+        {
+          "@value": "出典：e-Gov 法令検索（https://laws.e-gov.go.jp/）の法令データ、公共データ利用規約（第1.0版）。条文から年齢の条件を取り出して加工したのは、この作品の作者です。",
+          "@language": "ja"
+        },
+        {
+          "@value": "データは CC BY 4.0（https://creativecommons.org/licenses/by/4.0/）。",
+          "@language": "ja"
+        },
+        {
+          "@value": "プログラムは MIT。",
+          "@language": "ja"
+        }
+      ],
+      "dcterms:description": {
+        "@value": "法律の本則だけ。附則・別表・政令・省令・「成年」のように歳の字を使わない書き方は入っていない。",
+        "@language": "ja"
+      },
+      "dcterms:title": {
+        "@value": "JSON",
+        "@language": "ja"
+      },
+      "dcat:downloadURL": {
+        "@id": "https://driedsandwich.github.io/jp-law-ages/2027-01-01/law/425AC0000000048.json"
+      },
+      "dcat:mediaType": {
+        "@id": "https://www.iana.org/assignments/media-types/application/json"
+      }
+    },
+    {
+      "@id": "https://driedsandwich.github.io/jp-law-ages/2027-01-01/law/425AC0000000048.jsonld",
+      "@type": "dcat:Distribution",
+      "dcterms:source": {
+        "@id": "https://laws.e-gov.go.jp/"
+      },
+      "dcterms:license": {
+        "@id": "https://creativecommons.org/licenses/by/4.0/"
+      },
+      "dcterms:rights": [
+        {
+          "@value": "出典：e-Gov 法令検索（https://laws.e-gov.go.jp/）の法令データ、公共データ利用規約（第1.0版）。条文から年齢の条件を取り出して加工したのは、この作品の作者です。",
+          "@language": "ja"
+        },
+        {
+          "@value": "データは CC BY 4.0（https://creativecommons.org/licenses/by/4.0/）。",
+          "@language": "ja"
+        },
+        {
+          "@value": "プログラムは MIT。",
+          "@language": "ja"
+        }
+      ],
+      "dcterms:description": {
+        "@value": "法律の本則だけ。附則・別表・政令・省令・「成年」のように歳の字を使わない書き方は入っていない。",
+        "@language": "ja"
+      },
+      "dcterms:title": {
+        "@value": "JSON-LD",
+        "@language": "ja"
+      },
+      "dcat:downloadURL": {
+        "@id": "https://driedsandwich.github.io/jp-law-ages/2027-01-01/law/425AC0000000048.jsonld"
+      },
+      "dcat:mediaType": {
+        "@id": "https://www.iana.org/assignments/media-types/application/ld+json"
+      }
+    },
+    {
+      "@id": "https://driedsandwich.github.io/jp-law-ages/2027-01-01/law/425AC0000000048.ttl",
+      "@type": "dcat:Distribution",
+      "dcterms:source": {
+        "@id": "https://laws.e-gov.go.jp/"
+      },
+      "dcterms:license": {
+        "@id": "https://creativecommons.org/licenses/by/4.0/"
+      },
+      "dcterms:rights": [
+        {
+          "@value": "出典：e-Gov 法令検索（https://laws.e-gov.go.jp/）の法令データ、公共データ利用規約（第1.0版）。条文から年齢の条件を取り出して加工したのは、この作品の作者です。",
+          "@language": "ja"
+        },
+        {
+          "@value": "データは CC BY 4.0（https://creativecommons.org/licenses/by/4.0/）。",
+          "@language": "ja"
+        },
+        {
+          "@value": "プログラムは MIT。",
+          "@language": "ja"
+        }
+      ],
+      "dcterms:description": {
+        "@value": "法律の本則だけ。附則・別表・政令・省令・「成年」のように歳の字を使わない書き方は入っていない。",
+        "@language": "ja"
+      },
+      "dcterms:title": {
+        "@value": "Turtle",
+        "@language": "ja"
+      },
+      "dcat:downloadURL": {
+        "@id": "https://driedsandwich.github.io/jp-law-ages/2027-01-01/law/425AC0000000048.ttl"
+      },
+      "dcat:mediaType": {
+        "@id": "https://www.iana.org/assignments/media-types/text/turtle"
+      }
+    },
+    {
+      "@id": "https://driedsandwich.github.io/jp-law-ages/ns#relations",
+      "@type": "skos:ConceptScheme",
+      "skos:prefLabel": {
+        "@value": "比べ方",
+        "@language": "ja"
+      },
+      "skos:definition": {
+        "@value": "比べ方は条文の文言の型による分類です。誕生日の前日に年齢に達するかなど、法的な当てはめはしていません。",
+        "@language": "ja"
+      }
+    },
+    {
+      "@id": "https://driedsandwich.github.io/jp-law-ages/ns#lessThan",
+      "@type": "skos:Concept",
+      "skos:prefLabel": {
+        "@value": "未満・満たない",
+        "@language": "ja"
+      },
+      "skos:notation": "lessThan",
+      "skos:inScheme": {
+        "@id": "https://driedsandwich.github.io/jp-law-ages/ns#relations"
+      }
+    },
+    {
+      "@id": "https://driedsandwich.github.io/jp-law-ages/ns#atLeast",
+      "@type": "skos:Concept",
+      "skos:prefLabel": {
+        "@value": "以上",
+        "@language": "ja"
+      },
+      "skos:notation": "atLeast",
+      "skos:inScheme": {
+        "@id": "https://driedsandwich.github.io/jp-law-ages/ns#relations"
+      }
+    },
+    {
+      "@id": "https://driedsandwich.github.io/jp-law-ages/ns#reached",
+      "@type": "skos:Concept",
+      "skos:prefLabel": {
+        "@value": "達した・達するまで",
+        "@language": "ja"
+      },
+      "skos:notation": "reached",
+      "skos:inScheme": {
+        "@id": "https://driedsandwich.github.io/jp-law-ages/ns#relations"
+      }
+    },
+    {
+      "@id": "https://driedsandwich.github.io/jp-law-ages/ns#fiscalYearEndAfterReaching",
+      "@type": "skos:Concept",
+      "skos:prefLabel": {
+        "@value": "達した日より後の最初の三月三十一日まで",
+        "@language": "ja"
+      },
+      "skos:notation": "fiscalYearEndAfterReaching",
+      "skos:inScheme": {
+        "@id": "https://driedsandwich.github.io/jp-law-ages/ns#relations"
+      }
+    },
+    {
+      "@id": "https://driedsandwich.github.io/jp-law-ages/ns#turning",
+      "@type": "skos:Concept",
+      "skos:prefLabel": {
+        "@value": "その年のうちに達する",
+        "@language": "ja"
+      },
+      "skos:notation": "turning",
+      "skos:inScheme": {
+        "@id": "https://driedsandwich.github.io/jp-law-ages/ns#relations"
+      }
+    },
+    {
+      "@id": "https://driedsandwich.github.io/jp-law-ages/ns#atMost",
+      "@type": "skos:Concept",
+      "skos:prefLabel": {
+        "@value": "以下",
+        "@language": "ja"
+      },
+      "skos:notation": "atMost",
+      "skos:inScheme": {
+        "@id": "https://driedsandwich.github.io/jp-law-ages/ns#relations"
+      }
+    },
+    {
+      "@id": "https://driedsandwich.github.io/jp-law-ages/ns#exact",
+      "@type": "skos:Concept",
+      "skos:prefLabel": {
+        "@value": "ちょうど",
+        "@language": "ja"
+      },
+      "skos:notation": "exact",
+      "skos:inScheme": {
+        "@id": "https://driedsandwich.github.io/jp-law-ages/ns#relations"
+      }
+    },
+    {
+      "@id": "https://driedsandwich.github.io/jp-law-ages/ns#moreThan",
+      "@type": "skos:Concept",
+      "skos:prefLabel": {
+        "@value": "超える",
+        "@language": "ja"
+      },
+      "skos:notation": "moreThan",
+      "skos:inScheme": {
+        "@id": "https://driedsandwich.github.io/jp-law-ages/ns#relations"
+      }
+    },
+    {
+      "@id": "https://driedsandwich.github.io/jp-law-ages/ns#upTo",
+      "@type": "skos:Concept",
+      "skos:prefLabel": {
+        "@value": "まで",
+        "@language": "ja"
+      },
+      "skos:notation": "upTo",
+      "skos:inScheme": {
+        "@id": "https://driedsandwich.github.io/jp-law-ages/ns#relations"
+      }
+    },
+    {
+      "@id": "https://driedsandwich.github.io/jp-law-ages/ns#unclassified",
+      "@type": "skos:Concept",
+      "skos:prefLabel": {
+        "@value": "決められない",
+        "@language": "ja"
+      },
+      "skos:notation": "unclassified",
+      "skos:inScheme": {
+        "@id": "https://driedsandwich.github.io/jp-law-ages/ns#relations"
+      }
+    },
+    {
+      "@id": "https://driedsandwich.github.io/jp-law-ages/2027-01-01/law/425AC0000000048#a7-p1-i1-n1",
+      "@type": [
+        "ns:AgeCondition",
+        "oa:Annotation"
+      ],
+      "schema:isPartOf": {
+        "@id": "https://driedsandwich.github.io/jp-law-ages/2027-01-01/law/425AC0000000048#legislation"
+      },
+      "schema:identifier": 2567,
+      "schema:position": 1,
+      "ns:article": "7",
+      "ns:paragraph": "1",
+      "ns:item": "1",
+      "ns:inTable": false,
+      "ns:years": 16,
+      "ns:months": 0,
+      "ns:fullAge": false,
+      "ns:relation": {
+        "@id": "https://driedsandwich.github.io/jp-law-ages/ns#atLeast"
+      },
+      "ns:exceptionInSentence": false,
+      "ns:aiWho": "申請に係る子",
+      "ns:aiFor": "外国返還援助申請の却下事由に該当するか",
+      "ns:checked": "agreed",
+      "ns:apiElement": "MainProvision-Article_7-Paragraph_1-Item_1",
+      "ns:sourceAnchor": "Mp-Ch_2-Se_2-Ss_1-At_7-Pr_1-It_1",
+      "ns:readWithParent": {
+        "@list": [
+          "for"
+        ]
+      },
+      "dcterms:source": {
+        "@id": "https://laws.e-gov.go.jp/law/425AC0000000048/20260624_508AC0000000046#Mp-Ch_2-Se_2-Ss_1-At_7-Pr_1-It_1"
+      },
+      "prov:wasDerivedFrom": {
+        "@id": "https://laws.e-gov.go.jp/api/2/law_data/425AC0000000048_20260624_508AC0000000046?elm=MainProvision-Article_7-Paragraph_1-Item_1"
+      },
+      "schema:duration": {
+        "@value": "P16Y",
+        "@type": "xsd:duration"
+      },
+      "oa:hasTarget": {
+        "@type": "oa:SpecificResource",
+        "oa:hasSource": {
+          "@type": "schema:CreativeWork",
+          "schema:text": {
+            "@value": "申請に係る子が十六歳に達していること。",
+            "@language": "ja"
+          },
+          "dcterms:source": {
+            "@id": "https://laws.e-gov.go.jp/law/425AC0000000048/20260624_508AC0000000046#Mp-Ch_2-Se_2-Ss_1-At_7-Pr_1-It_1"
+          }
+        },
+        "oa:hasSelector": [
+          {
+            "@type": "oa:TextQuoteSelector",
+            "oa:exact": "十六歳",
+            "oa:prefix": "申請に係る子が",
+            "oa:suffix": "に達していること。"
+          },
+          {
+            "@type": "oa:TextPositionSelector",
+            "oa:start": 7,
+            "oa:end": 10
+          }
+        ]
+      }
+    },
+    {
+      "@id": "https://driedsandwich.github.io/jp-law-ages/2027-01-01/law/425AC0000000048#a13-p1-i1-n1",
+      "@type": [
+        "ns:AgeCondition",
+        "oa:Annotation"
+      ],
+      "schema:isPartOf": {
+        "@id": "https://driedsandwich.github.io/jp-law-ages/2027-01-01/law/425AC0000000048#legislation"
+      },
+      "schema:identifier": 2568,
+      "schema:position": 1,
+      "ns:article": "13",
+      "ns:paragraph": "1",
+      "ns:item": "1",
+      "ns:inTable": false,
+      "ns:years": 16,
+      "ns:months": 0,
+      "ns:fullAge": false,
+      "ns:relation": {
+        "@id": "https://driedsandwich.github.io/jp-law-ages/ns#atLeast"
+      },
+      "ns:exceptionInSentence": false,
+      "ns:aiWho": "申請に係る子",
+      "ns:aiFor": "日本国返還援助申請の却下事由に該当するか",
+      "ns:checked": "agreed",
+      "ns:apiElement": "MainProvision-Article_13-Paragraph_1-Item_1",
+      "ns:sourceAnchor": "Mp-Ch_2-Se_2-Ss_2-At_13-Pr_1-It_1",
+      "ns:readWithParent": {
+        "@list": [
+          "for"
+        ]
+      },
+      "dcterms:source": {
+        "@id": "https://laws.e-gov.go.jp/law/425AC0000000048/20260624_508AC0000000046#Mp-Ch_2-Se_2-Ss_2-At_13-Pr_1-It_1"
+      },
+      "prov:wasDerivedFrom": {
+        "@id": "https://laws.e-gov.go.jp/api/2/law_data/425AC0000000048_20260624_508AC0000000046?elm=MainProvision-Article_13-Paragraph_1-Item_1"
+      },
+      "schema:duration": {
+        "@value": "P16Y",
+        "@type": "xsd:duration"
+      },
+      "oa:hasTarget": {
+        "@type": "oa:SpecificResource",
+        "oa:hasSource": {
+          "@type": "schema:CreativeWork",
+          "schema:text": {
+            "@value": "日本国返還援助申請において返還を求められている子（以下この款において「申請に係る子」という。）が十六歳に達していること。",
+            "@language": "ja"
+          },
+          "dcterms:source": {
+            "@id": "https://laws.e-gov.go.jp/law/425AC0000000048/20260624_508AC0000000046#Mp-Ch_2-Se_2-Ss_2-At_13-Pr_1-It_1"
+          }
+        },
+        "oa:hasSelector": [
+          {
+            "@type": "oa:TextQuoteSelector",
+            "oa:exact": "十六歳",
+            "oa:prefix": "（以下この款において「申請に係る子」という。）が",
+            "oa:suffix": "に達していること。"
+          },
+          {
+            "@type": "oa:TextPositionSelector",
+            "oa:start": 48,
+            "oa:end": 51
+          }
+        ]
+      }
+    },
+    {
+      "@id": "https://driedsandwich.github.io/jp-law-ages/2027-01-01/law/425AC0000000048#a18-p1-i1-n1",
+      "@type": [
+        "ns:AgeCondition",
+        "oa:Annotation"
+      ],
+      "schema:isPartOf": {
+        "@id": "https://driedsandwich.github.io/jp-law-ages/2027-01-01/law/425AC0000000048#legislation"
+      },
+      "schema:identifier": 2569,
+      "schema:position": 1,
+      "ns:article": "18",
+      "ns:paragraph": "1",
+      "ns:item": "1",
+      "ns:inTable": false,
+      "ns:years": 16,
+      "ns:months": 0,
+      "ns:fullAge": false,
+      "ns:relation": {
+        "@id": "https://driedsandwich.github.io/jp-law-ages/ns#atLeast"
+      },
+      "ns:exceptionInSentence": false,
+      "ns:aiWho": "申請に係る子",
+      "ns:aiFor": "日本国交流援助申請の却下事由に該当するか",
+      "ns:checked": "agreed",
+      "ns:apiElement": "MainProvision-Article_18-Paragraph_1-Item_1",
+      "ns:sourceAnchor": "Mp-Ch_2-Se_3-Ss_1-At_18-Pr_1-It_1",
+      "ns:readWithParent": {
+        "@list": [
+          "for"
+        ]
+      },
+      "dcterms:source": {
+        "@id": "https://laws.e-gov.go.jp/law/425AC0000000048/20260624_508AC0000000046#Mp-Ch_2-Se_3-Ss_1-At_18-Pr_1-It_1"
+      },
+      "prov:wasDerivedFrom": {
+        "@id": "https://laws.e-gov.go.jp/api/2/law_data/425AC0000000048_20260624_508AC0000000046?elm=MainProvision-Article_18-Paragraph_1-Item_1"
+      },
+      "schema:duration": {
+        "@value": "P16Y",
+        "@type": "xsd:duration"
+      },
+      "oa:hasTarget": {
+        "@type": "oa:SpecificResource",
+        "oa:hasSource": {
+          "@type": "schema:CreativeWork",
+          "schema:text": {
+            "@value": "申請に係る子が十六歳に達していること。",
+            "@language": "ja"
+          },
+          "dcterms:source": {
+            "@id": "https://laws.e-gov.go.jp/law/425AC0000000048/20260624_508AC0000000046#Mp-Ch_2-Se_3-Ss_1-At_18-Pr_1-It_1"
+          }
+        },
+        "oa:hasSelector": [
+          {
+            "@type": "oa:TextQuoteSelector",
+            "oa:exact": "十六歳",
+            "oa:prefix": "申請に係る子が",
+            "oa:suffix": "に達していること。"
+          },
+          {
+            "@type": "oa:TextPositionSelector",
+            "oa:start": 7,
+            "oa:end": 10
+          }
+        ]
+      }
+    },
+    {
+      "@id": "https://driedsandwich.github.io/jp-law-ages/2027-01-01/law/425AC0000000048#a23-p1-i1-n1",
+      "@type": [
+        "ns:AgeCondition",
+        "oa:Annotation"
+      ],
+      "schema:isPartOf": {
+        "@id": "https://driedsandwich.github.io/jp-law-ages/2027-01-01/law/425AC0000000048#legislation"
+      },
+      "schema:identifier": 2570,
+      "schema:position": 1,
+      "ns:article": "23",
+      "ns:paragraph": "1",
+      "ns:item": "1",
+      "ns:inTable": false,
+      "ns:years": 16,
+      "ns:months": 0,
+      "ns:fullAge": false,
+      "ns:relation": {
+        "@id": "https://driedsandwich.github.io/jp-law-ages/ns#atLeast"
+      },
+      "ns:exceptionInSentence": false,
+      "ns:aiWho": "申請に係る子",
+      "ns:aiFor": "外国交流援助申請の却下事由に該当するか",
+      "ns:checked": "agreed",
+      "ns:apiElement": "MainProvision-Article_23-Paragraph_1-Item_1",
+      "ns:sourceAnchor": "Mp-Ch_2-Se_3-Ss_2-At_23-Pr_1-It_1",
+      "ns:readWithParent": {
+        "@list": [
+          "for"
+        ]
+      },
+      "dcterms:source": {
+        "@id": "https://laws.e-gov.go.jp/law/425AC0000000048/20260624_508AC0000000046#Mp-Ch_2-Se_3-Ss_2-At_23-Pr_1-It_1"
+      },
+      "prov:wasDerivedFrom": {
+        "@id": "https://laws.e-gov.go.jp/api/2/law_data/425AC0000000048_20260624_508AC0000000046?elm=MainProvision-Article_23-Paragraph_1-Item_1"
+      },
+      "schema:duration": {
+        "@value": "P16Y",
+        "@type": "xsd:duration"
+      },
+      "oa:hasTarget": {
+        "@type": "oa:SpecificResource",
+        "oa:hasSource": {
+          "@type": "schema:CreativeWork",
+          "schema:text": {
+            "@value": "外国交流援助申請において交流を求められている子（以下この款において「申請に係る子」という。）が十六歳に達していること。",
+            "@language": "ja"
+          },
+          "dcterms:source": {
+            "@id": "https://laws.e-gov.go.jp/law/425AC0000000048/20260624_508AC0000000046#Mp-Ch_2-Se_3-Ss_2-At_23-Pr_1-It_1"
+          }
+        },
+        "oa:hasSelector": [
+          {
+            "@type": "oa:TextQuoteSelector",
+            "oa:exact": "十六歳",
+            "oa:prefix": "（以下この款において「申請に係る子」という。）が",
+            "oa:suffix": "に達していること。"
+          },
+          {
+            "@type": "oa:TextPositionSelector",
+            "oa:start": 47,
+            "oa:end": 50
+          }
+        ]
+      }
+    },
+    {
+      "@id": "https://driedsandwich.github.io/jp-law-ages/2027-01-01/law/425AC0000000048#a27-p1-i1-n1",
+      "@type": [
+        "ns:AgeCondition",
+        "oa:Annotation"
+      ],
+      "schema:isPartOf": {
+        "@id": "https://driedsandwich.github.io/jp-law-ages/2027-01-01/law/425AC0000000048#legislation"
+      },
+      "schema:identifier": 2571,
+      "schema:position": 1,
+      "ns:article": "27",
+      "ns:paragraph": "1",
+      "ns:item": "1",
+      "ns:inTable": false,
+      "ns:years": 16,
+      "ns:months": 0,
+      "ns:fullAge": false,
+      "ns:relation": {
+        "@id": "https://driedsandwich.github.io/jp-law-ages/ns#lessThan"
+      },
+      "ns:exceptionInSentence": false,
+      "ns:aiWho": "子",
+      "ns:aiFor": "子の返還を命じる事由の一つを満たすか",
+      "ns:checked": "agreed",
+      "ns:apiElement": "MainProvision-Article_27-Paragraph_1-Item_1",
+      "ns:sourceAnchor": "Mp-Ch_3-Se_1-At_27-Pr_1-It_1",
+      "ns:readWithParent": {
+        "@list": [
+          "for"
+        ]
+      },
+      "dcterms:source": {
+        "@id": "https://laws.e-gov.go.jp/law/425AC0000000048/20260624_508AC0000000046#Mp-Ch_3-Se_1-At_27-Pr_1-It_1"
+      },
+      "prov:wasDerivedFrom": {
+        "@id": "https://laws.e-gov.go.jp/api/2/law_data/425AC0000000048_20260624_508AC0000000046?elm=MainProvision-Article_27-Paragraph_1-Item_1"
+      },
+      "schema:duration": {
+        "@value": "P16Y",
+        "@type": "xsd:duration"
+      },
+      "oa:hasTarget": {
+        "@type": "oa:SpecificResource",
+        "oa:hasSource": {
+          "@type": "schema:CreativeWork",
+          "schema:text": {
+            "@value": "子が十六歳に達していないこと。",
+            "@language": "ja"
+          },
+          "dcterms:source": {
+            "@id": "https://laws.e-gov.go.jp/law/425AC0000000048/20260624_508AC0000000046#Mp-Ch_3-Se_1-At_27-Pr_1-It_1"
+          }
+        },
+        "oa:hasSelector": [
+          {
+            "@type": "oa:TextQuoteSelector",
+            "oa:exact": "十六歳",
+            "oa:prefix": "子が",
+            "oa:suffix": "に達していないこと。"
+          },
+          {
+            "@type": "oa:TextPositionSelector",
+            "oa:start": 2,
+            "oa:end": 5
+          }
+        ]
+      }
+    },
+    {
+      "@id": "https://driedsandwich.github.io/jp-law-ages/2027-01-01/law/425AC0000000048#a135-p1-n1",
+      "@type": [
+        "ns:AgeCondition",
+        "oa:Annotation"
+      ],
+      "schema:isPartOf": {
+        "@id": "https://driedsandwich.github.io/jp-law-ages/2027-01-01/law/425AC0000000048#legislation"
+      },
+      "schema:identifier": 2572,
+      "schema:position": 1,
+      "ns:article": "135",
+      "ns:paragraph": "1",
+      "ns:inTable": false,
+      "ns:years": 16,
+      "ns:months": 0,
+      "ns:fullAge": false,
+      "ns:relation": {
+        "@id": "https://driedsandwich.github.io/jp-law-ages/ns#reached"
+      },
+      "ns:exceptionInSentence": false,
+      "ns:aiWho": "子",
+      "ns:aiFor": "子の返還の代替執行ができなくなる",
+      "ns:checked": "agreed",
+      "ns:apiElement": "MainProvision-Article_135-Paragraph_1",
+      "ns:sourceAnchor": "Mp-Ch_4-At_135-Pr_1",
+      "dcterms:source": {
+        "@id": "https://laws.e-gov.go.jp/law/425AC0000000048/20260624_508AC0000000046#Mp-Ch_4-At_135-Pr_1"
+      },
+      "prov:wasDerivedFrom": {
+        "@id": "https://laws.e-gov.go.jp/api/2/law_data/425AC0000000048_20260624_508AC0000000046?elm=MainProvision-Article_135-Paragraph_1"
+      },
+      "schema:duration": {
+        "@value": "P16Y",
+        "@type": "xsd:duration"
+      },
+      "oa:hasTarget": {
+        "@type": "oa:SpecificResource",
+        "oa:hasSource": {
+          "@type": "schema:CreativeWork",
+          "schema:text": {
+            "@value": "子が十六歳に達した場合には、民事執行法第百七十一条第一項の規定による子の返還の強制執行（同項の規定による決定に基づく子の返還の実施を含む。以下「子の返還の代替執行」という。）は、することができない。",
+            "@language": "ja"
+          },
+          "dcterms:source": {
+            "@id": "https://laws.e-gov.go.jp/law/425AC0000000048/20260624_508AC0000000046#Mp-Ch_4-At_135-Pr_1"
+          }
+        },
+        "oa:hasSelector": [
+          {
+            "@type": "oa:TextQuoteSelector",
+            "oa:exact": "十六歳",
+            "oa:prefix": "子が",
+            "oa:suffix": "に達した場合には、民事執行法第百七十一条第一項の"
+          },
+          {
+            "@type": "oa:TextPositionSelector",
+            "oa:start": 2,
+            "oa:end": 5
+          }
+        ]
+      }
+    },
+    {
+      "@id": "https://driedsandwich.github.io/jp-law-ages/2027-01-01/law/425AC0000000048#a135-p2-n1",
+      "@type": [
+        "ns:AgeCondition",
+        "oa:Annotation"
+      ],
+      "schema:isPartOf": {
+        "@id": "https://driedsandwich.github.io/jp-law-ages/2027-01-01/law/425AC0000000048#legislation"
+      },
+      "schema:identifier": 2573,
+      "schema:position": 1,
+      "ns:article": "135",
+      "ns:paragraph": "2",
+      "ns:inTable": false,
+      "ns:years": 16,
+      "ns:months": 0,
+      "ns:fullAge": false,
+      "ns:relation": {
+        "@id": "https://driedsandwich.github.io/jp-law-ages/ns#reached"
+      },
+      "ns:exceptionInSentence": false,
+      "ns:aiWho": "子",
+      "ns:aiFor": "翌日以降の不返還を理由とする金銭支払命令の禁止",
+      "ns:checked": "agreed",
+      "ns:apiElement": "MainProvision-Article_135-Paragraph_2",
+      "ns:sourceAnchor": "Mp-Ch_4-At_135-Pr_2",
+      "dcterms:source": {
+        "@id": "https://laws.e-gov.go.jp/law/425AC0000000048/20260624_508AC0000000046#Mp-Ch_4-At_135-Pr_2"
+      },
+      "prov:wasDerivedFrom": {
+        "@id": "https://laws.e-gov.go.jp/api/2/law_data/425AC0000000048_20260624_508AC0000000046?elm=MainProvision-Article_135-Paragraph_2"
+      },
+      "schema:duration": {
+        "@value": "P16Y",
+        "@type": "xsd:duration"
+      },
+      "oa:hasTarget": {
+        "@type": "oa:SpecificResource",
+        "oa:hasSource": {
+          "@type": "schema:CreativeWork",
+          "schema:text": {
+            "@value": "民事執行法第百七十二条第一項に規定する方法による子の返還の強制執行の手続において、執行裁判所は、子が十六歳に達した日の翌日以降に子を返還しないことを理由として、同項の規定による金銭の支払を命じてはならない。",
+            "@language": "ja"
+          },
+          "dcterms:source": {
+            "@id": "https://laws.e-gov.go.jp/law/425AC0000000048/20260624_508AC0000000046#Mp-Ch_4-At_135-Pr_2"
+          }
+        },
+        "oa:hasSelector": [
+          {
+            "@type": "oa:TextQuoteSelector",
+            "oa:exact": "十六歳",
+            "oa:prefix": "返還の強制執行の手続において、執行裁判所は、子が",
+            "oa:suffix": "に達した日の翌日以降に子を返還しないことを理由と"
+          },
+          {
+            "@type": "oa:TextPositionSelector",
+            "oa:start": 50,
+            "oa:end": 53
+          }
+        ]
+      }
+    }
+  ]
+}

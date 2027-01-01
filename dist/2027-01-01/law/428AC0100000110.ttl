@@ -1,0 +1,406 @@
+@prefix schema: <https://schema.org/> .
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix dcat: <http://www.w3.org/ns/dcat#> .
+@prefix prov: <http://www.w3.org/ns/prov#> .
+@prefix oa: <http://www.w3.org/ns/oa#> .
+@prefix skos: <http://www.w3.org/2004/02/skos/core#> .
+@prefix eli: <http://data.europa.eu/eli/ontology#> .
+@prefix rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+@prefix sh: <http://www.w3.org/ns/shacl#> .
+@prefix ns: <https://driedsandwich.github.io/jp-law-ages/ns#> .
+
+<https://driedsandwich.github.io/jp-law-ages/2027-01-01/law/428AC0100000110>
+  a schema:WebPage ;
+  dcterms:source <https://laws.e-gov.go.jp/> ;
+  dcterms:license <https://creativecommons.org/licenses/by/4.0/> ;
+  dcterms:rights "出典：e-Gov 法令検索（https://laws.e-gov.go.jp/）の法令データ、公共データ利用規約（第1.0版）。条文から年齢の条件を取り出して加工したのは、この作品の作者です。"@ja, "データは CC BY 4.0（https://creativecommons.org/licenses/by/4.0/）。"@ja, "プログラムは MIT。"@ja ;
+  dcterms:description "法律の本則だけ。附則・別表・政令・省令・「成年」のように歳の字を使わない書き方は入っていない。"@ja ;
+  schema:name "民間あっせん機関による養子縁組のあっせんに係る児童の保護等に関する法律"@ja ;
+  schema:mainEntity <https://driedsandwich.github.io/jp-law-ages/2027-01-01/law/428AC0100000110#legislation> .
+
+<https://driedsandwich.github.io/jp-law-ages/2027-01-01/law/428AC0100000110#legislation>
+  a schema:Legislation ;
+  schema:legislationIdentifier "428AC0100000110" ;
+  schema:url <https://driedsandwich.github.io/jp-law-ages/2027-01-01/law/428AC0100000110> ;
+  schema:name "民間あっせん機関による養子縁組のあっせんに係る児童の保護等に関する法律"@ja ;
+  schema:identifier "平成二十八年法律第百十号" ;
+  schema:version "428AC0100000110_20251001_507AC0000000029" ;
+  eli:first_date_entry_in_force "2025-10-01"^^xsd:date .
+
+<https://driedsandwich.github.io/jp-law-ages/2027-01-01/law/428AC0100000110.json>
+  a dcat:Distribution ;
+  dcterms:source <https://laws.e-gov.go.jp/> ;
+  dcterms:license <https://creativecommons.org/licenses/by/4.0/> ;
+  dcterms:rights "出典：e-Gov 法令検索（https://laws.e-gov.go.jp/）の法令データ、公共データ利用規約（第1.0版）。条文から年齢の条件を取り出して加工したのは、この作品の作者です。"@ja, "データは CC BY 4.0（https://creativecommons.org/licenses/by/4.0/）。"@ja, "プログラムは MIT。"@ja ;
+  dcterms:description "法律の本則だけ。附則・別表・政令・省令・「成年」のように歳の字を使わない書き方は入っていない。"@ja ;
+  dcterms:title "JSON"@ja ;
+  dcat:downloadURL <https://driedsandwich.github.io/jp-law-ages/2027-01-01/law/428AC0100000110.json> ;
+  dcat:mediaType <https://www.iana.org/assignments/media-types/application/json> .
+
+<https://driedsandwich.github.io/jp-law-ages/2027-01-01/law/428AC0100000110.jsonld>
+  a dcat:Distribution ;
+  dcterms:source <https://laws.e-gov.go.jp/> ;
+  dcterms:license <https://creativecommons.org/licenses/by/4.0/> ;
+  dcterms:rights "出典：e-Gov 法令検索（https://laws.e-gov.go.jp/）の法令データ、公共データ利用規約（第1.0版）。条文から年齢の条件を取り出して加工したのは、この作品の作者です。"@ja, "データは CC BY 4.0（https://creativecommons.org/licenses/by/4.0/）。"@ja, "プログラムは MIT。"@ja ;
+  dcterms:description "法律の本則だけ。附則・別表・政令・省令・「成年」のように歳の字を使わない書き方は入っていない。"@ja ;
+  dcterms:title "JSON-LD"@ja ;
+  dcat:downloadURL <https://driedsandwich.github.io/jp-law-ages/2027-01-01/law/428AC0100000110.jsonld> ;
+  dcat:mediaType <https://www.iana.org/assignments/media-types/application/ld+json> .
+
+<https://driedsandwich.github.io/jp-law-ages/2027-01-01/law/428AC0100000110.ttl>
+  a dcat:Distribution ;
+  dcterms:source <https://laws.e-gov.go.jp/> ;
+  dcterms:license <https://creativecommons.org/licenses/by/4.0/> ;
+  dcterms:rights "出典：e-Gov 法令検索（https://laws.e-gov.go.jp/）の法令データ、公共データ利用規約（第1.0版）。条文から年齢の条件を取り出して加工したのは、この作品の作者です。"@ja, "データは CC BY 4.0（https://creativecommons.org/licenses/by/4.0/）。"@ja, "プログラムは MIT。"@ja ;
+  dcterms:description "法律の本則だけ。附則・別表・政令・省令・「成年」のように歳の字を使わない書き方は入っていない。"@ja ;
+  dcterms:title "Turtle"@ja ;
+  dcat:downloadURL <https://driedsandwich.github.io/jp-law-ages/2027-01-01/law/428AC0100000110.ttl> ;
+  dcat:mediaType <https://www.iana.org/assignments/media-types/text/turtle> .
+
+<https://driedsandwich.github.io/jp-law-ages/ns#relations>
+  a skos:ConceptScheme ;
+  skos:prefLabel "比べ方"@ja ;
+  skos:definition "比べ方は条文の文言の型による分類です。誕生日の前日に年齢に達するかなど、法的な当てはめはしていません。"@ja .
+
+<https://driedsandwich.github.io/jp-law-ages/ns#lessThan>
+  a skos:Concept ;
+  skos:prefLabel "未満・満たない"@ja ;
+  skos:notation "lessThan" ;
+  skos:inScheme <https://driedsandwich.github.io/jp-law-ages/ns#relations> .
+
+<https://driedsandwich.github.io/jp-law-ages/ns#atLeast>
+  a skos:Concept ;
+  skos:prefLabel "以上"@ja ;
+  skos:notation "atLeast" ;
+  skos:inScheme <https://driedsandwich.github.io/jp-law-ages/ns#relations> .
+
+<https://driedsandwich.github.io/jp-law-ages/ns#reached>
+  a skos:Concept ;
+  skos:prefLabel "達した・達するまで"@ja ;
+  skos:notation "reached" ;
+  skos:inScheme <https://driedsandwich.github.io/jp-law-ages/ns#relations> .
+
+<https://driedsandwich.github.io/jp-law-ages/ns#fiscalYearEndAfterReaching>
+  a skos:Concept ;
+  skos:prefLabel "達した日より後の最初の三月三十一日まで"@ja ;
+  skos:notation "fiscalYearEndAfterReaching" ;
+  skos:inScheme <https://driedsandwich.github.io/jp-law-ages/ns#relations> .
+
+<https://driedsandwich.github.io/jp-law-ages/ns#turning>
+  a skos:Concept ;
+  skos:prefLabel "その年のうちに達する"@ja ;
+  skos:notation "turning" ;
+  skos:inScheme <https://driedsandwich.github.io/jp-law-ages/ns#relations> .
+
+<https://driedsandwich.github.io/jp-law-ages/ns#atMost>
+  a skos:Concept ;
+  skos:prefLabel "以下"@ja ;
+  skos:notation "atMost" ;
+  skos:inScheme <https://driedsandwich.github.io/jp-law-ages/ns#relations> .
+
+<https://driedsandwich.github.io/jp-law-ages/ns#exact>
+  a skos:Concept ;
+  skos:prefLabel "ちょうど"@ja ;
+  skos:notation "exact" ;
+  skos:inScheme <https://driedsandwich.github.io/jp-law-ages/ns#relations> .
+
+<https://driedsandwich.github.io/jp-law-ages/ns#moreThan>
+  a skos:Concept ;
+  skos:prefLabel "超える"@ja ;
+  skos:notation "moreThan" ;
+  skos:inScheme <https://driedsandwich.github.io/jp-law-ages/ns#relations> .
+
+<https://driedsandwich.github.io/jp-law-ages/ns#upTo>
+  a skos:Concept ;
+  skos:prefLabel "まで"@ja ;
+  skos:notation "upTo" ;
+  skos:inScheme <https://driedsandwich.github.io/jp-law-ages/ns#relations> .
+
+<https://driedsandwich.github.io/jp-law-ages/ns#unclassified>
+  a skos:Concept ;
+  skos:prefLabel "決められない"@ja ;
+  skos:notation "unclassified" ;
+  skos:inScheme <https://driedsandwich.github.io/jp-law-ages/ns#relations> .
+
+<https://driedsandwich.github.io/jp-law-ages/2027-01-01/law/428AC0100000110#a2-p1-i1-n1>
+  a ns:AgeCondition, oa:Annotation ;
+  schema:isPartOf <https://driedsandwich.github.io/jp-law-ages/2027-01-01/law/428AC0100000110#legislation> ;
+  schema:identifier 2602 ;
+  schema:position 1 ;
+  ns:article "2" ;
+  ns:paragraph "1" ;
+  ns:item "1" ;
+  ns:inTable false ;
+  ns:years 18 ;
+  ns:months 0 ;
+  ns:fullAge false ;
+  ns:relation <https://driedsandwich.github.io/jp-law-ages/ns#lessThan> ;
+  ns:exceptionInSentence false ;
+  ns:aiWho "者" ;
+  ns:checked "agreed" ;
+  ns:apiElement "MainProvision-Article_2-Paragraph_1-Item_1" ;
+  ns:sourceAnchor "Mp-Ch_1-At_2-Pr_1-It_1" ;
+  ns:readWithParent () ;
+  dcterms:source <https://laws.e-gov.go.jp/law/428AC0100000110/20251001_507AC0000000029#Mp-Ch_1-At_2-Pr_1-It_1> ;
+  prov:wasDerivedFrom <https://laws.e-gov.go.jp/api/2/law_data/428AC0100000110_20251001_507AC0000000029?elm=MainProvision-Article_2-Paragraph_1-Item_1> ;
+  schema:duration "P18Y"^^xsd:duration ;
+  oa:hasTarget [
+    a oa:SpecificResource ;
+    oa:hasSource [
+      a schema:CreativeWork ;
+      schema:text "十八歳に満たない者をいう。"@ja ;
+      dcterms:source <https://laws.e-gov.go.jp/law/428AC0100000110/20251001_507AC0000000029#Mp-Ch_1-At_2-Pr_1-It_1>
+    ] ;
+    oa:hasSelector [
+      a oa:TextQuoteSelector ;
+      oa:exact "十八歳" ;
+      oa:suffix "に満たない者をいう。"
+    ], [
+      a oa:TextPositionSelector ;
+      oa:start 0 ;
+      oa:end 3
+    ]
+  ] .
+
+<https://driedsandwich.github.io/jp-law-ages/2027-01-01/law/428AC0100000110#a27-p2-n1>
+  a ns:AgeCondition, oa:Annotation ;
+  schema:isPartOf <https://driedsandwich.github.io/jp-law-ages/2027-01-01/law/428AC0100000110#legislation> ;
+  schema:identifier 2603 ;
+  schema:position 1 ;
+  ns:article "27" ;
+  ns:paragraph "2" ;
+  ns:inTable false ;
+  ns:years 15 ;
+  ns:months 0 ;
+  ns:fullAge false ;
+  ns:relation <https://driedsandwich.github.io/jp-law-ages/ns#lessThan> ;
+  ns:exceptionInSentence true ;
+  ns:aiWho "児童" ;
+  ns:aiFor "養親希望者の選定前に次に掲げる者の同意が必要" ;
+  ns:checked "agreed" ;
+  ns:apiElement "MainProvision-Article_27-Paragraph_2" ;
+  ns:sourceAnchor "Mp-Ch_3-At_27-Pr_2" ;
+  dcterms:source <https://laws.e-gov.go.jp/law/428AC0100000110/20251001_507AC0000000029#Mp-Ch_3-At_27-Pr_2> ;
+  prov:wasDerivedFrom <https://laws.e-gov.go.jp/api/2/law_data/428AC0100000110_20251001_507AC0000000029?elm=MainProvision-Article_27-Paragraph_2> ;
+  schema:duration "P15Y"^^xsd:duration ;
+  oa:hasTarget [
+    a oa:SpecificResource ;
+    oa:hasSource [
+      a schema:CreativeWork ;
+      schema:text "民間あっせん機関は、十五歳未満の児童を養子とする養子縁組（特別養子縁組を除く。第五項及び第八項において同じ。）に係る養子縁組のあっせんを行うときは、養親希望者の選定に先立ち、養親希望者の選定を行うことについて、内閣府令で定めるところにより、次に掲げる者から同意を得なければならない。"@ja ;
+      dcterms:source <https://laws.e-gov.go.jp/law/428AC0100000110/20251001_507AC0000000029#Mp-Ch_3-At_27-Pr_2>
+    ] ;
+    oa:hasSelector [
+      a oa:TextQuoteSelector ;
+      oa:exact "十五歳" ;
+      oa:prefix "民間あっせん機関は、" ;
+      oa:suffix "未満の児童を養子とする養子縁組（特別養子縁組を除"
+    ], [
+      a oa:TextPositionSelector ;
+      oa:start 10 ;
+      oa:end 13
+    ]
+  ] .
+
+<https://driedsandwich.github.io/jp-law-ages/2027-01-01/law/428AC0100000110#a27-p3-n1>
+  a ns:AgeCondition, oa:Annotation ;
+  schema:isPartOf <https://driedsandwich.github.io/jp-law-ages/2027-01-01/law/428AC0100000110#legislation> ;
+  schema:identifier 2604 ;
+  schema:position 1 ;
+  ns:article "27" ;
+  ns:paragraph "3" ;
+  ns:inTable false ;
+  ns:years 15 ;
+  ns:months 0 ;
+  ns:fullAge false ;
+  ns:relation <https://driedsandwich.github.io/jp-law-ages/ns#atLeast> ;
+  ns:exceptionInSentence false ;
+  ns:aiWho "児童" ;
+  ns:aiFor "養親希望者の選定前に児童本人の同意が必要" ;
+  ns:checked "agreed" ;
+  ns:apiElement "MainProvision-Article_27-Paragraph_3" ;
+  ns:sourceAnchor "Mp-Ch_3-At_27-Pr_3" ;
+  dcterms:source <https://laws.e-gov.go.jp/law/428AC0100000110/20251001_507AC0000000029#Mp-Ch_3-At_27-Pr_3> ;
+  prov:wasDerivedFrom <https://laws.e-gov.go.jp/api/2/law_data/428AC0100000110_20251001_507AC0000000029?elm=MainProvision-Article_27-Paragraph_3> ;
+  schema:duration "P15Y"^^xsd:duration ;
+  oa:hasTarget [
+    a oa:SpecificResource ;
+    oa:hasSource [
+      a schema:CreativeWork ;
+      schema:text "民間あっせん機関は、十五歳以上の児童を養子とする養子縁組に係る養子縁組のあっせんを行うときは、養親希望者の選定に先立ち、養親希望者の選定を行うことについて、内閣府令で定めるところにより、当該養子縁組のあっせんに係る児童から同意を得なければならない。"@ja ;
+      dcterms:source <https://laws.e-gov.go.jp/law/428AC0100000110/20251001_507AC0000000029#Mp-Ch_3-At_27-Pr_3>
+    ] ;
+    oa:hasSelector [
+      a oa:TextQuoteSelector ;
+      oa:exact "十五歳" ;
+      oa:prefix "民間あっせん機関は、" ;
+      oa:suffix "以上の児童を養子とする養子縁組に係る養子縁組のあ"
+    ], [
+      a oa:TextPositionSelector ;
+      oa:start 10 ;
+      oa:end 13
+    ]
+  ] .
+
+<https://driedsandwich.github.io/jp-law-ages/2027-01-01/law/428AC0100000110#a27-p5-n1>
+  a ns:AgeCondition, oa:Annotation ;
+  schema:isPartOf <https://driedsandwich.github.io/jp-law-ages/2027-01-01/law/428AC0100000110#legislation> ;
+  schema:identifier 2605 ;
+  schema:position 1 ;
+  ns:article "27" ;
+  ns:paragraph "5" ;
+  ns:inTable false ;
+  ns:years 15 ;
+  ns:months 0 ;
+  ns:fullAge false ;
+  ns:relation <https://driedsandwich.github.io/jp-law-ages/ns#lessThan> ;
+  ns:exceptionInSentence false ;
+  ns:aiWho "児童" ;
+  ns:aiFor "出生後、面会前に第二項各号に掲げる者の同意が必要" ;
+  ns:checked "agreed" ;
+  ns:apiElement "MainProvision-Article_27-Paragraph_5" ;
+  ns:sourceAnchor "Mp-Ch_3-At_27-Pr_5" ;
+  dcterms:source <https://laws.e-gov.go.jp/law/428AC0100000110/20251001_507AC0000000029#Mp-Ch_3-At_27-Pr_5> ;
+  prov:wasDerivedFrom <https://laws.e-gov.go.jp/api/2/law_data/428AC0100000110_20251001_507AC0000000029?elm=MainProvision-Article_27-Paragraph_5> ;
+  schema:duration "P15Y"^^xsd:duration ;
+  oa:hasTarget [
+    a oa:SpecificResource ;
+    oa:hasSource [
+      a schema:CreativeWork ;
+      schema:text "民間あっせん機関は、十五歳未満の児童を養子とする養子縁組に係る養子縁組のあっせんを行うときは、養親希望者と児童との面会に先立ち、養親希望者と児童が面会することについて、当該養子縁組のあっせんに係る児童の出生後に、内閣府令で定めるところにより、第二項各号に掲げる者から同意を得なければならない。"@ja ;
+      dcterms:source <https://laws.e-gov.go.jp/law/428AC0100000110/20251001_507AC0000000029#Mp-Ch_3-At_27-Pr_5>
+    ] ;
+    oa:hasSelector [
+      a oa:TextQuoteSelector ;
+      oa:exact "十五歳" ;
+      oa:prefix "民間あっせん機関は、" ;
+      oa:suffix "未満の児童を養子とする養子縁組に係る養子縁組のあ"
+    ], [
+      a oa:TextPositionSelector ;
+      oa:start 10 ;
+      oa:end 13
+    ]
+  ] .
+
+<https://driedsandwich.github.io/jp-law-ages/2027-01-01/law/428AC0100000110#a27-p6-n1>
+  a ns:AgeCondition, oa:Annotation ;
+  schema:isPartOf <https://driedsandwich.github.io/jp-law-ages/2027-01-01/law/428AC0100000110#legislation> ;
+  schema:identifier 2606 ;
+  schema:position 1 ;
+  ns:article "27" ;
+  ns:paragraph "6" ;
+  ns:inTable false ;
+  ns:years 15 ;
+  ns:months 0 ;
+  ns:fullAge false ;
+  ns:relation <https://driedsandwich.github.io/jp-law-ages/ns#atLeast> ;
+  ns:exceptionInSentence false ;
+  ns:aiWho "児童" ;
+  ns:aiFor "養親希望者との面会前に児童本人の同意が必要" ;
+  ns:checked "agreed" ;
+  ns:apiElement "MainProvision-Article_27-Paragraph_6" ;
+  ns:sourceAnchor "Mp-Ch_3-At_27-Pr_6" ;
+  dcterms:source <https://laws.e-gov.go.jp/law/428AC0100000110/20251001_507AC0000000029#Mp-Ch_3-At_27-Pr_6> ;
+  prov:wasDerivedFrom <https://laws.e-gov.go.jp/api/2/law_data/428AC0100000110_20251001_507AC0000000029?elm=MainProvision-Article_27-Paragraph_6> ;
+  schema:duration "P15Y"^^xsd:duration ;
+  oa:hasTarget [
+    a oa:SpecificResource ;
+    oa:hasSource [
+      a schema:CreativeWork ;
+      schema:text "民間あっせん機関は、十五歳以上の児童を養子とする養子縁組に係る養子縁組のあっせんを行うときは、養親希望者と児童との面会に先立ち、養親希望者と児童が面会することについて、内閣府令で定めるところにより、当該養子縁組のあっせんに係る児童から同意を得なければならない。"@ja ;
+      dcterms:source <https://laws.e-gov.go.jp/law/428AC0100000110/20251001_507AC0000000029#Mp-Ch_3-At_27-Pr_6>
+    ] ;
+    oa:hasSelector [
+      a oa:TextQuoteSelector ;
+      oa:exact "十五歳" ;
+      oa:prefix "民間あっせん機関は、" ;
+      oa:suffix "以上の児童を養子とする養子縁組に係る養子縁組のあ"
+    ], [
+      a oa:TextPositionSelector ;
+      oa:start 10 ;
+      oa:end 13
+    ]
+  ] .
+
+<https://driedsandwich.github.io/jp-law-ages/2027-01-01/law/428AC0100000110#a27-p8-n1>
+  a ns:AgeCondition, oa:Annotation ;
+  schema:isPartOf <https://driedsandwich.github.io/jp-law-ages/2027-01-01/law/428AC0100000110#legislation> ;
+  schema:identifier 2607 ;
+  schema:position 1 ;
+  ns:article "27" ;
+  ns:paragraph "8" ;
+  ns:inTable false ;
+  ns:years 15 ;
+  ns:months 0 ;
+  ns:fullAge false ;
+  ns:relation <https://driedsandwich.github.io/jp-law-ages/ns#lessThan> ;
+  ns:exceptionInSentence false ;
+  ns:aiWho "児童" ;
+  ns:aiFor "出生後、縁組成立前養育に先立ち次に掲げる者の同意が必要" ;
+  ns:checked "agreed" ;
+  ns:apiElement "MainProvision-Article_27-Paragraph_8" ;
+  ns:sourceAnchor "Mp-Ch_3-At_27-Pr_8" ;
+  dcterms:source <https://laws.e-gov.go.jp/law/428AC0100000110/20251001_507AC0000000029#Mp-Ch_3-At_27-Pr_8> ;
+  prov:wasDerivedFrom <https://laws.e-gov.go.jp/api/2/law_data/428AC0100000110_20251001_507AC0000000029?elm=MainProvision-Article_27-Paragraph_8> ;
+  schema:duration "P15Y"^^xsd:duration ;
+  oa:hasTarget [
+    a oa:SpecificResource ;
+    oa:hasSource [
+      a schema:CreativeWork ;
+      schema:text "民間あっせん機関は、十五歳未満の児童を養子とする養子縁組に係る養子縁組のあっせんに際し、縁組成立前養育を行わせようとするときは、縁組成立前養育に先立ち、縁組成立前養育を行うことについて、当該養子縁組のあっせんに係る児童の出生後に、内閣府令で定めるところにより、次に掲げる者から同意を得なければならない。"@ja ;
+      dcterms:source <https://laws.e-gov.go.jp/law/428AC0100000110/20251001_507AC0000000029#Mp-Ch_3-At_27-Pr_8>
+    ] ;
+    oa:hasSelector [
+      a oa:TextQuoteSelector ;
+      oa:exact "十五歳" ;
+      oa:prefix "民間あっせん機関は、" ;
+      oa:suffix "未満の児童を養子とする養子縁組に係る養子縁組のあ"
+    ], [
+      a oa:TextPositionSelector ;
+      oa:start 10 ;
+      oa:end 13
+    ]
+  ] .
+
+<https://driedsandwich.github.io/jp-law-ages/2027-01-01/law/428AC0100000110#a27-p9-n1>
+  a ns:AgeCondition, oa:Annotation ;
+  schema:isPartOf <https://driedsandwich.github.io/jp-law-ages/2027-01-01/law/428AC0100000110#legislation> ;
+  schema:identifier 2608 ;
+  schema:position 1 ;
+  ns:article "27" ;
+  ns:paragraph "9" ;
+  ns:inTable false ;
+  ns:years 15 ;
+  ns:months 0 ;
+  ns:fullAge false ;
+  ns:relation <https://driedsandwich.github.io/jp-law-ages/ns#atLeast> ;
+  ns:exceptionInSentence false ;
+  ns:aiWho "児童" ;
+  ns:aiFor "縁組成立前養育に先立ち次に掲げる者の同意が必要" ;
+  ns:checked "agreed" ;
+  ns:apiElement "MainProvision-Article_27-Paragraph_9" ;
+  ns:sourceAnchor "Mp-Ch_3-At_27-Pr_9" ;
+  dcterms:source <https://laws.e-gov.go.jp/law/428AC0100000110/20251001_507AC0000000029#Mp-Ch_3-At_27-Pr_9> ;
+  prov:wasDerivedFrom <https://laws.e-gov.go.jp/api/2/law_data/428AC0100000110_20251001_507AC0000000029?elm=MainProvision-Article_27-Paragraph_9> ;
+  schema:duration "P15Y"^^xsd:duration ;
+  oa:hasTarget [
+    a oa:SpecificResource ;
+    oa:hasSource [
+      a schema:CreativeWork ;
+      schema:text "民間あっせん機関は、十五歳以上の児童を養子とする養子縁組に係る養子縁組のあっせんに際し、縁組成立前養育を行わせようとするときは、縁組成立前養育に先立ち、縁組成立前養育を行うことについて、内閣府令で定めるところにより、次に掲げる者から同意を得なければならない。"@ja ;
+      dcterms:source <https://laws.e-gov.go.jp/law/428AC0100000110/20251001_507AC0000000029#Mp-Ch_3-At_27-Pr_9>
+    ] ;
+    oa:hasSelector [
+      a oa:TextQuoteSelector ;
+      oa:exact "十五歳" ;
+      oa:prefix "民間あっせん機関は、" ;
+      oa:suffix "以上の児童を養子とする養子縁組に係る養子縁組のあ"
+    ], [
+      a oa:TextPositionSelector ;
+      oa:start 10 ;
+      oa:end 13
+    ]
+  ] .
+

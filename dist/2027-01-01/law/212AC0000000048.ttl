@@ -1,0 +1,370 @@
+@prefix schema: <https://schema.org/> .
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix dcat: <http://www.w3.org/ns/dcat#> .
+@prefix prov: <http://www.w3.org/ns/prov#> .
+@prefix oa: <http://www.w3.org/ns/oa#> .
+@prefix skos: <http://www.w3.org/2004/02/skos/core#> .
+@prefix eli: <http://data.europa.eu/eli/ontology#> .
+@prefix rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+@prefix sh: <http://www.w3.org/ns/shacl#> .
+@prefix ns: <https://driedsandwich.github.io/jp-law-ages/ns#> .
+
+<https://driedsandwich.github.io/jp-law-ages/2027-01-01/law/212AC0000000048>
+  a schema:WebPage ;
+  dcterms:source <https://laws.e-gov.go.jp/> ;
+  dcterms:license <https://creativecommons.org/licenses/by/4.0/> ;
+  dcterms:rights "出典：e-Gov 法令検索（https://laws.e-gov.go.jp/）の法令データ、公共データ利用規約（第1.0版）。条文から年齢の条件を取り出して加工したのは、この作品の作者です。"@ja, "データは CC BY 4.0（https://creativecommons.org/licenses/by/4.0/）。"@ja, "プログラムは MIT。"@ja ;
+  dcterms:description "法律の本則だけ。附則・別表・政令・省令・「成年」のように歳の字を使わない書き方は入っていない。"@ja ;
+  schema:name "恩給法"@ja ;
+  schema:mainEntity <https://driedsandwich.github.io/jp-law-ages/2027-01-01/law/212AC0000000048#legislation> .
+
+<https://driedsandwich.github.io/jp-law-ages/2027-01-01/law/212AC0000000048#legislation>
+  a schema:Legislation ;
+  schema:legislationIdentifier "212AC0000000048" ;
+  schema:url <https://driedsandwich.github.io/jp-law-ages/2027-01-01/law/212AC0000000048> ;
+  schema:name "恩給法"@ja ;
+  schema:identifier "大正十二年法律第四十八号" ;
+  schema:version "212AC0000000048_20260624_508AC0000000046" ;
+  eli:first_date_entry_in_force "2026-06-24"^^xsd:date .
+
+<https://driedsandwich.github.io/jp-law-ages/2027-01-01/law/212AC0000000048.json>
+  a dcat:Distribution ;
+  dcterms:source <https://laws.e-gov.go.jp/> ;
+  dcterms:license <https://creativecommons.org/licenses/by/4.0/> ;
+  dcterms:rights "出典：e-Gov 法令検索（https://laws.e-gov.go.jp/）の法令データ、公共データ利用規約（第1.0版）。条文から年齢の条件を取り出して加工したのは、この作品の作者です。"@ja, "データは CC BY 4.0（https://creativecommons.org/licenses/by/4.0/）。"@ja, "プログラムは MIT。"@ja ;
+  dcterms:description "法律の本則だけ。附則・別表・政令・省令・「成年」のように歳の字を使わない書き方は入っていない。"@ja ;
+  dcterms:title "JSON"@ja ;
+  dcat:downloadURL <https://driedsandwich.github.io/jp-law-ages/2027-01-01/law/212AC0000000048.json> ;
+  dcat:mediaType <https://www.iana.org/assignments/media-types/application/json> .
+
+<https://driedsandwich.github.io/jp-law-ages/2027-01-01/law/212AC0000000048.jsonld>
+  a dcat:Distribution ;
+  dcterms:source <https://laws.e-gov.go.jp/> ;
+  dcterms:license <https://creativecommons.org/licenses/by/4.0/> ;
+  dcterms:rights "出典：e-Gov 法令検索（https://laws.e-gov.go.jp/）の法令データ、公共データ利用規約（第1.0版）。条文から年齢の条件を取り出して加工したのは、この作品の作者です。"@ja, "データは CC BY 4.0（https://creativecommons.org/licenses/by/4.0/）。"@ja, "プログラムは MIT。"@ja ;
+  dcterms:description "法律の本則だけ。附則・別表・政令・省令・「成年」のように歳の字を使わない書き方は入っていない。"@ja ;
+  dcterms:title "JSON-LD"@ja ;
+  dcat:downloadURL <https://driedsandwich.github.io/jp-law-ages/2027-01-01/law/212AC0000000048.jsonld> ;
+  dcat:mediaType <https://www.iana.org/assignments/media-types/application/ld+json> .
+
+<https://driedsandwich.github.io/jp-law-ages/2027-01-01/law/212AC0000000048.ttl>
+  a dcat:Distribution ;
+  dcterms:source <https://laws.e-gov.go.jp/> ;
+  dcterms:license <https://creativecommons.org/licenses/by/4.0/> ;
+  dcterms:rights "出典：e-Gov 法令検索（https://laws.e-gov.go.jp/）の法令データ、公共データ利用規約（第1.0版）。条文から年齢の条件を取り出して加工したのは、この作品の作者です。"@ja, "データは CC BY 4.0（https://creativecommons.org/licenses/by/4.0/）。"@ja, "プログラムは MIT。"@ja ;
+  dcterms:description "法律の本則だけ。附則・別表・政令・省令・「成年」のように歳の字を使わない書き方は入っていない。"@ja ;
+  dcterms:title "Turtle"@ja ;
+  dcat:downloadURL <https://driedsandwich.github.io/jp-law-ages/2027-01-01/law/212AC0000000048.ttl> ;
+  dcat:mediaType <https://www.iana.org/assignments/media-types/text/turtle> .
+
+<https://driedsandwich.github.io/jp-law-ages/ns#relations>
+  a skos:ConceptScheme ;
+  skos:prefLabel "比べ方"@ja ;
+  skos:definition "比べ方は条文の文言の型による分類です。誕生日の前日に年齢に達するかなど、法的な当てはめはしていません。"@ja .
+
+<https://driedsandwich.github.io/jp-law-ages/ns#lessThan>
+  a skos:Concept ;
+  skos:prefLabel "未満・満たない"@ja ;
+  skos:notation "lessThan" ;
+  skos:inScheme <https://driedsandwich.github.io/jp-law-ages/ns#relations> .
+
+<https://driedsandwich.github.io/jp-law-ages/ns#atLeast>
+  a skos:Concept ;
+  skos:prefLabel "以上"@ja ;
+  skos:notation "atLeast" ;
+  skos:inScheme <https://driedsandwich.github.io/jp-law-ages/ns#relations> .
+
+<https://driedsandwich.github.io/jp-law-ages/ns#reached>
+  a skos:Concept ;
+  skos:prefLabel "達した・達するまで"@ja ;
+  skos:notation "reached" ;
+  skos:inScheme <https://driedsandwich.github.io/jp-law-ages/ns#relations> .
+
+<https://driedsandwich.github.io/jp-law-ages/ns#fiscalYearEndAfterReaching>
+  a skos:Concept ;
+  skos:prefLabel "達した日より後の最初の三月三十一日まで"@ja ;
+  skos:notation "fiscalYearEndAfterReaching" ;
+  skos:inScheme <https://driedsandwich.github.io/jp-law-ages/ns#relations> .
+
+<https://driedsandwich.github.io/jp-law-ages/ns#turning>
+  a skos:Concept ;
+  skos:prefLabel "その年のうちに達する"@ja ;
+  skos:notation "turning" ;
+  skos:inScheme <https://driedsandwich.github.io/jp-law-ages/ns#relations> .
+
+<https://driedsandwich.github.io/jp-law-ages/ns#atMost>
+  a skos:Concept ;
+  skos:prefLabel "以下"@ja ;
+  skos:notation "atMost" ;
+  skos:inScheme <https://driedsandwich.github.io/jp-law-ages/ns#relations> .
+
+<https://driedsandwich.github.io/jp-law-ages/ns#exact>
+  a skos:Concept ;
+  skos:prefLabel "ちょうど"@ja ;
+  skos:notation "exact" ;
+  skos:inScheme <https://driedsandwich.github.io/jp-law-ages/ns#relations> .
+
+<https://driedsandwich.github.io/jp-law-ages/ns#moreThan>
+  a skos:Concept ;
+  skos:prefLabel "超える"@ja ;
+  skos:notation "moreThan" ;
+  skos:inScheme <https://driedsandwich.github.io/jp-law-ages/ns#relations> .
+
+<https://driedsandwich.github.io/jp-law-ages/ns#upTo>
+  a skos:Concept ;
+  skos:prefLabel "まで"@ja ;
+  skos:notation "upTo" ;
+  skos:inScheme <https://driedsandwich.github.io/jp-law-ages/ns#relations> .
+
+<https://driedsandwich.github.io/jp-law-ages/ns#unclassified>
+  a skos:Concept ;
+  skos:prefLabel "決められない"@ja ;
+  skos:notation "unclassified" ;
+  skos:inScheme <https://driedsandwich.github.io/jp-law-ages/ns#relations> .
+
+<https://driedsandwich.github.io/jp-law-ages/2027-01-01/law/212AC0000000048#a58_3-p1-n1>
+  a ns:AgeCondition, oa:Annotation ;
+  schema:isPartOf <https://driedsandwich.github.io/jp-law-ages/2027-01-01/law/212AC0000000048#legislation> ;
+  schema:identifier 58 ;
+  schema:position 1 ;
+  ns:article "58_3" ;
+  ns:paragraph "1" ;
+  ns:inTable false ;
+  ns:years 45 ;
+  ns:months 0 ;
+  ns:fullAge false ;
+  ns:relation <https://driedsandwich.github.io/jp-law-ages/ns#reached> ;
+  ns:exceptionInSentence false ;
+  ns:aiWho "之ヲ受クル者" ;
+  ns:aiFor "普通恩給の全額停止の終期" ;
+  ns:checked "decided" ;
+  ns:apiElement "MainProvision-Article_58_3-Paragraph_1" ;
+  ns:sourceAnchor "Mp-Ch_2-Se_1-At_58_3-Pr_1" ;
+  dcterms:source <https://laws.e-gov.go.jp/law/212AC0000000048/20260624_508AC0000000046#Mp-Ch_2-Se_1-At_58_3-Pr_1> ;
+  prov:wasDerivedFrom <https://laws.e-gov.go.jp/api/2/law_data/212AC0000000048_20260624_508AC0000000046?elm=MainProvision-Article_58_3-Paragraph_1> ;
+  skos:editorialNote "「達する（満ツル）月まで」＝達した時点を期間の終わりに使う"@ja ;
+  schema:duration "P45Y"^^xsd:duration ;
+  oa:hasTarget [
+    a oa:SpecificResource ;
+    oa:hasSource [
+      a schema:CreativeWork ;
+      schema:text "普通恩給ハ之ヲ受クル者四十五歳ニ満ツル月迄ハ其ノ全額、四十五歳ニ満ツル月ノ翌月ヨリ五十歳ニ満ツル月迄ハ其ノ十分ノ五、五十歳ニ満ツル月ノ翌月ヨリ五十五歳ニ満ツル月迄ハ其ノ十分ノ三ヲ停止ス"@ja ;
+      dcterms:source <https://laws.e-gov.go.jp/law/212AC0000000048/20260624_508AC0000000046#Mp-Ch_2-Se_1-At_58_3-Pr_1>
+    ] ;
+    oa:hasSelector [
+      a oa:TextQuoteSelector ;
+      oa:exact "四十五歳" ;
+      oa:prefix "普通恩給ハ之ヲ受クル者" ;
+      oa:suffix "ニ満ツル月迄ハ其ノ全額、四十五歳ニ満ツル月ノ翌月"
+    ], [
+      a oa:TextPositionSelector ;
+      oa:start 11 ;
+      oa:end 15
+    ]
+  ] .
+
+<https://driedsandwich.github.io/jp-law-ages/2027-01-01/law/212AC0000000048#a58_3-p1-n2>
+  a ns:AgeCondition, oa:Annotation ;
+  schema:isPartOf <https://driedsandwich.github.io/jp-law-ages/2027-01-01/law/212AC0000000048#legislation> ;
+  schema:identifier 59 ;
+  schema:position 2 ;
+  ns:article "58_3" ;
+  ns:paragraph "1" ;
+  ns:inTable false ;
+  ns:years 45 ;
+  ns:months 0 ;
+  ns:fullAge false ;
+  ns:relation <https://driedsandwich.github.io/jp-law-ages/ns#reached> ;
+  ns:exceptionInSentence false ;
+  ns:aiWho "之ヲ受クル者" ;
+  ns:aiFor "普通恩給の十分の五の停止の始期" ;
+  ns:checked "agreed" ;
+  ns:apiElement "MainProvision-Article_58_3-Paragraph_1" ;
+  ns:sourceAnchor "Mp-Ch_2-Se_1-At_58_3-Pr_1" ;
+  dcterms:source <https://laws.e-gov.go.jp/law/212AC0000000048/20260624_508AC0000000046#Mp-Ch_2-Se_1-At_58_3-Pr_1> ;
+  prov:wasDerivedFrom <https://laws.e-gov.go.jp/api/2/law_data/212AC0000000048_20260624_508AC0000000046?elm=MainProvision-Article_58_3-Paragraph_1> ;
+  schema:duration "P45Y"^^xsd:duration ;
+  oa:hasTarget [
+    a oa:SpecificResource ;
+    oa:hasSource [
+      a schema:CreativeWork ;
+      schema:text "普通恩給ハ之ヲ受クル者四十五歳ニ満ツル月迄ハ其ノ全額、四十五歳ニ満ツル月ノ翌月ヨリ五十歳ニ満ツル月迄ハ其ノ十分ノ五、五十歳ニ満ツル月ノ翌月ヨリ五十五歳ニ満ツル月迄ハ其ノ十分ノ三ヲ停止ス"@ja ;
+      dcterms:source <https://laws.e-gov.go.jp/law/212AC0000000048/20260624_508AC0000000046#Mp-Ch_2-Se_1-At_58_3-Pr_1>
+    ] ;
+    oa:hasSelector [
+      a oa:TextQuoteSelector ;
+      oa:exact "四十五歳" ;
+      oa:prefix "給ハ之ヲ受クル者四十五歳ニ満ツル月迄ハ其ノ全額、" ;
+      oa:suffix "ニ満ツル月ノ翌月ヨリ五十歳ニ満ツル月迄ハ其ノ十分"
+    ], [
+      a oa:TextPositionSelector ;
+      oa:start 27 ;
+      oa:end 31
+    ]
+  ] .
+
+<https://driedsandwich.github.io/jp-law-ages/2027-01-01/law/212AC0000000048#a58_3-p1-n3>
+  a ns:AgeCondition, oa:Annotation ;
+  schema:isPartOf <https://driedsandwich.github.io/jp-law-ages/2027-01-01/law/212AC0000000048#legislation> ;
+  schema:identifier 60 ;
+  schema:position 3 ;
+  ns:article "58_3" ;
+  ns:paragraph "1" ;
+  ns:inTable false ;
+  ns:years 50 ;
+  ns:months 0 ;
+  ns:fullAge false ;
+  ns:relation <https://driedsandwich.github.io/jp-law-ages/ns#reached> ;
+  ns:exceptionInSentence false ;
+  ns:aiWho "之ヲ受クル者" ;
+  ns:aiFor "普通恩給の十分の五の停止の終期" ;
+  ns:checked "decided" ;
+  ns:apiElement "MainProvision-Article_58_3-Paragraph_1" ;
+  ns:sourceAnchor "Mp-Ch_2-Se_1-At_58_3-Pr_1" ;
+  dcterms:source <https://laws.e-gov.go.jp/law/212AC0000000048/20260624_508AC0000000046#Mp-Ch_2-Se_1-At_58_3-Pr_1> ;
+  prov:wasDerivedFrom <https://laws.e-gov.go.jp/api/2/law_data/212AC0000000048_20260624_508AC0000000046?elm=MainProvision-Article_58_3-Paragraph_1> ;
+  skos:editorialNote "「達する（満ツル）月まで」＝達した時点を期間の終わりに使う"@ja ;
+  schema:duration "P50Y"^^xsd:duration ;
+  oa:hasTarget [
+    a oa:SpecificResource ;
+    oa:hasSource [
+      a schema:CreativeWork ;
+      schema:text "普通恩給ハ之ヲ受クル者四十五歳ニ満ツル月迄ハ其ノ全額、四十五歳ニ満ツル月ノ翌月ヨリ五十歳ニ満ツル月迄ハ其ノ十分ノ五、五十歳ニ満ツル月ノ翌月ヨリ五十五歳ニ満ツル月迄ハ其ノ十分ノ三ヲ停止ス"@ja ;
+      dcterms:source <https://laws.e-gov.go.jp/law/212AC0000000048/20260624_508AC0000000046#Mp-Ch_2-Se_1-At_58_3-Pr_1>
+    ] ;
+    oa:hasSelector [
+      a oa:TextQuoteSelector ;
+      oa:exact "五十歳" ;
+      oa:prefix "ツル月迄ハ其ノ全額、四十五歳ニ満ツル月ノ翌月ヨリ" ;
+      oa:suffix "ニ満ツル月迄ハ其ノ十分ノ五、五十歳ニ満ツル月ノ翌"
+    ], [
+      a oa:TextPositionSelector ;
+      oa:start 41 ;
+      oa:end 44
+    ]
+  ] .
+
+<https://driedsandwich.github.io/jp-law-ages/2027-01-01/law/212AC0000000048#a58_3-p1-n4>
+  a ns:AgeCondition, oa:Annotation ;
+  schema:isPartOf <https://driedsandwich.github.io/jp-law-ages/2027-01-01/law/212AC0000000048#legislation> ;
+  schema:identifier 61 ;
+  schema:position 4 ;
+  ns:article "58_3" ;
+  ns:paragraph "1" ;
+  ns:inTable false ;
+  ns:years 50 ;
+  ns:months 0 ;
+  ns:fullAge false ;
+  ns:relation <https://driedsandwich.github.io/jp-law-ages/ns#reached> ;
+  ns:exceptionInSentence false ;
+  ns:aiWho "之ヲ受クル者" ;
+  ns:aiFor "普通恩給の十分の三の停止の始期" ;
+  ns:checked "agreed" ;
+  ns:apiElement "MainProvision-Article_58_3-Paragraph_1" ;
+  ns:sourceAnchor "Mp-Ch_2-Se_1-At_58_3-Pr_1" ;
+  dcterms:source <https://laws.e-gov.go.jp/law/212AC0000000048/20260624_508AC0000000046#Mp-Ch_2-Se_1-At_58_3-Pr_1> ;
+  prov:wasDerivedFrom <https://laws.e-gov.go.jp/api/2/law_data/212AC0000000048_20260624_508AC0000000046?elm=MainProvision-Article_58_3-Paragraph_1> ;
+  schema:duration "P50Y"^^xsd:duration ;
+  oa:hasTarget [
+    a oa:SpecificResource ;
+    oa:hasSource [
+      a schema:CreativeWork ;
+      schema:text "普通恩給ハ之ヲ受クル者四十五歳ニ満ツル月迄ハ其ノ全額、四十五歳ニ満ツル月ノ翌月ヨリ五十歳ニ満ツル月迄ハ其ノ十分ノ五、五十歳ニ満ツル月ノ翌月ヨリ五十五歳ニ満ツル月迄ハ其ノ十分ノ三ヲ停止ス"@ja ;
+      dcterms:source <https://laws.e-gov.go.jp/law/212AC0000000048/20260624_508AC0000000046#Mp-Ch_2-Se_1-At_58_3-Pr_1>
+    ] ;
+    oa:hasSelector [
+      a oa:TextQuoteSelector ;
+      oa:exact "五十歳" ;
+      oa:prefix "ル月ノ翌月ヨリ五十歳ニ満ツル月迄ハ其ノ十分ノ五、" ;
+      oa:suffix "ニ満ツル月ノ翌月ヨリ五十五歳ニ満ツル月迄ハ其ノ十"
+    ], [
+      a oa:TextPositionSelector ;
+      oa:start 58 ;
+      oa:end 61
+    ]
+  ] .
+
+<https://driedsandwich.github.io/jp-law-ages/2027-01-01/law/212AC0000000048#a58_3-p1-n5>
+  a ns:AgeCondition, oa:Annotation ;
+  schema:isPartOf <https://driedsandwich.github.io/jp-law-ages/2027-01-01/law/212AC0000000048#legislation> ;
+  schema:identifier 62 ;
+  schema:position 5 ;
+  ns:article "58_3" ;
+  ns:paragraph "1" ;
+  ns:inTable false ;
+  ns:years 55 ;
+  ns:months 0 ;
+  ns:fullAge false ;
+  ns:relation <https://driedsandwich.github.io/jp-law-ages/ns#reached> ;
+  ns:exceptionInSentence false ;
+  ns:aiWho "之ヲ受クル者" ;
+  ns:aiFor "普通恩給の十分の三の停止の終期" ;
+  ns:checked "decided" ;
+  ns:apiElement "MainProvision-Article_58_3-Paragraph_1" ;
+  ns:sourceAnchor "Mp-Ch_2-Se_1-At_58_3-Pr_1" ;
+  dcterms:source <https://laws.e-gov.go.jp/law/212AC0000000048/20260624_508AC0000000046#Mp-Ch_2-Se_1-At_58_3-Pr_1> ;
+  prov:wasDerivedFrom <https://laws.e-gov.go.jp/api/2/law_data/212AC0000000048_20260624_508AC0000000046?elm=MainProvision-Article_58_3-Paragraph_1> ;
+  skos:editorialNote "「達する（満ツル）月まで」＝達した時点を期間の終わりに使う"@ja ;
+  schema:duration "P55Y"^^xsd:duration ;
+  oa:hasTarget [
+    a oa:SpecificResource ;
+    oa:hasSource [
+      a schema:CreativeWork ;
+      schema:text "普通恩給ハ之ヲ受クル者四十五歳ニ満ツル月迄ハ其ノ全額、四十五歳ニ満ツル月ノ翌月ヨリ五十歳ニ満ツル月迄ハ其ノ十分ノ五、五十歳ニ満ツル月ノ翌月ヨリ五十五歳ニ満ツル月迄ハ其ノ十分ノ三ヲ停止ス"@ja ;
+      dcterms:source <https://laws.e-gov.go.jp/law/212AC0000000048/20260624_508AC0000000046#Mp-Ch_2-Se_1-At_58_3-Pr_1>
+    ] ;
+    oa:hasSelector [
+      a oa:TextQuoteSelector ;
+      oa:exact "五十五歳" ;
+      oa:prefix "ル月迄ハ其ノ十分ノ五、五十歳ニ満ツル月ノ翌月ヨリ" ;
+      oa:suffix "ニ満ツル月迄ハ其ノ十分ノ三ヲ停止ス"
+    ], [
+      a oa:TextPositionSelector ;
+      oa:start 71 ;
+      oa:end 75
+    ]
+  ] .
+
+<https://driedsandwich.github.io/jp-law-ages/2027-01-01/law/212AC0000000048#a78_2-p1-n1>
+  a ns:AgeCondition, oa:Annotation ;
+  schema:isPartOf <https://driedsandwich.github.io/jp-law-ages/2027-01-01/law/212AC0000000048#legislation> ;
+  schema:identifier 63 ;
+  schema:position 1 ;
+  ns:article "78_2" ;
+  ns:paragraph "1" ;
+  ns:inTable false ;
+  ns:years 60 ;
+  ns:months 0 ;
+  ns:fullAge false ;
+  ns:relation <https://driedsandwich.github.io/jp-law-ages/ns#reached> ;
+  ns:exceptionInSentence false ;
+  ns:aiWho "夫" ;
+  ns:aiFor "扶助料の停止の終期" ;
+  ns:checked "decided" ;
+  ns:apiElement "MainProvision-Article_78_2-Paragraph_1" ;
+  ns:sourceAnchor "Mp-Ch_3-At_78_2-Pr_1" ;
+  dcterms:source <https://laws.e-gov.go.jp/law/212AC0000000048/20260624_508AC0000000046#Mp-Ch_3-At_78_2-Pr_1> ;
+  prov:wasDerivedFrom <https://laws.e-gov.go.jp/api/2/law_data/212AC0000000048_20260624_508AC0000000046?elm=MainProvision-Article_78_2-Paragraph_1> ;
+  skos:editorialNote "「達する（満ツル）月まで」＝達した時点を期間の終わりに使う"@ja ;
+  schema:duration "P60Y"^^xsd:duration ;
+  oa:hasTarget [
+    a oa:SpecificResource ;
+    oa:hasSource [
+      a schema:CreativeWork ;
+      schema:text "夫ニ給スル扶助料ハ其ノ者六十歳ニ満ツル月迄之ヲ停止ス"@ja ;
+      dcterms:source <https://laws.e-gov.go.jp/law/212AC0000000048/20260624_508AC0000000046#Mp-Ch_3-At_78_2-Pr_1>
+    ] ;
+    oa:hasSelector [
+      a oa:TextQuoteSelector ;
+      oa:exact "六十歳" ;
+      oa:prefix "夫ニ給スル扶助料ハ其ノ者" ;
+      oa:suffix "ニ満ツル月迄之ヲ停止ス"
+    ], [
+      a oa:TextPositionSelector ;
+      oa:start 12 ;
+      oa:end 15
+    ]
+  ] .
+

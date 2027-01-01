@@ -1,0 +1,1319 @@
+{
+  "@context": {
+    "schema": "https://schema.org/",
+    "dcterms": "http://purl.org/dc/terms/",
+    "dcat": "http://www.w3.org/ns/dcat#",
+    "prov": "http://www.w3.org/ns/prov#",
+    "oa": "http://www.w3.org/ns/oa#",
+    "skos": "http://www.w3.org/2004/02/skos/core#",
+    "eli": "http://data.europa.eu/eli/ontology#",
+    "rdf": "http://www.w3.org/1999/02/22-rdf-syntax-ns#",
+    "rdfs": "http://www.w3.org/2000/01/rdf-schema#",
+    "xsd": "http://www.w3.org/2001/XMLSchema#",
+    "sh": "http://www.w3.org/ns/shacl#",
+    "ns": "https://driedsandwich.github.io/jp-law-ages/ns#"
+  },
+  "@graph": [
+    {
+      "@id": "https://driedsandwich.github.io/jp-law-ages/2027-01-01/law/140AC0000000045",
+      "@type": "schema:WebPage",
+      "dcterms:source": {
+        "@id": "https://laws.e-gov.go.jp/"
+      },
+      "dcterms:license": {
+        "@id": "https://creativecommons.org/licenses/by/4.0/"
+      },
+      "dcterms:rights": [
+        {
+          "@value": "出典：e-Gov 法令検索（https://laws.e-gov.go.jp/）の法令データ、公共データ利用規約（第1.0版）。条文から年齢の条件を取り出して加工したのは、この作品の作者です。",
+          "@language": "ja"
+        },
+        {
+          "@value": "データは CC BY 4.0（https://creativecommons.org/licenses/by/4.0/）。",
+          "@language": "ja"
+        },
+        {
+          "@value": "プログラムは MIT。",
+          "@language": "ja"
+        }
+      ],
+      "dcterms:description": {
+        "@value": "法律の本則だけ。附則・別表・政令・省令・「成年」のように歳の字を使わない書き方は入っていない。",
+        "@language": "ja"
+      },
+      "schema:name": {
+        "@value": "刑法",
+        "@language": "ja"
+      },
+      "schema:mainEntity": {
+        "@id": "https://driedsandwich.github.io/jp-law-ages/2027-01-01/law/140AC0000000045#legislation"
+      }
+    },
+    {
+      "@id": "https://driedsandwich.github.io/jp-law-ages/2027-01-01/law/140AC0000000045#legislation",
+      "@type": "schema:Legislation",
+      "schema:legislationIdentifier": "140AC0000000045",
+      "schema:url": {
+        "@id": "https://driedsandwich.github.io/jp-law-ages/2027-01-01/law/140AC0000000045"
+      },
+      "schema:name": {
+        "@value": "刑法",
+        "@language": "ja"
+      },
+      "schema:identifier": "明治四十年法律第四十五号",
+      "schema:version": "140AC0000000045_20260521_507AC0000000039",
+      "eli:first_date_entry_in_force": {
+        "@value": "2026-05-21",
+        "@type": "xsd:date"
+      }
+    },
+    {
+      "@id": "https://driedsandwich.github.io/jp-law-ages/2027-01-01/law/140AC0000000045.json",
+      "@type": "dcat:Distribution",
+      "dcterms:source": {
+        "@id": "https://laws.e-gov.go.jp/"
+      },
+      "dcterms:license": {
+        "@id": "https://creativecommons.org/licenses/by/4.0/"
+      },
+      "dcterms:rights": [
+        {
+          "@value": "出典：e-Gov 法令検索（https://laws.e-gov.go.jp/）の法令データ、公共データ利用規約（第1.0版）。条文から年齢の条件を取り出して加工したのは、この作品の作者です。",
+          "@language": "ja"
+        },
+        {
+          "@value": "データは CC BY 4.0（https://creativecommons.org/licenses/by/4.0/）。",
+          "@language": "ja"
+        },
+        {
+          "@value": "プログラムは MIT。",
+          "@language": "ja"
+        }
+      ],
+      "dcterms:description": {
+        "@value": "法律の本則だけ。附則・別表・政令・省令・「成年」のように歳の字を使わない書き方は入っていない。",
+        "@language": "ja"
+      },
+      "dcterms:title": {
+        "@value": "JSON",
+        "@language": "ja"
+      },
+      "dcat:downloadURL": {
+        "@id": "https://driedsandwich.github.io/jp-law-ages/2027-01-01/law/140AC0000000045.json"
+      },
+      "dcat:mediaType": {
+        "@id": "https://www.iana.org/assignments/media-types/application/json"
+      }
+    },
+    {
+      "@id": "https://driedsandwich.github.io/jp-law-ages/2027-01-01/law/140AC0000000045.jsonld",
+      "@type": "dcat:Distribution",
+      "dcterms:source": {
+        "@id": "https://laws.e-gov.go.jp/"
+      },
+      "dcterms:license": {
+        "@id": "https://creativecommons.org/licenses/by/4.0/"
+      },
+      "dcterms:rights": [
+        {
+          "@value": "出典：e-Gov 法令検索（https://laws.e-gov.go.jp/）の法令データ、公共データ利用規約（第1.0版）。条文から年齢の条件を取り出して加工したのは、この作品の作者です。",
+          "@language": "ja"
+        },
+        {
+          "@value": "データは CC BY 4.0（https://creativecommons.org/licenses/by/4.0/）。",
+          "@language": "ja"
+        },
+        {
+          "@value": "プログラムは MIT。",
+          "@language": "ja"
+        }
+      ],
+      "dcterms:description": {
+        "@value": "法律の本則だけ。附則・別表・政令・省令・「成年」のように歳の字を使わない書き方は入っていない。",
+        "@language": "ja"
+      },
+      "dcterms:title": {
+        "@value": "JSON-LD",
+        "@language": "ja"
+      },
+      "dcat:downloadURL": {
+        "@id": "https://driedsandwich.github.io/jp-law-ages/2027-01-01/law/140AC0000000045.jsonld"
+      },
+      "dcat:mediaType": {
+        "@id": "https://www.iana.org/assignments/media-types/application/ld+json"
+      }
+    },
+    {
+      "@id": "https://driedsandwich.github.io/jp-law-ages/2027-01-01/law/140AC0000000045.ttl",
+      "@type": "dcat:Distribution",
+      "dcterms:source": {
+        "@id": "https://laws.e-gov.go.jp/"
+      },
+      "dcterms:license": {
+        "@id": "https://creativecommons.org/licenses/by/4.0/"
+      },
+      "dcterms:rights": [
+        {
+          "@value": "出典：e-Gov 法令検索（https://laws.e-gov.go.jp/）の法令データ、公共データ利用規約（第1.0版）。条文から年齢の条件を取り出して加工したのは、この作品の作者です。",
+          "@language": "ja"
+        },
+        {
+          "@value": "データは CC BY 4.0（https://creativecommons.org/licenses/by/4.0/）。",
+          "@language": "ja"
+        },
+        {
+          "@value": "プログラムは MIT。",
+          "@language": "ja"
+        }
+      ],
+      "dcterms:description": {
+        "@value": "法律の本則だけ。附則・別表・政令・省令・「成年」のように歳の字を使わない書き方は入っていない。",
+        "@language": "ja"
+      },
+      "dcterms:title": {
+        "@value": "Turtle",
+        "@language": "ja"
+      },
+      "dcat:downloadURL": {
+        "@id": "https://driedsandwich.github.io/jp-law-ages/2027-01-01/law/140AC0000000045.ttl"
+      },
+      "dcat:mediaType": {
+        "@id": "https://www.iana.org/assignments/media-types/text/turtle"
+      }
+    },
+    {
+      "@id": "https://driedsandwich.github.io/jp-law-ages/ns#relations",
+      "@type": "skos:ConceptScheme",
+      "skos:prefLabel": {
+        "@value": "比べ方",
+        "@language": "ja"
+      },
+      "skos:definition": {
+        "@value": "比べ方は条文の文言の型による分類です。誕生日の前日に年齢に達するかなど、法的な当てはめはしていません。",
+        "@language": "ja"
+      }
+    },
+    {
+      "@id": "https://driedsandwich.github.io/jp-law-ages/ns#lessThan",
+      "@type": "skos:Concept",
+      "skos:prefLabel": {
+        "@value": "未満・満たない",
+        "@language": "ja"
+      },
+      "skos:notation": "lessThan",
+      "skos:inScheme": {
+        "@id": "https://driedsandwich.github.io/jp-law-ages/ns#relations"
+      }
+    },
+    {
+      "@id": "https://driedsandwich.github.io/jp-law-ages/ns#atLeast",
+      "@type": "skos:Concept",
+      "skos:prefLabel": {
+        "@value": "以上",
+        "@language": "ja"
+      },
+      "skos:notation": "atLeast",
+      "skos:inScheme": {
+        "@id": "https://driedsandwich.github.io/jp-law-ages/ns#relations"
+      }
+    },
+    {
+      "@id": "https://driedsandwich.github.io/jp-law-ages/ns#reached",
+      "@type": "skos:Concept",
+      "skos:prefLabel": {
+        "@value": "達した・達するまで",
+        "@language": "ja"
+      },
+      "skos:notation": "reached",
+      "skos:inScheme": {
+        "@id": "https://driedsandwich.github.io/jp-law-ages/ns#relations"
+      }
+    },
+    {
+      "@id": "https://driedsandwich.github.io/jp-law-ages/ns#fiscalYearEndAfterReaching",
+      "@type": "skos:Concept",
+      "skos:prefLabel": {
+        "@value": "達した日より後の最初の三月三十一日まで",
+        "@language": "ja"
+      },
+      "skos:notation": "fiscalYearEndAfterReaching",
+      "skos:inScheme": {
+        "@id": "https://driedsandwich.github.io/jp-law-ages/ns#relations"
+      }
+    },
+    {
+      "@id": "https://driedsandwich.github.io/jp-law-ages/ns#turning",
+      "@type": "skos:Concept",
+      "skos:prefLabel": {
+        "@value": "その年のうちに達する",
+        "@language": "ja"
+      },
+      "skos:notation": "turning",
+      "skos:inScheme": {
+        "@id": "https://driedsandwich.github.io/jp-law-ages/ns#relations"
+      }
+    },
+    {
+      "@id": "https://driedsandwich.github.io/jp-law-ages/ns#atMost",
+      "@type": "skos:Concept",
+      "skos:prefLabel": {
+        "@value": "以下",
+        "@language": "ja"
+      },
+      "skos:notation": "atMost",
+      "skos:inScheme": {
+        "@id": "https://driedsandwich.github.io/jp-law-ages/ns#relations"
+      }
+    },
+    {
+      "@id": "https://driedsandwich.github.io/jp-law-ages/ns#exact",
+      "@type": "skos:Concept",
+      "skos:prefLabel": {
+        "@value": "ちょうど",
+        "@language": "ja"
+      },
+      "skos:notation": "exact",
+      "skos:inScheme": {
+        "@id": "https://driedsandwich.github.io/jp-law-ages/ns#relations"
+      }
+    },
+    {
+      "@id": "https://driedsandwich.github.io/jp-law-ages/ns#moreThan",
+      "@type": "skos:Concept",
+      "skos:prefLabel": {
+        "@value": "超える",
+        "@language": "ja"
+      },
+      "skos:notation": "moreThan",
+      "skos:inScheme": {
+        "@id": "https://driedsandwich.github.io/jp-law-ages/ns#relations"
+      }
+    },
+    {
+      "@id": "https://driedsandwich.github.io/jp-law-ages/ns#upTo",
+      "@type": "skos:Concept",
+      "skos:prefLabel": {
+        "@value": "まで",
+        "@language": "ja"
+      },
+      "skos:notation": "upTo",
+      "skos:inScheme": {
+        "@id": "https://driedsandwich.github.io/jp-law-ages/ns#relations"
+      }
+    },
+    {
+      "@id": "https://driedsandwich.github.io/jp-law-ages/ns#unclassified",
+      "@type": "skos:Concept",
+      "skos:prefLabel": {
+        "@value": "決められない",
+        "@language": "ja"
+      },
+      "skos:notation": "unclassified",
+      "skos:inScheme": {
+        "@id": "https://driedsandwich.github.io/jp-law-ages/ns#relations"
+      }
+    },
+    {
+      "@id": "https://driedsandwich.github.io/jp-law-ages/2027-01-01/law/140AC0000000045#a41-p1-n1",
+      "@type": [
+        "ns:AgeCondition",
+        "oa:Annotation"
+      ],
+      "schema:isPartOf": {
+        "@id": "https://driedsandwich.github.io/jp-law-ages/2027-01-01/law/140AC0000000045#legislation"
+      },
+      "schema:identifier": 24,
+      "schema:position": 1,
+      "ns:article": "41",
+      "ns:paragraph": "1",
+      "ns:inTable": false,
+      "ns:years": 14,
+      "ns:months": 0,
+      "ns:fullAge": false,
+      "ns:relation": {
+        "@id": "https://driedsandwich.github.io/jp-law-ages/ns#lessThan"
+      },
+      "ns:exceptionInSentence": false,
+      "ns:aiWho": "者",
+      "ns:aiFor": "その者の行為を罰しない",
+      "ns:checked": "agreed",
+      "ns:apiElement": "MainProvision-Article_41-Paragraph_1",
+      "ns:sourceAnchor": "Mp-Pa_1-Ch_7-At_41-Pr_1",
+      "dcterms:source": {
+        "@id": "https://laws.e-gov.go.jp/law/140AC0000000045/20260521_507AC0000000039#Mp-Pa_1-Ch_7-At_41-Pr_1"
+      },
+      "prov:wasDerivedFrom": {
+        "@id": "https://laws.e-gov.go.jp/api/2/law_data/140AC0000000045_20260521_507AC0000000039?elm=MainProvision-Article_41-Paragraph_1"
+      },
+      "schema:duration": {
+        "@value": "P14Y",
+        "@type": "xsd:duration"
+      },
+      "oa:hasTarget": {
+        "@type": "oa:SpecificResource",
+        "oa:hasSource": {
+          "@type": "schema:CreativeWork",
+          "schema:text": {
+            "@value": "十四歳に満たない者の行為は、罰しない。",
+            "@language": "ja"
+          },
+          "dcterms:source": {
+            "@id": "https://laws.e-gov.go.jp/law/140AC0000000045/20260521_507AC0000000039#Mp-Pa_1-Ch_7-At_41-Pr_1"
+          }
+        },
+        "oa:hasSelector": [
+          {
+            "@type": "oa:TextQuoteSelector",
+            "oa:exact": "十四歳",
+            "oa:suffix": "に満たない者の行為は、罰しない。"
+          },
+          {
+            "@type": "oa:TextPositionSelector",
+            "oa:start": 0,
+            "oa:end": 3
+          }
+        ]
+      }
+    },
+    {
+      "@id": "https://driedsandwich.github.io/jp-law-ages/2027-01-01/law/140AC0000000045#a176-p3-n1",
+      "@type": [
+        "ns:AgeCondition",
+        "oa:Annotation"
+      ],
+      "schema:isPartOf": {
+        "@id": "https://driedsandwich.github.io/jp-law-ages/2027-01-01/law/140AC0000000045#legislation"
+      },
+      "schema:identifier": 25,
+      "schema:position": 1,
+      "ns:article": "176",
+      "ns:paragraph": "3",
+      "ns:inTable": false,
+      "ns:years": 16,
+      "ns:months": 0,
+      "ns:fullAge": false,
+      "ns:relation": {
+        "@id": "https://driedsandwich.github.io/jp-law-ages/ns#lessThan"
+      },
+      "ns:exceptionInSentence": false,
+      "ns:aiWho": "者",
+      "ns:aiFor": "わいせつな行為をした者を第一項と同様とする",
+      "ns:checked": "agreed",
+      "ns:apiElement": "MainProvision-Article_176-Paragraph_3",
+      "ns:sourceAnchor": "Mp-Pa_2-Ch_22-At_176-Pr_3",
+      "dcterms:source": {
+        "@id": "https://laws.e-gov.go.jp/law/140AC0000000045/20260521_507AC0000000039#Mp-Pa_2-Ch_22-At_176-Pr_3"
+      },
+      "prov:wasDerivedFrom": {
+        "@id": "https://laws.e-gov.go.jp/api/2/law_data/140AC0000000045_20260521_507AC0000000039?elm=MainProvision-Article_176-Paragraph_3"
+      },
+      "schema:duration": {
+        "@value": "P16Y",
+        "@type": "xsd:duration"
+      },
+      "oa:hasTarget": {
+        "@type": "oa:SpecificResource",
+        "oa:hasSource": {
+          "@type": "schema:CreativeWork",
+          "schema:text": {
+            "@value": "十六歳未満の者に対し、わいせつな行為をした者（当該十六歳未満の者が十三歳以上である場合については、その者が生まれた日より五年以上前の日に生まれた者に限る。）も、第一項と同様とする。",
+            "@language": "ja"
+          },
+          "dcterms:source": {
+            "@id": "https://laws.e-gov.go.jp/law/140AC0000000045/20260521_507AC0000000039#Mp-Pa_2-Ch_22-At_176-Pr_3"
+          }
+        },
+        "oa:hasSelector": [
+          {
+            "@type": "oa:TextQuoteSelector",
+            "oa:exact": "十六歳",
+            "oa:suffix": "未満の者に対し、わいせつな行為をした者（当該十六"
+          },
+          {
+            "@type": "oa:TextPositionSelector",
+            "oa:start": 0,
+            "oa:end": 3
+          }
+        ]
+      }
+    },
+    {
+      "@id": "https://driedsandwich.github.io/jp-law-ages/2027-01-01/law/140AC0000000045#a176-p3-n2",
+      "@type": [
+        "ns:AgeCondition",
+        "oa:Annotation"
+      ],
+      "schema:isPartOf": {
+        "@id": "https://driedsandwich.github.io/jp-law-ages/2027-01-01/law/140AC0000000045#legislation"
+      },
+      "schema:identifier": 26,
+      "schema:position": 2,
+      "ns:article": "176",
+      "ns:paragraph": "3",
+      "ns:inTable": false,
+      "ns:years": 16,
+      "ns:months": 0,
+      "ns:fullAge": false,
+      "ns:relation": {
+        "@id": "https://driedsandwich.github.io/jp-law-ages/ns#lessThan"
+      },
+      "ns:exceptionInSentence": false,
+      "ns:aiWho": "者",
+      "ns:aiFor": "十三歳以上の場合に行為者の出生日の条件を適用する",
+      "ns:checked": "agreed",
+      "ns:apiElement": "MainProvision-Article_176-Paragraph_3",
+      "ns:sourceAnchor": "Mp-Pa_2-Ch_22-At_176-Pr_3",
+      "dcterms:source": {
+        "@id": "https://laws.e-gov.go.jp/law/140AC0000000045/20260521_507AC0000000039#Mp-Pa_2-Ch_22-At_176-Pr_3"
+      },
+      "prov:wasDerivedFrom": {
+        "@id": "https://laws.e-gov.go.jp/api/2/law_data/140AC0000000045_20260521_507AC0000000039?elm=MainProvision-Article_176-Paragraph_3"
+      },
+      "schema:duration": {
+        "@value": "P16Y",
+        "@type": "xsd:duration"
+      },
+      "oa:hasTarget": {
+        "@type": "oa:SpecificResource",
+        "oa:hasSource": {
+          "@type": "schema:CreativeWork",
+          "schema:text": {
+            "@value": "十六歳未満の者に対し、わいせつな行為をした者（当該十六歳未満の者が十三歳以上である場合については、その者が生まれた日より五年以上前の日に生まれた者に限る。）も、第一項と同様とする。",
+            "@language": "ja"
+          },
+          "dcterms:source": {
+            "@id": "https://laws.e-gov.go.jp/law/140AC0000000045/20260521_507AC0000000039#Mp-Pa_2-Ch_22-At_176-Pr_3"
+          }
+        },
+        "oa:hasSelector": [
+          {
+            "@type": "oa:TextQuoteSelector",
+            "oa:exact": "十六歳",
+            "oa:prefix": "六歳未満の者に対し、わいせつな行為をした者（当該",
+            "oa:suffix": "未満の者が十三歳以上である場合については、その者"
+          },
+          {
+            "@type": "oa:TextPositionSelector",
+            "oa:start": 25,
+            "oa:end": 28
+          }
+        ]
+      }
+    },
+    {
+      "@id": "https://driedsandwich.github.io/jp-law-ages/2027-01-01/law/140AC0000000045#a176-p3-n3",
+      "@type": [
+        "ns:AgeCondition",
+        "oa:Annotation"
+      ],
+      "schema:isPartOf": {
+        "@id": "https://driedsandwich.github.io/jp-law-ages/2027-01-01/law/140AC0000000045#legislation"
+      },
+      "schema:identifier": 27,
+      "schema:position": 3,
+      "ns:article": "176",
+      "ns:paragraph": "3",
+      "ns:inTable": false,
+      "ns:years": 13,
+      "ns:months": 0,
+      "ns:fullAge": false,
+      "ns:relation": {
+        "@id": "https://driedsandwich.github.io/jp-law-ages/ns#atLeast"
+      },
+      "ns:exceptionInSentence": false,
+      "ns:aiWho": "当該十六歳未満の者",
+      "ns:aiFor": "行為者を五年以上前の日に生まれた者に限る",
+      "ns:checked": "agreed",
+      "ns:apiElement": "MainProvision-Article_176-Paragraph_3",
+      "ns:sourceAnchor": "Mp-Pa_2-Ch_22-At_176-Pr_3",
+      "dcterms:source": {
+        "@id": "https://laws.e-gov.go.jp/law/140AC0000000045/20260521_507AC0000000039#Mp-Pa_2-Ch_22-At_176-Pr_3"
+      },
+      "prov:wasDerivedFrom": {
+        "@id": "https://laws.e-gov.go.jp/api/2/law_data/140AC0000000045_20260521_507AC0000000039?elm=MainProvision-Article_176-Paragraph_3"
+      },
+      "schema:duration": {
+        "@value": "P13Y",
+        "@type": "xsd:duration"
+      },
+      "oa:hasTarget": {
+        "@type": "oa:SpecificResource",
+        "oa:hasSource": {
+          "@type": "schema:CreativeWork",
+          "schema:text": {
+            "@value": "十六歳未満の者に対し、わいせつな行為をした者（当該十六歳未満の者が十三歳以上である場合については、その者が生まれた日より五年以上前の日に生まれた者に限る。）も、第一項と同様とする。",
+            "@language": "ja"
+          },
+          "dcterms:source": {
+            "@id": "https://laws.e-gov.go.jp/law/140AC0000000045/20260521_507AC0000000039#Mp-Pa_2-Ch_22-At_176-Pr_3"
+          }
+        },
+        "oa:hasSelector": [
+          {
+            "@type": "oa:TextQuoteSelector",
+            "oa:exact": "十三歳",
+            "oa:prefix": "し、わいせつな行為をした者（当該十六歳未満の者が",
+            "oa:suffix": "以上である場合については、その者が生まれた日より"
+          },
+          {
+            "@type": "oa:TextPositionSelector",
+            "oa:start": 33,
+            "oa:end": 36
+          }
+        ]
+      }
+    },
+    {
+      "@id": "https://driedsandwich.github.io/jp-law-ages/2027-01-01/law/140AC0000000045#a177-p3-n1",
+      "@type": [
+        "ns:AgeCondition",
+        "oa:Annotation"
+      ],
+      "schema:isPartOf": {
+        "@id": "https://driedsandwich.github.io/jp-law-ages/2027-01-01/law/140AC0000000045#legislation"
+      },
+      "schema:identifier": 28,
+      "schema:position": 1,
+      "ns:article": "177",
+      "ns:paragraph": "3",
+      "ns:inTable": false,
+      "ns:years": 16,
+      "ns:months": 0,
+      "ns:fullAge": false,
+      "ns:relation": {
+        "@id": "https://driedsandwich.github.io/jp-law-ages/ns#lessThan"
+      },
+      "ns:exceptionInSentence": false,
+      "ns:aiWho": "者",
+      "ns:aiFor": "性交等をした者を第一項と同様とする",
+      "ns:checked": "agreed",
+      "ns:apiElement": "MainProvision-Article_177-Paragraph_3",
+      "ns:sourceAnchor": "Mp-Pa_2-Ch_22-At_177-Pr_3",
+      "dcterms:source": {
+        "@id": "https://laws.e-gov.go.jp/law/140AC0000000045/20260521_507AC0000000039#Mp-Pa_2-Ch_22-At_177-Pr_3"
+      },
+      "prov:wasDerivedFrom": {
+        "@id": "https://laws.e-gov.go.jp/api/2/law_data/140AC0000000045_20260521_507AC0000000039?elm=MainProvision-Article_177-Paragraph_3"
+      },
+      "schema:duration": {
+        "@value": "P16Y",
+        "@type": "xsd:duration"
+      },
+      "oa:hasTarget": {
+        "@type": "oa:SpecificResource",
+        "oa:hasSource": {
+          "@type": "schema:CreativeWork",
+          "schema:text": {
+            "@value": "十六歳未満の者に対し、性交等をした者（当該十六歳未満の者が十三歳以上である場合については、その者が生まれた日より五年以上前の日に生まれた者に限る。）も、第一項と同様とする。",
+            "@language": "ja"
+          },
+          "dcterms:source": {
+            "@id": "https://laws.e-gov.go.jp/law/140AC0000000045/20260521_507AC0000000039#Mp-Pa_2-Ch_22-At_177-Pr_3"
+          }
+        },
+        "oa:hasSelector": [
+          {
+            "@type": "oa:TextQuoteSelector",
+            "oa:exact": "十六歳",
+            "oa:suffix": "未満の者に対し、性交等をした者（当該十六歳未満の"
+          },
+          {
+            "@type": "oa:TextPositionSelector",
+            "oa:start": 0,
+            "oa:end": 3
+          }
+        ]
+      }
+    },
+    {
+      "@id": "https://driedsandwich.github.io/jp-law-ages/2027-01-01/law/140AC0000000045#a177-p3-n2",
+      "@type": [
+        "ns:AgeCondition",
+        "oa:Annotation"
+      ],
+      "schema:isPartOf": {
+        "@id": "https://driedsandwich.github.io/jp-law-ages/2027-01-01/law/140AC0000000045#legislation"
+      },
+      "schema:identifier": 29,
+      "schema:position": 2,
+      "ns:article": "177",
+      "ns:paragraph": "3",
+      "ns:inTable": false,
+      "ns:years": 16,
+      "ns:months": 0,
+      "ns:fullAge": false,
+      "ns:relation": {
+        "@id": "https://driedsandwich.github.io/jp-law-ages/ns#lessThan"
+      },
+      "ns:exceptionInSentence": false,
+      "ns:aiWho": "者",
+      "ns:aiFor": "十三歳以上の場合に行為者の出生日の条件を適用する",
+      "ns:checked": "agreed",
+      "ns:apiElement": "MainProvision-Article_177-Paragraph_3",
+      "ns:sourceAnchor": "Mp-Pa_2-Ch_22-At_177-Pr_3",
+      "dcterms:source": {
+        "@id": "https://laws.e-gov.go.jp/law/140AC0000000045/20260521_507AC0000000039#Mp-Pa_2-Ch_22-At_177-Pr_3"
+      },
+      "prov:wasDerivedFrom": {
+        "@id": "https://laws.e-gov.go.jp/api/2/law_data/140AC0000000045_20260521_507AC0000000039?elm=MainProvision-Article_177-Paragraph_3"
+      },
+      "schema:duration": {
+        "@value": "P16Y",
+        "@type": "xsd:duration"
+      },
+      "oa:hasTarget": {
+        "@type": "oa:SpecificResource",
+        "oa:hasSource": {
+          "@type": "schema:CreativeWork",
+          "schema:text": {
+            "@value": "十六歳未満の者に対し、性交等をした者（当該十六歳未満の者が十三歳以上である場合については、その者が生まれた日より五年以上前の日に生まれた者に限る。）も、第一項と同様とする。",
+            "@language": "ja"
+          },
+          "dcterms:source": {
+            "@id": "https://laws.e-gov.go.jp/law/140AC0000000045/20260521_507AC0000000039#Mp-Pa_2-Ch_22-At_177-Pr_3"
+          }
+        },
+        "oa:hasSelector": [
+          {
+            "@type": "oa:TextQuoteSelector",
+            "oa:exact": "十六歳",
+            "oa:prefix": "十六歳未満の者に対し、性交等をした者（当該",
+            "oa:suffix": "未満の者が十三歳以上である場合については、その者"
+          },
+          {
+            "@type": "oa:TextPositionSelector",
+            "oa:start": 21,
+            "oa:end": 24
+          }
+        ]
+      }
+    },
+    {
+      "@id": "https://driedsandwich.github.io/jp-law-ages/2027-01-01/law/140AC0000000045#a177-p3-n3",
+      "@type": [
+        "ns:AgeCondition",
+        "oa:Annotation"
+      ],
+      "schema:isPartOf": {
+        "@id": "https://driedsandwich.github.io/jp-law-ages/2027-01-01/law/140AC0000000045#legislation"
+      },
+      "schema:identifier": 30,
+      "schema:position": 3,
+      "ns:article": "177",
+      "ns:paragraph": "3",
+      "ns:inTable": false,
+      "ns:years": 13,
+      "ns:months": 0,
+      "ns:fullAge": false,
+      "ns:relation": {
+        "@id": "https://driedsandwich.github.io/jp-law-ages/ns#atLeast"
+      },
+      "ns:exceptionInSentence": false,
+      "ns:aiWho": "当該十六歳未満の者",
+      "ns:aiFor": "行為者を五年以上前の日に生まれた者に限る",
+      "ns:checked": "agreed",
+      "ns:apiElement": "MainProvision-Article_177-Paragraph_3",
+      "ns:sourceAnchor": "Mp-Pa_2-Ch_22-At_177-Pr_3",
+      "dcterms:source": {
+        "@id": "https://laws.e-gov.go.jp/law/140AC0000000045/20260521_507AC0000000039#Mp-Pa_2-Ch_22-At_177-Pr_3"
+      },
+      "prov:wasDerivedFrom": {
+        "@id": "https://laws.e-gov.go.jp/api/2/law_data/140AC0000000045_20260521_507AC0000000039?elm=MainProvision-Article_177-Paragraph_3"
+      },
+      "schema:duration": {
+        "@value": "P13Y",
+        "@type": "xsd:duration"
+      },
+      "oa:hasTarget": {
+        "@type": "oa:SpecificResource",
+        "oa:hasSource": {
+          "@type": "schema:CreativeWork",
+          "schema:text": {
+            "@value": "十六歳未満の者に対し、性交等をした者（当該十六歳未満の者が十三歳以上である場合については、その者が生まれた日より五年以上前の日に生まれた者に限る。）も、第一項と同様とする。",
+            "@language": "ja"
+          },
+          "dcterms:source": {
+            "@id": "https://laws.e-gov.go.jp/law/140AC0000000045/20260521_507AC0000000039#Mp-Pa_2-Ch_22-At_177-Pr_3"
+          }
+        },
+        "oa:hasSelector": [
+          {
+            "@type": "oa:TextQuoteSelector",
+            "oa:exact": "十三歳",
+            "oa:prefix": "の者に対し、性交等をした者（当該十六歳未満の者が",
+            "oa:suffix": "以上である場合については、その者が生まれた日より"
+          },
+          {
+            "@type": "oa:TextPositionSelector",
+            "oa:start": 29,
+            "oa:end": 32
+          }
+        ]
+      }
+    },
+    {
+      "@id": "https://driedsandwich.github.io/jp-law-ages/2027-01-01/law/140AC0000000045#a179-p1-n1",
+      "@type": [
+        "ns:AgeCondition",
+        "oa:Annotation"
+      ],
+      "schema:isPartOf": {
+        "@id": "https://driedsandwich.github.io/jp-law-ages/2027-01-01/law/140AC0000000045#legislation"
+      },
+      "schema:identifier": 31,
+      "schema:position": 1,
+      "ns:article": "179",
+      "ns:paragraph": "1",
+      "ns:inTable": false,
+      "ns:years": 18,
+      "ns:months": 0,
+      "ns:fullAge": false,
+      "ns:relation": {
+        "@id": "https://driedsandwich.github.io/jp-law-ages/ns#lessThan"
+      },
+      "ns:exceptionInSentence": false,
+      "ns:aiWho": "者",
+      "ns:aiFor": "監護の影響力に乗じたわいせつ行為に百七十六条一項の例",
+      "ns:checked": "agreed",
+      "ns:apiElement": "MainProvision-Article_179-Paragraph_1",
+      "ns:sourceAnchor": "Mp-Pa_2-Ch_22-At_179-Pr_1",
+      "dcterms:source": {
+        "@id": "https://laws.e-gov.go.jp/law/140AC0000000045/20260521_507AC0000000039#Mp-Pa_2-Ch_22-At_179-Pr_1"
+      },
+      "prov:wasDerivedFrom": {
+        "@id": "https://laws.e-gov.go.jp/api/2/law_data/140AC0000000045_20260521_507AC0000000039?elm=MainProvision-Article_179-Paragraph_1"
+      },
+      "schema:duration": {
+        "@value": "P18Y",
+        "@type": "xsd:duration"
+      },
+      "oa:hasTarget": {
+        "@type": "oa:SpecificResource",
+        "oa:hasSource": {
+          "@type": "schema:CreativeWork",
+          "schema:text": {
+            "@value": "十八歳未満の者に対し、その者を現に監護する者であることによる影響力があることに乗じてわいせつな行為をした者は、第百七十六条第一項の例による。",
+            "@language": "ja"
+          },
+          "dcterms:source": {
+            "@id": "https://laws.e-gov.go.jp/law/140AC0000000045/20260521_507AC0000000039#Mp-Pa_2-Ch_22-At_179-Pr_1"
+          }
+        },
+        "oa:hasSelector": [
+          {
+            "@type": "oa:TextQuoteSelector",
+            "oa:exact": "十八歳",
+            "oa:suffix": "未満の者に対し、その者を現に監護する者であること"
+          },
+          {
+            "@type": "oa:TextPositionSelector",
+            "oa:start": 0,
+            "oa:end": 3
+          }
+        ]
+      }
+    },
+    {
+      "@id": "https://driedsandwich.github.io/jp-law-ages/2027-01-01/law/140AC0000000045#a179-p2-n1",
+      "@type": [
+        "ns:AgeCondition",
+        "oa:Annotation"
+      ],
+      "schema:isPartOf": {
+        "@id": "https://driedsandwich.github.io/jp-law-ages/2027-01-01/law/140AC0000000045#legislation"
+      },
+      "schema:identifier": 32,
+      "schema:position": 1,
+      "ns:article": "179",
+      "ns:paragraph": "2",
+      "ns:inTable": false,
+      "ns:years": 18,
+      "ns:months": 0,
+      "ns:fullAge": false,
+      "ns:relation": {
+        "@id": "https://driedsandwich.github.io/jp-law-ages/ns#lessThan"
+      },
+      "ns:exceptionInSentence": false,
+      "ns:aiWho": "者",
+      "ns:aiFor": "監護の影響力に乗じた性交等に百七十七条一項の例",
+      "ns:checked": "agreed",
+      "ns:apiElement": "MainProvision-Article_179-Paragraph_2",
+      "ns:sourceAnchor": "Mp-Pa_2-Ch_22-At_179-Pr_2",
+      "dcterms:source": {
+        "@id": "https://laws.e-gov.go.jp/law/140AC0000000045/20260521_507AC0000000039#Mp-Pa_2-Ch_22-At_179-Pr_2"
+      },
+      "prov:wasDerivedFrom": {
+        "@id": "https://laws.e-gov.go.jp/api/2/law_data/140AC0000000045_20260521_507AC0000000039?elm=MainProvision-Article_179-Paragraph_2"
+      },
+      "schema:duration": {
+        "@value": "P18Y",
+        "@type": "xsd:duration"
+      },
+      "oa:hasTarget": {
+        "@type": "oa:SpecificResource",
+        "oa:hasSource": {
+          "@type": "schema:CreativeWork",
+          "schema:text": {
+            "@value": "十八歳未満の者に対し、その者を現に監護する者であることによる影響力があることに乗じて性交等をした者は、第百七十七条第一項の例による。",
+            "@language": "ja"
+          },
+          "dcterms:source": {
+            "@id": "https://laws.e-gov.go.jp/law/140AC0000000045/20260521_507AC0000000039#Mp-Pa_2-Ch_22-At_179-Pr_2"
+          }
+        },
+        "oa:hasSelector": [
+          {
+            "@type": "oa:TextQuoteSelector",
+            "oa:exact": "十八歳",
+            "oa:suffix": "未満の者に対し、その者を現に監護する者であること"
+          },
+          {
+            "@type": "oa:TextPositionSelector",
+            "oa:start": 0,
+            "oa:end": 3
+          }
+        ]
+      }
+    },
+    {
+      "@id": "https://driedsandwich.github.io/jp-law-ages/2027-01-01/law/140AC0000000045#a182-p1-n1",
+      "@type": [
+        "ns:AgeCondition",
+        "oa:Annotation"
+      ],
+      "schema:isPartOf": {
+        "@id": "https://driedsandwich.github.io/jp-law-ages/2027-01-01/law/140AC0000000045#legislation"
+      },
+      "schema:identifier": 33,
+      "schema:position": 1,
+      "ns:article": "182",
+      "ns:paragraph": "1",
+      "ns:inTable": false,
+      "ns:years": 16,
+      "ns:months": 0,
+      "ns:fullAge": false,
+      "ns:relation": {
+        "@id": "https://driedsandwich.github.io/jp-law-ages/ns#lessThan"
+      },
+      "ns:exceptionInSentence": false,
+      "ns:aiWho": "者",
+      "ns:aiFor": "各号の行為を一年以下の拘禁刑又は五十万円以下の罰金に",
+      "ns:checked": "agreed",
+      "ns:apiElement": "MainProvision-Article_182-Paragraph_1",
+      "ns:sourceAnchor": "Mp-Pa_2-Ch_22-At_182-Pr_1",
+      "dcterms:source": {
+        "@id": "https://laws.e-gov.go.jp/law/140AC0000000045/20260521_507AC0000000039#Mp-Pa_2-Ch_22-At_182-Pr_1"
+      },
+      "prov:wasDerivedFrom": {
+        "@id": "https://laws.e-gov.go.jp/api/2/law_data/140AC0000000045_20260521_507AC0000000039?elm=MainProvision-Article_182-Paragraph_1"
+      },
+      "schema:duration": {
+        "@value": "P16Y",
+        "@type": "xsd:duration"
+      },
+      "oa:hasTarget": {
+        "@type": "oa:SpecificResource",
+        "oa:hasSource": {
+          "@type": "schema:CreativeWork",
+          "schema:text": {
+            "@value": "わいせつの目的で、十六歳未満の者に対し、次の各号に掲げるいずれかの行為をした者（当該十六歳未満の者が十三歳以上である場合については、その者が生まれた日より五年以上前の日に生まれた者に限る。）は、一年以下の拘禁刑又は五十万円以下の罰金に処する。",
+            "@language": "ja"
+          },
+          "dcterms:source": {
+            "@id": "https://laws.e-gov.go.jp/law/140AC0000000045/20260521_507AC0000000039#Mp-Pa_2-Ch_22-At_182-Pr_1"
+          }
+        },
+        "oa:hasSelector": [
+          {
+            "@type": "oa:TextQuoteSelector",
+            "oa:exact": "十六歳",
+            "oa:prefix": "わいせつの目的で、",
+            "oa:suffix": "未満の者に対し、次の各号に掲げるいずれかの行為を"
+          },
+          {
+            "@type": "oa:TextPositionSelector",
+            "oa:start": 9,
+            "oa:end": 12
+          }
+        ]
+      }
+    },
+    {
+      "@id": "https://driedsandwich.github.io/jp-law-ages/2027-01-01/law/140AC0000000045#a182-p1-n2",
+      "@type": [
+        "ns:AgeCondition",
+        "oa:Annotation"
+      ],
+      "schema:isPartOf": {
+        "@id": "https://driedsandwich.github.io/jp-law-ages/2027-01-01/law/140AC0000000045#legislation"
+      },
+      "schema:identifier": 34,
+      "schema:position": 2,
+      "ns:article": "182",
+      "ns:paragraph": "1",
+      "ns:inTable": false,
+      "ns:years": 16,
+      "ns:months": 0,
+      "ns:fullAge": false,
+      "ns:relation": {
+        "@id": "https://driedsandwich.github.io/jp-law-ages/ns#lessThan"
+      },
+      "ns:exceptionInSentence": false,
+      "ns:aiWho": "者",
+      "ns:aiFor": "十三歳以上の場合に行為者の出生日の条件を適用する",
+      "ns:checked": "agreed",
+      "ns:apiElement": "MainProvision-Article_182-Paragraph_1",
+      "ns:sourceAnchor": "Mp-Pa_2-Ch_22-At_182-Pr_1",
+      "dcterms:source": {
+        "@id": "https://laws.e-gov.go.jp/law/140AC0000000045/20260521_507AC0000000039#Mp-Pa_2-Ch_22-At_182-Pr_1"
+      },
+      "prov:wasDerivedFrom": {
+        "@id": "https://laws.e-gov.go.jp/api/2/law_data/140AC0000000045_20260521_507AC0000000039?elm=MainProvision-Article_182-Paragraph_1"
+      },
+      "schema:duration": {
+        "@value": "P16Y",
+        "@type": "xsd:duration"
+      },
+      "oa:hasTarget": {
+        "@type": "oa:SpecificResource",
+        "oa:hasSource": {
+          "@type": "schema:CreativeWork",
+          "schema:text": {
+            "@value": "わいせつの目的で、十六歳未満の者に対し、次の各号に掲げるいずれかの行為をした者（当該十六歳未満の者が十三歳以上である場合については、その者が生まれた日より五年以上前の日に生まれた者に限る。）は、一年以下の拘禁刑又は五十万円以下の罰金に処する。",
+            "@language": "ja"
+          },
+          "dcterms:source": {
+            "@id": "https://laws.e-gov.go.jp/law/140AC0000000045/20260521_507AC0000000039#Mp-Pa_2-Ch_22-At_182-Pr_1"
+          }
+        },
+        "oa:hasSelector": [
+          {
+            "@type": "oa:TextQuoteSelector",
+            "oa:exact": "十六歳",
+            "oa:prefix": "し、次の各号に掲げるいずれかの行為をした者（当該",
+            "oa:suffix": "未満の者が十三歳以上である場合については、その者"
+          },
+          {
+            "@type": "oa:TextPositionSelector",
+            "oa:start": 42,
+            "oa:end": 45
+          }
+        ]
+      }
+    },
+    {
+      "@id": "https://driedsandwich.github.io/jp-law-ages/2027-01-01/law/140AC0000000045#a182-p1-n3",
+      "@type": [
+        "ns:AgeCondition",
+        "oa:Annotation"
+      ],
+      "schema:isPartOf": {
+        "@id": "https://driedsandwich.github.io/jp-law-ages/2027-01-01/law/140AC0000000045#legislation"
+      },
+      "schema:identifier": 35,
+      "schema:position": 3,
+      "ns:article": "182",
+      "ns:paragraph": "1",
+      "ns:inTable": false,
+      "ns:years": 13,
+      "ns:months": 0,
+      "ns:fullAge": false,
+      "ns:relation": {
+        "@id": "https://driedsandwich.github.io/jp-law-ages/ns#atLeast"
+      },
+      "ns:exceptionInSentence": false,
+      "ns:aiWho": "当該十六歳未満の者",
+      "ns:aiFor": "行為者を五年以上前の日に生まれた者に限る",
+      "ns:checked": "agreed",
+      "ns:apiElement": "MainProvision-Article_182-Paragraph_1",
+      "ns:sourceAnchor": "Mp-Pa_2-Ch_22-At_182-Pr_1",
+      "dcterms:source": {
+        "@id": "https://laws.e-gov.go.jp/law/140AC0000000045/20260521_507AC0000000039#Mp-Pa_2-Ch_22-At_182-Pr_1"
+      },
+      "prov:wasDerivedFrom": {
+        "@id": "https://laws.e-gov.go.jp/api/2/law_data/140AC0000000045_20260521_507AC0000000039?elm=MainProvision-Article_182-Paragraph_1"
+      },
+      "schema:duration": {
+        "@value": "P13Y",
+        "@type": "xsd:duration"
+      },
+      "oa:hasTarget": {
+        "@type": "oa:SpecificResource",
+        "oa:hasSource": {
+          "@type": "schema:CreativeWork",
+          "schema:text": {
+            "@value": "わいせつの目的で、十六歳未満の者に対し、次の各号に掲げるいずれかの行為をした者（当該十六歳未満の者が十三歳以上である場合については、その者が生まれた日より五年以上前の日に生まれた者に限る。）は、一年以下の拘禁刑又は五十万円以下の罰金に処する。",
+            "@language": "ja"
+          },
+          "dcterms:source": {
+            "@id": "https://laws.e-gov.go.jp/law/140AC0000000045/20260521_507AC0000000039#Mp-Pa_2-Ch_22-At_182-Pr_1"
+          }
+        },
+        "oa:hasSelector": [
+          {
+            "@type": "oa:TextQuoteSelector",
+            "oa:exact": "十三歳",
+            "oa:prefix": "げるいずれかの行為をした者（当該十六歳未満の者が",
+            "oa:suffix": "以上である場合については、その者が生まれた日より"
+          },
+          {
+            "@type": "oa:TextPositionSelector",
+            "oa:start": 50,
+            "oa:end": 53
+          }
+        ]
+      }
+    },
+    {
+      "@id": "https://driedsandwich.github.io/jp-law-ages/2027-01-01/law/140AC0000000045#a182-p2-n1",
+      "@type": [
+        "ns:AgeCondition",
+        "oa:Annotation"
+      ],
+      "schema:isPartOf": {
+        "@id": "https://driedsandwich.github.io/jp-law-ages/2027-01-01/law/140AC0000000045#legislation"
+      },
+      "schema:identifier": 36,
+      "schema:position": 1,
+      "ns:article": "182",
+      "ns:paragraph": "2",
+      "ns:inTable": false,
+      "ns:years": 16,
+      "ns:months": 0,
+      "ns:fullAge": false,
+      "ns:relation": {
+        "@id": "https://driedsandwich.github.io/jp-law-ages/ns#lessThan"
+      },
+      "ns:exceptionInSentence": false,
+      "ns:aiWho": "者",
+      "ns:aiFor": "面会した者を二年以下の拘禁刑又は百万円以下の罰金に",
+      "ns:checked": "agreed",
+      "ns:apiElement": "MainProvision-Article_182-Paragraph_2",
+      "ns:sourceAnchor": "Mp-Pa_2-Ch_22-At_182-Pr_2",
+      "dcterms:source": {
+        "@id": "https://laws.e-gov.go.jp/law/140AC0000000045/20260521_507AC0000000039#Mp-Pa_2-Ch_22-At_182-Pr_2"
+      },
+      "prov:wasDerivedFrom": {
+        "@id": "https://laws.e-gov.go.jp/api/2/law_data/140AC0000000045_20260521_507AC0000000039?elm=MainProvision-Article_182-Paragraph_2"
+      },
+      "schema:duration": {
+        "@value": "P16Y",
+        "@type": "xsd:duration"
+      },
+      "oa:hasTarget": {
+        "@type": "oa:SpecificResource",
+        "oa:hasSource": {
+          "@type": "schema:CreativeWork",
+          "schema:text": {
+            "@value": "前項の罪を犯し、よってわいせつの目的で当該十六歳未満の者と面会をした者は、二年以下の拘禁刑又は百万円以下の罰金に処する。",
+            "@language": "ja"
+          },
+          "dcterms:source": {
+            "@id": "https://laws.e-gov.go.jp/law/140AC0000000045/20260521_507AC0000000039#Mp-Pa_2-Ch_22-At_182-Pr_2"
+          }
+        },
+        "oa:hasSelector": [
+          {
+            "@type": "oa:TextQuoteSelector",
+            "oa:exact": "十六歳",
+            "oa:prefix": "前項の罪を犯し、よってわいせつの目的で当該",
+            "oa:suffix": "未満の者と面会をした者は、二年以下の拘禁刑又は百"
+          },
+          {
+            "@type": "oa:TextPositionSelector",
+            "oa:start": 21,
+            "oa:end": 24
+          }
+        ]
+      }
+    },
+    {
+      "@id": "https://driedsandwich.github.io/jp-law-ages/2027-01-01/law/140AC0000000045#a182-p3-n1",
+      "@type": [
+        "ns:AgeCondition",
+        "oa:Annotation"
+      ],
+      "schema:isPartOf": {
+        "@id": "https://driedsandwich.github.io/jp-law-ages/2027-01-01/law/140AC0000000045#legislation"
+      },
+      "schema:identifier": 37,
+      "schema:position": 1,
+      "ns:article": "182",
+      "ns:paragraph": "3",
+      "ns:inTable": false,
+      "ns:years": 16,
+      "ns:months": 0,
+      "ns:fullAge": false,
+      "ns:relation": {
+        "@id": "https://driedsandwich.github.io/jp-law-ages/ns#lessThan"
+      },
+      "ns:exceptionInSentence": false,
+      "ns:aiWho": "者",
+      "ns:aiFor": "要求した者を一年以下の拘禁刑又は五十万円以下の罰金に",
+      "ns:checked": "agreed",
+      "ns:apiElement": "MainProvision-Article_182-Paragraph_3",
+      "ns:sourceAnchor": "Mp-Pa_2-Ch_22-At_182-Pr_3",
+      "dcterms:source": {
+        "@id": "https://laws.e-gov.go.jp/law/140AC0000000045/20260521_507AC0000000039#Mp-Pa_2-Ch_22-At_182-Pr_3"
+      },
+      "prov:wasDerivedFrom": {
+        "@id": "https://laws.e-gov.go.jp/api/2/law_data/140AC0000000045_20260521_507AC0000000039?elm=MainProvision-Article_182-Paragraph_3"
+      },
+      "schema:duration": {
+        "@value": "P16Y",
+        "@type": "xsd:duration"
+      },
+      "oa:hasTarget": {
+        "@type": "oa:SpecificResource",
+        "oa:hasSource": {
+          "@type": "schema:CreativeWork",
+          "schema:text": {
+            "@value": "十六歳未満の者に対し、次の各号に掲げるいずれかの行為（第二号に掲げる行為については、当該行為をさせることがわいせつなものであるものに限る。）を要求した者（当該十六歳未満の者が十三歳以上である場合については、その者が生まれた日より五年以上前の日に生まれた者に限る。）は、一年以下の拘禁刑又は五十万円以下の罰金に処する。",
+            "@language": "ja"
+          },
+          "dcterms:source": {
+            "@id": "https://laws.e-gov.go.jp/law/140AC0000000045/20260521_507AC0000000039#Mp-Pa_2-Ch_22-At_182-Pr_3"
+          }
+        },
+        "oa:hasSelector": [
+          {
+            "@type": "oa:TextQuoteSelector",
+            "oa:exact": "十六歳",
+            "oa:suffix": "未満の者に対し、次の各号に掲げるいずれかの行為（"
+          },
+          {
+            "@type": "oa:TextPositionSelector",
+            "oa:start": 0,
+            "oa:end": 3
+          }
+        ]
+      }
+    },
+    {
+      "@id": "https://driedsandwich.github.io/jp-law-ages/2027-01-01/law/140AC0000000045#a182-p3-n2",
+      "@type": [
+        "ns:AgeCondition",
+        "oa:Annotation"
+      ],
+      "schema:isPartOf": {
+        "@id": "https://driedsandwich.github.io/jp-law-ages/2027-01-01/law/140AC0000000045#legislation"
+      },
+      "schema:identifier": 38,
+      "schema:position": 2,
+      "ns:article": "182",
+      "ns:paragraph": "3",
+      "ns:inTable": false,
+      "ns:years": 16,
+      "ns:months": 0,
+      "ns:fullAge": false,
+      "ns:relation": {
+        "@id": "https://driedsandwich.github.io/jp-law-ages/ns#lessThan"
+      },
+      "ns:exceptionInSentence": false,
+      "ns:aiWho": "者",
+      "ns:aiFor": "十三歳以上の場合に要求した者の出生日の条件を適用する",
+      "ns:checked": "agreed",
+      "ns:apiElement": "MainProvision-Article_182-Paragraph_3",
+      "ns:sourceAnchor": "Mp-Pa_2-Ch_22-At_182-Pr_3",
+      "dcterms:source": {
+        "@id": "https://laws.e-gov.go.jp/law/140AC0000000045/20260521_507AC0000000039#Mp-Pa_2-Ch_22-At_182-Pr_3"
+      },
+      "prov:wasDerivedFrom": {
+        "@id": "https://laws.e-gov.go.jp/api/2/law_data/140AC0000000045_20260521_507AC0000000039?elm=MainProvision-Article_182-Paragraph_3"
+      },
+      "schema:duration": {
+        "@value": "P16Y",
+        "@type": "xsd:duration"
+      },
+      "oa:hasTarget": {
+        "@type": "oa:SpecificResource",
+        "oa:hasSource": {
+          "@type": "schema:CreativeWork",
+          "schema:text": {
+            "@value": "十六歳未満の者に対し、次の各号に掲げるいずれかの行為（第二号に掲げる行為については、当該行為をさせることがわいせつなものであるものに限る。）を要求した者（当該十六歳未満の者が十三歳以上である場合については、その者が生まれた日より五年以上前の日に生まれた者に限る。）は、一年以下の拘禁刑又は五十万円以下の罰金に処する。",
+            "@language": "ja"
+          },
+          "dcterms:source": {
+            "@id": "https://laws.e-gov.go.jp/law/140AC0000000045/20260521_507AC0000000039#Mp-Pa_2-Ch_22-At_182-Pr_3"
+          }
+        },
+        "oa:hasSelector": [
+          {
+            "@type": "oa:TextQuoteSelector",
+            "oa:exact": "十六歳",
+            "oa:prefix": "せつなものであるものに限る。）を要求した者（当該",
+            "oa:suffix": "未満の者が十三歳以上である場合については、その者"
+          },
+          {
+            "@type": "oa:TextPositionSelector",
+            "oa:start": 79,
+            "oa:end": 82
+          }
+        ]
+      }
+    },
+    {
+      "@id": "https://driedsandwich.github.io/jp-law-ages/2027-01-01/law/140AC0000000045#a182-p3-n3",
+      "@type": [
+        "ns:AgeCondition",
+        "oa:Annotation"
+      ],
+      "schema:isPartOf": {
+        "@id": "https://driedsandwich.github.io/jp-law-ages/2027-01-01/law/140AC0000000045#legislation"
+      },
+      "schema:identifier": 39,
+      "schema:position": 3,
+      "ns:article": "182",
+      "ns:paragraph": "3",
+      "ns:inTable": false,
+      "ns:years": 13,
+      "ns:months": 0,
+      "ns:fullAge": false,
+      "ns:relation": {
+        "@id": "https://driedsandwich.github.io/jp-law-ages/ns#atLeast"
+      },
+      "ns:exceptionInSentence": false,
+      "ns:aiWho": "当該十六歳未満の者",
+      "ns:aiFor": "要求した者を五年以上前の日に生まれた者に限る",
+      "ns:checked": "agreed",
+      "ns:apiElement": "MainProvision-Article_182-Paragraph_3",
+      "ns:sourceAnchor": "Mp-Pa_2-Ch_22-At_182-Pr_3",
+      "dcterms:source": {
+        "@id": "https://laws.e-gov.go.jp/law/140AC0000000045/20260521_507AC0000000039#Mp-Pa_2-Ch_22-At_182-Pr_3"
+      },
+      "prov:wasDerivedFrom": {
+        "@id": "https://laws.e-gov.go.jp/api/2/law_data/140AC0000000045_20260521_507AC0000000039?elm=MainProvision-Article_182-Paragraph_3"
+      },
+      "schema:duration": {
+        "@value": "P13Y",
+        "@type": "xsd:duration"
+      },
+      "oa:hasTarget": {
+        "@type": "oa:SpecificResource",
+        "oa:hasSource": {
+          "@type": "schema:CreativeWork",
+          "schema:text": {
+            "@value": "十六歳未満の者に対し、次の各号に掲げるいずれかの行為（第二号に掲げる行為については、当該行為をさせることがわいせつなものであるものに限る。）を要求した者（当該十六歳未満の者が十三歳以上である場合については、その者が生まれた日より五年以上前の日に生まれた者に限る。）は、一年以下の拘禁刑又は五十万円以下の罰金に処する。",
+            "@language": "ja"
+          },
+          "dcterms:source": {
+            "@id": "https://laws.e-gov.go.jp/law/140AC0000000045/20260521_507AC0000000039#Mp-Pa_2-Ch_22-At_182-Pr_3"
+          }
+        },
+        "oa:hasSelector": [
+          {
+            "@type": "oa:TextQuoteSelector",
+            "oa:exact": "十三歳",
+            "oa:prefix": "ものに限る。）を要求した者（当該十六歳未満の者が",
+            "oa:suffix": "以上である場合については、その者が生まれた日より"
+          },
+          {
+            "@type": "oa:TextPositionSelector",
+            "oa:start": 87,
+            "oa:end": 90
+          }
+        ]
+      }
+    }
+  ]
+}

@@ -1,0 +1,371 @@
+@prefix schema: <https://schema.org/> .
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix dcat: <http://www.w3.org/ns/dcat#> .
+@prefix prov: <http://www.w3.org/ns/prov#> .
+@prefix oa: <http://www.w3.org/ns/oa#> .
+@prefix skos: <http://www.w3.org/2004/02/skos/core#> .
+@prefix eli: <http://data.europa.eu/eli/ontology#> .
+@prefix rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+@prefix sh: <http://www.w3.org/ns/shacl#> .
+@prefix ns: <https://driedsandwich.github.io/jp-law-ages/ns#> .
+
+<https://driedsandwich.github.io/jp-law-ages/2027-01-01/law/430AC0000000080>
+  a schema:WebPage ;
+  dcterms:source <https://laws.e-gov.go.jp/> ;
+  dcterms:license <https://creativecommons.org/licenses/by/4.0/> ;
+  dcterms:rights "出典：e-Gov 法令検索（https://laws.e-gov.go.jp/）の法令データ、公共データ利用規約（第1.0版）。条文から年齢の条件を取り出して加工したのは、この作品の作者です。"@ja, "データは CC BY 4.0（https://creativecommons.org/licenses/by/4.0/）。"@ja, "プログラムは MIT。"@ja ;
+  dcterms:description "法律の本則だけ。附則・別表・政令・省令・「成年」のように歳の字を使わない書き方は入っていない。"@ja ;
+  schema:name "特定複合観光施設区域整備法"@ja ;
+  schema:mainEntity <https://driedsandwich.github.io/jp-law-ages/2027-01-01/law/430AC0000000080#legislation> .
+
+<https://driedsandwich.github.io/jp-law-ages/2027-01-01/law/430AC0000000080#legislation>
+  a schema:Legislation ;
+  schema:legislationIdentifier "430AC0000000080" ;
+  schema:url <https://driedsandwich.github.io/jp-law-ages/2027-01-01/law/430AC0000000080> ;
+  schema:name "特定複合観光施設区域整備法"@ja ;
+  schema:identifier "平成三十年法律第八十号" ;
+  schema:version "430AC0000000080_20260710_508AC0000000034" ;
+  eli:first_date_entry_in_force "2026-07-10"^^xsd:date .
+
+<https://driedsandwich.github.io/jp-law-ages/2027-01-01/law/430AC0000000080.json>
+  a dcat:Distribution ;
+  dcterms:source <https://laws.e-gov.go.jp/> ;
+  dcterms:license <https://creativecommons.org/licenses/by/4.0/> ;
+  dcterms:rights "出典：e-Gov 法令検索（https://laws.e-gov.go.jp/）の法令データ、公共データ利用規約（第1.0版）。条文から年齢の条件を取り出して加工したのは、この作品の作者です。"@ja, "データは CC BY 4.0（https://creativecommons.org/licenses/by/4.0/）。"@ja, "プログラムは MIT。"@ja ;
+  dcterms:description "法律の本則だけ。附則・別表・政令・省令・「成年」のように歳の字を使わない書き方は入っていない。"@ja ;
+  dcterms:title "JSON"@ja ;
+  dcat:downloadURL <https://driedsandwich.github.io/jp-law-ages/2027-01-01/law/430AC0000000080.json> ;
+  dcat:mediaType <https://www.iana.org/assignments/media-types/application/json> .
+
+<https://driedsandwich.github.io/jp-law-ages/2027-01-01/law/430AC0000000080.jsonld>
+  a dcat:Distribution ;
+  dcterms:source <https://laws.e-gov.go.jp/> ;
+  dcterms:license <https://creativecommons.org/licenses/by/4.0/> ;
+  dcterms:rights "出典：e-Gov 法令検索（https://laws.e-gov.go.jp/）の法令データ、公共データ利用規約（第1.0版）。条文から年齢の条件を取り出して加工したのは、この作品の作者です。"@ja, "データは CC BY 4.0（https://creativecommons.org/licenses/by/4.0/）。"@ja, "プログラムは MIT。"@ja ;
+  dcterms:description "法律の本則だけ。附則・別表・政令・省令・「成年」のように歳の字を使わない書き方は入っていない。"@ja ;
+  dcterms:title "JSON-LD"@ja ;
+  dcat:downloadURL <https://driedsandwich.github.io/jp-law-ages/2027-01-01/law/430AC0000000080.jsonld> ;
+  dcat:mediaType <https://www.iana.org/assignments/media-types/application/ld+json> .
+
+<https://driedsandwich.github.io/jp-law-ages/2027-01-01/law/430AC0000000080.ttl>
+  a dcat:Distribution ;
+  dcterms:source <https://laws.e-gov.go.jp/> ;
+  dcterms:license <https://creativecommons.org/licenses/by/4.0/> ;
+  dcterms:rights "出典：e-Gov 法令検索（https://laws.e-gov.go.jp/）の法令データ、公共データ利用規約（第1.0版）。条文から年齢の条件を取り出して加工したのは、この作品の作者です。"@ja, "データは CC BY 4.0（https://creativecommons.org/licenses/by/4.0/）。"@ja, "プログラムは MIT。"@ja ;
+  dcterms:description "法律の本則だけ。附則・別表・政令・省令・「成年」のように歳の字を使わない書き方は入っていない。"@ja ;
+  dcterms:title "Turtle"@ja ;
+  dcat:downloadURL <https://driedsandwich.github.io/jp-law-ages/2027-01-01/law/430AC0000000080.ttl> ;
+  dcat:mediaType <https://www.iana.org/assignments/media-types/text/turtle> .
+
+<https://driedsandwich.github.io/jp-law-ages/ns#relations>
+  a skos:ConceptScheme ;
+  skos:prefLabel "比べ方"@ja ;
+  skos:definition "比べ方は条文の文言の型による分類です。誕生日の前日に年齢に達するかなど、法的な当てはめはしていません。"@ja .
+
+<https://driedsandwich.github.io/jp-law-ages/ns#lessThan>
+  a skos:Concept ;
+  skos:prefLabel "未満・満たない"@ja ;
+  skos:notation "lessThan" ;
+  skos:inScheme <https://driedsandwich.github.io/jp-law-ages/ns#relations> .
+
+<https://driedsandwich.github.io/jp-law-ages/ns#atLeast>
+  a skos:Concept ;
+  skos:prefLabel "以上"@ja ;
+  skos:notation "atLeast" ;
+  skos:inScheme <https://driedsandwich.github.io/jp-law-ages/ns#relations> .
+
+<https://driedsandwich.github.io/jp-law-ages/ns#reached>
+  a skos:Concept ;
+  skos:prefLabel "達した・達するまで"@ja ;
+  skos:notation "reached" ;
+  skos:inScheme <https://driedsandwich.github.io/jp-law-ages/ns#relations> .
+
+<https://driedsandwich.github.io/jp-law-ages/ns#fiscalYearEndAfterReaching>
+  a skos:Concept ;
+  skos:prefLabel "達した日より後の最初の三月三十一日まで"@ja ;
+  skos:notation "fiscalYearEndAfterReaching" ;
+  skos:inScheme <https://driedsandwich.github.io/jp-law-ages/ns#relations> .
+
+<https://driedsandwich.github.io/jp-law-ages/ns#turning>
+  a skos:Concept ;
+  skos:prefLabel "その年のうちに達する"@ja ;
+  skos:notation "turning" ;
+  skos:inScheme <https://driedsandwich.github.io/jp-law-ages/ns#relations> .
+
+<https://driedsandwich.github.io/jp-law-ages/ns#atMost>
+  a skos:Concept ;
+  skos:prefLabel "以下"@ja ;
+  skos:notation "atMost" ;
+  skos:inScheme <https://driedsandwich.github.io/jp-law-ages/ns#relations> .
+
+<https://driedsandwich.github.io/jp-law-ages/ns#exact>
+  a skos:Concept ;
+  skos:prefLabel "ちょうど"@ja ;
+  skos:notation "exact" ;
+  skos:inScheme <https://driedsandwich.github.io/jp-law-ages/ns#relations> .
+
+<https://driedsandwich.github.io/jp-law-ages/ns#moreThan>
+  a skos:Concept ;
+  skos:prefLabel "超える"@ja ;
+  skos:notation "moreThan" ;
+  skos:inScheme <https://driedsandwich.github.io/jp-law-ages/ns#relations> .
+
+<https://driedsandwich.github.io/jp-law-ages/ns#upTo>
+  a skos:Concept ;
+  skos:prefLabel "まで"@ja ;
+  skos:notation "upTo" ;
+  skos:inScheme <https://driedsandwich.github.io/jp-law-ages/ns#relations> .
+
+<https://driedsandwich.github.io/jp-law-ages/ns#unclassified>
+  a skos:Concept ;
+  skos:prefLabel "決められない"@ja ;
+  skos:notation "unclassified" ;
+  skos:inScheme <https://driedsandwich.github.io/jp-law-ages/ns#relations> .
+
+<https://driedsandwich.github.io/jp-law-ages/2027-01-01/law/430AC0000000080#a41-p2-i2-s1-t1-n1>
+  a ns:AgeCondition, oa:Annotation ;
+  schema:isPartOf <https://driedsandwich.github.io/jp-law-ages/2027-01-01/law/430AC0000000080#legislation> ;
+  schema:identifier 2614 ;
+  schema:position 1 ;
+  ns:article "41" ;
+  ns:paragraph "2" ;
+  ns:item "2" ;
+  ns:subitem1 "1" ;
+  ns:subitem2 "1" ;
+  ns:inTable false ;
+  ns:years 20 ;
+  ns:months 0 ;
+  ns:fullAge false ;
+  ns:relation <https://driedsandwich.github.io/jp-law-ages/ns#lessThan> ;
+  ns:exceptionInSentence false ;
+  ns:aiWho "者" ;
+  ns:aiFor "該当する個人の役員がいると免許を与えない" ;
+  ns:checked "agreed" ;
+  ns:apiElement "MainProvision-Article_41-Paragraph_2-Item_2" ;
+  ns:sourceAnchor "Mp-Ch_3-Se_1-Ss_1-At_41-Pr_2-It_2" ;
+  ns:readWithParent ("for") ;
+  dcterms:source <https://laws.e-gov.go.jp/law/430AC0000000080/20260710_508AC0000000034#Mp-Ch_3-Se_1-Ss_1-At_41-Pr_2-It_2> ;
+  prov:wasDerivedFrom <https://laws.e-gov.go.jp/api/2/law_data/430AC0000000080_20260710_508AC0000000034?elm=MainProvision-Article_41-Paragraph_2-Item_2> ;
+  schema:duration "P20Y"^^xsd:duration ;
+  oa:hasTarget [
+    a oa:SpecificResource ;
+    oa:hasSource [
+      a schema:CreativeWork ;
+      schema:text "二十歳未満の者"@ja ;
+      dcterms:source <https://laws.e-gov.go.jp/law/430AC0000000080/20260710_508AC0000000034#Mp-Ch_3-Se_1-Ss_1-At_41-Pr_2-It_2>
+    ] ;
+    oa:hasSelector [
+      a oa:TextQuoteSelector ;
+      oa:exact "二十歳" ;
+      oa:suffix "未満の者"
+    ], [
+      a oa:TextPositionSelector ;
+      oa:start 0 ;
+      oa:end 3
+    ]
+  ] .
+
+<https://driedsandwich.github.io/jp-law-ages/2027-01-01/law/430AC0000000080#a69-p1-i1-n1>
+  a ns:AgeCondition, oa:Annotation ;
+  schema:isPartOf <https://driedsandwich.github.io/jp-law-ages/2027-01-01/law/430AC0000000080#legislation> ;
+  schema:identifier 2615 ;
+  schema:position 1 ;
+  ns:article "69" ;
+  ns:paragraph "1" ;
+  ns:item "1" ;
+  ns:inTable false ;
+  ns:years 20 ;
+  ns:months 0 ;
+  ns:fullAge false ;
+  ns:relation <https://driedsandwich.github.io/jp-law-ages/ns#lessThan> ;
+  ns:exceptionInSentence false ;
+  ns:aiWho "者" ;
+  ns:aiFor "政令で定める場合を除きカジノ施設への入場・滞在を禁止" ;
+  ns:checked "agreed" ;
+  ns:apiElement "MainProvision-Article_69-Paragraph_1-Item_1" ;
+  ns:sourceAnchor "Mp-Ch_3-Se_2-Ss_2-At_69-Pr_1-It_1" ;
+  ns:readWithParent ("for") ;
+  dcterms:source <https://laws.e-gov.go.jp/law/430AC0000000080/20260710_508AC0000000034#Mp-Ch_3-Se_2-Ss_2-At_69-Pr_1-It_1> ;
+  prov:wasDerivedFrom <https://laws.e-gov.go.jp/api/2/law_data/430AC0000000080_20260710_508AC0000000034?elm=MainProvision-Article_69-Paragraph_1-Item_1> ;
+  schema:duration "P20Y"^^xsd:duration ;
+  oa:hasTarget [
+    a oa:SpecificResource ;
+    oa:hasSource [
+      a schema:CreativeWork ;
+      schema:text "二十歳未満の者"@ja ;
+      dcterms:source <https://laws.e-gov.go.jp/law/430AC0000000080/20260710_508AC0000000034#Mp-Ch_3-Se_2-Ss_2-At_69-Pr_1-It_1>
+    ] ;
+    oa:hasSelector [
+      a oa:TextQuoteSelector ;
+      oa:exact "二十歳" ;
+      oa:suffix "未満の者"
+    ], [
+      a oa:TextPositionSelector ;
+      oa:start 0 ;
+      oa:end 3
+    ]
+  ] .
+
+<https://driedsandwich.github.io/jp-law-ages/2027-01-01/law/430AC0000000080#a106-p2-i2-n1>
+  a ns:AgeCondition, oa:Annotation ;
+  schema:isPartOf <https://driedsandwich.github.io/jp-law-ages/2027-01-01/law/430AC0000000080#legislation> ;
+  schema:identifier 2616 ;
+  schema:position 1 ;
+  ns:article "106" ;
+  ns:paragraph "2" ;
+  ns:item "2" ;
+  ns:inTable false ;
+  ns:years 20 ;
+  ns:months 0 ;
+  ns:fullAge false ;
+  ns:relation <https://driedsandwich.github.io/jp-law-ages/ns#lessThan> ;
+  ns:exceptionInSentence false ;
+  ns:aiWho "者" ;
+  ns:aiFor "特定複合観光施設区域内でのビラ等の頒布の相手方" ;
+  ns:checked "agreed" ;
+  ns:apiElement "MainProvision-Article_106-Paragraph_2-Item_2" ;
+  ns:sourceAnchor "Mp-Ch_3-Se_2-Ss_8-At_106-Pr_2-It_2" ;
+  dcterms:source <https://laws.e-gov.go.jp/law/430AC0000000080/20260710_508AC0000000034#Mp-Ch_3-Se_2-Ss_8-At_106-Pr_2-It_2> ;
+  prov:wasDerivedFrom <https://laws.e-gov.go.jp/api/2/law_data/430AC0000000080_20260710_508AC0000000034?elm=MainProvision-Article_106-Paragraph_2-Item_2> ;
+  schema:duration "P20Y"^^xsd:duration ;
+  oa:hasTarget [
+    a oa:SpecificResource ;
+    oa:hasSource [
+      a schema:CreativeWork ;
+      schema:text "特定複合観光施設区域以外の地域においてビラ等（ビラ、パンフレット又はこれらに類する広告の用に供される文書図画をいう。以下この号において同じ。）を頒布し、又は特定複合観光施設区域において二十歳未満の者に対してビラ等を頒布すること。"@ja ;
+      dcterms:source <https://laws.e-gov.go.jp/law/430AC0000000080/20260710_508AC0000000034#Mp-Ch_3-Se_2-Ss_8-At_106-Pr_2-It_2>
+    ] ;
+    oa:hasSelector [
+      a oa:TextQuoteSelector ;
+      oa:exact "二十歳" ;
+      oa:prefix "じ。）を頒布し、又は特定複合観光施設区域において" ;
+      oa:suffix "未満の者に対してビラ等を頒布すること。"
+    ], [
+      a oa:TextPositionSelector ;
+      oa:start 92 ;
+      oa:end 95
+    ]
+  ] .
+
+<https://driedsandwich.github.io/jp-law-ages/2027-01-01/law/430AC0000000080#a106-p3-n1>
+  a ns:AgeCondition, oa:Annotation ;
+  schema:isPartOf <https://driedsandwich.github.io/jp-law-ages/2027-01-01/law/430AC0000000080#legislation> ;
+  schema:identifier 2617 ;
+  schema:position 1 ;
+  ns:article "106" ;
+  ns:paragraph "3" ;
+  ns:inTable false ;
+  ns:years 20 ;
+  ns:months 0 ;
+  ns:fullAge false ;
+  ns:relation <https://driedsandwich.github.io/jp-law-ages/ns#lessThan> ;
+  ns:exceptionInSentence false ;
+  ns:aiWho "者" ;
+  ns:aiFor "カジノ事業又はカジノ施設に関する勧誘の禁止対象" ;
+  ns:checked "agreed" ;
+  ns:apiElement "MainProvision-Article_106-Paragraph_3" ;
+  ns:sourceAnchor "Mp-Ch_3-Se_2-Ss_8-At_106-Pr_3" ;
+  dcterms:source <https://laws.e-gov.go.jp/law/430AC0000000080/20260710_508AC0000000034#Mp-Ch_3-Se_2-Ss_8-At_106-Pr_3> ;
+  prov:wasDerivedFrom <https://laws.e-gov.go.jp/api/2/law_data/430AC0000000080_20260710_508AC0000000034?elm=MainProvision-Article_106-Paragraph_3> ;
+  schema:duration "P20Y"^^xsd:duration ;
+  oa:hasTarget [
+    a oa:SpecificResource ;
+    oa:hasSource [
+      a schema:CreativeWork ;
+      schema:text "何人も、二十歳未満の者に対してカジノ事業又はカジノ施設に関して勧誘をしてはならない。"@ja ;
+      dcterms:source <https://laws.e-gov.go.jp/law/430AC0000000080/20260710_508AC0000000034#Mp-Ch_3-Se_2-Ss_8-At_106-Pr_3>
+    ] ;
+    oa:hasSelector [
+      a oa:TextQuoteSelector ;
+      oa:exact "二十歳" ;
+      oa:prefix "何人も、" ;
+      oa:suffix "未満の者に対してカジノ事業又はカジノ施設に関して"
+    ], [
+      a oa:TextPositionSelector ;
+      oa:start 4 ;
+      oa:end 7
+    ]
+  ] .
+
+<https://driedsandwich.github.io/jp-law-ages/2027-01-01/law/430AC0000000080#a106-p5-i1-n1>
+  a ns:AgeCondition, oa:Annotation ;
+  schema:isPartOf <https://driedsandwich.github.io/jp-law-ages/2027-01-01/law/430AC0000000080#legislation> ;
+  schema:identifier 2618 ;
+  schema:position 1 ;
+  ns:article "106" ;
+  ns:paragraph "5" ;
+  ns:item "1" ;
+  ns:inTable false ;
+  ns:years 20 ;
+  ns:months 0 ;
+  ns:fullAge false ;
+  ns:relation <https://driedsandwich.github.io/jp-law-ages/ns#lessThan> ;
+  ns:exceptionInSentence false ;
+  ns:aiWho "者" ;
+  ns:aiFor "カジノ施設への入場禁止" ;
+  ns:checked "agreed" ;
+  ns:apiElement "MainProvision-Article_106-Paragraph_5-Item_1" ;
+  ns:sourceAnchor "Mp-Ch_3-Se_2-Ss_8-At_106-Pr_5-It_1" ;
+  dcterms:source <https://laws.e-gov.go.jp/law/430AC0000000080/20260710_508AC0000000034#Mp-Ch_3-Se_2-Ss_8-At_106-Pr_5-It_1> ;
+  prov:wasDerivedFrom <https://laws.e-gov.go.jp/api/2/law_data/430AC0000000080_20260710_508AC0000000034?elm=MainProvision-Article_106-Paragraph_5-Item_1> ;
+  schema:duration "P20Y"^^xsd:duration ;
+  oa:hasTarget [
+    a oa:SpecificResource ;
+    oa:hasSource [
+      a schema:CreativeWork ;
+      schema:text "二十歳未満の者がカジノ施設に入場してはならない旨"@ja ;
+      dcterms:source <https://laws.e-gov.go.jp/law/430AC0000000080/20260710_508AC0000000034#Mp-Ch_3-Se_2-Ss_8-At_106-Pr_5-It_1>
+    ] ;
+    oa:hasSelector [
+      a oa:TextQuoteSelector ;
+      oa:exact "二十歳" ;
+      oa:suffix "未満の者がカジノ施設に入場してはならない旨"
+    ], [
+      a oa:TextPositionSelector ;
+      oa:start 0 ;
+      oa:end 3
+    ]
+  ] .
+
+<https://driedsandwich.github.io/jp-law-ages/2027-01-01/law/430AC0000000080#a106-p6-n1>
+  a ns:AgeCondition, oa:Annotation ;
+  schema:isPartOf <https://driedsandwich.github.io/jp-law-ages/2027-01-01/law/430AC0000000080#legislation> ;
+  schema:identifier 2619 ;
+  schema:position 1 ;
+  ns:article "106" ;
+  ns:paragraph "6" ;
+  ns:inTable false ;
+  ns:years 20 ;
+  ns:months 0 ;
+  ns:fullAge false ;
+  ns:relation <https://driedsandwich.github.io/jp-law-ages/ns#lessThan> ;
+  ns:exceptionInSentence false ;
+  ns:aiWho "者" ;
+  ns:aiFor "広告又は勧誘の影響について配慮すべき対象" ;
+  ns:checked "agreed" ;
+  ns:apiElement "MainProvision-Article_106-Paragraph_6" ;
+  ns:sourceAnchor "Mp-Ch_3-Se_2-Ss_8-At_106-Pr_6" ;
+  dcterms:source <https://laws.e-gov.go.jp/law/430AC0000000080/20260710_508AC0000000034#Mp-Ch_3-Se_2-Ss_8-At_106-Pr_6> ;
+  prov:wasDerivedFrom <https://laws.e-gov.go.jp/api/2/law_data/430AC0000000080_20260710_508AC0000000034?elm=MainProvision-Article_106-Paragraph_6> ;
+  schema:duration "P20Y"^^xsd:duration ;
+  oa:hasTarget [
+    a oa:SpecificResource ;
+    oa:hasSource [
+      a schema:CreativeWork ;
+      schema:text "何人も、カジノ事業又はカジノ施設に関して広告又は勧誘をするときは、二十歳未満の者に対するその影響及びカジノ施設の利用とカジノ行為に対する依存との関係に配慮するとともに、その広告又は勧誘が過度にわたることのないよう努めなければならない。"@ja ;
+      dcterms:source <https://laws.e-gov.go.jp/law/430AC0000000080/20260710_508AC0000000034#Mp-Ch_3-Se_2-Ss_8-At_106-Pr_6>
+    ] ;
+    oa:hasSelector [
+      a oa:TextQuoteSelector ;
+      oa:exact "二十歳" ;
+      oa:prefix "又はカジノ施設に関して広告又は勧誘をするときは、" ;
+      oa:suffix "未満の者に対するその影響及びカジノ施設の利用とカ"
+    ], [
+      a oa:TextPositionSelector ;
+      oa:start 33 ;
+      oa:end 36
+    ]
+  ] .
+

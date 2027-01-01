@@ -1,0 +1,1095 @@
+{
+  "@context": {
+    "schema": "https://schema.org/",
+    "dcterms": "http://purl.org/dc/terms/",
+    "dcat": "http://www.w3.org/ns/dcat#",
+    "prov": "http://www.w3.org/ns/prov#",
+    "oa": "http://www.w3.org/ns/oa#",
+    "skos": "http://www.w3.org/2004/02/skos/core#",
+    "eli": "http://data.europa.eu/eli/ontology#",
+    "rdf": "http://www.w3.org/1999/02/22-rdf-syntax-ns#",
+    "rdfs": "http://www.w3.org/2000/01/rdf-schema#",
+    "xsd": "http://www.w3.org/2001/XMLSchema#",
+    "sh": "http://www.w3.org/ns/shacl#",
+    "ns": "https://driedsandwich.github.io/jp-law-ages/ns#"
+  },
+  "@graph": [
+    {
+      "@id": "https://driedsandwich.github.io/jp-law-ages/2027-01-01/law/414AC0000000127",
+      "@type": "schema:WebPage",
+      "dcterms:source": {
+        "@id": "https://laws.e-gov.go.jp/"
+      },
+      "dcterms:license": {
+        "@id": "https://creativecommons.org/licenses/by/4.0/"
+      },
+      "dcterms:rights": [
+        {
+          "@value": "出典：e-Gov 法令検索（https://laws.e-gov.go.jp/）の法令データ、公共データ利用規約（第1.0版）。条文から年齢の条件を取り出して加工したのは、この作品の作者です。",
+          "@language": "ja"
+        },
+        {
+          "@value": "データは CC BY 4.0（https://creativecommons.org/licenses/by/4.0/）。",
+          "@language": "ja"
+        },
+        {
+          "@value": "プログラムは MIT。",
+          "@language": "ja"
+        }
+      ],
+      "dcterms:description": {
+        "@value": "法律の本則だけ。附則・別表・政令・省令・「成年」のように歳の字を使わない書き方は入っていない。",
+        "@language": "ja"
+      },
+      "schema:name": {
+        "@value": "独立行政法人農業者年金基金法",
+        "@language": "ja"
+      },
+      "schema:mainEntity": {
+        "@id": "https://driedsandwich.github.io/jp-law-ages/2027-01-01/law/414AC0000000127#legislation"
+      }
+    },
+    {
+      "@id": "https://driedsandwich.github.io/jp-law-ages/2027-01-01/law/414AC0000000127#legislation",
+      "@type": "schema:Legislation",
+      "schema:legislationIdentifier": "414AC0000000127",
+      "schema:url": {
+        "@id": "https://driedsandwich.github.io/jp-law-ages/2027-01-01/law/414AC0000000127"
+      },
+      "schema:name": {
+        "@value": "独立行政法人農業者年金基金法",
+        "@language": "ja"
+      },
+      "schema:identifier": "平成十四年法律第百二十七号",
+      "schema:version": "414AC0000000127_20260401_507AC0000000074",
+      "eli:first_date_entry_in_force": {
+        "@value": "2026-04-01",
+        "@type": "xsd:date"
+      }
+    },
+    {
+      "@id": "https://driedsandwich.github.io/jp-law-ages/2027-01-01/law/414AC0000000127.json",
+      "@type": "dcat:Distribution",
+      "dcterms:source": {
+        "@id": "https://laws.e-gov.go.jp/"
+      },
+      "dcterms:license": {
+        "@id": "https://creativecommons.org/licenses/by/4.0/"
+      },
+      "dcterms:rights": [
+        {
+          "@value": "出典：e-Gov 法令検索（https://laws.e-gov.go.jp/）の法令データ、公共データ利用規約（第1.0版）。条文から年齢の条件を取り出して加工したのは、この作品の作者です。",
+          "@language": "ja"
+        },
+        {
+          "@value": "データは CC BY 4.0（https://creativecommons.org/licenses/by/4.0/）。",
+          "@language": "ja"
+        },
+        {
+          "@value": "プログラムは MIT。",
+          "@language": "ja"
+        }
+      ],
+      "dcterms:description": {
+        "@value": "法律の本則だけ。附則・別表・政令・省令・「成年」のように歳の字を使わない書き方は入っていない。",
+        "@language": "ja"
+      },
+      "dcterms:title": {
+        "@value": "JSON",
+        "@language": "ja"
+      },
+      "dcat:downloadURL": {
+        "@id": "https://driedsandwich.github.io/jp-law-ages/2027-01-01/law/414AC0000000127.json"
+      },
+      "dcat:mediaType": {
+        "@id": "https://www.iana.org/assignments/media-types/application/json"
+      }
+    },
+    {
+      "@id": "https://driedsandwich.github.io/jp-law-ages/2027-01-01/law/414AC0000000127.jsonld",
+      "@type": "dcat:Distribution",
+      "dcterms:source": {
+        "@id": "https://laws.e-gov.go.jp/"
+      },
+      "dcterms:license": {
+        "@id": "https://creativecommons.org/licenses/by/4.0/"
+      },
+      "dcterms:rights": [
+        {
+          "@value": "出典：e-Gov 法令検索（https://laws.e-gov.go.jp/）の法令データ、公共データ利用規約（第1.0版）。条文から年齢の条件を取り出して加工したのは、この作品の作者です。",
+          "@language": "ja"
+        },
+        {
+          "@value": "データは CC BY 4.0（https://creativecommons.org/licenses/by/4.0/）。",
+          "@language": "ja"
+        },
+        {
+          "@value": "プログラムは MIT。",
+          "@language": "ja"
+        }
+      ],
+      "dcterms:description": {
+        "@value": "法律の本則だけ。附則・別表・政令・省令・「成年」のように歳の字を使わない書き方は入っていない。",
+        "@language": "ja"
+      },
+      "dcterms:title": {
+        "@value": "JSON-LD",
+        "@language": "ja"
+      },
+      "dcat:downloadURL": {
+        "@id": "https://driedsandwich.github.io/jp-law-ages/2027-01-01/law/414AC0000000127.jsonld"
+      },
+      "dcat:mediaType": {
+        "@id": "https://www.iana.org/assignments/media-types/application/ld+json"
+      }
+    },
+    {
+      "@id": "https://driedsandwich.github.io/jp-law-ages/2027-01-01/law/414AC0000000127.ttl",
+      "@type": "dcat:Distribution",
+      "dcterms:source": {
+        "@id": "https://laws.e-gov.go.jp/"
+      },
+      "dcterms:license": {
+        "@id": "https://creativecommons.org/licenses/by/4.0/"
+      },
+      "dcterms:rights": [
+        {
+          "@value": "出典：e-Gov 法令検索（https://laws.e-gov.go.jp/）の法令データ、公共データ利用規約（第1.0版）。条文から年齢の条件を取り出して加工したのは、この作品の作者です。",
+          "@language": "ja"
+        },
+        {
+          "@value": "データは CC BY 4.0（https://creativecommons.org/licenses/by/4.0/）。",
+          "@language": "ja"
+        },
+        {
+          "@value": "プログラムは MIT。",
+          "@language": "ja"
+        }
+      ],
+      "dcterms:description": {
+        "@value": "法律の本則だけ。附則・別表・政令・省令・「成年」のように歳の字を使わない書き方は入っていない。",
+        "@language": "ja"
+      },
+      "dcterms:title": {
+        "@value": "Turtle",
+        "@language": "ja"
+      },
+      "dcat:downloadURL": {
+        "@id": "https://driedsandwich.github.io/jp-law-ages/2027-01-01/law/414AC0000000127.ttl"
+      },
+      "dcat:mediaType": {
+        "@id": "https://www.iana.org/assignments/media-types/text/turtle"
+      }
+    },
+    {
+      "@id": "https://driedsandwich.github.io/jp-law-ages/ns#relations",
+      "@type": "skos:ConceptScheme",
+      "skos:prefLabel": {
+        "@value": "比べ方",
+        "@language": "ja"
+      },
+      "skos:definition": {
+        "@value": "比べ方は条文の文言の型による分類です。誕生日の前日に年齢に達するかなど、法的な当てはめはしていません。",
+        "@language": "ja"
+      }
+    },
+    {
+      "@id": "https://driedsandwich.github.io/jp-law-ages/ns#lessThan",
+      "@type": "skos:Concept",
+      "skos:prefLabel": {
+        "@value": "未満・満たない",
+        "@language": "ja"
+      },
+      "skos:notation": "lessThan",
+      "skos:inScheme": {
+        "@id": "https://driedsandwich.github.io/jp-law-ages/ns#relations"
+      }
+    },
+    {
+      "@id": "https://driedsandwich.github.io/jp-law-ages/ns#atLeast",
+      "@type": "skos:Concept",
+      "skos:prefLabel": {
+        "@value": "以上",
+        "@language": "ja"
+      },
+      "skos:notation": "atLeast",
+      "skos:inScheme": {
+        "@id": "https://driedsandwich.github.io/jp-law-ages/ns#relations"
+      }
+    },
+    {
+      "@id": "https://driedsandwich.github.io/jp-law-ages/ns#reached",
+      "@type": "skos:Concept",
+      "skos:prefLabel": {
+        "@value": "達した・達するまで",
+        "@language": "ja"
+      },
+      "skos:notation": "reached",
+      "skos:inScheme": {
+        "@id": "https://driedsandwich.github.io/jp-law-ages/ns#relations"
+      }
+    },
+    {
+      "@id": "https://driedsandwich.github.io/jp-law-ages/ns#fiscalYearEndAfterReaching",
+      "@type": "skos:Concept",
+      "skos:prefLabel": {
+        "@value": "達した日より後の最初の三月三十一日まで",
+        "@language": "ja"
+      },
+      "skos:notation": "fiscalYearEndAfterReaching",
+      "skos:inScheme": {
+        "@id": "https://driedsandwich.github.io/jp-law-ages/ns#relations"
+      }
+    },
+    {
+      "@id": "https://driedsandwich.github.io/jp-law-ages/ns#turning",
+      "@type": "skos:Concept",
+      "skos:prefLabel": {
+        "@value": "その年のうちに達する",
+        "@language": "ja"
+      },
+      "skos:notation": "turning",
+      "skos:inScheme": {
+        "@id": "https://driedsandwich.github.io/jp-law-ages/ns#relations"
+      }
+    },
+    {
+      "@id": "https://driedsandwich.github.io/jp-law-ages/ns#atMost",
+      "@type": "skos:Concept",
+      "skos:prefLabel": {
+        "@value": "以下",
+        "@language": "ja"
+      },
+      "skos:notation": "atMost",
+      "skos:inScheme": {
+        "@id": "https://driedsandwich.github.io/jp-law-ages/ns#relations"
+      }
+    },
+    {
+      "@id": "https://driedsandwich.github.io/jp-law-ages/ns#exact",
+      "@type": "skos:Concept",
+      "skos:prefLabel": {
+        "@value": "ちょうど",
+        "@language": "ja"
+      },
+      "skos:notation": "exact",
+      "skos:inScheme": {
+        "@id": "https://driedsandwich.github.io/jp-law-ages/ns#relations"
+      }
+    },
+    {
+      "@id": "https://driedsandwich.github.io/jp-law-ages/ns#moreThan",
+      "@type": "skos:Concept",
+      "skos:prefLabel": {
+        "@value": "超える",
+        "@language": "ja"
+      },
+      "skos:notation": "moreThan",
+      "skos:inScheme": {
+        "@id": "https://driedsandwich.github.io/jp-law-ages/ns#relations"
+      }
+    },
+    {
+      "@id": "https://driedsandwich.github.io/jp-law-ages/ns#upTo",
+      "@type": "skos:Concept",
+      "skos:prefLabel": {
+        "@value": "まで",
+        "@language": "ja"
+      },
+      "skos:notation": "upTo",
+      "skos:inScheme": {
+        "@id": "https://driedsandwich.github.io/jp-law-ages/ns#relations"
+      }
+    },
+    {
+      "@id": "https://driedsandwich.github.io/jp-law-ages/ns#unclassified",
+      "@type": "skos:Concept",
+      "skos:prefLabel": {
+        "@value": "決められない",
+        "@language": "ja"
+      },
+      "skos:notation": "unclassified",
+      "skos:inScheme": {
+        "@id": "https://driedsandwich.github.io/jp-law-ages/ns#relations"
+      }
+    },
+    {
+      "@id": "https://driedsandwich.github.io/jp-law-ages/2027-01-01/law/414AC0000000127#a11-p1-n1",
+      "@type": [
+        "ns:AgeCondition",
+        "oa:Annotation"
+      ],
+      "schema:isPartOf": {
+        "@id": "https://driedsandwich.github.io/jp-law-ages/2027-01-01/law/414AC0000000127#legislation"
+      },
+      "schema:identifier": 2240,
+      "schema:position": 1,
+      "ns:article": "11",
+      "ns:paragraph": "1",
+      "ns:inTable": false,
+      "ns:years": 65,
+      "ns:months": 0,
+      "ns:fullAge": false,
+      "ns:relation": {
+        "@id": "https://driedsandwich.github.io/jp-law-ages/ns#lessThan"
+      },
+      "ns:exceptionInSentence": true,
+      "ns:aiWho": "国民年金法の被保険者",
+      "ns:aiFor": "農業者年金の被保険者となる要件",
+      "ns:checked": "agreed",
+      "ns:apiElement": "MainProvision-Article_11-Paragraph_1",
+      "ns:sourceAnchor": "Mp-Ch_3-Se_2-Ss_1-At_11-Pr_1",
+      "dcterms:source": {
+        "@id": "https://laws.e-gov.go.jp/law/414AC0000000127/20260401_507AC0000000074#Mp-Ch_3-Se_2-Ss_1-At_11-Pr_1"
+      },
+      "prov:wasDerivedFrom": {
+        "@id": "https://laws.e-gov.go.jp/api/2/law_data/414AC0000000127_20260401_507AC0000000074?elm=MainProvision-Article_11-Paragraph_1"
+      },
+      "schema:duration": {
+        "@value": "P65Y",
+        "@type": "xsd:duration"
+      },
+      "oa:hasTarget": {
+        "@type": "oa:SpecificResource",
+        "oa:hasSource": {
+          "@type": "schema:CreativeWork",
+          "schema:text": {
+            "@value": "国民年金法（昭和三十四年法律第百四十一号）の被保険者（六十五歳未満の者に限り、同法第七条第一項第二号又は第三号に該当する者、同法第八十九条第一項、第九十条第一項又は第九十条の三第一項の規定により同法の保険料を納付することを要しないものとされている者及び同法第九十条の二第一項から第三項までの規定によりその一部の額につき同法の保険料を納付することを要しないものとされている者を除く。）であって農業に従事するものは、基金に申し出て、農業者年金の被保険者となることができる。",
+            "@language": "ja"
+          },
+          "dcterms:source": {
+            "@id": "https://laws.e-gov.go.jp/law/414AC0000000127/20260401_507AC0000000074#Mp-Ch_3-Se_2-Ss_1-At_11-Pr_1"
+          }
+        },
+        "oa:hasSelector": [
+          {
+            "@type": "oa:TextQuoteSelector",
+            "oa:exact": "六十五歳",
+            "oa:prefix": "金法（昭和三十四年法律第百四十一号）の被保険者（",
+            "oa:suffix": "未満の者に限り、同法第七条第一項第二号又は第三号"
+          },
+          {
+            "@type": "oa:TextPositionSelector",
+            "oa:start": 27,
+            "oa:end": 31
+          }
+        ]
+      }
+    },
+    {
+      "@id": "https://driedsandwich.github.io/jp-law-ages/2027-01-01/law/414AC0000000127#a13-p1-i5-n1",
+      "@type": [
+        "ns:AgeCondition",
+        "oa:Annotation"
+      ],
+      "schema:isPartOf": {
+        "@id": "https://driedsandwich.github.io/jp-law-ages/2027-01-01/law/414AC0000000127#legislation"
+      },
+      "schema:identifier": 2241,
+      "schema:position": 1,
+      "ns:article": "13",
+      "ns:paragraph": "1",
+      "ns:item": "5",
+      "ns:inTable": false,
+      "ns:years": 65,
+      "ns:months": 0,
+      "ns:fullAge": false,
+      "ns:relation": {
+        "@id": "https://driedsandwich.github.io/jp-law-ages/ns#reached"
+      },
+      "ns:exceptionInSentence": false,
+      "ns:aiWho": "農業者年金の被保険者",
+      "ns:aiFor": "農業者年金の被保険者資格を喪失する時期",
+      "ns:checked": "agreed",
+      "ns:apiElement": "MainProvision-Article_13-Paragraph_1-Item_5",
+      "ns:sourceAnchor": "Mp-Ch_3-Se_2-Ss_1-At_13-Pr_1-It_5",
+      "ns:readWithParent": {
+        "@list": [
+          "who",
+          "for"
+        ]
+      },
+      "dcterms:source": {
+        "@id": "https://laws.e-gov.go.jp/law/414AC0000000127/20260401_507AC0000000074#Mp-Ch_3-Se_2-Ss_1-At_13-Pr_1-It_5"
+      },
+      "prov:wasDerivedFrom": {
+        "@id": "https://laws.e-gov.go.jp/api/2/law_data/414AC0000000127_20260401_507AC0000000074?elm=MainProvision-Article_13-Paragraph_1-Item_5"
+      },
+      "schema:duration": {
+        "@value": "P65Y",
+        "@type": "xsd:duration"
+      },
+      "oa:hasTarget": {
+        "@type": "oa:SpecificResource",
+        "oa:hasSource": {
+          "@type": "schema:CreativeWork",
+          "schema:text": {
+            "@value": "六十五歳に達したとき。",
+            "@language": "ja"
+          },
+          "dcterms:source": {
+            "@id": "https://laws.e-gov.go.jp/law/414AC0000000127/20260401_507AC0000000074#Mp-Ch_3-Se_2-Ss_1-At_13-Pr_1-It_5"
+          }
+        },
+        "oa:hasSelector": [
+          {
+            "@type": "oa:TextQuoteSelector",
+            "oa:exact": "六十五歳",
+            "oa:suffix": "に達したとき。"
+          },
+          {
+            "@type": "oa:TextPositionSelector",
+            "oa:start": 0,
+            "oa:end": 4
+          }
+        ]
+      }
+    },
+    {
+      "@id": "https://driedsandwich.github.io/jp-law-ages/2027-01-01/law/414AC0000000127#a28-p1-n1",
+      "@type": [
+        "ns:AgeCondition",
+        "oa:Annotation"
+      ],
+      "schema:isPartOf": {
+        "@id": "https://driedsandwich.github.io/jp-law-ages/2027-01-01/law/414AC0000000127#legislation"
+      },
+      "schema:identifier": 2242,
+      "schema:position": 1,
+      "ns:article": "28",
+      "ns:paragraph": "1",
+      "ns:inTable": false,
+      "ns:years": 65,
+      "ns:months": 0,
+      "ns:fullAge": false,
+      "ns:relation": {
+        "@id": "https://driedsandwich.github.io/jp-law-ages/ns#atLeast"
+      },
+      "ns:exceptionInSentence": false,
+      "ns:aiWho": "保険料納付済期間を有する者",
+      "ns:aiFor": "農業者老齢年金の支給を請求できること",
+      "ns:checked": "agreed",
+      "ns:apiElement": "MainProvision-Article_28-Paragraph_1",
+      "ns:sourceAnchor": "Mp-Ch_3-Se_2-Ss_2-Di_2-At_28-Pr_1",
+      "dcterms:source": {
+        "@id": "https://laws.e-gov.go.jp/law/414AC0000000127/20260401_507AC0000000074#Mp-Ch_3-Se_2-Ss_2-Di_2-At_28-Pr_1"
+      },
+      "prov:wasDerivedFrom": {
+        "@id": "https://laws.e-gov.go.jp/api/2/law_data/414AC0000000127_20260401_507AC0000000074?elm=MainProvision-Article_28-Paragraph_1"
+      },
+      "schema:duration": {
+        "@value": "P65Y",
+        "@type": "xsd:duration"
+      },
+      "oa:hasTarget": {
+        "@type": "oa:SpecificResource",
+        "oa:hasSource": {
+          "@type": "schema:CreativeWork",
+          "schema:text": {
+            "@value": "保険料納付済期間（納付された保険料（第五十五条の規定により徴収された保険料を含む。以下同じ。）に係る被保険者期間を合算した期間をいう。以下同じ。）を有する六十五歳以上の者は、基金に農業者老齢年金の支給の請求をすることができる。",
+            "@language": "ja"
+          },
+          "dcterms:source": {
+            "@id": "https://laws.e-gov.go.jp/law/414AC0000000127/20260401_507AC0000000074#Mp-Ch_3-Se_2-Ss_2-Di_2-At_28-Pr_1"
+          }
+        },
+        "oa:hasSelector": [
+          {
+            "@type": "oa:TextQuoteSelector",
+            "oa:exact": "六十五歳",
+            "oa:prefix": "者期間を合算した期間をいう。以下同じ。）を有する",
+            "oa:suffix": "以上の者は、基金に農業者老齢年金の支給の請求をす"
+          },
+          {
+            "@type": "oa:TextPositionSelector",
+            "oa:start": 77,
+            "oa:end": 81
+          }
+        ]
+      }
+    },
+    {
+      "@id": "https://driedsandwich.github.io/jp-law-ages/2027-01-01/law/414AC0000000127#a28_2-p1-n1",
+      "@type": [
+        "ns:AgeCondition",
+        "oa:Annotation"
+      ],
+      "schema:isPartOf": {
+        "@id": "https://driedsandwich.github.io/jp-law-ages/2027-01-01/law/414AC0000000127#legislation"
+      },
+      "schema:identifier": 2243,
+      "schema:position": 1,
+      "ns:article": "28_2",
+      "ns:paragraph": "1",
+      "ns:inTable": false,
+      "ns:years": 75,
+      "ns:months": 0,
+      "ns:fullAge": false,
+      "ns:relation": {
+        "@id": "https://driedsandwich.github.io/jp-law-ages/ns#reached"
+      },
+      "ns:exceptionInSentence": false,
+      "ns:aiWho": "保険料納付済期間を有する者",
+      "ns:aiFor": "支給の請求がない場合の農業者老齢年金の支給",
+      "ns:checked": "agreed",
+      "ns:apiElement": "MainProvision-Article_28_2-Paragraph_1",
+      "ns:sourceAnchor": "Mp-Ch_3-Se_2-Ss_2-Di_2-At_28_2-Pr_1",
+      "dcterms:source": {
+        "@id": "https://laws.e-gov.go.jp/law/414AC0000000127/20260401_507AC0000000074#Mp-Ch_3-Se_2-Ss_2-Di_2-At_28_2-Pr_1"
+      },
+      "prov:wasDerivedFrom": {
+        "@id": "https://laws.e-gov.go.jp/api/2/law_data/414AC0000000127_20260401_507AC0000000074?elm=MainProvision-Article_28_2-Paragraph_1"
+      },
+      "schema:duration": {
+        "@value": "P75Y",
+        "@type": "xsd:duration"
+      },
+      "oa:hasTarget": {
+        "@type": "oa:SpecificResource",
+        "oa:hasSource": {
+          "@type": "schema:CreativeWork",
+          "schema:text": {
+            "@value": "保険料納付済期間を有する者が前条の規定により農業者老齢年金の支給の請求をすることなく七十五歳に達したときは、基金は、その者に農業者老齢年金を支給する。",
+            "@language": "ja"
+          },
+          "dcterms:source": {
+            "@id": "https://laws.e-gov.go.jp/law/414AC0000000127/20260401_507AC0000000074#Mp-Ch_3-Se_2-Ss_2-Di_2-At_28_2-Pr_1"
+          }
+        },
+        "oa:hasSelector": [
+          {
+            "@type": "oa:TextQuoteSelector",
+            "oa:exact": "七十五歳",
+            "oa:prefix": "定により農業者老齢年金の支給の請求をすることなく",
+            "oa:suffix": "に達したときは、基金は、その者に農業者老齢年金を"
+          },
+          {
+            "@type": "oa:TextPositionSelector",
+            "oa:start": 42,
+            "oa:end": 46
+          }
+        ]
+      }
+    },
+    {
+      "@id": "https://driedsandwich.github.io/jp-law-ages/2027-01-01/law/414AC0000000127#a31-p1-i1-n1",
+      "@type": [
+        "ns:AgeCondition",
+        "oa:Annotation"
+      ],
+      "schema:isPartOf": {
+        "@id": "https://driedsandwich.github.io/jp-law-ages/2027-01-01/law/414AC0000000127#legislation"
+      },
+      "schema:identifier": 2244,
+      "schema:position": 1,
+      "ns:article": "31",
+      "ns:paragraph": "1",
+      "ns:item": "1",
+      "ns:inTable": false,
+      "ns:years": 60,
+      "ns:months": 0,
+      "ns:fullAge": false,
+      "ns:relation": {
+        "@id": "https://driedsandwich.github.io/jp-law-ages/ns#reached"
+      },
+      "ns:exceptionInSentence": false,
+      "ns:aiWho": "特例保険料納付済期間を有する者",
+      "ns:aiFor": "保険料納付済期間等が二十年以上かを判定する基準日",
+      "ns:checked": "agreed",
+      "ns:apiElement": "MainProvision-Article_31-Paragraph_1-Item_1",
+      "ns:sourceAnchor": "Mp-Ch_3-Se_2-Ss_2-Di_3-At_31-Pr_1-It_1",
+      "ns:readWithParent": {
+        "@list": [
+          "who"
+        ]
+      },
+      "dcterms:source": {
+        "@id": "https://laws.e-gov.go.jp/law/414AC0000000127/20260401_507AC0000000074#Mp-Ch_3-Se_2-Ss_2-Di_3-At_31-Pr_1-It_1"
+      },
+      "prov:wasDerivedFrom": {
+        "@id": "https://laws.e-gov.go.jp/api/2/law_data/414AC0000000127_20260401_507AC0000000074?elm=MainProvision-Article_31-Paragraph_1-Item_1"
+      },
+      "schema:duration": {
+        "@value": "P60Y",
+        "@type": "xsd:duration"
+      },
+      "oa:hasTarget": {
+        "@type": "oa:SpecificResource",
+        "oa:hasSource": {
+          "@type": "schema:CreativeWork",
+          "schema:text": {
+            "@value": "六十歳に達した日の前日における保険料納付済期間等（保険料納付済期間と第四十五条第三項第三号から第七号までに掲げる期間とを合算した期間をいう。以下同じ。）が二十年以上であること。",
+            "@language": "ja"
+          },
+          "dcterms:source": {
+            "@id": "https://laws.e-gov.go.jp/law/414AC0000000127/20260401_507AC0000000074#Mp-Ch_3-Se_2-Ss_2-Di_3-At_31-Pr_1-It_1"
+          }
+        },
+        "oa:hasSelector": [
+          {
+            "@type": "oa:TextQuoteSelector",
+            "oa:exact": "六十歳",
+            "oa:suffix": "に達した日の前日における保険料納付済期間等（保険"
+          },
+          {
+            "@type": "oa:TextPositionSelector",
+            "oa:start": 0,
+            "oa:end": 3
+          }
+        ]
+      }
+    },
+    {
+      "@id": "https://driedsandwich.github.io/jp-law-ages/2027-01-01/law/414AC0000000127#a31-p1-i3-n1",
+      "@type": [
+        "ns:AgeCondition",
+        "oa:Annotation"
+      ],
+      "schema:isPartOf": {
+        "@id": "https://driedsandwich.github.io/jp-law-ages/2027-01-01/law/414AC0000000127#legislation"
+      },
+      "schema:identifier": 2245,
+      "schema:position": 1,
+      "ns:article": "31",
+      "ns:paragraph": "1",
+      "ns:item": "3",
+      "ns:inTable": false,
+      "ns:years": 65,
+      "ns:months": 0,
+      "ns:fullAge": false,
+      "ns:relation": {
+        "@id": "https://driedsandwich.github.io/jp-law-ages/ns#atLeast"
+      },
+      "ns:exceptionInSentence": false,
+      "ns:aiWho": "特例保険料納付済期間を有する者",
+      "ns:aiFor": "特例付加年金の支給を請求できる年齢要件",
+      "ns:checked": "agreed",
+      "ns:apiElement": "MainProvision-Article_31-Paragraph_1-Item_3",
+      "ns:sourceAnchor": "Mp-Ch_3-Se_2-Ss_2-Di_3-At_31-Pr_1-It_3",
+      "ns:readWithParent": {
+        "@list": [
+          "who",
+          "for"
+        ]
+      },
+      "dcterms:source": {
+        "@id": "https://laws.e-gov.go.jp/law/414AC0000000127/20260401_507AC0000000074#Mp-Ch_3-Se_2-Ss_2-Di_3-At_31-Pr_1-It_3"
+      },
+      "prov:wasDerivedFrom": {
+        "@id": "https://laws.e-gov.go.jp/api/2/law_data/414AC0000000127_20260401_507AC0000000074?elm=MainProvision-Article_31-Paragraph_1-Item_3"
+      },
+      "schema:duration": {
+        "@value": "P65Y",
+        "@type": "xsd:duration"
+      },
+      "oa:hasTarget": {
+        "@type": "oa:SpecificResource",
+        "oa:hasSource": {
+          "@type": "schema:CreativeWork",
+          "schema:text": {
+            "@value": "六十五歳以上であること。",
+            "@language": "ja"
+          },
+          "dcterms:source": {
+            "@id": "https://laws.e-gov.go.jp/law/414AC0000000127/20260401_507AC0000000074#Mp-Ch_3-Se_2-Ss_2-Di_3-At_31-Pr_1-It_3"
+          }
+        },
+        "oa:hasSelector": [
+          {
+            "@type": "oa:TextQuoteSelector",
+            "oa:exact": "六十五歳",
+            "oa:suffix": "以上であること。"
+          },
+          {
+            "@type": "oa:TextPositionSelector",
+            "oa:start": 0,
+            "oa:end": 4
+          }
+        ]
+      }
+    },
+    {
+      "@id": "https://driedsandwich.github.io/jp-law-ages/2027-01-01/law/414AC0000000127#a31-p2-n1",
+      "@type": [
+        "ns:AgeCondition",
+        "oa:Annotation"
+      ],
+      "schema:isPartOf": {
+        "@id": "https://driedsandwich.github.io/jp-law-ages/2027-01-01/law/414AC0000000127#legislation"
+      },
+      "schema:identifier": 2246,
+      "schema:position": 1,
+      "ns:article": "31",
+      "ns:paragraph": "2",
+      "ns:inTable": false,
+      "ns:years": 60,
+      "ns:months": 0,
+      "ns:fullAge": false,
+      "ns:relation": {
+        "@id": "https://driedsandwich.github.io/jp-law-ages/ns#reached"
+      },
+      "ns:exceptionInSentence": false,
+      "ns:aiWho": "者",
+      "ns:aiFor": "保険料納付済期間等が二十年未満かを判定する基準日",
+      "ns:checked": "agreed",
+      "ns:apiElement": "MainProvision-Article_31-Paragraph_2",
+      "ns:sourceAnchor": "Mp-Ch_3-Se_2-Ss_2-Di_3-At_31-Pr_2",
+      "dcterms:source": {
+        "@id": "https://laws.e-gov.go.jp/law/414AC0000000127/20260401_507AC0000000074#Mp-Ch_3-Se_2-Ss_2-Di_3-At_31-Pr_2"
+      },
+      "prov:wasDerivedFrom": {
+        "@id": "https://laws.e-gov.go.jp/api/2/law_data/414AC0000000127_20260401_507AC0000000074?elm=MainProvision-Article_31-Paragraph_2"
+      },
+      "schema:duration": {
+        "@value": "P60Y",
+        "@type": "xsd:duration"
+      },
+      "oa:hasTarget": {
+        "@type": "oa:SpecificResource",
+        "oa:hasSource": {
+          "@type": "schema:CreativeWork",
+          "schema:text": {
+            "@value": "六十歳に達した日の前日における保険料納付済期間等が二十年に満たない者が、国民年金法第七条第一項第二号に該当するに至ったため農業者年金の被保険者でなくなり、その農業者年金の被保険者でなくなった日から六十歳に達する日の前日までの間引き続き同号に該当している者であり、かつ、六十歳に達する日の前日において同号に該当しなくなったとすれば、第四十五条第三項第三号から第六号までに掲げる期間のいずれかの期間を有することとなる場合には、当該いずれかの期間は、前項の特例付加年金の支給要件である同項第一号の保険料納付済期間等に算入する。",
+            "@language": "ja"
+          },
+          "dcterms:source": {
+            "@id": "https://laws.e-gov.go.jp/law/414AC0000000127/20260401_507AC0000000074#Mp-Ch_3-Se_2-Ss_2-Di_3-At_31-Pr_2"
+          }
+        },
+        "oa:hasSelector": [
+          {
+            "@type": "oa:TextQuoteSelector",
+            "oa:exact": "六十歳",
+            "oa:suffix": "に達した日の前日における保険料納付済期間等が二十"
+          },
+          {
+            "@type": "oa:TextPositionSelector",
+            "oa:start": 0,
+            "oa:end": 3
+          }
+        ]
+      }
+    },
+    {
+      "@id": "https://driedsandwich.github.io/jp-law-ages/2027-01-01/law/414AC0000000127#a31-p2-n2",
+      "@type": [
+        "ns:AgeCondition",
+        "oa:Annotation"
+      ],
+      "schema:isPartOf": {
+        "@id": "https://driedsandwich.github.io/jp-law-ages/2027-01-01/law/414AC0000000127#legislation"
+      },
+      "schema:identifier": 2247,
+      "schema:position": 2,
+      "ns:article": "31",
+      "ns:paragraph": "2",
+      "ns:inTable": false,
+      "ns:years": 60,
+      "ns:months": 0,
+      "ns:fullAge": false,
+      "ns:relation": {
+        "@id": "https://driedsandwich.github.io/jp-law-ages/ns#lessThan"
+      },
+      "ns:exceptionInSentence": false,
+      "ns:aiWho": "者",
+      "ns:aiFor": "同号に引き続き該当していることを要する期間の末日",
+      "ns:checked": "agreed",
+      "ns:apiElement": "MainProvision-Article_31-Paragraph_2",
+      "ns:sourceAnchor": "Mp-Ch_3-Se_2-Ss_2-Di_3-At_31-Pr_2",
+      "dcterms:source": {
+        "@id": "https://laws.e-gov.go.jp/law/414AC0000000127/20260401_507AC0000000074#Mp-Ch_3-Se_2-Ss_2-Di_3-At_31-Pr_2"
+      },
+      "prov:wasDerivedFrom": {
+        "@id": "https://laws.e-gov.go.jp/api/2/law_data/414AC0000000127_20260401_507AC0000000074?elm=MainProvision-Article_31-Paragraph_2"
+      },
+      "schema:duration": {
+        "@value": "P60Y",
+        "@type": "xsd:duration"
+      },
+      "oa:hasTarget": {
+        "@type": "oa:SpecificResource",
+        "oa:hasSource": {
+          "@type": "schema:CreativeWork",
+          "schema:text": {
+            "@value": "六十歳に達した日の前日における保険料納付済期間等が二十年に満たない者が、国民年金法第七条第一項第二号に該当するに至ったため農業者年金の被保険者でなくなり、その農業者年金の被保険者でなくなった日から六十歳に達する日の前日までの間引き続き同号に該当している者であり、かつ、六十歳に達する日の前日において同号に該当しなくなったとすれば、第四十五条第三項第三号から第六号までに掲げる期間のいずれかの期間を有することとなる場合には、当該いずれかの期間は、前項の特例付加年金の支給要件である同項第一号の保険料納付済期間等に算入する。",
+            "@language": "ja"
+          },
+          "dcterms:source": {
+            "@id": "https://laws.e-gov.go.jp/law/414AC0000000127/20260401_507AC0000000074#Mp-Ch_3-Se_2-Ss_2-Di_3-At_31-Pr_2"
+          }
+        },
+        "oa:hasSelector": [
+          {
+            "@type": "oa:TextQuoteSelector",
+            "oa:exact": "六十歳",
+            "oa:prefix": "なり、その農業者年金の被保険者でなくなった日から",
+            "oa:suffix": "に達する日の前日までの間引き続き同号に該当してい"
+          },
+          {
+            "@type": "oa:TextPositionSelector",
+            "oa:start": 98,
+            "oa:end": 101
+          }
+        ]
+      }
+    },
+    {
+      "@id": "https://driedsandwich.github.io/jp-law-ages/2027-01-01/law/414AC0000000127#a31-p2-n3",
+      "@type": [
+        "ns:AgeCondition",
+        "oa:Annotation"
+      ],
+      "schema:isPartOf": {
+        "@id": "https://driedsandwich.github.io/jp-law-ages/2027-01-01/law/414AC0000000127#legislation"
+      },
+      "schema:identifier": 2248,
+      "schema:position": 3,
+      "ns:article": "31",
+      "ns:paragraph": "2",
+      "ns:inTable": false,
+      "ns:years": 60,
+      "ns:months": 0,
+      "ns:fullAge": false,
+      "ns:relation": {
+        "@id": "https://driedsandwich.github.io/jp-law-ages/ns#reached"
+      },
+      "ns:exceptionInSentence": false,
+      "ns:aiWho": "者",
+      "ns:aiFor": "同号に該当しなくなったと仮定する基準日",
+      "ns:checked": "agreed",
+      "ns:apiElement": "MainProvision-Article_31-Paragraph_2",
+      "ns:sourceAnchor": "Mp-Ch_3-Se_2-Ss_2-Di_3-At_31-Pr_2",
+      "dcterms:source": {
+        "@id": "https://laws.e-gov.go.jp/law/414AC0000000127/20260401_507AC0000000074#Mp-Ch_3-Se_2-Ss_2-Di_3-At_31-Pr_2"
+      },
+      "prov:wasDerivedFrom": {
+        "@id": "https://laws.e-gov.go.jp/api/2/law_data/414AC0000000127_20260401_507AC0000000074?elm=MainProvision-Article_31-Paragraph_2"
+      },
+      "schema:duration": {
+        "@value": "P60Y",
+        "@type": "xsd:duration"
+      },
+      "oa:hasTarget": {
+        "@type": "oa:SpecificResource",
+        "oa:hasSource": {
+          "@type": "schema:CreativeWork",
+          "schema:text": {
+            "@value": "六十歳に達した日の前日における保険料納付済期間等が二十年に満たない者が、国民年金法第七条第一項第二号に該当するに至ったため農業者年金の被保険者でなくなり、その農業者年金の被保険者でなくなった日から六十歳に達する日の前日までの間引き続き同号に該当している者であり、かつ、六十歳に達する日の前日において同号に該当しなくなったとすれば、第四十五条第三項第三号から第六号までに掲げる期間のいずれかの期間を有することとなる場合には、当該いずれかの期間は、前項の特例付加年金の支給要件である同項第一号の保険料納付済期間等に算入する。",
+            "@language": "ja"
+          },
+          "dcterms:source": {
+            "@id": "https://laws.e-gov.go.jp/law/414AC0000000127/20260401_507AC0000000074#Mp-Ch_3-Se_2-Ss_2-Di_3-At_31-Pr_2"
+          }
+        },
+        "oa:hasSelector": [
+          {
+            "@type": "oa:TextQuoteSelector",
+            "oa:exact": "六十歳",
+            "oa:prefix": "での間引き続き同号に該当している者であり、かつ、",
+            "oa:suffix": "に達する日の前日において同号に該当しなくなったと"
+          },
+          {
+            "@type": "oa:TextPositionSelector",
+            "oa:start": 134,
+            "oa:end": 137
+          }
+        ]
+      }
+    },
+    {
+      "@id": "https://driedsandwich.github.io/jp-law-ages/2027-01-01/law/414AC0000000127#a35-p1-n1",
+      "@type": [
+        "ns:AgeCondition",
+        "oa:Annotation"
+      ],
+      "schema:isPartOf": {
+        "@id": "https://driedsandwich.github.io/jp-law-ages/2027-01-01/law/414AC0000000127#legislation"
+      },
+      "schema:identifier": 2249,
+      "schema:position": 1,
+      "ns:article": "35",
+      "ns:paragraph": "1",
+      "ns:inTable": false,
+      "ns:years": 80,
+      "ns:months": 0,
+      "ns:fullAge": false,
+      "ns:relation": {
+        "@id": "https://driedsandwich.github.io/jp-law-ages/ns#atMost"
+      },
+      "ns:exceptionInSentence": false,
+      "ns:aiWho": "農業者年金の被保険者又は被保険者であった者",
+      "ns:aiFor": "死亡一時金の支給要件となる政令で定める年齢の上限",
+      "ns:checked": "agreed",
+      "ns:apiElement": "MainProvision-Article_35-Paragraph_1",
+      "ns:sourceAnchor": "Mp-Ch_3-Se_2-Ss_2-Di_4-At_35-Pr_1",
+      "ns:readWithParent": {
+        "@list": [
+          "who"
+        ]
+      },
+      "dcterms:source": {
+        "@id": "https://laws.e-gov.go.jp/law/414AC0000000127/20260401_507AC0000000074#Mp-Ch_3-Se_2-Ss_2-Di_4-At_35-Pr_1"
+      },
+      "prov:wasDerivedFrom": {
+        "@id": "https://laws.e-gov.go.jp/api/2/law_data/414AC0000000127_20260401_507AC0000000074?elm=MainProvision-Article_35-Paragraph_1"
+      },
+      "schema:duration": {
+        "@value": "P80Y",
+        "@type": "xsd:duration"
+      },
+      "oa:hasTarget": {
+        "@type": "oa:SpecificResource",
+        "oa:hasSource": {
+          "@type": "schema:CreativeWork",
+          "schema:text": {
+            "@value": "死亡一時金は、農業者年金の被保険者又は被保険者であった者であって、八十歳以下の政令で定める年齢に満たないものが死亡した場合において、その者に遺族があるときに、その遺族に支給する。",
+            "@language": "ja"
+          },
+          "dcterms:source": {
+            "@id": "https://laws.e-gov.go.jp/law/414AC0000000127/20260401_507AC0000000074#Mp-Ch_3-Se_2-Ss_2-Di_4-At_35-Pr_1"
+          }
+        },
+        "oa:hasSelector": [
+          {
+            "@type": "oa:TextQuoteSelector",
+            "oa:exact": "八十歳",
+            "oa:prefix": "者年金の被保険者又は被保険者であった者であって、",
+            "oa:suffix": "以下の政令で定める年齢に満たないものが死亡した場"
+          },
+          {
+            "@type": "oa:TextPositionSelector",
+            "oa:start": 33,
+            "oa:end": 36
+          }
+        ]
+      }
+    },
+    {
+      "@id": "https://driedsandwich.github.io/jp-law-ages/2027-01-01/law/414AC0000000127#a45-p1-n1",
+      "@type": [
+        "ns:AgeCondition",
+        "oa:Annotation"
+      ],
+      "schema:isPartOf": {
+        "@id": "https://driedsandwich.github.io/jp-law-ages/2027-01-01/law/414AC0000000127#legislation"
+      },
+      "schema:identifier": 2250,
+      "schema:position": 1,
+      "ns:article": "45",
+      "ns:paragraph": "1",
+      "ns:inTable": false,
+      "ns:years": 60,
+      "ns:months": 0,
+      "ns:fullAge": false,
+      "ns:relation": {
+        "@id": "https://driedsandwich.github.io/jp-law-ages/ns#lessThan"
+      },
+      "ns:exceptionInSentence": false,
+      "ns:aiWho": "農業者年金の被保険者",
+      "ns:aiFor": "納付下限額を下回る保険料を決定・変更できる要件",
+      "ns:checked": "agreed",
+      "ns:apiElement": "MainProvision-Article_45-Paragraph_1",
+      "ns:sourceAnchor": "Mp-Ch_3-Se_2-Ss_4-At_45-Pr_1",
+      "dcterms:source": {
+        "@id": "https://laws.e-gov.go.jp/law/414AC0000000127/20260401_507AC0000000074#Mp-Ch_3-Se_2-Ss_4-At_45-Pr_1"
+      },
+      "prov:wasDerivedFrom": {
+        "@id": "https://laws.e-gov.go.jp/api/2/law_data/414AC0000000127_20260401_507AC0000000074?elm=MainProvision-Article_45-Paragraph_1"
+      },
+      "schema:duration": {
+        "@value": "P60Y",
+        "@type": "xsd:duration"
+      },
+      "oa:hasTarget": {
+        "@type": "oa:SpecificResource",
+        "oa:hasSource": {
+          "@type": "schema:CreativeWork",
+          "schema:text": {
+            "@value": "農業者年金の被保険者（六十歳未満の者に限る。以下この条において同じ。）であって次の各号のいずれかに該当するものは、農林水産省令で定めるところにより基金に申し出て、その申出をした日の属する月以後の被保険者期間（当該各号に掲げる者に該当しなくなった日の属する月の前月までの期間に限る。）について、前条第四項の規定にかかわらず、納付下限額を下回る額であってその者の保険料に係る負担を軽減するものとして政令で定めるものを、当該被保険者期間の各月の保険料の額として決定し、又は変更することができる。",
+            "@language": "ja"
+          },
+          "dcterms:source": {
+            "@id": "https://laws.e-gov.go.jp/law/414AC0000000127/20260401_507AC0000000074#Mp-Ch_3-Se_2-Ss_4-At_45-Pr_1"
+          }
+        },
+        "oa:hasSelector": [
+          {
+            "@type": "oa:TextQuoteSelector",
+            "oa:exact": "六十歳",
+            "oa:prefix": "農業者年金の被保険者（",
+            "oa:suffix": "未満の者に限る。以下この条において同じ。）であっ"
+          },
+          {
+            "@type": "oa:TextPositionSelector",
+            "oa:start": 11,
+            "oa:end": 14
+          }
+        ]
+      }
+    },
+    {
+      "@id": "https://driedsandwich.github.io/jp-law-ages/2027-01-01/law/414AC0000000127#a45-p3-i1-n1",
+      "@type": [
+        "ns:AgeCondition",
+        "oa:Annotation"
+      ],
+      "schema:isPartOf": {
+        "@id": "https://driedsandwich.github.io/jp-law-ages/2027-01-01/law/414AC0000000127#legislation"
+      },
+      "schema:identifier": 2251,
+      "schema:position": 1,
+      "ns:article": "45",
+      "ns:paragraph": "3",
+      "ns:item": "1",
+      "ns:inTable": false,
+      "ns:years": 60,
+      "ns:months": 0,
+      "ns:fullAge": false,
+      "ns:relation": {
+        "@id": "https://driedsandwich.github.io/jp-law-ages/ns#lessThan"
+      },
+      "ns:exceptionInSentence": false,
+      "ns:aiWho": "その者",
+      "ns:aiFor": "申出をした日の属する月から始まる期間の終期",
+      "ns:checked": "agreed",
+      "ns:apiElement": "MainProvision-Article_45-Paragraph_3-Item_1",
+      "ns:sourceAnchor": "Mp-Ch_3-Se_2-Ss_4-At_45-Pr_3-It_1",
+      "dcterms:source": {
+        "@id": "https://laws.e-gov.go.jp/law/414AC0000000127/20260401_507AC0000000074#Mp-Ch_3-Se_2-Ss_4-At_45-Pr_3-It_1"
+      },
+      "prov:wasDerivedFrom": {
+        "@id": "https://laws.e-gov.go.jp/api/2/law_data/414AC0000000127_20260401_507AC0000000074?elm=MainProvision-Article_45-Paragraph_3-Item_1"
+      },
+      "schema:duration": {
+        "@value": "P60Y",
+        "@type": "xsd:duration"
+      },
+      "oa:hasTarget": {
+        "@type": "oa:SpecificResource",
+        "oa:hasSource": {
+          "@type": "schema:CreativeWork",
+          "schema:text": {
+            "@value": "その者が前二項の規定による申出をした日の属する月から六十歳に達する日の属する月の前月までの期間",
+            "@language": "ja"
+          },
+          "dcterms:source": {
+            "@id": "https://laws.e-gov.go.jp/law/414AC0000000127/20260401_507AC0000000074#Mp-Ch_3-Se_2-Ss_4-At_45-Pr_3-It_1"
+          }
+        },
+        "oa:hasSelector": [
+          {
+            "@type": "oa:TextQuoteSelector",
+            "oa:exact": "六十歳",
+            "oa:prefix": "者が前二項の規定による申出をした日の属する月から",
+            "oa:suffix": "に達する日の属する月の前月までの期間"
+          },
+          {
+            "@type": "oa:TextPositionSelector",
+            "oa:start": 26,
+            "oa:end": 29
+          }
+        ]
+      }
+    }
+  ]
+}

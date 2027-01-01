@@ -1,0 +1,55 @@
+{
+  "metadata": {
+    "reference_date": "2027-01-01",
+    "attribution": "出典：e-Gov 法令検索（https://laws.e-gov.go.jp/）の法令データ、公共データ利用規約（第1.0版）。条文から年齢の条件を取り出して加工したのは、この作品の作者です。",
+    "source_site": "https://laws.e-gov.go.jp/",
+    "data_license": "https://creativecommons.org/licenses/by/4.0/",
+    "data_notice": "データは CC BY 4.0（https://creativecommons.org/licenses/by/4.0/）。",
+    "scope": "法律の本則だけ。附則・別表・政令・省令・「成年」のように歳の字を使わない書き方は入っていない。",
+    "program_license": "https://opensource.org/license/mit",
+    "program_notice": "プログラムは MIT。"
+  },
+  "law": {
+    "law_id": "413AC1000000154",
+    "law": "子どもの読書活動の推進に関する法律",
+    "law_num": "平成十三年法律第百五十四号",
+    "in_force_since": "20011212",
+    "revision": "413AC1000000154_20011212_000000000000000",
+    "count": 1,
+    "url": "https://driedsandwich.github.io/jp-law-ages/2027-01-01/law/413AC1000000154"
+  },
+  "conditions": [
+    {
+      "no": 2230,
+      "law_id": "413AC1000000154",
+      "law": "子どもの読書活動の推進に関する法律",
+      "law_num": "平成十三年法律第百五十四号",
+      "in_force_since": "20011212",
+      "article": "2",
+      "paragraph": "1",
+      "in_table": false,
+      "age": 18,
+      "months": 0,
+      "age_text": "十八歳",
+      "full_age": false,
+      "relation": "atMost",
+      "start": 8,
+      "end": 11,
+      "sentence": "子ども（おおむね十八歳以下の者をいう。以下同じ。）の読書活動は、子どもが、言葉を学び、感性を磨き、表現力を高め、創造力を豊かなものにし、人生をより深く生きる力を身に付けていく上で欠くことのできないものであることにかんがみ、すべての子どもがあらゆる機会とあらゆる場所において自主的に読書活動を行うことができるよう、積極的にそのための環境の整備が推進されなければならない。",
+      "role": "condition",
+      "exception_in_sentence": false,
+      "who": "子ども",
+      "for": "読書活動の環境整備の対象となる子どもの定義",
+      "checked": "agreed",
+      "source": "https://laws.e-gov.go.jp/law/413AC1000000154/20011212_000000000000000#Mp-At_2-Pr_1",
+      "elm": "MainProvision-Article_2-Paragraph_1",
+      "revision": "413AC1000000154_20011212_000000000000000",
+      "anchor": "Mp-At_2-Pr_1",
+      "place_order": 1,
+      "fragment": "a2-p1-n1",
+      "uri": "https://driedsandwich.github.io/jp-law-ages/2027-01-01/law/413AC1000000154#a2-p1-n1",
+      "duration": "P18Y",
+      "api_url": "https://laws.e-gov.go.jp/api/2/law_data/413AC1000000154_20011212_000000000000000?elm=MainProvision-Article_2-Paragraph_1"
+    }
+  ]
+}

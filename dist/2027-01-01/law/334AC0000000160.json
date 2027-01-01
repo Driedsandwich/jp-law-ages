@@ -1,0 +1,59 @@
+{
+  "metadata": {
+    "reference_date": "2027-01-01",
+    "attribution": "出典：e-Gov 法令検索（https://laws.e-gov.go.jp/）の法令データ、公共データ利用規約（第1.0版）。条文から年齢の条件を取り出して加工したのは、この作品の作者です。",
+    "source_site": "https://laws.e-gov.go.jp/",
+    "data_license": "https://creativecommons.org/licenses/by/4.0/",
+    "data_notice": "データは CC BY 4.0（https://creativecommons.org/licenses/by/4.0/）。",
+    "scope": "法律の本則だけ。附則・別表・政令・省令・「成年」のように歳の字を使わない書き方は入っていない。",
+    "program_license": "https://opensource.org/license/mit",
+    "program_notice": "プログラムは MIT。"
+  },
+  "law": {
+    "law_id": "334AC0000000160",
+    "law": "中小企業退職金共済法",
+    "law_num": "昭和三十四年法律第百六十号",
+    "in_force_since": "20261218",
+    "revision": "334AC0000000160_20261218_508AC0000000098",
+    "count": 1,
+    "url": "https://driedsandwich.github.io/jp-law-ages/2027-01-01/law/334AC0000000160"
+  },
+  "conditions": [
+    {
+      "no": 765,
+      "law_id": "334AC0000000160",
+      "law": "中小企業退職金共済法",
+      "law_num": "昭和三十四年法律第百六十号",
+      "in_force_since": "20261218",
+      "article": "12",
+      "paragraph": "1",
+      "item": "2",
+      "in_table": false,
+      "age": 60,
+      "months": 0,
+      "age_text": "六十歳",
+      "full_age": false,
+      "relation": "lessThan",
+      "start": 14,
+      "end": 17,
+      "sentence": "被共済者が退職した日において六十歳未満であるとき。",
+      "role": "condition",
+      "exception_in_sentence": false,
+      "who": "被共済者",
+      "for": "退職金の分割支給ができるか",
+      "checked": "agreed",
+      "source": "https://laws.e-gov.go.jp/law/334AC0000000160/20261218_508AC0000000098#Mp-Ch_2-Se_2-At_12-Pr_1-It_2",
+      "elm": "MainProvision-Article_12-Paragraph_1-Item_2",
+      "revision": "334AC0000000160_20261218_508AC0000000098",
+      "anchor": "Mp-Ch_2-Se_2-At_12-Pr_1-It_2",
+      "read_with_parent": [
+        "for"
+      ],
+      "place_order": 1,
+      "fragment": "a12-p1-i2-n1",
+      "uri": "https://driedsandwich.github.io/jp-law-ages/2027-01-01/law/334AC0000000160#a12-p1-i2-n1",
+      "duration": "P60Y",
+      "api_url": "https://laws.e-gov.go.jp/api/2/law_data/334AC0000000160_20261218_508AC0000000098?elm=MainProvision-Article_12-Paragraph_1-Item_2"
+    }
+  ]
+}

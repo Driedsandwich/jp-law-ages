@@ -1,0 +1,1590 @@
+{
+  "@context": {
+    "schema": "https://schema.org/",
+    "dcterms": "http://purl.org/dc/terms/",
+    "dcat": "http://www.w3.org/ns/dcat#",
+    "prov": "http://www.w3.org/ns/prov#",
+    "oa": "http://www.w3.org/ns/oa#",
+    "skos": "http://www.w3.org/2004/02/skos/core#",
+    "eli": "http://data.europa.eu/eli/ontology#",
+    "rdf": "http://www.w3.org/1999/02/22-rdf-syntax-ns#",
+    "rdfs": "http://www.w3.org/2000/01/rdf-schema#",
+    "xsd": "http://www.w3.org/2001/XMLSchema#",
+    "sh": "http://www.w3.org/ns/shacl#",
+    "ns": "https://driedsandwich.github.io/jp-law-ages/ns#"
+  },
+  "@graph": [
+    {
+      "@id": "https://driedsandwich.github.io/jp-law-ages/2027-01-01/law/129AC0000000089",
+      "@type": "schema:WebPage",
+      "dcterms:source": {
+        "@id": "https://laws.e-gov.go.jp/"
+      },
+      "dcterms:license": {
+        "@id": "https://creativecommons.org/licenses/by/4.0/"
+      },
+      "dcterms:rights": [
+        {
+          "@value": "出典：e-Gov 法令検索（https://laws.e-gov.go.jp/）の法令データ、公共データ利用規約（第1.0版）。条文から年齢の条件を取り出して加工したのは、この作品の作者です。",
+          "@language": "ja"
+        },
+        {
+          "@value": "データは CC BY 4.0（https://creativecommons.org/licenses/by/4.0/）。",
+          "@language": "ja"
+        },
+        {
+          "@value": "プログラムは MIT。",
+          "@language": "ja"
+        }
+      ],
+      "dcterms:description": {
+        "@value": "法律の本則だけ。附則・別表・政令・省令・「成年」のように歳の字を使わない書き方は入っていない。",
+        "@language": "ja"
+      },
+      "schema:name": {
+        "@value": "民法",
+        "@language": "ja"
+      },
+      "schema:mainEntity": {
+        "@id": "https://driedsandwich.github.io/jp-law-ages/2027-01-01/law/129AC0000000089#legislation"
+      }
+    },
+    {
+      "@id": "https://driedsandwich.github.io/jp-law-ages/2027-01-01/law/129AC0000000089#legislation",
+      "@type": "schema:Legislation",
+      "schema:legislationIdentifier": "129AC0000000089",
+      "schema:url": {
+        "@id": "https://driedsandwich.github.io/jp-law-ages/2027-01-01/law/129AC0000000089"
+      },
+      "schema:name": {
+        "@value": "民法",
+        "@language": "ja"
+      },
+      "schema:identifier": "明治二十九年法律第八十九号",
+      "schema:version": "129AC0000000089_20260624_508AC0000000045",
+      "eli:first_date_entry_in_force": {
+        "@value": "2026-06-24",
+        "@type": "xsd:date"
+      }
+    },
+    {
+      "@id": "https://driedsandwich.github.io/jp-law-ages/2027-01-01/law/129AC0000000089.json",
+      "@type": "dcat:Distribution",
+      "dcterms:source": {
+        "@id": "https://laws.e-gov.go.jp/"
+      },
+      "dcterms:license": {
+        "@id": "https://creativecommons.org/licenses/by/4.0/"
+      },
+      "dcterms:rights": [
+        {
+          "@value": "出典：e-Gov 法令検索（https://laws.e-gov.go.jp/）の法令データ、公共データ利用規約（第1.0版）。条文から年齢の条件を取り出して加工したのは、この作品の作者です。",
+          "@language": "ja"
+        },
+        {
+          "@value": "データは CC BY 4.0（https://creativecommons.org/licenses/by/4.0/）。",
+          "@language": "ja"
+        },
+        {
+          "@value": "プログラムは MIT。",
+          "@language": "ja"
+        }
+      ],
+      "dcterms:description": {
+        "@value": "法律の本則だけ。附則・別表・政令・省令・「成年」のように歳の字を使わない書き方は入っていない。",
+        "@language": "ja"
+      },
+      "dcterms:title": {
+        "@value": "JSON",
+        "@language": "ja"
+      },
+      "dcat:downloadURL": {
+        "@id": "https://driedsandwich.github.io/jp-law-ages/2027-01-01/law/129AC0000000089.json"
+      },
+      "dcat:mediaType": {
+        "@id": "https://www.iana.org/assignments/media-types/application/json"
+      }
+    },
+    {
+      "@id": "https://driedsandwich.github.io/jp-law-ages/2027-01-01/law/129AC0000000089.jsonld",
+      "@type": "dcat:Distribution",
+      "dcterms:source": {
+        "@id": "https://laws.e-gov.go.jp/"
+      },
+      "dcterms:license": {
+        "@id": "https://creativecommons.org/licenses/by/4.0/"
+      },
+      "dcterms:rights": [
+        {
+          "@value": "出典：e-Gov 法令検索（https://laws.e-gov.go.jp/）の法令データ、公共データ利用規約（第1.0版）。条文から年齢の条件を取り出して加工したのは、この作品の作者です。",
+          "@language": "ja"
+        },
+        {
+          "@value": "データは CC BY 4.0（https://creativecommons.org/licenses/by/4.0/）。",
+          "@language": "ja"
+        },
+        {
+          "@value": "プログラムは MIT。",
+          "@language": "ja"
+        }
+      ],
+      "dcterms:description": {
+        "@value": "法律の本則だけ。附則・別表・政令・省令・「成年」のように歳の字を使わない書き方は入っていない。",
+        "@language": "ja"
+      },
+      "dcterms:title": {
+        "@value": "JSON-LD",
+        "@language": "ja"
+      },
+      "dcat:downloadURL": {
+        "@id": "https://driedsandwich.github.io/jp-law-ages/2027-01-01/law/129AC0000000089.jsonld"
+      },
+      "dcat:mediaType": {
+        "@id": "https://www.iana.org/assignments/media-types/application/ld+json"
+      }
+    },
+    {
+      "@id": "https://driedsandwich.github.io/jp-law-ages/2027-01-01/law/129AC0000000089.ttl",
+      "@type": "dcat:Distribution",
+      "dcterms:source": {
+        "@id": "https://laws.e-gov.go.jp/"
+      },
+      "dcterms:license": {
+        "@id": "https://creativecommons.org/licenses/by/4.0/"
+      },
+      "dcterms:rights": [
+        {
+          "@value": "出典：e-Gov 法令検索（https://laws.e-gov.go.jp/）の法令データ、公共データ利用規約（第1.0版）。条文から年齢の条件を取り出して加工したのは、この作品の作者です。",
+          "@language": "ja"
+        },
+        {
+          "@value": "データは CC BY 4.0（https://creativecommons.org/licenses/by/4.0/）。",
+          "@language": "ja"
+        },
+        {
+          "@value": "プログラムは MIT。",
+          "@language": "ja"
+        }
+      ],
+      "dcterms:description": {
+        "@value": "法律の本則だけ。附則・別表・政令・省令・「成年」のように歳の字を使わない書き方は入っていない。",
+        "@language": "ja"
+      },
+      "dcterms:title": {
+        "@value": "Turtle",
+        "@language": "ja"
+      },
+      "dcat:downloadURL": {
+        "@id": "https://driedsandwich.github.io/jp-law-ages/2027-01-01/law/129AC0000000089.ttl"
+      },
+      "dcat:mediaType": {
+        "@id": "https://www.iana.org/assignments/media-types/text/turtle"
+      }
+    },
+    {
+      "@id": "https://driedsandwich.github.io/jp-law-ages/ns#relations",
+      "@type": "skos:ConceptScheme",
+      "skos:prefLabel": {
+        "@value": "比べ方",
+        "@language": "ja"
+      },
+      "skos:definition": {
+        "@value": "比べ方は条文の文言の型による分類です。誕生日の前日に年齢に達するかなど、法的な当てはめはしていません。",
+        "@language": "ja"
+      }
+    },
+    {
+      "@id": "https://driedsandwich.github.io/jp-law-ages/ns#lessThan",
+      "@type": "skos:Concept",
+      "skos:prefLabel": {
+        "@value": "未満・満たない",
+        "@language": "ja"
+      },
+      "skos:notation": "lessThan",
+      "skos:inScheme": {
+        "@id": "https://driedsandwich.github.io/jp-law-ages/ns#relations"
+      }
+    },
+    {
+      "@id": "https://driedsandwich.github.io/jp-law-ages/ns#atLeast",
+      "@type": "skos:Concept",
+      "skos:prefLabel": {
+        "@value": "以上",
+        "@language": "ja"
+      },
+      "skos:notation": "atLeast",
+      "skos:inScheme": {
+        "@id": "https://driedsandwich.github.io/jp-law-ages/ns#relations"
+      }
+    },
+    {
+      "@id": "https://driedsandwich.github.io/jp-law-ages/ns#reached",
+      "@type": "skos:Concept",
+      "skos:prefLabel": {
+        "@value": "達した・達するまで",
+        "@language": "ja"
+      },
+      "skos:notation": "reached",
+      "skos:inScheme": {
+        "@id": "https://driedsandwich.github.io/jp-law-ages/ns#relations"
+      }
+    },
+    {
+      "@id": "https://driedsandwich.github.io/jp-law-ages/ns#fiscalYearEndAfterReaching",
+      "@type": "skos:Concept",
+      "skos:prefLabel": {
+        "@value": "達した日より後の最初の三月三十一日まで",
+        "@language": "ja"
+      },
+      "skos:notation": "fiscalYearEndAfterReaching",
+      "skos:inScheme": {
+        "@id": "https://driedsandwich.github.io/jp-law-ages/ns#relations"
+      }
+    },
+    {
+      "@id": "https://driedsandwich.github.io/jp-law-ages/ns#turning",
+      "@type": "skos:Concept",
+      "skos:prefLabel": {
+        "@value": "その年のうちに達する",
+        "@language": "ja"
+      },
+      "skos:notation": "turning",
+      "skos:inScheme": {
+        "@id": "https://driedsandwich.github.io/jp-law-ages/ns#relations"
+      }
+    },
+    {
+      "@id": "https://driedsandwich.github.io/jp-law-ages/ns#atMost",
+      "@type": "skos:Concept",
+      "skos:prefLabel": {
+        "@value": "以下",
+        "@language": "ja"
+      },
+      "skos:notation": "atMost",
+      "skos:inScheme": {
+        "@id": "https://driedsandwich.github.io/jp-law-ages/ns#relations"
+      }
+    },
+    {
+      "@id": "https://driedsandwich.github.io/jp-law-ages/ns#exact",
+      "@type": "skos:Concept",
+      "skos:prefLabel": {
+        "@value": "ちょうど",
+        "@language": "ja"
+      },
+      "skos:notation": "exact",
+      "skos:inScheme": {
+        "@id": "https://driedsandwich.github.io/jp-law-ages/ns#relations"
+      }
+    },
+    {
+      "@id": "https://driedsandwich.github.io/jp-law-ages/ns#moreThan",
+      "@type": "skos:Concept",
+      "skos:prefLabel": {
+        "@value": "超える",
+        "@language": "ja"
+      },
+      "skos:notation": "moreThan",
+      "skos:inScheme": {
+        "@id": "https://driedsandwich.github.io/jp-law-ages/ns#relations"
+      }
+    },
+    {
+      "@id": "https://driedsandwich.github.io/jp-law-ages/ns#upTo",
+      "@type": "skos:Concept",
+      "skos:prefLabel": {
+        "@value": "まで",
+        "@language": "ja"
+      },
+      "skos:notation": "upTo",
+      "skos:inScheme": {
+        "@id": "https://driedsandwich.github.io/jp-law-ages/ns#relations"
+      }
+    },
+    {
+      "@id": "https://driedsandwich.github.io/jp-law-ages/ns#unclassified",
+      "@type": "skos:Concept",
+      "skos:prefLabel": {
+        "@value": "決められない",
+        "@language": "ja"
+      },
+      "skos:notation": "unclassified",
+      "skos:inScheme": {
+        "@id": "https://driedsandwich.github.io/jp-law-ages/ns#relations"
+      }
+    },
+    {
+      "@id": "https://driedsandwich.github.io/jp-law-ages/2027-01-01/law/129AC0000000089#a4-p1-n1",
+      "@type": [
+        "ns:AgeCondition",
+        "oa:Annotation"
+      ],
+      "schema:isPartOf": {
+        "@id": "https://driedsandwich.github.io/jp-law-ages/2027-01-01/law/129AC0000000089#legislation"
+      },
+      "schema:identifier": 1,
+      "schema:position": 1,
+      "ns:article": "4",
+      "ns:paragraph": "1",
+      "ns:inTable": false,
+      "ns:years": 18,
+      "ns:months": 0,
+      "ns:fullAge": false,
+      "ns:relation": {
+        "@id": "https://driedsandwich.github.io/jp-law-ages/ns#atLeast"
+      },
+      "ns:exceptionInSentence": false,
+      "ns:aiFor": "成年とする",
+      "ns:checked": "decided",
+      "ns:apiElement": "MainProvision-Article_4-Paragraph_1",
+      "ns:sourceAnchor": "Mp-Pa_1-Ch_2-Se_3-At_4-Pr_1",
+      "ns:readWithParent": {
+        "@list": []
+      },
+      "dcterms:source": {
+        "@id": "https://laws.e-gov.go.jp/law/129AC0000000089/20260624_508AC0000000045#Mp-Pa_1-Ch_2-Se_3-At_4-Pr_1"
+      },
+      "prov:wasDerivedFrom": {
+        "@id": "https://laws.e-gov.go.jp/api/2/law_data/129AC0000000089_20260624_508AC0000000045?elm=MainProvision-Article_4-Paragraph_1"
+      },
+      "skos:editorialNote": {
+        "@value": "「十八歳をもつて成年とする」＝その年齢から",
+        "@language": "ja"
+      },
+      "schema:duration": {
+        "@value": "P18Y",
+        "@type": "xsd:duration"
+      },
+      "oa:hasTarget": {
+        "@type": "oa:SpecificResource",
+        "oa:hasSource": {
+          "@type": "schema:CreativeWork",
+          "schema:text": {
+            "@value": "年齢十八歳をもって、成年とする。",
+            "@language": "ja"
+          },
+          "dcterms:source": {
+            "@id": "https://laws.e-gov.go.jp/law/129AC0000000089/20260624_508AC0000000045#Mp-Pa_1-Ch_2-Se_3-At_4-Pr_1"
+          }
+        },
+        "oa:hasSelector": [
+          {
+            "@type": "oa:TextQuoteSelector",
+            "oa:exact": "十八歳",
+            "oa:prefix": "年齢",
+            "oa:suffix": "をもって、成年とする。"
+          },
+          {
+            "@type": "oa:TextPositionSelector",
+            "oa:start": 2,
+            "oa:end": 5
+          }
+        ]
+      }
+    },
+    {
+      "@id": "https://driedsandwich.github.io/jp-law-ages/2027-01-01/law/129AC0000000089#a731-p1-n1",
+      "@type": [
+        "ns:AgeCondition",
+        "oa:Annotation"
+      ],
+      "schema:isPartOf": {
+        "@id": "https://driedsandwich.github.io/jp-law-ages/2027-01-01/law/129AC0000000089#legislation"
+      },
+      "schema:identifier": 2,
+      "schema:position": 1,
+      "ns:article": "731",
+      "ns:paragraph": "1",
+      "ns:inTable": false,
+      "ns:years": 18,
+      "ns:months": 0,
+      "ns:fullAge": false,
+      "ns:relation": {
+        "@id": "https://driedsandwich.github.io/jp-law-ages/ns#lessThan"
+      },
+      "ns:exceptionInSentence": false,
+      "ns:aiFor": "婚姻をすることができない",
+      "ns:checked": "decided",
+      "ns:apiElement": "MainProvision-Article_731-Paragraph_1",
+      "ns:sourceAnchor": "Mp-Pa_4-Ch_2-Se_1-Ss_1-At_731-Pr_1",
+      "ns:readWithParent": {
+        "@list": []
+      },
+      "dcterms:source": {
+        "@id": "https://laws.e-gov.go.jp/law/129AC0000000089/20260624_508AC0000000045#Mp-Pa_4-Ch_2-Se_1-Ss_1-At_731-Pr_1"
+      },
+      "prov:wasDerivedFrom": {
+        "@id": "https://laws.e-gov.go.jp/api/2/law_data/129AC0000000089_20260624_508AC0000000045?elm=MainProvision-Article_731-Paragraph_1"
+      },
+      "skos:editorialNote": {
+        "@value": "「十八歳にならなければ…できない」＝その年齢に満たない者に働く",
+        "@language": "ja"
+      },
+      "schema:duration": {
+        "@value": "P18Y",
+        "@type": "xsd:duration"
+      },
+      "oa:hasTarget": {
+        "@type": "oa:SpecificResource",
+        "oa:hasSource": {
+          "@type": "schema:CreativeWork",
+          "schema:text": {
+            "@value": "婚姻は、十八歳にならなければ、することができない。",
+            "@language": "ja"
+          },
+          "dcterms:source": {
+            "@id": "https://laws.e-gov.go.jp/law/129AC0000000089/20260624_508AC0000000045#Mp-Pa_4-Ch_2-Se_1-Ss_1-At_731-Pr_1"
+          }
+        },
+        "oa:hasSelector": [
+          {
+            "@type": "oa:TextQuoteSelector",
+            "oa:exact": "十八歳",
+            "oa:prefix": "婚姻は、",
+            "oa:suffix": "にならなければ、することができない。"
+          },
+          {
+            "@type": "oa:TextPositionSelector",
+            "oa:start": 4,
+            "oa:end": 7
+          }
+        ]
+      }
+    },
+    {
+      "@id": "https://driedsandwich.github.io/jp-law-ages/2027-01-01/law/129AC0000000089#a778_2-p2-n1",
+      "@type": [
+        "ns:AgeCondition",
+        "oa:Annotation"
+      ],
+      "schema:isPartOf": {
+        "@id": "https://driedsandwich.github.io/jp-law-ages/2027-01-01/law/129AC0000000089#legislation"
+      },
+      "schema:identifier": 3,
+      "schema:position": 1,
+      "ns:article": "778_2",
+      "ns:paragraph": "2",
+      "ns:inTable": false,
+      "ns:years": 21,
+      "ns:months": 0,
+      "ns:fullAge": false,
+      "ns:relation": {
+        "@id": "https://driedsandwich.github.io/jp-law-ages/ns#lessThan"
+      },
+      "ns:exceptionInSentence": false,
+      "ns:aiWho": "子",
+      "ns:aiFor": "嫡出否認の訴えを提起することができる",
+      "ns:checked": "agreed",
+      "ns:apiElement": "MainProvision-Article_778_2-Paragraph_2",
+      "ns:sourceAnchor": "Mp-Pa_4-Ch_3-Se_1-At_778_2-Pr_2",
+      "dcterms:source": {
+        "@id": "https://laws.e-gov.go.jp/law/129AC0000000089/20260624_508AC0000000045#Mp-Pa_4-Ch_3-Se_1-At_778_2-Pr_2"
+      },
+      "prov:wasDerivedFrom": {
+        "@id": "https://laws.e-gov.go.jp/api/2/law_data/129AC0000000089_20260624_508AC0000000045?elm=MainProvision-Article_778_2-Paragraph_2"
+      },
+      "schema:duration": {
+        "@value": "P21Y",
+        "@type": "xsd:duration"
+      },
+      "oa:hasTarget": {
+        "@type": "oa:SpecificResource",
+        "oa:hasSource": {
+          "@type": "schema:CreativeWork",
+          "schema:text": {
+            "@value": "子は、その父と継続して同居した期間（当該期間が二以上あるときは、そのうち最も長い期間）が三年を下回るときは、第七百七十七条（第二号に係る部分に限る。）及び前条（第二号に係る部分に限る。）の規定にかかわらず、二十一歳に達するまでの間、嫡出否認の訴えを提起することができる。",
+            "@language": "ja"
+          },
+          "dcterms:source": {
+            "@id": "https://laws.e-gov.go.jp/law/129AC0000000089/20260624_508AC0000000045#Mp-Pa_4-Ch_3-Se_1-At_778_2-Pr_2"
+          }
+        },
+        "oa:hasSelector": [
+          {
+            "@type": "oa:TextQuoteSelector",
+            "oa:exact": "二十一歳",
+            "oa:prefix": "（第二号に係る部分に限る。）の規定にかかわらず、",
+            "oa:suffix": "に達するまでの間、嫡出否認の訴えを提起することが"
+          },
+          {
+            "@type": "oa:TextPositionSelector",
+            "oa:start": 103,
+            "oa:end": 107
+          }
+        ]
+      }
+    },
+    {
+      "@id": "https://driedsandwich.github.io/jp-law-ages/2027-01-01/law/129AC0000000089#a786-p2-n1",
+      "@type": [
+        "ns:AgeCondition",
+        "oa:Annotation"
+      ],
+      "schema:isPartOf": {
+        "@id": "https://driedsandwich.github.io/jp-law-ages/2027-01-01/law/129AC0000000089#legislation"
+      },
+      "schema:identifier": 4,
+      "schema:position": 1,
+      "ns:article": "786",
+      "ns:paragraph": "2",
+      "ns:inTable": false,
+      "ns:years": 21,
+      "ns:months": 0,
+      "ns:fullAge": false,
+      "ns:relation": {
+        "@id": "https://driedsandwich.github.io/jp-law-ages/ns#lessThan"
+      },
+      "ns:exceptionInSentence": false,
+      "ns:aiWho": "子",
+      "ns:aiFor": "認知の無効の訴えを提起することができる",
+      "ns:checked": "agreed",
+      "ns:apiElement": "MainProvision-Article_786-Paragraph_2",
+      "ns:sourceAnchor": "Mp-Pa_4-Ch_3-Se_1-At_786-Pr_2",
+      "dcterms:source": {
+        "@id": "https://laws.e-gov.go.jp/law/129AC0000000089/20260624_508AC0000000045#Mp-Pa_4-Ch_3-Se_1-At_786-Pr_2"
+      },
+      "prov:wasDerivedFrom": {
+        "@id": "https://laws.e-gov.go.jp/api/2/law_data/129AC0000000089_20260624_508AC0000000045?elm=MainProvision-Article_786-Paragraph_2"
+      },
+      "schema:duration": {
+        "@value": "P21Y",
+        "@type": "xsd:duration"
+      },
+      "oa:hasTarget": {
+        "@type": "oa:SpecificResource",
+        "oa:hasSource": {
+          "@type": "schema:CreativeWork",
+          "schema:text": {
+            "@value": "子は、その子を認知した者と認知後に継続して同居した期間（当該期間が二以上あるときは、そのうち最も長い期間）が三年を下回るときは、前項（第一号に係る部分に限る。）の規定にかかわらず、二十一歳に達するまでの間、認知の無効の訴えを提起することができる。",
+            "@language": "ja"
+          },
+          "dcterms:source": {
+            "@id": "https://laws.e-gov.go.jp/law/129AC0000000089/20260624_508AC0000000045#Mp-Pa_4-Ch_3-Se_1-At_786-Pr_2"
+          }
+        },
+        "oa:hasSelector": [
+          {
+            "@type": "oa:TextQuoteSelector",
+            "oa:exact": "二十一歳",
+            "oa:prefix": "（第一号に係る部分に限る。）の規定にかかわらず、",
+            "oa:suffix": "に達するまでの間、認知の無効の訴えを提起すること"
+          },
+          {
+            "@type": "oa:TextPositionSelector",
+            "oa:start": 90,
+            "oa:end": 94
+          }
+        ]
+      }
+    },
+    {
+      "@id": "https://driedsandwich.github.io/jp-law-ages/2027-01-01/law/129AC0000000089#a791-p3-n1",
+      "@type": [
+        "ns:AgeCondition",
+        "oa:Annotation"
+      ],
+      "schema:isPartOf": {
+        "@id": "https://driedsandwich.github.io/jp-law-ages/2027-01-01/law/129AC0000000089#legislation"
+      },
+      "schema:identifier": 5,
+      "schema:position": 1,
+      "ns:article": "791",
+      "ns:paragraph": "3",
+      "ns:inTable": false,
+      "ns:years": 15,
+      "ns:months": 0,
+      "ns:fullAge": false,
+      "ns:relation": {
+        "@id": "https://driedsandwich.github.io/jp-law-ages/ns#lessThan"
+      },
+      "ns:exceptionInSentence": false,
+      "ns:aiWho": "子",
+      "ns:aiFor": "法定代理人が前二項の行為を代行できる",
+      "ns:checked": "agreed",
+      "ns:apiElement": "MainProvision-Article_791-Paragraph_3",
+      "ns:sourceAnchor": "Mp-Pa_4-Ch_3-Se_1-At_791-Pr_3",
+      "dcterms:source": {
+        "@id": "https://laws.e-gov.go.jp/law/129AC0000000089/20260624_508AC0000000045#Mp-Pa_4-Ch_3-Se_1-At_791-Pr_3"
+      },
+      "prov:wasDerivedFrom": {
+        "@id": "https://laws.e-gov.go.jp/api/2/law_data/129AC0000000089_20260624_508AC0000000045?elm=MainProvision-Article_791-Paragraph_3"
+      },
+      "schema:duration": {
+        "@value": "P15Y",
+        "@type": "xsd:duration"
+      },
+      "oa:hasTarget": {
+        "@type": "oa:SpecificResource",
+        "oa:hasSource": {
+          "@type": "schema:CreativeWork",
+          "schema:text": {
+            "@value": "子が十五歳未満であるときは、その法定代理人が、これに代わって、前二項の行為をすることができる。",
+            "@language": "ja"
+          },
+          "dcterms:source": {
+            "@id": "https://laws.e-gov.go.jp/law/129AC0000000089/20260624_508AC0000000045#Mp-Pa_4-Ch_3-Se_1-At_791-Pr_3"
+          }
+        },
+        "oa:hasSelector": [
+          {
+            "@type": "oa:TextQuoteSelector",
+            "oa:exact": "十五歳",
+            "oa:prefix": "子が",
+            "oa:suffix": "未満であるときは、その法定代理人が、これに代わっ"
+          },
+          {
+            "@type": "oa:TextPositionSelector",
+            "oa:start": 2,
+            "oa:end": 5
+          }
+        ]
+      }
+    },
+    {
+      "@id": "https://driedsandwich.github.io/jp-law-ages/2027-01-01/law/129AC0000000089#a792-p1-n1",
+      "@type": [
+        "ns:AgeCondition",
+        "oa:Annotation"
+      ],
+      "schema:isPartOf": {
+        "@id": "https://driedsandwich.github.io/jp-law-ages/2027-01-01/law/129AC0000000089#legislation"
+      },
+      "schema:identifier": 6,
+      "schema:position": 1,
+      "ns:article": "792",
+      "ns:paragraph": "1",
+      "ns:inTable": false,
+      "ns:years": 20,
+      "ns:months": 0,
+      "ns:fullAge": false,
+      "ns:relation": {
+        "@id": "https://driedsandwich.github.io/jp-law-ages/ns#atLeast"
+      },
+      "ns:exceptionInSentence": false,
+      "ns:aiWho": "者",
+      "ns:aiFor": "養子をすることができる",
+      "ns:checked": "agreed",
+      "ns:apiElement": "MainProvision-Article_792-Paragraph_1",
+      "ns:sourceAnchor": "Mp-Pa_4-Ch_3-Se_2-Ss_1-At_792-Pr_1",
+      "dcterms:source": {
+        "@id": "https://laws.e-gov.go.jp/law/129AC0000000089/20260624_508AC0000000045#Mp-Pa_4-Ch_3-Se_2-Ss_1-At_792-Pr_1"
+      },
+      "prov:wasDerivedFrom": {
+        "@id": "https://laws.e-gov.go.jp/api/2/law_data/129AC0000000089_20260624_508AC0000000045?elm=MainProvision-Article_792-Paragraph_1"
+      },
+      "schema:duration": {
+        "@value": "P20Y",
+        "@type": "xsd:duration"
+      },
+      "oa:hasTarget": {
+        "@type": "oa:SpecificResource",
+        "oa:hasSource": {
+          "@type": "schema:CreativeWork",
+          "schema:text": {
+            "@value": "二十歳に達した者は、養子をすることができる。",
+            "@language": "ja"
+          },
+          "dcterms:source": {
+            "@id": "https://laws.e-gov.go.jp/law/129AC0000000089/20260624_508AC0000000045#Mp-Pa_4-Ch_3-Se_2-Ss_1-At_792-Pr_1"
+          }
+        },
+        "oa:hasSelector": [
+          {
+            "@type": "oa:TextQuoteSelector",
+            "oa:exact": "二十歳",
+            "oa:suffix": "に達した者は、養子をすることができる。"
+          },
+          {
+            "@type": "oa:TextPositionSelector",
+            "oa:start": 0,
+            "oa:end": 3
+          }
+        ]
+      }
+    },
+    {
+      "@id": "https://driedsandwich.github.io/jp-law-ages/2027-01-01/law/129AC0000000089#a797-p1-n1",
+      "@type": [
+        "ns:AgeCondition",
+        "oa:Annotation"
+      ],
+      "schema:isPartOf": {
+        "@id": "https://driedsandwich.github.io/jp-law-ages/2027-01-01/law/129AC0000000089#legislation"
+      },
+      "schema:identifier": 7,
+      "schema:position": 1,
+      "ns:article": "797",
+      "ns:paragraph": "1",
+      "ns:inTable": false,
+      "ns:years": 15,
+      "ns:months": 0,
+      "ns:fullAge": false,
+      "ns:relation": {
+        "@id": "https://driedsandwich.github.io/jp-law-ages/ns#lessThan"
+      },
+      "ns:exceptionInSentence": false,
+      "ns:aiWho": "養子となる者",
+      "ns:aiFor": "法定代理人が代わって縁組を承諾できる",
+      "ns:checked": "agreed",
+      "ns:apiElement": "MainProvision-Article_797-Paragraph_1",
+      "ns:sourceAnchor": "Mp-Pa_4-Ch_3-Se_2-Ss_1-At_797-Pr_1",
+      "dcterms:source": {
+        "@id": "https://laws.e-gov.go.jp/law/129AC0000000089/20260624_508AC0000000045#Mp-Pa_4-Ch_3-Se_2-Ss_1-At_797-Pr_1"
+      },
+      "prov:wasDerivedFrom": {
+        "@id": "https://laws.e-gov.go.jp/api/2/law_data/129AC0000000089_20260624_508AC0000000045?elm=MainProvision-Article_797-Paragraph_1"
+      },
+      "schema:duration": {
+        "@value": "P15Y",
+        "@type": "xsd:duration"
+      },
+      "oa:hasTarget": {
+        "@type": "oa:SpecificResource",
+        "oa:hasSource": {
+          "@type": "schema:CreativeWork",
+          "schema:text": {
+            "@value": "養子となる者が十五歳未満であるときは、その法定代理人が、これに代わって、縁組の承諾をすることができる。",
+            "@language": "ja"
+          },
+          "dcterms:source": {
+            "@id": "https://laws.e-gov.go.jp/law/129AC0000000089/20260624_508AC0000000045#Mp-Pa_4-Ch_3-Se_2-Ss_1-At_797-Pr_1"
+          }
+        },
+        "oa:hasSelector": [
+          {
+            "@type": "oa:TextQuoteSelector",
+            "oa:exact": "十五歳",
+            "oa:prefix": "養子となる者が",
+            "oa:suffix": "未満であるときは、その法定代理人が、これに代わっ"
+          },
+          {
+            "@type": "oa:TextPositionSelector",
+            "oa:start": 7,
+            "oa:end": 10
+          }
+        ]
+      }
+    },
+    {
+      "@id": "https://driedsandwich.github.io/jp-law-ages/2027-01-01/law/129AC0000000089#a804-p1-n1",
+      "@type": [
+        "ns:AgeCondition",
+        "oa:Annotation"
+      ],
+      "schema:isPartOf": {
+        "@id": "https://driedsandwich.github.io/jp-law-ages/2027-01-01/law/129AC0000000089#legislation"
+      },
+      "schema:identifier": 8,
+      "schema:position": 1,
+      "ns:article": "804",
+      "ns:paragraph": "1",
+      "ns:inTable": false,
+      "ns:years": 20,
+      "ns:months": 0,
+      "ns:fullAge": false,
+      "ns:relation": {
+        "@id": "https://driedsandwich.github.io/jp-law-ages/ns#reached"
+      },
+      "ns:exceptionInSentence": true,
+      "ns:aiWho": "養親",
+      "ns:aiFor": "到達後六箇月を経過すればこの限りでない",
+      "ns:checked": "agreed",
+      "ns:apiElement": "MainProvision-Article_804-Paragraph_1",
+      "ns:sourceAnchor": "Mp-Pa_4-Ch_3-Se_2-Ss_2-At_804-Pr_1",
+      "dcterms:source": {
+        "@id": "https://laws.e-gov.go.jp/law/129AC0000000089/20260624_508AC0000000045#Mp-Pa_4-Ch_3-Se_2-Ss_2-At_804-Pr_1"
+      },
+      "prov:wasDerivedFrom": {
+        "@id": "https://laws.e-gov.go.jp/api/2/law_data/129AC0000000089_20260624_508AC0000000045?elm=MainProvision-Article_804-Paragraph_1"
+      },
+      "schema:duration": {
+        "@value": "P20Y",
+        "@type": "xsd:duration"
+      },
+      "oa:hasTarget": {
+        "@type": "oa:SpecificResource",
+        "oa:hasSource": {
+          "@type": "schema:CreativeWork",
+          "schema:text": {
+            "@value": "ただし、養親が、二十歳に達した後六箇月を経過し、又は追認をしたときは、この限りでない。",
+            "@language": "ja"
+          },
+          "dcterms:source": {
+            "@id": "https://laws.e-gov.go.jp/law/129AC0000000089/20260624_508AC0000000045#Mp-Pa_4-Ch_3-Se_2-Ss_2-At_804-Pr_1"
+          }
+        },
+        "oa:hasSelector": [
+          {
+            "@type": "oa:TextQuoteSelector",
+            "oa:exact": "二十歳",
+            "oa:prefix": "ただし、養親が、",
+            "oa:suffix": "に達した後六箇月を経過し、又は追認をしたときは、"
+          },
+          {
+            "@type": "oa:TextPositionSelector",
+            "oa:start": 8,
+            "oa:end": 11
+          }
+        ]
+      }
+    },
+    {
+      "@id": "https://driedsandwich.github.io/jp-law-ages/2027-01-01/law/129AC0000000089#a806_3-p1-n1",
+      "@type": [
+        "ns:AgeCondition",
+        "oa:Annotation"
+      ],
+      "schema:isPartOf": {
+        "@id": "https://driedsandwich.github.io/jp-law-ages/2027-01-01/law/129AC0000000089#legislation"
+      },
+      "schema:identifier": 9,
+      "schema:position": 1,
+      "ns:article": "806_3",
+      "ns:paragraph": "1",
+      "ns:inTable": false,
+      "ns:years": 15,
+      "ns:months": 0,
+      "ns:fullAge": false,
+      "ns:relation": {
+        "@id": "https://driedsandwich.github.io/jp-law-ages/ns#reached"
+      },
+      "ns:exceptionInSentence": true,
+      "ns:aiWho": "養子",
+      "ns:aiFor": "到達後六箇月を経過すればこの限りでない",
+      "ns:checked": "agreed",
+      "ns:apiElement": "MainProvision-Article_806_3-Paragraph_1",
+      "ns:sourceAnchor": "Mp-Pa_4-Ch_3-Se_2-Ss_2-At_806_3-Pr_1",
+      "dcterms:source": {
+        "@id": "https://laws.e-gov.go.jp/law/129AC0000000089/20260624_508AC0000000045#Mp-Pa_4-Ch_3-Se_2-Ss_2-At_806_3-Pr_1"
+      },
+      "prov:wasDerivedFrom": {
+        "@id": "https://laws.e-gov.go.jp/api/2/law_data/129AC0000000089_20260624_508AC0000000045?elm=MainProvision-Article_806_3-Paragraph_1"
+      },
+      "schema:duration": {
+        "@value": "P15Y",
+        "@type": "xsd:duration"
+      },
+      "oa:hasTarget": {
+        "@type": "oa:SpecificResource",
+        "oa:hasSource": {
+          "@type": "schema:CreativeWork",
+          "schema:text": {
+            "@value": "ただし、その者が追認をしたとき、又は養子が十五歳に達した後六箇月を経過し、若しくは追認をしたときは、この限りでない。",
+            "@language": "ja"
+          },
+          "dcterms:source": {
+            "@id": "https://laws.e-gov.go.jp/law/129AC0000000089/20260624_508AC0000000045#Mp-Pa_4-Ch_3-Se_2-Ss_2-At_806_3-Pr_1"
+          }
+        },
+        "oa:hasSelector": [
+          {
+            "@type": "oa:TextQuoteSelector",
+            "oa:exact": "十五歳",
+            "oa:prefix": "ただし、その者が追認をしたとき、又は養子が",
+            "oa:suffix": "に達した後六箇月を経過し、若しくは追認をしたとき"
+          },
+          {
+            "@type": "oa:TextPositionSelector",
+            "oa:start": 21,
+            "oa:end": 24
+          }
+        ]
+      }
+    },
+    {
+      "@id": "https://driedsandwich.github.io/jp-law-ages/2027-01-01/law/129AC0000000089#a811-p2-n1",
+      "@type": [
+        "ns:AgeCondition",
+        "oa:Annotation"
+      ],
+      "schema:isPartOf": {
+        "@id": "https://driedsandwich.github.io/jp-law-ages/2027-01-01/law/129AC0000000089#legislation"
+      },
+      "schema:identifier": 10,
+      "schema:position": 1,
+      "ns:article": "811",
+      "ns:paragraph": "2",
+      "ns:inTable": false,
+      "ns:years": 15,
+      "ns:months": 0,
+      "ns:fullAge": false,
+      "ns:relation": {
+        "@id": "https://driedsandwich.github.io/jp-law-ages/ns#lessThan"
+      },
+      "ns:exceptionInSentence": false,
+      "ns:aiWho": "養子",
+      "ns:aiFor": "養親と離縁後の法定代理人となるべき者が協議で離縁する",
+      "ns:checked": "agreed",
+      "ns:apiElement": "MainProvision-Article_811-Paragraph_2",
+      "ns:sourceAnchor": "Mp-Pa_4-Ch_3-Se_2-Ss_4-At_811-Pr_2",
+      "dcterms:source": {
+        "@id": "https://laws.e-gov.go.jp/law/129AC0000000089/20260624_508AC0000000045#Mp-Pa_4-Ch_3-Se_2-Ss_4-At_811-Pr_2"
+      },
+      "prov:wasDerivedFrom": {
+        "@id": "https://laws.e-gov.go.jp/api/2/law_data/129AC0000000089_20260624_508AC0000000045?elm=MainProvision-Article_811-Paragraph_2"
+      },
+      "schema:duration": {
+        "@value": "P15Y",
+        "@type": "xsd:duration"
+      },
+      "oa:hasTarget": {
+        "@type": "oa:SpecificResource",
+        "oa:hasSource": {
+          "@type": "schema:CreativeWork",
+          "schema:text": {
+            "@value": "養子が十五歳未満であるときは、その離縁は、養親と養子の離縁後にその法定代理人となるべき者との協議でこれをする。",
+            "@language": "ja"
+          },
+          "dcterms:source": {
+            "@id": "https://laws.e-gov.go.jp/law/129AC0000000089/20260624_508AC0000000045#Mp-Pa_4-Ch_3-Se_2-Ss_4-At_811-Pr_2"
+          }
+        },
+        "oa:hasSelector": [
+          {
+            "@type": "oa:TextQuoteSelector",
+            "oa:exact": "十五歳",
+            "oa:prefix": "養子が",
+            "oa:suffix": "未満であるときは、その離縁は、養親と養子の離縁後"
+          },
+          {
+            "@type": "oa:TextPositionSelector",
+            "oa:start": 3,
+            "oa:end": 6
+          }
+        ]
+      }
+    },
+    {
+      "@id": "https://driedsandwich.github.io/jp-law-ages/2027-01-01/law/129AC0000000089#a815-p1-n1",
+      "@type": [
+        "ns:AgeCondition",
+        "oa:Annotation"
+      ],
+      "schema:isPartOf": {
+        "@id": "https://driedsandwich.github.io/jp-law-ages/2027-01-01/law/129AC0000000089#legislation"
+      },
+      "schema:identifier": 11,
+      "schema:position": 1,
+      "ns:article": "815",
+      "ns:paragraph": "1",
+      "ns:inTable": false,
+      "ns:years": 15,
+      "ns:months": 0,
+      "ns:fullAge": false,
+      "ns:relation": {
+        "@id": "https://driedsandwich.github.io/jp-law-ages/ns#lessThan"
+      },
+      "ns:exceptionInSentence": false,
+      "ns:aiWho": "養子",
+      "ns:aiFor": "離縁の協議ができる者から又はその者に対し提訴できる",
+      "ns:checked": "agreed",
+      "ns:apiElement": "MainProvision-Article_815-Paragraph_1",
+      "ns:sourceAnchor": "Mp-Pa_4-Ch_3-Se_2-Ss_4-At_815-Pr_1",
+      "dcterms:source": {
+        "@id": "https://laws.e-gov.go.jp/law/129AC0000000089/20260624_508AC0000000045#Mp-Pa_4-Ch_3-Se_2-Ss_4-At_815-Pr_1"
+      },
+      "prov:wasDerivedFrom": {
+        "@id": "https://laws.e-gov.go.jp/api/2/law_data/129AC0000000089_20260624_508AC0000000045?elm=MainProvision-Article_815-Paragraph_1"
+      },
+      "schema:duration": {
+        "@value": "P15Y",
+        "@type": "xsd:duration"
+      },
+      "oa:hasTarget": {
+        "@type": "oa:SpecificResource",
+        "oa:hasSource": {
+          "@type": "schema:CreativeWork",
+          "schema:text": {
+            "@value": "養子が十五歳に達しない間は、第八百十一条の規定により養親と離縁の協議をすることができる者から、又はこれに対して、離縁の訴えを提起することができる。",
+            "@language": "ja"
+          },
+          "dcterms:source": {
+            "@id": "https://laws.e-gov.go.jp/law/129AC0000000089/20260624_508AC0000000045#Mp-Pa_4-Ch_3-Se_2-Ss_4-At_815-Pr_1"
+          }
+        },
+        "oa:hasSelector": [
+          {
+            "@type": "oa:TextQuoteSelector",
+            "oa:exact": "十五歳",
+            "oa:prefix": "養子が",
+            "oa:suffix": "に達しない間は、第八百十一条の規定により養親と離"
+          },
+          {
+            "@type": "oa:TextPositionSelector",
+            "oa:start": 3,
+            "oa:end": 6
+          }
+        ]
+      }
+    },
+    {
+      "@id": "https://driedsandwich.github.io/jp-law-ages/2027-01-01/law/129AC0000000089#a817_4-p1-n1",
+      "@type": [
+        "ns:AgeCondition",
+        "oa:Annotation"
+      ],
+      "schema:isPartOf": {
+        "@id": "https://driedsandwich.github.io/jp-law-ages/2027-01-01/law/129AC0000000089#legislation"
+      },
+      "schema:identifier": 12,
+      "schema:position": 1,
+      "ns:article": "817_4",
+      "ns:paragraph": "1",
+      "ns:inTable": false,
+      "ns:years": 25,
+      "ns:months": 0,
+      "ns:fullAge": false,
+      "ns:relation": {
+        "@id": "https://driedsandwich.github.io/jp-law-ages/ns#lessThan"
+      },
+      "ns:exceptionInSentence": false,
+      "ns:aiWho": "者",
+      "ns:aiFor": "養親となることができない",
+      "ns:checked": "agreed",
+      "ns:apiElement": "MainProvision-Article_817_4-Paragraph_1",
+      "ns:sourceAnchor": "Mp-Pa_4-Ch_3-Se_2-Ss_5-At_817_4-Pr_1",
+      "dcterms:source": {
+        "@id": "https://laws.e-gov.go.jp/law/129AC0000000089/20260624_508AC0000000045#Mp-Pa_4-Ch_3-Se_2-Ss_5-At_817_4-Pr_1"
+      },
+      "prov:wasDerivedFrom": {
+        "@id": "https://laws.e-gov.go.jp/api/2/law_data/129AC0000000089_20260624_508AC0000000045?elm=MainProvision-Article_817_4-Paragraph_1"
+      },
+      "schema:duration": {
+        "@value": "P25Y",
+        "@type": "xsd:duration"
+      },
+      "oa:hasTarget": {
+        "@type": "oa:SpecificResource",
+        "oa:hasSource": {
+          "@type": "schema:CreativeWork",
+          "schema:text": {
+            "@value": "二十五歳に達しない者は、養親となることができない。",
+            "@language": "ja"
+          },
+          "dcterms:source": {
+            "@id": "https://laws.e-gov.go.jp/law/129AC0000000089/20260624_508AC0000000045#Mp-Pa_4-Ch_3-Se_2-Ss_5-At_817_4-Pr_1"
+          }
+        },
+        "oa:hasSelector": [
+          {
+            "@type": "oa:TextQuoteSelector",
+            "oa:exact": "二十五歳",
+            "oa:suffix": "に達しない者は、養親となることができない。"
+          },
+          {
+            "@type": "oa:TextPositionSelector",
+            "oa:start": 0,
+            "oa:end": 4
+          }
+        ]
+      }
+    },
+    {
+      "@id": "https://driedsandwich.github.io/jp-law-ages/2027-01-01/law/129AC0000000089#a817_4-p1-n2",
+      "@type": [
+        "ns:AgeCondition",
+        "oa:Annotation"
+      ],
+      "schema:isPartOf": {
+        "@id": "https://driedsandwich.github.io/jp-law-ages/2027-01-01/law/129AC0000000089#legislation"
+      },
+      "schema:identifier": 13,
+      "schema:position": 2,
+      "ns:article": "817_4",
+      "ns:paragraph": "1",
+      "ns:inTable": false,
+      "ns:years": 25,
+      "ns:months": 0,
+      "ns:fullAge": false,
+      "ns:relation": {
+        "@id": "https://driedsandwich.github.io/jp-law-ages/ns#lessThan"
+      },
+      "ns:exceptionInSentence": true,
+      "ns:aiWho": "養親となる夫婦の一方",
+      "ns:aiFor": "二十歳に達していればこの限りでない",
+      "ns:checked": "agreed",
+      "ns:apiElement": "MainProvision-Article_817_4-Paragraph_1",
+      "ns:sourceAnchor": "Mp-Pa_4-Ch_3-Se_2-Ss_5-At_817_4-Pr_1",
+      "dcterms:source": {
+        "@id": "https://laws.e-gov.go.jp/law/129AC0000000089/20260624_508AC0000000045#Mp-Pa_4-Ch_3-Se_2-Ss_5-At_817_4-Pr_1"
+      },
+      "prov:wasDerivedFrom": {
+        "@id": "https://laws.e-gov.go.jp/api/2/law_data/129AC0000000089_20260624_508AC0000000045?elm=MainProvision-Article_817_4-Paragraph_1"
+      },
+      "schema:duration": {
+        "@value": "P25Y",
+        "@type": "xsd:duration"
+      },
+      "oa:hasTarget": {
+        "@type": "oa:SpecificResource",
+        "oa:hasSource": {
+          "@type": "schema:CreativeWork",
+          "schema:text": {
+            "@value": "ただし、養親となる夫婦の一方が二十五歳に達していない場合においても、その者が二十歳に達しているときは、この限りでない。",
+            "@language": "ja"
+          },
+          "dcterms:source": {
+            "@id": "https://laws.e-gov.go.jp/law/129AC0000000089/20260624_508AC0000000045#Mp-Pa_4-Ch_3-Se_2-Ss_5-At_817_4-Pr_1"
+          }
+        },
+        "oa:hasSelector": [
+          {
+            "@type": "oa:TextQuoteSelector",
+            "oa:exact": "二十五歳",
+            "oa:prefix": "ただし、養親となる夫婦の一方が",
+            "oa:suffix": "に達していない場合においても、その者が二十歳に達"
+          },
+          {
+            "@type": "oa:TextPositionSelector",
+            "oa:start": 15,
+            "oa:end": 19
+          }
+        ]
+      }
+    },
+    {
+      "@id": "https://driedsandwich.github.io/jp-law-ages/2027-01-01/law/129AC0000000089#a817_4-p1-n3",
+      "@type": [
+        "ns:AgeCondition",
+        "oa:Annotation"
+      ],
+      "schema:isPartOf": {
+        "@id": "https://driedsandwich.github.io/jp-law-ages/2027-01-01/law/129AC0000000089#legislation"
+      },
+      "schema:identifier": 14,
+      "schema:position": 3,
+      "ns:article": "817_4",
+      "ns:paragraph": "1",
+      "ns:inTable": false,
+      "ns:years": 20,
+      "ns:months": 0,
+      "ns:fullAge": false,
+      "ns:relation": {
+        "@id": "https://driedsandwich.github.io/jp-law-ages/ns#atLeast"
+      },
+      "ns:exceptionInSentence": true,
+      "ns:aiWho": "その者",
+      "ns:aiFor": "二十五歳に達していなくてもこの限りでない",
+      "ns:checked": "agreed",
+      "ns:apiElement": "MainProvision-Article_817_4-Paragraph_1",
+      "ns:sourceAnchor": "Mp-Pa_4-Ch_3-Se_2-Ss_5-At_817_4-Pr_1",
+      "dcterms:source": {
+        "@id": "https://laws.e-gov.go.jp/law/129AC0000000089/20260624_508AC0000000045#Mp-Pa_4-Ch_3-Se_2-Ss_5-At_817_4-Pr_1"
+      },
+      "prov:wasDerivedFrom": {
+        "@id": "https://laws.e-gov.go.jp/api/2/law_data/129AC0000000089_20260624_508AC0000000045?elm=MainProvision-Article_817_4-Paragraph_1"
+      },
+      "schema:duration": {
+        "@value": "P20Y",
+        "@type": "xsd:duration"
+      },
+      "oa:hasTarget": {
+        "@type": "oa:SpecificResource",
+        "oa:hasSource": {
+          "@type": "schema:CreativeWork",
+          "schema:text": {
+            "@value": "ただし、養親となる夫婦の一方が二十五歳に達していない場合においても、その者が二十歳に達しているときは、この限りでない。",
+            "@language": "ja"
+          },
+          "dcterms:source": {
+            "@id": "https://laws.e-gov.go.jp/law/129AC0000000089/20260624_508AC0000000045#Mp-Pa_4-Ch_3-Se_2-Ss_5-At_817_4-Pr_1"
+          }
+        },
+        "oa:hasSelector": [
+          {
+            "@type": "oa:TextQuoteSelector",
+            "oa:exact": "二十歳",
+            "oa:prefix": "が二十五歳に達していない場合においても、その者が",
+            "oa:suffix": "に達しているときは、この限りでない。"
+          },
+          {
+            "@type": "oa:TextPositionSelector",
+            "oa:start": 38,
+            "oa:end": 41
+          }
+        ]
+      }
+    },
+    {
+      "@id": "https://driedsandwich.github.io/jp-law-ages/2027-01-01/law/129AC0000000089#a817_5-p1-n1",
+      "@type": [
+        "ns:AgeCondition",
+        "oa:Annotation"
+      ],
+      "schema:isPartOf": {
+        "@id": "https://driedsandwich.github.io/jp-law-ages/2027-01-01/law/129AC0000000089#legislation"
+      },
+      "schema:identifier": 15,
+      "schema:position": 1,
+      "ns:article": "817_5",
+      "ns:paragraph": "1",
+      "ns:inTable": false,
+      "ns:years": 15,
+      "ns:months": 0,
+      "ns:fullAge": false,
+      "ns:relation": {
+        "@id": "https://driedsandwich.github.io/jp-law-ages/ns#atLeast"
+      },
+      "ns:exceptionInSentence": false,
+      "ns:aiWho": "者",
+      "ns:aiFor": "請求の時に達していれば養子となることができない",
+      "ns:checked": "agreed",
+      "ns:apiElement": "MainProvision-Article_817_5-Paragraph_1",
+      "ns:sourceAnchor": "Mp-Pa_4-Ch_3-Se_2-Ss_5-At_817_5-Pr_1",
+      "dcterms:source": {
+        "@id": "https://laws.e-gov.go.jp/law/129AC0000000089/20260624_508AC0000000045#Mp-Pa_4-Ch_3-Se_2-Ss_5-At_817_5-Pr_1"
+      },
+      "prov:wasDerivedFrom": {
+        "@id": "https://laws.e-gov.go.jp/api/2/law_data/129AC0000000089_20260624_508AC0000000045?elm=MainProvision-Article_817_5-Paragraph_1"
+      },
+      "schema:duration": {
+        "@value": "P15Y",
+        "@type": "xsd:duration"
+      },
+      "oa:hasTarget": {
+        "@type": "oa:SpecificResource",
+        "oa:hasSource": {
+          "@type": "schema:CreativeWork",
+          "schema:text": {
+            "@value": "第八百十七条の二に規定する請求の時に十五歳に達している者は、養子となることができない。",
+            "@language": "ja"
+          },
+          "dcterms:source": {
+            "@id": "https://laws.e-gov.go.jp/law/129AC0000000089/20260624_508AC0000000045#Mp-Pa_4-Ch_3-Se_2-Ss_5-At_817_5-Pr_1"
+          }
+        },
+        "oa:hasSelector": [
+          {
+            "@type": "oa:TextQuoteSelector",
+            "oa:exact": "十五歳",
+            "oa:prefix": "第八百十七条の二に規定する請求の時に",
+            "oa:suffix": "に達している者は、養子となることができない。"
+          },
+          {
+            "@type": "oa:TextPositionSelector",
+            "oa:start": 18,
+            "oa:end": 21
+          }
+        ]
+      }
+    },
+    {
+      "@id": "https://driedsandwich.github.io/jp-law-ages/2027-01-01/law/129AC0000000089#a817_5-p1-n2",
+      "@type": [
+        "ns:AgeCondition",
+        "oa:Annotation"
+      ],
+      "schema:isPartOf": {
+        "@id": "https://driedsandwich.github.io/jp-law-ages/2027-01-01/law/129AC0000000089#legislation"
+      },
+      "schema:identifier": 16,
+      "schema:position": 2,
+      "ns:article": "817_5",
+      "ns:paragraph": "1",
+      "ns:inTable": false,
+      "ns:years": 18,
+      "ns:months": 0,
+      "ns:fullAge": false,
+      "ns:relation": {
+        "@id": "https://driedsandwich.github.io/jp-law-ages/ns#atLeast"
+      },
+      "ns:exceptionInSentence": false,
+      "ns:aiWho": "者",
+      "ns:aiFor": "特別養子縁組の成立までに達した者も同様とする",
+      "ns:checked": "decided",
+      "ns:apiElement": "MainProvision-Article_817_5-Paragraph_1",
+      "ns:sourceAnchor": "Mp-Pa_4-Ch_3-Se_2-Ss_5-At_817_5-Pr_1",
+      "dcterms:source": {
+        "@id": "https://laws.e-gov.go.jp/law/129AC0000000089/20260624_508AC0000000045#Mp-Pa_4-Ch_3-Se_2-Ss_5-At_817_5-Pr_1"
+      },
+      "prov:wasDerivedFrom": {
+        "@id": "https://laws.e-gov.go.jp/api/2/law_data/129AC0000000089_20260624_508AC0000000045?elm=MainProvision-Article_817_5-Paragraph_1"
+      },
+      "skos:editorialNote": {
+        "@value": "「達した者・子・もの」＝その年齢以上の状態",
+        "@language": "ja"
+      },
+      "schema:duration": {
+        "@value": "P18Y",
+        "@type": "xsd:duration"
+      },
+      "oa:hasTarget": {
+        "@type": "oa:SpecificResource",
+        "oa:hasSource": {
+          "@type": "schema:CreativeWork",
+          "schema:text": {
+            "@value": "特別養子縁組が成立するまでに十八歳に達した者についても、同様とする。",
+            "@language": "ja"
+          },
+          "dcterms:source": {
+            "@id": "https://laws.e-gov.go.jp/law/129AC0000000089/20260624_508AC0000000045#Mp-Pa_4-Ch_3-Se_2-Ss_5-At_817_5-Pr_1"
+          }
+        },
+        "oa:hasSelector": [
+          {
+            "@type": "oa:TextQuoteSelector",
+            "oa:exact": "十八歳",
+            "oa:prefix": "特別養子縁組が成立するまでに",
+            "oa:suffix": "に達した者についても、同様とする。"
+          },
+          {
+            "@type": "oa:TextPositionSelector",
+            "oa:start": 14,
+            "oa:end": 17
+          }
+        ]
+      }
+    },
+    {
+      "@id": "https://driedsandwich.github.io/jp-law-ages/2027-01-01/law/129AC0000000089#a817_5-p2-n1",
+      "@type": [
+        "ns:AgeCondition",
+        "oa:Annotation"
+      ],
+      "schema:isPartOf": {
+        "@id": "https://driedsandwich.github.io/jp-law-ages/2027-01-01/law/129AC0000000089#legislation"
+      },
+      "schema:identifier": 17,
+      "schema:position": 1,
+      "ns:article": "817_5",
+      "ns:paragraph": "2",
+      "ns:inTable": false,
+      "ns:years": 15,
+      "ns:months": 0,
+      "ns:fullAge": false,
+      "ns:relation": {
+        "@id": "https://driedsandwich.github.io/jp-law-ages/ns#lessThan"
+      },
+      "ns:exceptionInSentence": false,
+      "ns:aiWho": "養子となる者",
+      "ns:aiFor": "到達前からの継続監護が前項前段を適用しない条件となる",
+      "ns:checked": "agreed",
+      "ns:apiElement": "MainProvision-Article_817_5-Paragraph_2",
+      "ns:sourceAnchor": "Mp-Pa_4-Ch_3-Se_2-Ss_5-At_817_5-Pr_2",
+      "dcterms:source": {
+        "@id": "https://laws.e-gov.go.jp/law/129AC0000000089/20260624_508AC0000000045#Mp-Pa_4-Ch_3-Se_2-Ss_5-At_817_5-Pr_2"
+      },
+      "prov:wasDerivedFrom": {
+        "@id": "https://laws.e-gov.go.jp/api/2/law_data/129AC0000000089_20260624_508AC0000000045?elm=MainProvision-Article_817_5-Paragraph_2"
+      },
+      "schema:duration": {
+        "@value": "P15Y",
+        "@type": "xsd:duration"
+      },
+      "oa:hasTarget": {
+        "@type": "oa:SpecificResource",
+        "oa:hasSource": {
+          "@type": "schema:CreativeWork",
+          "schema:text": {
+            "@value": "前項前段の規定は、養子となる者が十五歳に達する前から引き続き養親となる者に監護されている場合において、十五歳に達するまでに第八百十七条の二に規定する請求がされなかったことについてやむを得ない事由があるときは、適用しない。",
+            "@language": "ja"
+          },
+          "dcterms:source": {
+            "@id": "https://laws.e-gov.go.jp/law/129AC0000000089/20260624_508AC0000000045#Mp-Pa_4-Ch_3-Se_2-Ss_5-At_817_5-Pr_2"
+          }
+        },
+        "oa:hasSelector": [
+          {
+            "@type": "oa:TextQuoteSelector",
+            "oa:exact": "十五歳",
+            "oa:prefix": "前項前段の規定は、養子となる者が",
+            "oa:suffix": "に達する前から引き続き養親となる者に監護されてい"
+          },
+          {
+            "@type": "oa:TextPositionSelector",
+            "oa:start": 16,
+            "oa:end": 19
+          }
+        ]
+      }
+    },
+    {
+      "@id": "https://driedsandwich.github.io/jp-law-ages/2027-01-01/law/129AC0000000089#a817_5-p2-n2",
+      "@type": [
+        "ns:AgeCondition",
+        "oa:Annotation"
+      ],
+      "schema:isPartOf": {
+        "@id": "https://driedsandwich.github.io/jp-law-ages/2027-01-01/law/129AC0000000089#legislation"
+      },
+      "schema:identifier": 18,
+      "schema:position": 2,
+      "ns:article": "817_5",
+      "ns:paragraph": "2",
+      "ns:inTable": false,
+      "ns:years": 15,
+      "ns:months": 0,
+      "ns:fullAge": false,
+      "ns:relation": {
+        "@id": "https://driedsandwich.github.io/jp-law-ages/ns#lessThan"
+      },
+      "ns:exceptionInSentence": false,
+      "ns:aiWho": "養子となる者",
+      "ns:aiFor": "到達までに請求がないことにやむを得ない事由を要する",
+      "ns:checked": "agreed",
+      "ns:apiElement": "MainProvision-Article_817_5-Paragraph_2",
+      "ns:sourceAnchor": "Mp-Pa_4-Ch_3-Se_2-Ss_5-At_817_5-Pr_2",
+      "dcterms:source": {
+        "@id": "https://laws.e-gov.go.jp/law/129AC0000000089/20260624_508AC0000000045#Mp-Pa_4-Ch_3-Se_2-Ss_5-At_817_5-Pr_2"
+      },
+      "prov:wasDerivedFrom": {
+        "@id": "https://laws.e-gov.go.jp/api/2/law_data/129AC0000000089_20260624_508AC0000000045?elm=MainProvision-Article_817_5-Paragraph_2"
+      },
+      "schema:duration": {
+        "@value": "P15Y",
+        "@type": "xsd:duration"
+      },
+      "oa:hasTarget": {
+        "@type": "oa:SpecificResource",
+        "oa:hasSource": {
+          "@type": "schema:CreativeWork",
+          "schema:text": {
+            "@value": "前項前段の規定は、養子となる者が十五歳に達する前から引き続き養親となる者に監護されている場合において、十五歳に達するまでに第八百十七条の二に規定する請求がされなかったことについてやむを得ない事由があるときは、適用しない。",
+            "@language": "ja"
+          },
+          "dcterms:source": {
+            "@id": "https://laws.e-gov.go.jp/law/129AC0000000089/20260624_508AC0000000045#Mp-Pa_4-Ch_3-Se_2-Ss_5-At_817_5-Pr_2"
+          }
+        },
+        "oa:hasSelector": [
+          {
+            "@type": "oa:TextQuoteSelector",
+            "oa:exact": "十五歳",
+            "oa:prefix": "き続き養親となる者に監護されている場合において、",
+            "oa:suffix": "に達するまでに第八百十七条の二に規定する請求がさ"
+          },
+          {
+            "@type": "oa:TextPositionSelector",
+            "oa:start": 51,
+            "oa:end": 54
+          }
+        ]
+      }
+    },
+    {
+      "@id": "https://driedsandwich.github.io/jp-law-ages/2027-01-01/law/129AC0000000089#a817_5-p3-n1",
+      "@type": [
+        "ns:AgeCondition",
+        "oa:Annotation"
+      ],
+      "schema:isPartOf": {
+        "@id": "https://driedsandwich.github.io/jp-law-ages/2027-01-01/law/129AC0000000089#legislation"
+      },
+      "schema:identifier": 19,
+      "schema:position": 1,
+      "ns:article": "817_5",
+      "ns:paragraph": "3",
+      "ns:inTable": false,
+      "ns:years": 15,
+      "ns:months": 0,
+      "ns:fullAge": false,
+      "ns:relation": {
+        "@id": "https://driedsandwich.github.io/jp-law-ages/ns#atLeast"
+      },
+      "ns:exceptionInSentence": false,
+      "ns:aiWho": "養子となる者",
+      "ns:aiFor": "特別養子縁組の成立にその者の同意を要する",
+      "ns:checked": "agreed",
+      "ns:apiElement": "MainProvision-Article_817_5-Paragraph_3",
+      "ns:sourceAnchor": "Mp-Pa_4-Ch_3-Se_2-Ss_5-At_817_5-Pr_3",
+      "dcterms:source": {
+        "@id": "https://laws.e-gov.go.jp/law/129AC0000000089/20260624_508AC0000000045#Mp-Pa_4-Ch_3-Se_2-Ss_5-At_817_5-Pr_3"
+      },
+      "prov:wasDerivedFrom": {
+        "@id": "https://laws.e-gov.go.jp/api/2/law_data/129AC0000000089_20260624_508AC0000000045?elm=MainProvision-Article_817_5-Paragraph_3"
+      },
+      "schema:duration": {
+        "@value": "P15Y",
+        "@type": "xsd:duration"
+      },
+      "oa:hasTarget": {
+        "@type": "oa:SpecificResource",
+        "oa:hasSource": {
+          "@type": "schema:CreativeWork",
+          "schema:text": {
+            "@value": "養子となる者が十五歳に達している場合においては、特別養子縁組の成立には、その者の同意がなければならない。",
+            "@language": "ja"
+          },
+          "dcterms:source": {
+            "@id": "https://laws.e-gov.go.jp/law/129AC0000000089/20260624_508AC0000000045#Mp-Pa_4-Ch_3-Se_2-Ss_5-At_817_5-Pr_3"
+          }
+        },
+        "oa:hasSelector": [
+          {
+            "@type": "oa:TextQuoteSelector",
+            "oa:exact": "十五歳",
+            "oa:prefix": "養子となる者が",
+            "oa:suffix": "に達している場合においては、特別養子縁組の成立に"
+          },
+          {
+            "@type": "oa:TextPositionSelector",
+            "oa:start": 7,
+            "oa:end": 10
+          }
+        ]
+      }
+    },
+    {
+      "@id": "https://driedsandwich.github.io/jp-law-ages/2027-01-01/law/129AC0000000089#a961-p1-n1",
+      "@type": [
+        "ns:AgeCondition",
+        "oa:Annotation"
+      ],
+      "schema:isPartOf": {
+        "@id": "https://driedsandwich.github.io/jp-law-ages/2027-01-01/law/129AC0000000089#legislation"
+      },
+      "schema:identifier": 20,
+      "schema:position": 1,
+      "ns:article": "961",
+      "ns:paragraph": "1",
+      "ns:inTable": false,
+      "ns:years": 15,
+      "ns:months": 0,
+      "ns:fullAge": false,
+      "ns:relation": {
+        "@id": "https://driedsandwich.github.io/jp-law-ages/ns#atLeast"
+      },
+      "ns:exceptionInSentence": false,
+      "ns:aiWho": "者",
+      "ns:aiFor": "遺言をすることができる",
+      "ns:checked": "agreed",
+      "ns:apiElement": "MainProvision-Article_961-Paragraph_1",
+      "ns:sourceAnchor": "Mp-Pa_5-Ch_7-Se_1-At_961-Pr_1",
+      "dcterms:source": {
+        "@id": "https://laws.e-gov.go.jp/law/129AC0000000089/20260624_508AC0000000045#Mp-Pa_5-Ch_7-Se_1-At_961-Pr_1"
+      },
+      "prov:wasDerivedFrom": {
+        "@id": "https://laws.e-gov.go.jp/api/2/law_data/129AC0000000089_20260624_508AC0000000045?elm=MainProvision-Article_961-Paragraph_1"
+      },
+      "schema:duration": {
+        "@value": "P15Y",
+        "@type": "xsd:duration"
+      },
+      "oa:hasTarget": {
+        "@type": "oa:SpecificResource",
+        "oa:hasSource": {
+          "@type": "schema:CreativeWork",
+          "schema:text": {
+            "@value": "十五歳に達した者は、遺言をすることができる。",
+            "@language": "ja"
+          },
+          "dcterms:source": {
+            "@id": "https://laws.e-gov.go.jp/law/129AC0000000089/20260624_508AC0000000045#Mp-Pa_5-Ch_7-Se_1-At_961-Pr_1"
+          }
+        },
+        "oa:hasSelector": [
+          {
+            "@type": "oa:TextQuoteSelector",
+            "oa:exact": "十五歳",
+            "oa:suffix": "に達した者は、遺言をすることができる。"
+          },
+          {
+            "@type": "oa:TextPositionSelector",
+            "oa:start": 0,
+            "oa:end": 3
+          }
+        ]
+      }
+    }
+  ]
+}

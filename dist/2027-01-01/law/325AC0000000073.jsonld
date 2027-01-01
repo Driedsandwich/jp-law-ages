@@ -1,0 +1,758 @@
+{
+  "@context": {
+    "schema": "https://schema.org/",
+    "dcterms": "http://purl.org/dc/terms/",
+    "dcat": "http://www.w3.org/ns/dcat#",
+    "prov": "http://www.w3.org/ns/prov#",
+    "oa": "http://www.w3.org/ns/oa#",
+    "skos": "http://www.w3.org/2004/02/skos/core#",
+    "eli": "http://data.europa.eu/eli/ontology#",
+    "rdf": "http://www.w3.org/1999/02/22-rdf-syntax-ns#",
+    "rdfs": "http://www.w3.org/2000/01/rdf-schema#",
+    "xsd": "http://www.w3.org/2001/XMLSchema#",
+    "sh": "http://www.w3.org/ns/shacl#",
+    "ns": "https://driedsandwich.github.io/jp-law-ages/ns#"
+  },
+  "@graph": [
+    {
+      "@id": "https://driedsandwich.github.io/jp-law-ages/2027-01-01/law/325AC0000000073",
+      "@type": "schema:WebPage",
+      "dcterms:source": {
+        "@id": "https://laws.e-gov.go.jp/"
+      },
+      "dcterms:license": {
+        "@id": "https://creativecommons.org/licenses/by/4.0/"
+      },
+      "dcterms:rights": [
+        {
+          "@value": "出典：e-Gov 法令検索（https://laws.e-gov.go.jp/）の法令データ、公共データ利用規約（第1.0版）。条文から年齢の条件を取り出して加工したのは、この作品の作者です。",
+          "@language": "ja"
+        },
+        {
+          "@value": "データは CC BY 4.0（https://creativecommons.org/licenses/by/4.0/）。",
+          "@language": "ja"
+        },
+        {
+          "@value": "プログラムは MIT。",
+          "@language": "ja"
+        }
+      ],
+      "dcterms:description": {
+        "@value": "法律の本則だけ。附則・別表・政令・省令・「成年」のように歳の字を使わない書き方は入っていない。",
+        "@language": "ja"
+      },
+      "schema:name": {
+        "@value": "相続税法",
+        "@language": "ja"
+      },
+      "schema:mainEntity": {
+        "@id": "https://driedsandwich.github.io/jp-law-ages/2027-01-01/law/325AC0000000073#legislation"
+      }
+    },
+    {
+      "@id": "https://driedsandwich.github.io/jp-law-ages/2027-01-01/law/325AC0000000073#legislation",
+      "@type": "schema:Legislation",
+      "schema:legislationIdentifier": "325AC0000000073",
+      "schema:url": {
+        "@id": "https://driedsandwich.github.io/jp-law-ages/2027-01-01/law/325AC0000000073"
+      },
+      "schema:name": {
+        "@value": "相続税法",
+        "@language": "ja"
+      },
+      "schema:identifier": "昭和二十五年法律第七十三号",
+      "schema:version": "325AC0000000073_20270101_506AC0000000008",
+      "eli:first_date_entry_in_force": {
+        "@value": "2027-01-01",
+        "@type": "xsd:date"
+      }
+    },
+    {
+      "@id": "https://driedsandwich.github.io/jp-law-ages/2027-01-01/law/325AC0000000073.json",
+      "@type": "dcat:Distribution",
+      "dcterms:source": {
+        "@id": "https://laws.e-gov.go.jp/"
+      },
+      "dcterms:license": {
+        "@id": "https://creativecommons.org/licenses/by/4.0/"
+      },
+      "dcterms:rights": [
+        {
+          "@value": "出典：e-Gov 法令検索（https://laws.e-gov.go.jp/）の法令データ、公共データ利用規約（第1.0版）。条文から年齢の条件を取り出して加工したのは、この作品の作者です。",
+          "@language": "ja"
+        },
+        {
+          "@value": "データは CC BY 4.0（https://creativecommons.org/licenses/by/4.0/）。",
+          "@language": "ja"
+        },
+        {
+          "@value": "プログラムは MIT。",
+          "@language": "ja"
+        }
+      ],
+      "dcterms:description": {
+        "@value": "法律の本則だけ。附則・別表・政令・省令・「成年」のように歳の字を使わない書き方は入っていない。",
+        "@language": "ja"
+      },
+      "dcterms:title": {
+        "@value": "JSON",
+        "@language": "ja"
+      },
+      "dcat:downloadURL": {
+        "@id": "https://driedsandwich.github.io/jp-law-ages/2027-01-01/law/325AC0000000073.json"
+      },
+      "dcat:mediaType": {
+        "@id": "https://www.iana.org/assignments/media-types/application/json"
+      }
+    },
+    {
+      "@id": "https://driedsandwich.github.io/jp-law-ages/2027-01-01/law/325AC0000000073.jsonld",
+      "@type": "dcat:Distribution",
+      "dcterms:source": {
+        "@id": "https://laws.e-gov.go.jp/"
+      },
+      "dcterms:license": {
+        "@id": "https://creativecommons.org/licenses/by/4.0/"
+      },
+      "dcterms:rights": [
+        {
+          "@value": "出典：e-Gov 法令検索（https://laws.e-gov.go.jp/）の法令データ、公共データ利用規約（第1.0版）。条文から年齢の条件を取り出して加工したのは、この作品の作者です。",
+          "@language": "ja"
+        },
+        {
+          "@value": "データは CC BY 4.0（https://creativecommons.org/licenses/by/4.0/）。",
+          "@language": "ja"
+        },
+        {
+          "@value": "プログラムは MIT。",
+          "@language": "ja"
+        }
+      ],
+      "dcterms:description": {
+        "@value": "法律の本則だけ。附則・別表・政令・省令・「成年」のように歳の字を使わない書き方は入っていない。",
+        "@language": "ja"
+      },
+      "dcterms:title": {
+        "@value": "JSON-LD",
+        "@language": "ja"
+      },
+      "dcat:downloadURL": {
+        "@id": "https://driedsandwich.github.io/jp-law-ages/2027-01-01/law/325AC0000000073.jsonld"
+      },
+      "dcat:mediaType": {
+        "@id": "https://www.iana.org/assignments/media-types/application/ld+json"
+      }
+    },
+    {
+      "@id": "https://driedsandwich.github.io/jp-law-ages/2027-01-01/law/325AC0000000073.ttl",
+      "@type": "dcat:Distribution",
+      "dcterms:source": {
+        "@id": "https://laws.e-gov.go.jp/"
+      },
+      "dcterms:license": {
+        "@id": "https://creativecommons.org/licenses/by/4.0/"
+      },
+      "dcterms:rights": [
+        {
+          "@value": "出典：e-Gov 法令検索（https://laws.e-gov.go.jp/）の法令データ、公共データ利用規約（第1.0版）。条文から年齢の条件を取り出して加工したのは、この作品の作者です。",
+          "@language": "ja"
+        },
+        {
+          "@value": "データは CC BY 4.0（https://creativecommons.org/licenses/by/4.0/）。",
+          "@language": "ja"
+        },
+        {
+          "@value": "プログラムは MIT。",
+          "@language": "ja"
+        }
+      ],
+      "dcterms:description": {
+        "@value": "法律の本則だけ。附則・別表・政令・省令・「成年」のように歳の字を使わない書き方は入っていない。",
+        "@language": "ja"
+      },
+      "dcterms:title": {
+        "@value": "Turtle",
+        "@language": "ja"
+      },
+      "dcat:downloadURL": {
+        "@id": "https://driedsandwich.github.io/jp-law-ages/2027-01-01/law/325AC0000000073.ttl"
+      },
+      "dcat:mediaType": {
+        "@id": "https://www.iana.org/assignments/media-types/text/turtle"
+      }
+    },
+    {
+      "@id": "https://driedsandwich.github.io/jp-law-ages/ns#relations",
+      "@type": "skos:ConceptScheme",
+      "skos:prefLabel": {
+        "@value": "比べ方",
+        "@language": "ja"
+      },
+      "skos:definition": {
+        "@value": "比べ方は条文の文言の型による分類です。誕生日の前日に年齢に達するかなど、法的な当てはめはしていません。",
+        "@language": "ja"
+      }
+    },
+    {
+      "@id": "https://driedsandwich.github.io/jp-law-ages/ns#lessThan",
+      "@type": "skos:Concept",
+      "skos:prefLabel": {
+        "@value": "未満・満たない",
+        "@language": "ja"
+      },
+      "skos:notation": "lessThan",
+      "skos:inScheme": {
+        "@id": "https://driedsandwich.github.io/jp-law-ages/ns#relations"
+      }
+    },
+    {
+      "@id": "https://driedsandwich.github.io/jp-law-ages/ns#atLeast",
+      "@type": "skos:Concept",
+      "skos:prefLabel": {
+        "@value": "以上",
+        "@language": "ja"
+      },
+      "skos:notation": "atLeast",
+      "skos:inScheme": {
+        "@id": "https://driedsandwich.github.io/jp-law-ages/ns#relations"
+      }
+    },
+    {
+      "@id": "https://driedsandwich.github.io/jp-law-ages/ns#reached",
+      "@type": "skos:Concept",
+      "skos:prefLabel": {
+        "@value": "達した・達するまで",
+        "@language": "ja"
+      },
+      "skos:notation": "reached",
+      "skos:inScheme": {
+        "@id": "https://driedsandwich.github.io/jp-law-ages/ns#relations"
+      }
+    },
+    {
+      "@id": "https://driedsandwich.github.io/jp-law-ages/ns#fiscalYearEndAfterReaching",
+      "@type": "skos:Concept",
+      "skos:prefLabel": {
+        "@value": "達した日より後の最初の三月三十一日まで",
+        "@language": "ja"
+      },
+      "skos:notation": "fiscalYearEndAfterReaching",
+      "skos:inScheme": {
+        "@id": "https://driedsandwich.github.io/jp-law-ages/ns#relations"
+      }
+    },
+    {
+      "@id": "https://driedsandwich.github.io/jp-law-ages/ns#turning",
+      "@type": "skos:Concept",
+      "skos:prefLabel": {
+        "@value": "その年のうちに達する",
+        "@language": "ja"
+      },
+      "skos:notation": "turning",
+      "skos:inScheme": {
+        "@id": "https://driedsandwich.github.io/jp-law-ages/ns#relations"
+      }
+    },
+    {
+      "@id": "https://driedsandwich.github.io/jp-law-ages/ns#atMost",
+      "@type": "skos:Concept",
+      "skos:prefLabel": {
+        "@value": "以下",
+        "@language": "ja"
+      },
+      "skos:notation": "atMost",
+      "skos:inScheme": {
+        "@id": "https://driedsandwich.github.io/jp-law-ages/ns#relations"
+      }
+    },
+    {
+      "@id": "https://driedsandwich.github.io/jp-law-ages/ns#exact",
+      "@type": "skos:Concept",
+      "skos:prefLabel": {
+        "@value": "ちょうど",
+        "@language": "ja"
+      },
+      "skos:notation": "exact",
+      "skos:inScheme": {
+        "@id": "https://driedsandwich.github.io/jp-law-ages/ns#relations"
+      }
+    },
+    {
+      "@id": "https://driedsandwich.github.io/jp-law-ages/ns#moreThan",
+      "@type": "skos:Concept",
+      "skos:prefLabel": {
+        "@value": "超える",
+        "@language": "ja"
+      },
+      "skos:notation": "moreThan",
+      "skos:inScheme": {
+        "@id": "https://driedsandwich.github.io/jp-law-ages/ns#relations"
+      }
+    },
+    {
+      "@id": "https://driedsandwich.github.io/jp-law-ages/ns#upTo",
+      "@type": "skos:Concept",
+      "skos:prefLabel": {
+        "@value": "まで",
+        "@language": "ja"
+      },
+      "skos:notation": "upTo",
+      "skos:inScheme": {
+        "@id": "https://driedsandwich.github.io/jp-law-ages/ns#relations"
+      }
+    },
+    {
+      "@id": "https://driedsandwich.github.io/jp-law-ages/ns#unclassified",
+      "@type": "skos:Concept",
+      "skos:prefLabel": {
+        "@value": "決められない",
+        "@language": "ja"
+      },
+      "skos:notation": "unclassified",
+      "skos:inScheme": {
+        "@id": "https://driedsandwich.github.io/jp-law-ages/ns#relations"
+      }
+    },
+    {
+      "@id": "https://driedsandwich.github.io/jp-law-ages/2027-01-01/law/325AC0000000073#a19_3-p1-n1",
+      "@type": [
+        "ns:AgeCondition",
+        "oa:Annotation"
+      ],
+      "schema:isPartOf": {
+        "@id": "https://driedsandwich.github.io/jp-law-ages/2027-01-01/law/325AC0000000073#legislation"
+      },
+      "schema:identifier": 273,
+      "schema:position": 1,
+      "ns:article": "19_3",
+      "ns:paragraph": "1",
+      "ns:inTable": false,
+      "ns:years": 18,
+      "ns:months": 0,
+      "ns:fullAge": false,
+      "ns:relation": {
+        "@id": "https://driedsandwich.github.io/jp-law-ages/ns#lessThan"
+      },
+      "ns:exceptionInSentence": true,
+      "ns:aiWho": "相続又は遺贈により財産を取得した者",
+      "ns:aiFor": "相続税額からの控除の適用条件",
+      "ns:checked": "agreed",
+      "ns:apiElement": "MainProvision-Article_19_3-Paragraph_1",
+      "ns:sourceAnchor": "Mp-Ch_2-Se_1-At_19_3-Pr_1",
+      "dcterms:source": {
+        "@id": "https://laws.e-gov.go.jp/law/325AC0000000073/20270101_506AC0000000008#Mp-Ch_2-Se_1-At_19_3-Pr_1"
+      },
+      "prov:wasDerivedFrom": {
+        "@id": "https://laws.e-gov.go.jp/api/2/law_data/325AC0000000073_20270101_506AC0000000008?elm=MainProvision-Article_19_3-Paragraph_1"
+      },
+      "schema:duration": {
+        "@value": "P18Y",
+        "@type": "xsd:duration"
+      },
+      "oa:hasTarget": {
+        "@type": "oa:SpecificResource",
+        "oa:hasSource": {
+          "@type": "schema:CreativeWork",
+          "schema:text": {
+            "@value": "相続又は遺贈により財産を取得した者（第一条の三第一項第三号又は第四号の規定に該当する者を除く。）が当該相続又は遺贈に係る被相続人の民法第五編第二章（相続人）の規定による相続人（相続の放棄があつた場合には、その放棄がなかつたものとした場合における相続人）に該当し、かつ、十八歳未満の者である場合においては、その者については、第十五条から前条までの規定により算出した金額から十万円にその者が十八歳に達するまでの年数（当該年数が一年未満であるとき、又はこれに一年未満の端数があるときは、これを一年とする。）を乗じて算出した金額を控除した金額をもつて、その納付すべき相続税額とする。",
+            "@language": "ja"
+          },
+          "dcterms:source": {
+            "@id": "https://laws.e-gov.go.jp/law/325AC0000000073/20270101_506AC0000000008#Mp-Ch_2-Se_1-At_19_3-Pr_1"
+          }
+        },
+        "oa:hasSelector": [
+          {
+            "@type": "oa:TextQuoteSelector",
+            "oa:exact": "十八歳",
+            "oa:prefix": "たものとした場合における相続人）に該当し、かつ、",
+            "oa:suffix": "未満の者である場合においては、その者については、"
+          },
+          {
+            "@type": "oa:TextPositionSelector",
+            "oa:start": 134,
+            "oa:end": 137
+          }
+        ]
+      }
+    },
+    {
+      "@id": "https://driedsandwich.github.io/jp-law-ages/2027-01-01/law/325AC0000000073#a19_3-p1-n2",
+      "@type": [
+        "ns:AgeCondition",
+        "oa:Annotation"
+      ],
+      "schema:isPartOf": {
+        "@id": "https://driedsandwich.github.io/jp-law-ages/2027-01-01/law/325AC0000000073#legislation"
+      },
+      "schema:identifier": 274,
+      "schema:position": 2,
+      "ns:article": "19_3",
+      "ns:paragraph": "1",
+      "ns:inTable": false,
+      "ns:years": 18,
+      "ns:months": 0,
+      "ns:fullAge": false,
+      "ns:relation": {
+        "@id": "https://driedsandwich.github.io/jp-law-ages/ns#lessThan"
+      },
+      "ns:exceptionInSentence": true,
+      "ns:aiWho": "その者",
+      "ns:aiFor": "十万円に乗じる控除額算出のための年数",
+      "ns:checked": "agreed",
+      "ns:apiElement": "MainProvision-Article_19_3-Paragraph_1",
+      "ns:sourceAnchor": "Mp-Ch_2-Se_1-At_19_3-Pr_1",
+      "dcterms:source": {
+        "@id": "https://laws.e-gov.go.jp/law/325AC0000000073/20270101_506AC0000000008#Mp-Ch_2-Se_1-At_19_3-Pr_1"
+      },
+      "prov:wasDerivedFrom": {
+        "@id": "https://laws.e-gov.go.jp/api/2/law_data/325AC0000000073_20270101_506AC0000000008?elm=MainProvision-Article_19_3-Paragraph_1"
+      },
+      "schema:duration": {
+        "@value": "P18Y",
+        "@type": "xsd:duration"
+      },
+      "oa:hasTarget": {
+        "@type": "oa:SpecificResource",
+        "oa:hasSource": {
+          "@type": "schema:CreativeWork",
+          "schema:text": {
+            "@value": "相続又は遺贈により財産を取得した者（第一条の三第一項第三号又は第四号の規定に該当する者を除く。）が当該相続又は遺贈に係る被相続人の民法第五編第二章（相続人）の規定による相続人（相続の放棄があつた場合には、その放棄がなかつたものとした場合における相続人）に該当し、かつ、十八歳未満の者である場合においては、その者については、第十五条から前条までの規定により算出した金額から十万円にその者が十八歳に達するまでの年数（当該年数が一年未満であるとき、又はこれに一年未満の端数があるときは、これを一年とする。）を乗じて算出した金額を控除した金額をもつて、その納付すべき相続税額とする。",
+            "@language": "ja"
+          },
+          "dcterms:source": {
+            "@id": "https://laws.e-gov.go.jp/law/325AC0000000073/20270101_506AC0000000008#Mp-Ch_2-Se_1-At_19_3-Pr_1"
+          }
+        },
+        "oa:hasSelector": [
+          {
+            "@type": "oa:TextQuoteSelector",
+            "oa:exact": "十八歳",
+            "oa:prefix": "までの規定により算出した金額から十万円にその者が",
+            "oa:suffix": "に達するまでの年数（当該年数が一年未満であるとき"
+          },
+          {
+            "@type": "oa:TextPositionSelector",
+            "oa:start": 193,
+            "oa:end": 196
+          }
+        ]
+      }
+    },
+    {
+      "@id": "https://driedsandwich.github.io/jp-law-ages/2027-01-01/law/325AC0000000073#a19_4-p1-n1",
+      "@type": [
+        "ns:AgeCondition",
+        "oa:Annotation"
+      ],
+      "schema:isPartOf": {
+        "@id": "https://driedsandwich.github.io/jp-law-ages/2027-01-01/law/325AC0000000073#legislation"
+      },
+      "schema:identifier": 275,
+      "schema:position": 1,
+      "ns:article": "19_4",
+      "ns:paragraph": "1",
+      "ns:inTable": false,
+      "ns:years": 85,
+      "ns:months": 0,
+      "ns:fullAge": false,
+      "ns:relation": {
+        "@id": "https://driedsandwich.github.io/jp-law-ages/ns#lessThan"
+      },
+      "ns:exceptionInSentence": true,
+      "ns:aiWho": "その者",
+      "ns:aiFor": "相続税の控除額算出に用いる年数",
+      "ns:checked": "agreed",
+      "ns:apiElement": "MainProvision-Article_19_4-Paragraph_1",
+      "ns:sourceAnchor": "Mp-Ch_2-Se_1-At_19_4-Pr_1",
+      "dcterms:source": {
+        "@id": "https://laws.e-gov.go.jp/law/325AC0000000073/20270101_506AC0000000008#Mp-Ch_2-Se_1-At_19_4-Pr_1"
+      },
+      "prov:wasDerivedFrom": {
+        "@id": "https://laws.e-gov.go.jp/api/2/law_data/325AC0000000073_20270101_506AC0000000008?elm=MainProvision-Article_19_4-Paragraph_1"
+      },
+      "schema:duration": {
+        "@value": "P85Y",
+        "@type": "xsd:duration"
+      },
+      "oa:hasTarget": {
+        "@type": "oa:SpecificResource",
+        "oa:hasSource": {
+          "@type": "schema:CreativeWork",
+          "schema:text": {
+            "@value": "相続又は遺贈により財産を取得した者（第一条の三第一項第二号から第四号までの規定に該当する者を除く。）が当該相続又は遺贈に係る被相続人の前条第一項に規定する相続人に該当し、かつ、障害者である場合には、その者については、第十五条から前条までの規定により算出した金額から十万円（その者が特別障害者である場合には、二十万円）にその者が八十五歳に達するまでの年数（当該年数が一年未満であるとき、又はこれに一年未満の端数があるときは、これを一年とする。）を乗じて算出した金額を控除した金額をもつて、その納付すべき相続税額とする。",
+            "@language": "ja"
+          },
+          "dcterms:source": {
+            "@id": "https://laws.e-gov.go.jp/law/325AC0000000073/20270101_506AC0000000008#Mp-Ch_2-Se_1-At_19_4-Pr_1"
+          }
+        },
+        "oa:hasSelector": [
+          {
+            "@type": "oa:TextQuoteSelector",
+            "oa:exact": "八十五歳",
+            "oa:prefix": "が特別障害者である場合には、二十万円）にその者が",
+            "oa:suffix": "に達するまでの年数（当該年数が一年未満であるとき"
+          },
+          {
+            "@type": "oa:TextPositionSelector",
+            "oa:start": 163,
+            "oa:end": 167
+          }
+        ]
+      }
+    },
+    {
+      "@id": "https://driedsandwich.github.io/jp-law-ages/2027-01-01/law/325AC0000000073#a21_9-p1-n1",
+      "@type": [
+        "ns:AgeCondition",
+        "oa:Annotation"
+      ],
+      "schema:isPartOf": {
+        "@id": "https://driedsandwich.github.io/jp-law-ages/2027-01-01/law/325AC0000000073#legislation"
+      },
+      "schema:identifier": 276,
+      "schema:position": 1,
+      "ns:article": "21_9",
+      "ns:paragraph": "1",
+      "ns:inTable": false,
+      "ns:years": 18,
+      "ns:months": 0,
+      "ns:fullAge": false,
+      "ns:relation": {
+        "@id": "https://driedsandwich.github.io/jp-law-ages/ns#atLeast"
+      },
+      "ns:exceptionInSentence": false,
+      "ns:aiWho": "その贈与をした者の直系卑属である者",
+      "ns:aiFor": "この節の規定の適用を受ける推定相続人の年齢要件",
+      "ns:checked": "agreed",
+      "ns:apiElement": "MainProvision-Article_21_9-Paragraph_1",
+      "ns:sourceAnchor": "Mp-Ch_2-Se_3-At_21_9-Pr_1",
+      "dcterms:source": {
+        "@id": "https://laws.e-gov.go.jp/law/325AC0000000073/20270101_506AC0000000008#Mp-Ch_2-Se_3-At_21_9-Pr_1"
+      },
+      "prov:wasDerivedFrom": {
+        "@id": "https://laws.e-gov.go.jp/api/2/law_data/325AC0000000073_20270101_506AC0000000008?elm=MainProvision-Article_21_9-Paragraph_1"
+      },
+      "schema:duration": {
+        "@value": "P18Y",
+        "@type": "xsd:duration"
+      },
+      "oa:hasTarget": {
+        "@type": "oa:SpecificResource",
+        "oa:hasSource": {
+          "@type": "schema:CreativeWork",
+          "schema:text": {
+            "@value": "贈与により財産を取得した者がその贈与をした者の推定相続人（その贈与をした者の直系卑属である者のうちその年一月一日において十八歳以上であるものに限る。）であり、かつ、その贈与をした者が同日において六十歳以上の者である場合には、その贈与により財産を取得した者は、その贈与に係る財産について、この節の規定の適用を受けることができる。",
+            "@language": "ja"
+          },
+          "dcterms:source": {
+            "@id": "https://laws.e-gov.go.jp/law/325AC0000000073/20270101_506AC0000000008#Mp-Ch_2-Se_3-At_21_9-Pr_1"
+          }
+        },
+        "oa:hasSelector": [
+          {
+            "@type": "oa:TextQuoteSelector",
+            "oa:exact": "十八歳",
+            "oa:prefix": "者の直系卑属である者のうちその年一月一日において",
+            "oa:suffix": "以上であるものに限る。）であり、かつ、その贈与を"
+          },
+          {
+            "@type": "oa:TextPositionSelector",
+            "oa:start": 60,
+            "oa:end": 63
+          }
+        ]
+      }
+    },
+    {
+      "@id": "https://driedsandwich.github.io/jp-law-ages/2027-01-01/law/325AC0000000073#a21_9-p1-n2",
+      "@type": [
+        "ns:AgeCondition",
+        "oa:Annotation"
+      ],
+      "schema:isPartOf": {
+        "@id": "https://driedsandwich.github.io/jp-law-ages/2027-01-01/law/325AC0000000073#legislation"
+      },
+      "schema:identifier": 277,
+      "schema:position": 2,
+      "ns:article": "21_9",
+      "ns:paragraph": "1",
+      "ns:inTable": false,
+      "ns:years": 60,
+      "ns:months": 0,
+      "ns:fullAge": false,
+      "ns:relation": {
+        "@id": "https://driedsandwich.github.io/jp-law-ages/ns#atLeast"
+      },
+      "ns:exceptionInSentence": false,
+      "ns:aiWho": "その贈与をした者",
+      "ns:aiFor": "この節の規定の適用に係る贈与者の年齢要件",
+      "ns:checked": "agreed",
+      "ns:apiElement": "MainProvision-Article_21_9-Paragraph_1",
+      "ns:sourceAnchor": "Mp-Ch_2-Se_3-At_21_9-Pr_1",
+      "dcterms:source": {
+        "@id": "https://laws.e-gov.go.jp/law/325AC0000000073/20270101_506AC0000000008#Mp-Ch_2-Se_3-At_21_9-Pr_1"
+      },
+      "prov:wasDerivedFrom": {
+        "@id": "https://laws.e-gov.go.jp/api/2/law_data/325AC0000000073_20270101_506AC0000000008?elm=MainProvision-Article_21_9-Paragraph_1"
+      },
+      "schema:duration": {
+        "@value": "P60Y",
+        "@type": "xsd:duration"
+      },
+      "oa:hasTarget": {
+        "@type": "oa:SpecificResource",
+        "oa:hasSource": {
+          "@type": "schema:CreativeWork",
+          "schema:text": {
+            "@value": "贈与により財産を取得した者がその贈与をした者の推定相続人（その贈与をした者の直系卑属である者のうちその年一月一日において十八歳以上であるものに限る。）であり、かつ、その贈与をした者が同日において六十歳以上の者である場合には、その贈与により財産を取得した者は、その贈与に係る財産について、この節の規定の適用を受けることができる。",
+            "@language": "ja"
+          },
+          "dcterms:source": {
+            "@id": "https://laws.e-gov.go.jp/law/325AC0000000073/20270101_506AC0000000008#Mp-Ch_2-Se_3-At_21_9-Pr_1"
+          }
+        },
+        "oa:hasSelector": [
+          {
+            "@type": "oa:TextQuoteSelector",
+            "oa:exact": "六十歳",
+            "oa:prefix": "。）であり、かつ、その贈与をした者が同日において",
+            "oa:suffix": "以上の者である場合には、その贈与により財産を取得"
+          },
+          {
+            "@type": "oa:TextPositionSelector",
+            "oa:start": 97,
+            "oa:end": 100
+          }
+        ]
+      }
+    },
+    {
+      "@id": "https://driedsandwich.github.io/jp-law-ages/2027-01-01/law/325AC0000000073#a21_9-p4-n1",
+      "@type": [
+        "ns:AgeCondition",
+        "oa:Annotation"
+      ],
+      "schema:isPartOf": {
+        "@id": "https://driedsandwich.github.io/jp-law-ages/2027-01-01/law/325AC0000000073#legislation"
+      },
+      "schema:identifier": 278,
+      "schema:position": 1,
+      "ns:article": "21_9",
+      "ns:paragraph": "4",
+      "ns:inTable": false,
+      "ns:years": 18,
+      "ns:months": 0,
+      "ns:fullAge": false,
+      "ns:relation": {
+        "@id": "https://driedsandwich.github.io/jp-law-ages/ns#atLeast"
+      },
+      "ns:exceptionInSentence": true,
+      "ns:aiWho": "者",
+      "ns:aiFor": "推定相続人となる前の贈与に第一項を適用しない条件",
+      "ns:checked": "agreed",
+      "ns:apiElement": "MainProvision-Article_21_9-Paragraph_4",
+      "ns:sourceAnchor": "Mp-Ch_2-Se_3-At_21_9-Pr_4",
+      "dcterms:source": {
+        "@id": "https://laws.e-gov.go.jp/law/325AC0000000073/20270101_506AC0000000008#Mp-Ch_2-Se_3-At_21_9-Pr_4"
+      },
+      "prov:wasDerivedFrom": {
+        "@id": "https://laws.e-gov.go.jp/api/2/law_data/325AC0000000073_20270101_506AC0000000008?elm=MainProvision-Article_21_9-Paragraph_4"
+      },
+      "schema:duration": {
+        "@value": "P18Y",
+        "@type": "xsd:duration"
+      },
+      "oa:hasTarget": {
+        "@type": "oa:SpecificResource",
+        "oa:hasSource": {
+          "@type": "schema:CreativeWork",
+          "schema:text": {
+            "@value": "その年一月一日において十八歳以上の者が同日において六十歳以上の者からの贈与により財産を取得した場合にその年の中途においてその者の養子となつたことその他の事由によりその者の推定相続人となつたとき（配偶者となつたときを除く。）には、推定相続人となつた時前にその者からの贈与により取得した財産については、第一項の規定の適用はないものとする。",
+            "@language": "ja"
+          },
+          "dcterms:source": {
+            "@id": "https://laws.e-gov.go.jp/law/325AC0000000073/20270101_506AC0000000008#Mp-Ch_2-Se_3-At_21_9-Pr_4"
+          }
+        },
+        "oa:hasSelector": [
+          {
+            "@type": "oa:TextQuoteSelector",
+            "oa:exact": "十八歳",
+            "oa:prefix": "その年一月一日において",
+            "oa:suffix": "以上の者が同日において六十歳以上の者からの贈与に"
+          },
+          {
+            "@type": "oa:TextPositionSelector",
+            "oa:start": 11,
+            "oa:end": 14
+          }
+        ]
+      }
+    },
+    {
+      "@id": "https://driedsandwich.github.io/jp-law-ages/2027-01-01/law/325AC0000000073#a21_9-p4-n2",
+      "@type": [
+        "ns:AgeCondition",
+        "oa:Annotation"
+      ],
+      "schema:isPartOf": {
+        "@id": "https://driedsandwich.github.io/jp-law-ages/2027-01-01/law/325AC0000000073#legislation"
+      },
+      "schema:identifier": 279,
+      "schema:position": 2,
+      "ns:article": "21_9",
+      "ns:paragraph": "4",
+      "ns:inTable": false,
+      "ns:years": 60,
+      "ns:months": 0,
+      "ns:fullAge": false,
+      "ns:relation": {
+        "@id": "https://driedsandwich.github.io/jp-law-ages/ns#atLeast"
+      },
+      "ns:exceptionInSentence": true,
+      "ns:aiWho": "者",
+      "ns:aiFor": "第一項を適用しない場合の贈与者の年齢要件",
+      "ns:checked": "agreed",
+      "ns:apiElement": "MainProvision-Article_21_9-Paragraph_4",
+      "ns:sourceAnchor": "Mp-Ch_2-Se_3-At_21_9-Pr_4",
+      "dcterms:source": {
+        "@id": "https://laws.e-gov.go.jp/law/325AC0000000073/20270101_506AC0000000008#Mp-Ch_2-Se_3-At_21_9-Pr_4"
+      },
+      "prov:wasDerivedFrom": {
+        "@id": "https://laws.e-gov.go.jp/api/2/law_data/325AC0000000073_20270101_506AC0000000008?elm=MainProvision-Article_21_9-Paragraph_4"
+      },
+      "schema:duration": {
+        "@value": "P60Y",
+        "@type": "xsd:duration"
+      },
+      "oa:hasTarget": {
+        "@type": "oa:SpecificResource",
+        "oa:hasSource": {
+          "@type": "schema:CreativeWork",
+          "schema:text": {
+            "@value": "その年一月一日において十八歳以上の者が同日において六十歳以上の者からの贈与により財産を取得した場合にその年の中途においてその者の養子となつたことその他の事由によりその者の推定相続人となつたとき（配偶者となつたときを除く。）には、推定相続人となつた時前にその者からの贈与により取得した財産については、第一項の規定の適用はないものとする。",
+            "@language": "ja"
+          },
+          "dcterms:source": {
+            "@id": "https://laws.e-gov.go.jp/law/325AC0000000073/20270101_506AC0000000008#Mp-Ch_2-Se_3-At_21_9-Pr_4"
+          }
+        },
+        "oa:hasSelector": [
+          {
+            "@type": "oa:TextQuoteSelector",
+            "oa:exact": "六十歳",
+            "oa:prefix": "の年一月一日において十八歳以上の者が同日において",
+            "oa:suffix": "以上の者からの贈与により財産を取得した場合にその"
+          },
+          {
+            "@type": "oa:TextPositionSelector",
+            "oa:start": 25,
+            "oa:end": 28
+          }
+        ]
+      }
+    }
+  ]
+}

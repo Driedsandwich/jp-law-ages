@@ -1,0 +1,31 @@
+# 法律の年齢条件
+
+> 2027-01-01 を基準日とした、法律の本則に書かれた年齢条件のデータ。
+
+入力 2,650 行（178 法律）。条件 2,294 件（172 法律、46 種類の年）。条件に数えなかった行 356 件。原文で読み直して決めた行 74 件は、入力行の内数。
+
+## URL
+
+- https://driedsandwich.github.io/jp-law-ages/2027-01-01/age/index.html 年齢の一覧
+- https://driedsandwich.github.io/jp-law-ages/2027-01-01/law/index.html 法律の一覧
+- https://driedsandwich.github.io/jp-law-ages/2027-01-01/data/index.html 一括配布
+- https://driedsandwich.github.io/jp-law-ages/2027-01-01/data/conditions.jsonld 条件の JSON-LD
+- https://driedsandwich.github.io/jp-law-ages/2027-01-01/data/conditions.ttl 条件の Turtle
+- https://driedsandwich.github.io/jp-law-ages/ns.html 語彙と比べ方
+- https://driedsandwich.github.io/jp-law-ages/shapes.ttl SHACL
+
+法律の頁は https://driedsandwich.github.io/jp-law-ages/2027-01-01/law/<law_id>.html 。
+条件の URI は https://driedsandwich.github.io/jp-law-ages/2027-01-01/law/<law_id>#a<article>-p<paragraph>[-i<item>[-s<subitem1>[-t<subitem2>]]]-n<場所内の順> 。
+条件に数えなかった行も場所内の順に含む。ASCII の英数字とアンダースコアだけから成る場所の値はそのまま、それ以外は ~ の後に UTF-8 バイトの小文字の十六進表記をつなぐ。
+
+例 18歳を引くには https://driedsandwich.github.io/jp-law-ages/2027-01-01/age/18.json を読む。頁は https://driedsandwich.github.io/jp-law-ages/2027-01-01/age/18.html 。groups の relation ごとに並ぶ conditions から、uri で法律の頁の該当箇所へ戻れる。months が 0 でない行も age の年の頁に載る。
+
+## 見た範囲
+
+法律の本則だけ。附則・別表・政令・省令・「成年」のように歳の字を使わない書き方は入っていない。
+比べ方は条文の文言の型による分類です。誕生日の前日に年齢に達するかなど、法的な当てはめはしていません。
+who と for は AI の要約。出典の source は e-Gov の版を固定した条文の頁。api_url で同じ版と要素のデータを取得できる。
+
+出典：e-Gov 法令検索（https://laws.e-gov.go.jp/）の法令データ、公共データ利用規約（第1.0版）。条文から年齢の条件を取り出して加工したのは、この作品の作者です。
+データは CC BY 4.0（https://creativecommons.org/licenses/by/4.0/）。
+プログラムは MIT。

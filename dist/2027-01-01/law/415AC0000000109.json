@@ -1,0 +1,55 @@
+{
+  "metadata": {
+    "reference_date": "2027-01-01",
+    "attribution": "出典：e-Gov 法令検索（https://laws.e-gov.go.jp/）の法令データ、公共データ利用規約（第1.0版）。条文から年齢の条件を取り出して加工したのは、この作品の作者です。",
+    "source_site": "https://laws.e-gov.go.jp/",
+    "data_license": "https://creativecommons.org/licenses/by/4.0/",
+    "data_notice": "データは CC BY 4.0（https://creativecommons.org/licenses/by/4.0/）。",
+    "scope": "法律の本則だけ。附則・別表・政令・省令・「成年」のように歳の字を使わない書き方は入っていない。",
+    "program_license": "https://opensource.org/license/mit",
+    "program_notice": "プログラムは MIT。"
+  },
+  "law": {
+    "law_id": "415AC0000000109",
+    "law": "人事訴訟法",
+    "law_num": "平成十五年法律第百九号",
+    "in_force_since": "20260624",
+    "revision": "415AC0000000109_20260624_508AC0000000046",
+    "count": 1,
+    "url": "https://driedsandwich.github.io/jp-law-ages/2027-01-01/law/415AC0000000109"
+  },
+  "conditions": [
+    {
+      "no": 2268,
+      "law_id": "415AC0000000109",
+      "law": "人事訴訟法",
+      "law_num": "平成十五年法律第百九号",
+      "in_force_since": "20260624",
+      "article": "32",
+      "paragraph": "4",
+      "in_table": false,
+      "age": 15,
+      "months": 0,
+      "age_text": "十五歳",
+      "full_age": false,
+      "relation": "atLeast",
+      "start": 87,
+      "end": 90,
+      "sentence": "裁判所は、第一項の子の監護者の指定その他の子の監護に関する処分についての裁判若しくは親権行使者の指定についての裁判又は前項の親権者の指定についての裁判をするに当たっては、子が十五歳以上であるときは、その子の陳述を聴かなければならない。",
+      "role": "condition",
+      "exception_in_sentence": false,
+      "who": "子",
+      "for": "裁判所がその子の陳述を聴く義務",
+      "checked": "agreed",
+      "source": "https://laws.e-gov.go.jp/law/415AC0000000109/20260624_508AC0000000046#Mp-Ch_2-Se_2-At_32-Pr_4",
+      "elm": "MainProvision-Article_32-Paragraph_4",
+      "revision": "415AC0000000109_20260624_508AC0000000046",
+      "anchor": "Mp-Ch_2-Se_2-At_32-Pr_4",
+      "place_order": 1,
+      "fragment": "a32-p4-n1",
+      "uri": "https://driedsandwich.github.io/jp-law-ages/2027-01-01/law/415AC0000000109#a32-p4-n1",
+      "duration": "P15Y",
+      "api_url": "https://laws.e-gov.go.jp/api/2/law_data/415AC0000000109_20260624_508AC0000000046?elm=MainProvision-Article_32-Paragraph_4"
+    }
+  ]
+}

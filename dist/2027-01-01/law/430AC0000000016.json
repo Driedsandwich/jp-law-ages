@@ -1,0 +1,59 @@
+{
+  "metadata": {
+    "reference_date": "2027-01-01",
+    "attribution": "出典：e-Gov 法令検索（https://laws.e-gov.go.jp/）の法令データ、公共データ利用規約（第1.0版）。条文から年齢の条件を取り出して加工したのは、この作品の作者です。",
+    "source_site": "https://laws.e-gov.go.jp/",
+    "data_license": "https://creativecommons.org/licenses/by/4.0/",
+    "data_notice": "データは CC BY 4.0（https://creativecommons.org/licenses/by/4.0/）。",
+    "scope": "法律の本則だけ。附則・別表・政令・省令・「成年」のように歳の字を使わない書き方は入っていない。",
+    "program_license": "https://opensource.org/license/mit",
+    "program_notice": "プログラムは MIT。"
+  },
+  "law": {
+    "law_id": "430AC0000000016",
+    "law": "国際観光旅客税法",
+    "law_num": "平成三十年法律第十六号",
+    "in_force_since": "20260701",
+    "revision": "430AC0000000016_20260701_508AC0000000012",
+    "count": 1,
+    "url": "https://driedsandwich.github.io/jp-law-ages/2027-01-01/law/430AC0000000016"
+  },
+  "conditions": [
+    {
+      "no": 2613,
+      "law_id": "430AC0000000016",
+      "law": "国際観光旅客税法",
+      "law_num": "平成三十年法律第十六号",
+      "in_force_since": "20260701",
+      "article": "6",
+      "paragraph": "1",
+      "item": "3",
+      "in_table": false,
+      "age": 2,
+      "months": 0,
+      "age_text": "二歳",
+      "full_age": false,
+      "relation": "lessThan",
+      "start": 74,
+      "end": 76,
+      "sentence": "本邦から出国する日（国際旅客運送事業に使用される国際船舶等であって政令で定めるものにより本邦から出国する者にあっては、政令で定める日）における年齢が二歳未満の者",
+      "role": "condition",
+      "exception_in_sentence": false,
+      "who": "者",
+      "for": "本邦からの出国に国際観光旅客税を課さない要件",
+      "checked": "agreed",
+      "source": "https://laws.e-gov.go.jp/law/430AC0000000016/20260701_508AC0000000012#Mp-Ch_1-At_6-Pr_1-It_3",
+      "elm": "MainProvision-Article_6-Paragraph_1-Item_3",
+      "revision": "430AC0000000016_20260701_508AC0000000012",
+      "anchor": "Mp-Ch_1-At_6-Pr_1-It_3",
+      "read_with_parent": [
+        "for"
+      ],
+      "place_order": 1,
+      "fragment": "a6-p1-i3-n1",
+      "uri": "https://driedsandwich.github.io/jp-law-ages/2027-01-01/law/430AC0000000016#a6-p1-i3-n1",
+      "duration": "P2Y",
+      "api_url": "https://laws.e-gov.go.jp/api/2/law_data/430AC0000000016_20260701_508AC0000000012?elm=MainProvision-Article_6-Paragraph_1-Item_3"
+    }
+  ]
+}

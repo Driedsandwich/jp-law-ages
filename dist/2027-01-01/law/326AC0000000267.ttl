@@ -1,0 +1,366 @@
+@prefix schema: <https://schema.org/> .
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix dcat: <http://www.w3.org/ns/dcat#> .
+@prefix prov: <http://www.w3.org/ns/prov#> .
+@prefix oa: <http://www.w3.org/ns/oa#> .
+@prefix skos: <http://www.w3.org/2004/02/skos/core#> .
+@prefix eli: <http://data.europa.eu/eli/ontology#> .
+@prefix rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+@prefix sh: <http://www.w3.org/ns/shacl#> .
+@prefix ns: <https://driedsandwich.github.io/jp-law-ages/ns#> .
+
+<https://driedsandwich.github.io/jp-law-ages/2027-01-01/law/326AC0000000267>
+  a schema:WebPage ;
+  dcterms:source <https://laws.e-gov.go.jp/> ;
+  dcterms:license <https://creativecommons.org/licenses/by/4.0/> ;
+  dcterms:rights "出典：e-Gov 法令検索（https://laws.e-gov.go.jp/）の法令データ、公共データ利用規約（第1.0版）。条文から年齢の条件を取り出して加工したのは、この作品の作者です。"@ja, "データは CC BY 4.0（https://creativecommons.org/licenses/by/4.0/）。"@ja, "プログラムは MIT。"@ja ;
+  dcterms:description "法律の本則だけ。附則・別表・政令・省令・「成年」のように歳の字を使わない書き方は入っていない。"@ja ;
+  schema:name "旅券法"@ja ;
+  schema:mainEntity <https://driedsandwich.github.io/jp-law-ages/2027-01-01/law/326AC0000000267#legislation> .
+
+<https://driedsandwich.github.io/jp-law-ages/2027-01-01/law/326AC0000000267#legislation>
+  a schema:Legislation ;
+  schema:legislationIdentifier "326AC0000000267" ;
+  schema:url <https://driedsandwich.github.io/jp-law-ages/2027-01-01/law/326AC0000000267> ;
+  schema:name "旅券法"@ja ;
+  schema:identifier "昭和二十六年法律第二百六十七号" ;
+  schema:version "326AC0000000267_20261102_508AC0000000062" ;
+  eli:first_date_entry_in_force "2026-11-02"^^xsd:date .
+
+<https://driedsandwich.github.io/jp-law-ages/2027-01-01/law/326AC0000000267.json>
+  a dcat:Distribution ;
+  dcterms:source <https://laws.e-gov.go.jp/> ;
+  dcterms:license <https://creativecommons.org/licenses/by/4.0/> ;
+  dcterms:rights "出典：e-Gov 法令検索（https://laws.e-gov.go.jp/）の法令データ、公共データ利用規約（第1.0版）。条文から年齢の条件を取り出して加工したのは、この作品の作者です。"@ja, "データは CC BY 4.0（https://creativecommons.org/licenses/by/4.0/）。"@ja, "プログラムは MIT。"@ja ;
+  dcterms:description "法律の本則だけ。附則・別表・政令・省令・「成年」のように歳の字を使わない書き方は入っていない。"@ja ;
+  dcterms:title "JSON"@ja ;
+  dcat:downloadURL <https://driedsandwich.github.io/jp-law-ages/2027-01-01/law/326AC0000000267.json> ;
+  dcat:mediaType <https://www.iana.org/assignments/media-types/application/json> .
+
+<https://driedsandwich.github.io/jp-law-ages/2027-01-01/law/326AC0000000267.jsonld>
+  a dcat:Distribution ;
+  dcterms:source <https://laws.e-gov.go.jp/> ;
+  dcterms:license <https://creativecommons.org/licenses/by/4.0/> ;
+  dcterms:rights "出典：e-Gov 法令検索（https://laws.e-gov.go.jp/）の法令データ、公共データ利用規約（第1.0版）。条文から年齢の条件を取り出して加工したのは、この作品の作者です。"@ja, "データは CC BY 4.0（https://creativecommons.org/licenses/by/4.0/）。"@ja, "プログラムは MIT。"@ja ;
+  dcterms:description "法律の本則だけ。附則・別表・政令・省令・「成年」のように歳の字を使わない書き方は入っていない。"@ja ;
+  dcterms:title "JSON-LD"@ja ;
+  dcat:downloadURL <https://driedsandwich.github.io/jp-law-ages/2027-01-01/law/326AC0000000267.jsonld> ;
+  dcat:mediaType <https://www.iana.org/assignments/media-types/application/ld+json> .
+
+<https://driedsandwich.github.io/jp-law-ages/2027-01-01/law/326AC0000000267.ttl>
+  a dcat:Distribution ;
+  dcterms:source <https://laws.e-gov.go.jp/> ;
+  dcterms:license <https://creativecommons.org/licenses/by/4.0/> ;
+  dcterms:rights "出典：e-Gov 法令検索（https://laws.e-gov.go.jp/）の法令データ、公共データ利用規約（第1.0版）。条文から年齢の条件を取り出して加工したのは、この作品の作者です。"@ja, "データは CC BY 4.0（https://creativecommons.org/licenses/by/4.0/）。"@ja, "プログラムは MIT。"@ja ;
+  dcterms:description "法律の本則だけ。附則・別表・政令・省令・「成年」のように歳の字を使わない書き方は入っていない。"@ja ;
+  dcterms:title "Turtle"@ja ;
+  dcat:downloadURL <https://driedsandwich.github.io/jp-law-ages/2027-01-01/law/326AC0000000267.ttl> ;
+  dcat:mediaType <https://www.iana.org/assignments/media-types/text/turtle> .
+
+<https://driedsandwich.github.io/jp-law-ages/ns#relations>
+  a skos:ConceptScheme ;
+  skos:prefLabel "比べ方"@ja ;
+  skos:definition "比べ方は条文の文言の型による分類です。誕生日の前日に年齢に達するかなど、法的な当てはめはしていません。"@ja .
+
+<https://driedsandwich.github.io/jp-law-ages/ns#lessThan>
+  a skos:Concept ;
+  skos:prefLabel "未満・満たない"@ja ;
+  skos:notation "lessThan" ;
+  skos:inScheme <https://driedsandwich.github.io/jp-law-ages/ns#relations> .
+
+<https://driedsandwich.github.io/jp-law-ages/ns#atLeast>
+  a skos:Concept ;
+  skos:prefLabel "以上"@ja ;
+  skos:notation "atLeast" ;
+  skos:inScheme <https://driedsandwich.github.io/jp-law-ages/ns#relations> .
+
+<https://driedsandwich.github.io/jp-law-ages/ns#reached>
+  a skos:Concept ;
+  skos:prefLabel "達した・達するまで"@ja ;
+  skos:notation "reached" ;
+  skos:inScheme <https://driedsandwich.github.io/jp-law-ages/ns#relations> .
+
+<https://driedsandwich.github.io/jp-law-ages/ns#fiscalYearEndAfterReaching>
+  a skos:Concept ;
+  skos:prefLabel "達した日より後の最初の三月三十一日まで"@ja ;
+  skos:notation "fiscalYearEndAfterReaching" ;
+  skos:inScheme <https://driedsandwich.github.io/jp-law-ages/ns#relations> .
+
+<https://driedsandwich.github.io/jp-law-ages/ns#turning>
+  a skos:Concept ;
+  skos:prefLabel "その年のうちに達する"@ja ;
+  skos:notation "turning" ;
+  skos:inScheme <https://driedsandwich.github.io/jp-law-ages/ns#relations> .
+
+<https://driedsandwich.github.io/jp-law-ages/ns#atMost>
+  a skos:Concept ;
+  skos:prefLabel "以下"@ja ;
+  skos:notation "atMost" ;
+  skos:inScheme <https://driedsandwich.github.io/jp-law-ages/ns#relations> .
+
+<https://driedsandwich.github.io/jp-law-ages/ns#exact>
+  a skos:Concept ;
+  skos:prefLabel "ちょうど"@ja ;
+  skos:notation "exact" ;
+  skos:inScheme <https://driedsandwich.github.io/jp-law-ages/ns#relations> .
+
+<https://driedsandwich.github.io/jp-law-ages/ns#moreThan>
+  a skos:Concept ;
+  skos:prefLabel "超える"@ja ;
+  skos:notation "moreThan" ;
+  skos:inScheme <https://driedsandwich.github.io/jp-law-ages/ns#relations> .
+
+<https://driedsandwich.github.io/jp-law-ages/ns#upTo>
+  a skos:Concept ;
+  skos:prefLabel "まで"@ja ;
+  skos:notation "upTo" ;
+  skos:inScheme <https://driedsandwich.github.io/jp-law-ages/ns#relations> .
+
+<https://driedsandwich.github.io/jp-law-ages/ns#unclassified>
+  a skos:Concept ;
+  skos:prefLabel "決められない"@ja ;
+  skos:notation "unclassified" ;
+  skos:inScheme <https://driedsandwich.github.io/jp-law-ages/ns#relations> .
+
+<https://driedsandwich.github.io/jp-law-ages/2027-01-01/law/326AC0000000267#a5-p1-n1>
+  a ns:AgeCondition, oa:Annotation ;
+  schema:isPartOf <https://driedsandwich.github.io/jp-law-ages/2027-01-01/law/326AC0000000267#legislation> ;
+  schema:identifier 404 ;
+  schema:position 1 ;
+  ns:article "5" ;
+  ns:paragraph "1" ;
+  ns:inTable false ;
+  ns:years 18 ;
+  ns:months 0 ;
+  ns:fullAge false ;
+  ns:relation <https://driedsandwich.github.io/jp-law-ages/ns#lessThan> ;
+  ns:exceptionInSentence false ;
+  ns:aiWho "当該発給の申請をする者" ;
+  ns:aiFor "有効期間を五年とする" ;
+  ns:checked "agreed" ;
+  ns:apiElement "MainProvision-Article_5-Paragraph_1" ;
+  ns:sourceAnchor "Mp-At_5-Pr_1" ;
+  dcterms:source <https://laws.e-gov.go.jp/law/326AC0000000267/20261102_508AC0000000062#Mp-At_5-Pr_1> ;
+  prov:wasDerivedFrom <https://laws.e-gov.go.jp/api/2/law_data/326AC0000000267_20261102_508AC0000000062?elm=MainProvision-Article_5-Paragraph_1> ;
+  schema:duration "P18Y"^^xsd:duration ;
+  oa:hasTarget [
+    a oa:SpecificResource ;
+    oa:hasSource [
+      a schema:CreativeWork ;
+      schema:text "ただし、当該発給の申請をする者が十八歳未満の者であるときは、有効期間を五年とする。"@ja ;
+      dcterms:source <https://laws.e-gov.go.jp/law/326AC0000000267/20261102_508AC0000000062#Mp-At_5-Pr_1>
+    ] ;
+    oa:hasSelector [
+      a oa:TextQuoteSelector ;
+      oa:exact "十八歳" ;
+      oa:prefix "ただし、当該発給の申請をする者が" ;
+      oa:suffix "未満の者であるときは、有効期間を五年とする。"
+    ], [
+      a oa:TextPositionSelector ;
+      oa:start 16 ;
+      oa:end 19
+    ]
+  ] .
+
+<https://driedsandwich.github.io/jp-law-ages/2027-01-01/law/326AC0000000267#a5-p2-n1>
+  a ns:AgeCondition, oa:Annotation ;
+  schema:isPartOf <https://driedsandwich.github.io/jp-law-ages/2027-01-01/law/326AC0000000267#legislation> ;
+  schema:identifier 405 ;
+  schema:position 1 ;
+  ns:article "5" ;
+  ns:paragraph "2" ;
+  ns:inTable false ;
+  ns:years 18 ;
+  ns:months 0 ;
+  ns:fullAge false ;
+  ns:relation <https://driedsandwich.github.io/jp-law-ages/ns#lessThan> ;
+  ns:exceptionInSentence false ;
+  ns:aiWho "当該一般旅券の発給の申請をする者" ;
+  ns:aiFor "有効期間を五年未満とすることができる" ;
+  ns:checked "agreed" ;
+  ns:apiElement "MainProvision-Article_5-Paragraph_2" ;
+  ns:sourceAnchor "Mp-At_5-Pr_2" ;
+  dcterms:source <https://laws.e-gov.go.jp/law/326AC0000000267/20261102_508AC0000000062#Mp-At_5-Pr_2> ;
+  prov:wasDerivedFrom <https://laws.e-gov.go.jp/api/2/law_data/326AC0000000267_20261102_508AC0000000062?elm=MainProvision-Article_5-Paragraph_2> ;
+  schema:duration "P18Y"^^xsd:duration ;
+  oa:hasTarget [
+    a oa:SpecificResource ;
+    oa:hasSource [
+      a schema:CreativeWork ;
+      schema:text "外務大臣又は領事官は、前条ただし書の規定に該当する場合において一般旅券を発行するとき、電磁的方法（電子的方法、磁気的方法その他人の知覚によつて認識することができない方法をいう。以下同じ。）による記録を行つていない一般旅券を発行するとき、又は第十三条第一項各号のいずれかに該当する者に対し一般旅券を発行するとき（第五項において「限定発行の事由があるとき」と総称する。）は、前項の一般旅券につき、渡航先を個別に特定して記載し、又は有効期間を十年（当該一般旅券の発給の申請をする者が十八歳未満の者であるときは、五年）未満とすることができる。"@ja ;
+      dcterms:source <https://laws.e-gov.go.jp/law/326AC0000000267/20261102_508AC0000000062#Mp-At_5-Pr_2>
+    ] ;
+    oa:hasSelector [
+      a oa:TextQuoteSelector ;
+      oa:exact "十八歳" ;
+      oa:prefix "効期間を十年（当該一般旅券の発給の申請をする者が" ;
+      oa:suffix "未満の者であるときは、五年）未満とすることができ"
+    ], [
+      a oa:TextPositionSelector ;
+      oa:start 238 ;
+      oa:end 241
+    ]
+  ] .
+
+<https://driedsandwich.github.io/jp-law-ages/2027-01-01/law/326AC0000000267#a5-p3-n1>
+  a ns:AgeCondition, oa:Annotation ;
+  schema:isPartOf <https://driedsandwich.github.io/jp-law-ages/2027-01-01/law/326AC0000000267#legislation> ;
+  schema:identifier 406 ;
+  schema:position 1 ;
+  ns:article "5" ;
+  ns:paragraph "3" ;
+  ns:inTable false ;
+  ns:years 18 ;
+  ns:months 0 ;
+  ns:fullAge false ;
+  ns:relation <https://driedsandwich.github.io/jp-law-ages/ns#lessThan> ;
+  ns:exceptionInSentence false ;
+  ns:aiWho "当該発給の申請をする者" ;
+  ns:aiFor "一往復用の一般旅券の有効期間を五年とする" ;
+  ns:checked "agreed" ;
+  ns:apiElement "MainProvision-Article_5-Paragraph_3" ;
+  ns:sourceAnchor "Mp-At_5-Pr_3" ;
+  dcterms:source <https://laws.e-gov.go.jp/law/326AC0000000267/20261102_508AC0000000062#Mp-At_5-Pr_3> ;
+  prov:wasDerivedFrom <https://laws.e-gov.go.jp/api/2/law_data/326AC0000000267_20261102_508AC0000000062?elm=MainProvision-Article_5-Paragraph_3> ;
+  schema:duration "P18Y"^^xsd:duration ;
+  oa:hasTarget [
+    a oa:SpecificResource ;
+    oa:hasSource [
+      a schema:CreativeWork ;
+      schema:text "前二項の規定にかかわらず、外務大臣又は領事官は、指定地域へ渡航しようとする者が第三条の規定による発給の申請をする場合には、渡航先を個別に特定して記載した有効期間が十年（当該発給の申請をする者が十八歳未満の者であるときは、五年）の一往復用の一般旅券を発行するものとする。"@ja ;
+      dcterms:source <https://laws.e-gov.go.jp/law/326AC0000000267/20261102_508AC0000000062#Mp-At_5-Pr_3>
+    ] ;
+    oa:hasSelector [
+      a oa:TextQuoteSelector ;
+      oa:exact "十八歳" ;
+      oa:prefix "記載した有効期間が十年（当該発給の申請をする者が" ;
+      oa:suffix "未満の者であるときは、五年）の一往復用の一般旅券"
+    ], [
+      a oa:TextPositionSelector ;
+      oa:start 96 ;
+      oa:end 99
+    ]
+  ] .
+
+<https://driedsandwich.github.io/jp-law-ages/2027-01-01/law/326AC0000000267#a5-p3-n2>
+  a ns:AgeCondition, oa:Annotation ;
+  schema:isPartOf <https://driedsandwich.github.io/jp-law-ages/2027-01-01/law/326AC0000000267#legislation> ;
+  schema:identifier 407 ;
+  schema:position 2 ;
+  ns:article "5" ;
+  ns:paragraph "3" ;
+  ns:inTable false ;
+  ns:years 18 ;
+  ns:months 0 ;
+  ns:fullAge false ;
+  ns:relation <https://driedsandwich.github.io/jp-law-ages/ns#lessThan> ;
+  ns:exceptionInSentence false ;
+  ns:aiWho "当該発給の申請をする者" ;
+  ns:aiFor "数次往復用の一般旅券の有効期間を五年以下とする" ;
+  ns:checked "agreed" ;
+  ns:apiElement "MainProvision-Article_5-Paragraph_3" ;
+  ns:sourceAnchor "Mp-At_5-Pr_3" ;
+  dcterms:source <https://laws.e-gov.go.jp/law/326AC0000000267/20261102_508AC0000000062#Mp-At_5-Pr_3> ;
+  prov:wasDerivedFrom <https://laws.e-gov.go.jp/api/2/law_data/326AC0000000267_20261102_508AC0000000062?elm=MainProvision-Article_5-Paragraph_3> ;
+  schema:duration "P18Y"^^xsd:duration ;
+  oa:hasTarget [
+    a oa:SpecificResource ;
+    oa:hasSource [
+      a schema:CreativeWork ;
+      schema:text "ただし、外務大臣が適当と認めるときは、渡航先を個別に特定して記載した有効期間が十年（当該発給の申請をする者が十八歳未満の者であるときは、五年）以下の数次往復用の一般旅券を発行することができる。"@ja ;
+      dcterms:source <https://laws.e-gov.go.jp/law/326AC0000000267/20261102_508AC0000000062#Mp-At_5-Pr_3>
+    ] ;
+    oa:hasSelector [
+      a oa:TextQuoteSelector ;
+      oa:exact "十八歳" ;
+      oa:prefix "記載した有効期間が十年（当該発給の申請をする者が" ;
+      oa:suffix "未満の者であるときは、五年）以下の数次往復用の一"
+    ], [
+      a oa:TextPositionSelector ;
+      oa:start 54 ;
+      oa:end 57
+    ]
+  ] .
+
+<https://driedsandwich.github.io/jp-law-ages/2027-01-01/law/326AC0000000267#a5-p4-n1>
+  a ns:AgeCondition, oa:Annotation ;
+  schema:isPartOf <https://driedsandwich.github.io/jp-law-ages/2027-01-01/law/326AC0000000267#legislation> ;
+  schema:identifier 408 ;
+  schema:position 1 ;
+  ns:article "5" ;
+  ns:paragraph "4" ;
+  ns:inTable false ;
+  ns:years 18 ;
+  ns:months 0 ;
+  ns:fullAge false ;
+  ns:relation <https://driedsandwich.github.io/jp-law-ages/ns#lessThan> ;
+  ns:exceptionInSentence true ;
+  ns:aiWho "発給の申請をする者" ;
+  ns:aiFor "残存有効期間同一旅券の発行対象からの除外" ;
+  ns:checked "agreed" ;
+  ns:apiElement "MainProvision-Article_5-Paragraph_4" ;
+  ns:sourceAnchor "Mp-At_5-Pr_4" ;
+  dcterms:source <https://laws.e-gov.go.jp/law/326AC0000000267/20261102_508AC0000000062#Mp-At_5-Pr_4> ;
+  prov:wasDerivedFrom <https://laws.e-gov.go.jp/api/2/law_data/326AC0000000267_20261102_508AC0000000062?elm=MainProvision-Article_5-Paragraph_4> ;
+  schema:duration "P18Y"^^xsd:duration ;
+  oa:hasTarget [
+    a oa:SpecificResource ;
+    oa:hasSource [
+      a schema:CreativeWork ;
+      schema:text "前三項の規定にかかわらず、外務大臣又は領事官は、第十条第一項又は第十一条（第二号に係る部分に限る。）の規定に基づき第三条の規定による発給の申請をする者（十八歳未満の者を除く。）が、有効期間を現有旅券の残存有効期間と同一とする一般旅券（第十四条及び第二十条第一項第三号において「残存有効期間同一旅券」という。）の発給を受けようとする旨を一般旅券発給申請書に記載する場合には、その有効期間及び種類が当該現有旅券の残存有効期間及び種類と同一である一般旅券であつて、当該現有旅券の次の各号に掲げる区分に応じ当該各号に定める地域を渡航先として記載したものを発行する。"@ja ;
+      dcterms:source <https://laws.e-gov.go.jp/law/326AC0000000267/20261102_508AC0000000062#Mp-At_5-Pr_4>
+    ] ;
+    oa:hasSelector [
+      a oa:TextQuoteSelector ;
+      oa:exact "十八歳" ;
+      oa:prefix "定に基づき第三条の規定による発給の申請をする者（" ;
+      oa:suffix "未満の者を除く。）が、有効期間を現有旅券の残存有"
+    ], [
+      a oa:TextPositionSelector ;
+      oa:start 76 ;
+      oa:end 79
+    ]
+  ] .
+
+<https://driedsandwich.github.io/jp-law-ages/2027-01-01/law/326AC0000000267#a14-p1-n1>
+  a ns:AgeCondition, oa:Annotation ;
+  schema:isPartOf <https://driedsandwich.github.io/jp-law-ages/2027-01-01/law/326AC0000000267#legislation> ;
+  schema:identifier 409 ;
+  schema:position 1 ;
+  ns:article "14" ;
+  ns:paragraph "1" ;
+  ns:inTable false ;
+  ns:years 18 ;
+  ns:months 0 ;
+  ns:fullAge false ;
+  ns:relation <https://driedsandwich.github.io/jp-law-ages/ns#lessThan> ;
+  ns:exceptionInSentence true ;
+  ns:aiWho "一般旅券の発給の申請をする者" ;
+  ns:aiFor "有効期間を五年未満とする決定の書面通知" ;
+  ns:checked "agreed" ;
+  ns:apiElement "MainProvision-Article_14-Paragraph_1" ;
+  ns:sourceAnchor "Mp-At_14-Pr_1" ;
+  dcterms:source <https://laws.e-gov.go.jp/law/326AC0000000267/20261102_508AC0000000062#Mp-At_14-Pr_1> ;
+  prov:wasDerivedFrom <https://laws.e-gov.go.jp/api/2/law_data/326AC0000000267_20261102_508AC0000000062?elm=MainProvision-Article_14-Paragraph_1> ;
+  schema:duration "P18Y"^^xsd:duration ;
+  oa:hasTarget [
+    a oa:SpecificResource ;
+    oa:hasSource [
+      a schema:CreativeWork ;
+      schema:text "外務大臣又は領事官は、前条の規定に基づき一般旅券の発給若しくは渡航先の追加をしないと決定したとき、又は第五条第二項若しくは第五項の規定に基づいて渡航先を個別に特定して記載し、若しくは有効期間を十年（一般旅券の発給の申請をする者が、十八歳未満の者であるときは五年、残存有効期間同一旅券の発給の申請をする者であるときはその現有旅券の残存有効期間）未満とすると決定したとき（第四条の二ただし書の規定に該当する場合において一般旅券を発行するときを除く。）は、速やかに、理由を付した書面をもつて一般旅券の発給又は渡航先の追加を申請した者にその旨を通知しなければならない。"@ja ;
+      dcterms:source <https://laws.e-gov.go.jp/law/326AC0000000267/20261102_508AC0000000062#Mp-At_14-Pr_1>
+    ] ;
+    oa:hasSelector [
+      a oa:TextQuoteSelector ;
+      oa:exact "十八歳" ;
+      oa:prefix "有効期間を十年（一般旅券の発給の申請をする者が、" ;
+      oa:suffix "未満の者であるときは五年、残存有効期間同一旅券の"
+    ], [
+      a oa:TextPositionSelector ;
+      oa:start 115 ;
+      oa:end 118
+    ]
+  ] .
+

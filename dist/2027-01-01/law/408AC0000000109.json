@@ -1,0 +1,55 @@
+{
+  "metadata": {
+    "reference_date": "2027-01-01",
+    "attribution": "出典：e-Gov 法令検索（https://laws.e-gov.go.jp/）の法令データ、公共データ利用規約（第1.0版）。条文から年齢の条件を取り出して加工したのは、この作品の作者です。",
+    "source_site": "https://laws.e-gov.go.jp/",
+    "data_license": "https://creativecommons.org/licenses/by/4.0/",
+    "data_notice": "データは CC BY 4.0（https://creativecommons.org/licenses/by/4.0/）。",
+    "scope": "法律の本則だけ。附則・別表・政令・省令・「成年」のように歳の字を使わない書き方は入っていない。",
+    "program_license": "https://opensource.org/license/mit",
+    "program_notice": "プログラムは MIT。"
+  },
+  "law": {
+    "law_id": "408AC0000000109",
+    "law": "民事訴訟法",
+    "law_num": "平成八年法律第百九号",
+    "in_force_since": "20260624",
+    "revision": "408AC0000000109_20260624_508AC0000000046",
+    "count": 1,
+    "url": "https://driedsandwich.github.io/jp-law-ages/2027-01-01/law/408AC0000000109"
+  },
+  "conditions": [
+    {
+      "no": 2155,
+      "law_id": "408AC0000000109",
+      "law": "民事訴訟法",
+      "law_num": "平成八年法律第百九号",
+      "in_force_since": "20260624",
+      "article": "201",
+      "paragraph": "2",
+      "in_table": false,
+      "age": 16,
+      "months": 0,
+      "age_text": "十六歳",
+      "full_age": false,
+      "relation": "lessThan",
+      "start": 0,
+      "end": 3,
+      "sentence": "十六歳未満の者又は宣誓の趣旨を理解することができない者を証人として尋問する場合には、宣誓をさせることができない。",
+      "role": "condition",
+      "exception_in_sentence": false,
+      "who": "者",
+      "for": "証人として尋問する場合に宣誓をさせることができない",
+      "checked": "agreed",
+      "source": "https://laws.e-gov.go.jp/law/408AC0000000109/20260624_508AC0000000046#Mp-Pa_2-Ch_4-Se_2-At_201-Pr_2",
+      "elm": "MainProvision-Article_201-Paragraph_2",
+      "revision": "408AC0000000109_20260624_508AC0000000046",
+      "anchor": "Mp-Pa_2-Ch_4-Se_2-At_201-Pr_2",
+      "place_order": 1,
+      "fragment": "a201-p2-n1",
+      "uri": "https://driedsandwich.github.io/jp-law-ages/2027-01-01/law/408AC0000000109#a201-p2-n1",
+      "duration": "P16Y",
+      "api_url": "https://laws.e-gov.go.jp/api/2/law_data/408AC0000000109_20260624_508AC0000000046?elm=MainProvision-Article_201-Paragraph_2"
+    }
+  ]
+}

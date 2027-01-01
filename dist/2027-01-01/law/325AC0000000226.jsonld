@@ -1,0 +1,3758 @@
+{
+  "@context": {
+    "schema": "https://schema.org/",
+    "dcterms": "http://purl.org/dc/terms/",
+    "dcat": "http://www.w3.org/ns/dcat#",
+    "prov": "http://www.w3.org/ns/prov#",
+    "oa": "http://www.w3.org/ns/oa#",
+    "skos": "http://www.w3.org/2004/02/skos/core#",
+    "eli": "http://data.europa.eu/eli/ontology#",
+    "rdf": "http://www.w3.org/1999/02/22-rdf-syntax-ns#",
+    "rdfs": "http://www.w3.org/2000/01/rdf-schema#",
+    "xsd": "http://www.w3.org/2001/XMLSchema#",
+    "sh": "http://www.w3.org/ns/shacl#",
+    "ns": "https://driedsandwich.github.io/jp-law-ages/ns#"
+  },
+  "@graph": [
+    {
+      "@id": "https://driedsandwich.github.io/jp-law-ages/2027-01-01/law/325AC0000000226",
+      "@type": "schema:WebPage",
+      "dcterms:source": {
+        "@id": "https://laws.e-gov.go.jp/"
+      },
+      "dcterms:license": {
+        "@id": "https://creativecommons.org/licenses/by/4.0/"
+      },
+      "dcterms:rights": [
+        {
+          "@value": "出典：e-Gov 法令検索（https://laws.e-gov.go.jp/）の法令データ、公共データ利用規約（第1.0版）。条文から年齢の条件を取り出して加工したのは、この作品の作者です。",
+          "@language": "ja"
+        },
+        {
+          "@value": "データは CC BY 4.0（https://creativecommons.org/licenses/by/4.0/）。",
+          "@language": "ja"
+        },
+        {
+          "@value": "プログラムは MIT。",
+          "@language": "ja"
+        }
+      ],
+      "dcterms:description": {
+        "@value": "法律の本則だけ。附則・別表・政令・省令・「成年」のように歳の字を使わない書き方は入っていない。",
+        "@language": "ja"
+      },
+      "schema:name": {
+        "@value": "地方税法",
+        "@language": "ja"
+      },
+      "schema:mainEntity": {
+        "@id": "https://driedsandwich.github.io/jp-law-ages/2027-01-01/law/325AC0000000226#legislation"
+      }
+    },
+    {
+      "@id": "https://driedsandwich.github.io/jp-law-ages/2027-01-01/law/325AC0000000226#legislation",
+      "@type": "schema:Legislation",
+      "schema:legislationIdentifier": "325AC0000000226",
+      "schema:url": {
+        "@id": "https://driedsandwich.github.io/jp-law-ages/2027-01-01/law/325AC0000000226"
+      },
+      "schema:name": {
+        "@value": "地方税法",
+        "@language": "ja"
+      },
+      "schema:identifier": "昭和二十五年法律第二百二十六号",
+      "schema:version": "325AC0000000226_20270101_508AC0000000002",
+      "eli:first_date_entry_in_force": {
+        "@value": "2027-01-01",
+        "@type": "xsd:date"
+      }
+    },
+    {
+      "@id": "https://driedsandwich.github.io/jp-law-ages/2027-01-01/law/325AC0000000226.json",
+      "@type": "dcat:Distribution",
+      "dcterms:source": {
+        "@id": "https://laws.e-gov.go.jp/"
+      },
+      "dcterms:license": {
+        "@id": "https://creativecommons.org/licenses/by/4.0/"
+      },
+      "dcterms:rights": [
+        {
+          "@value": "出典：e-Gov 法令検索（https://laws.e-gov.go.jp/）の法令データ、公共データ利用規約（第1.0版）。条文から年齢の条件を取り出して加工したのは、この作品の作者です。",
+          "@language": "ja"
+        },
+        {
+          "@value": "データは CC BY 4.0（https://creativecommons.org/licenses/by/4.0/）。",
+          "@language": "ja"
+        },
+        {
+          "@value": "プログラムは MIT。",
+          "@language": "ja"
+        }
+      ],
+      "dcterms:description": {
+        "@value": "法律の本則だけ。附則・別表・政令・省令・「成年」のように歳の字を使わない書き方は入っていない。",
+        "@language": "ja"
+      },
+      "dcterms:title": {
+        "@value": "JSON",
+        "@language": "ja"
+      },
+      "dcat:downloadURL": {
+        "@id": "https://driedsandwich.github.io/jp-law-ages/2027-01-01/law/325AC0000000226.json"
+      },
+      "dcat:mediaType": {
+        "@id": "https://www.iana.org/assignments/media-types/application/json"
+      }
+    },
+    {
+      "@id": "https://driedsandwich.github.io/jp-law-ages/2027-01-01/law/325AC0000000226.jsonld",
+      "@type": "dcat:Distribution",
+      "dcterms:source": {
+        "@id": "https://laws.e-gov.go.jp/"
+      },
+      "dcterms:license": {
+        "@id": "https://creativecommons.org/licenses/by/4.0/"
+      },
+      "dcterms:rights": [
+        {
+          "@value": "出典：e-Gov 法令検索（https://laws.e-gov.go.jp/）の法令データ、公共データ利用規約（第1.0版）。条文から年齢の条件を取り出して加工したのは、この作品の作者です。",
+          "@language": "ja"
+        },
+        {
+          "@value": "データは CC BY 4.0（https://creativecommons.org/licenses/by/4.0/）。",
+          "@language": "ja"
+        },
+        {
+          "@value": "プログラムは MIT。",
+          "@language": "ja"
+        }
+      ],
+      "dcterms:description": {
+        "@value": "法律の本則だけ。附則・別表・政令・省令・「成年」のように歳の字を使わない書き方は入っていない。",
+        "@language": "ja"
+      },
+      "dcterms:title": {
+        "@value": "JSON-LD",
+        "@language": "ja"
+      },
+      "dcat:downloadURL": {
+        "@id": "https://driedsandwich.github.io/jp-law-ages/2027-01-01/law/325AC0000000226.jsonld"
+      },
+      "dcat:mediaType": {
+        "@id": "https://www.iana.org/assignments/media-types/application/ld+json"
+      }
+    },
+    {
+      "@id": "https://driedsandwich.github.io/jp-law-ages/2027-01-01/law/325AC0000000226.ttl",
+      "@type": "dcat:Distribution",
+      "dcterms:source": {
+        "@id": "https://laws.e-gov.go.jp/"
+      },
+      "dcterms:license": {
+        "@id": "https://creativecommons.org/licenses/by/4.0/"
+      },
+      "dcterms:rights": [
+        {
+          "@value": "出典：e-Gov 法令検索（https://laws.e-gov.go.jp/）の法令データ、公共データ利用規約（第1.0版）。条文から年齢の条件を取り出して加工したのは、この作品の作者です。",
+          "@language": "ja"
+        },
+        {
+          "@value": "データは CC BY 4.0（https://creativecommons.org/licenses/by/4.0/）。",
+          "@language": "ja"
+        },
+        {
+          "@value": "プログラムは MIT。",
+          "@language": "ja"
+        }
+      ],
+      "dcterms:description": {
+        "@value": "法律の本則だけ。附則・別表・政令・省令・「成年」のように歳の字を使わない書き方は入っていない。",
+        "@language": "ja"
+      },
+      "dcterms:title": {
+        "@value": "Turtle",
+        "@language": "ja"
+      },
+      "dcat:downloadURL": {
+        "@id": "https://driedsandwich.github.io/jp-law-ages/2027-01-01/law/325AC0000000226.ttl"
+      },
+      "dcat:mediaType": {
+        "@id": "https://www.iana.org/assignments/media-types/text/turtle"
+      }
+    },
+    {
+      "@id": "https://driedsandwich.github.io/jp-law-ages/ns#relations",
+      "@type": "skos:ConceptScheme",
+      "skos:prefLabel": {
+        "@value": "比べ方",
+        "@language": "ja"
+      },
+      "skos:definition": {
+        "@value": "比べ方は条文の文言の型による分類です。誕生日の前日に年齢に達するかなど、法的な当てはめはしていません。",
+        "@language": "ja"
+      }
+    },
+    {
+      "@id": "https://driedsandwich.github.io/jp-law-ages/ns#lessThan",
+      "@type": "skos:Concept",
+      "skos:prefLabel": {
+        "@value": "未満・満たない",
+        "@language": "ja"
+      },
+      "skos:notation": "lessThan",
+      "skos:inScheme": {
+        "@id": "https://driedsandwich.github.io/jp-law-ages/ns#relations"
+      }
+    },
+    {
+      "@id": "https://driedsandwich.github.io/jp-law-ages/ns#atLeast",
+      "@type": "skos:Concept",
+      "skos:prefLabel": {
+        "@value": "以上",
+        "@language": "ja"
+      },
+      "skos:notation": "atLeast",
+      "skos:inScheme": {
+        "@id": "https://driedsandwich.github.io/jp-law-ages/ns#relations"
+      }
+    },
+    {
+      "@id": "https://driedsandwich.github.io/jp-law-ages/ns#reached",
+      "@type": "skos:Concept",
+      "skos:prefLabel": {
+        "@value": "達した・達するまで",
+        "@language": "ja"
+      },
+      "skos:notation": "reached",
+      "skos:inScheme": {
+        "@id": "https://driedsandwich.github.io/jp-law-ages/ns#relations"
+      }
+    },
+    {
+      "@id": "https://driedsandwich.github.io/jp-law-ages/ns#fiscalYearEndAfterReaching",
+      "@type": "skos:Concept",
+      "skos:prefLabel": {
+        "@value": "達した日より後の最初の三月三十一日まで",
+        "@language": "ja"
+      },
+      "skos:notation": "fiscalYearEndAfterReaching",
+      "skos:inScheme": {
+        "@id": "https://driedsandwich.github.io/jp-law-ages/ns#relations"
+      }
+    },
+    {
+      "@id": "https://driedsandwich.github.io/jp-law-ages/ns#turning",
+      "@type": "skos:Concept",
+      "skos:prefLabel": {
+        "@value": "その年のうちに達する",
+        "@language": "ja"
+      },
+      "skos:notation": "turning",
+      "skos:inScheme": {
+        "@id": "https://driedsandwich.github.io/jp-law-ages/ns#relations"
+      }
+    },
+    {
+      "@id": "https://driedsandwich.github.io/jp-law-ages/ns#atMost",
+      "@type": "skos:Concept",
+      "skos:prefLabel": {
+        "@value": "以下",
+        "@language": "ja"
+      },
+      "skos:notation": "atMost",
+      "skos:inScheme": {
+        "@id": "https://driedsandwich.github.io/jp-law-ages/ns#relations"
+      }
+    },
+    {
+      "@id": "https://driedsandwich.github.io/jp-law-ages/ns#exact",
+      "@type": "skos:Concept",
+      "skos:prefLabel": {
+        "@value": "ちょうど",
+        "@language": "ja"
+      },
+      "skos:notation": "exact",
+      "skos:inScheme": {
+        "@id": "https://driedsandwich.github.io/jp-law-ages/ns#relations"
+      }
+    },
+    {
+      "@id": "https://driedsandwich.github.io/jp-law-ages/ns#moreThan",
+      "@type": "skos:Concept",
+      "skos:prefLabel": {
+        "@value": "超える",
+        "@language": "ja"
+      },
+      "skos:notation": "moreThan",
+      "skos:inScheme": {
+        "@id": "https://driedsandwich.github.io/jp-law-ages/ns#relations"
+      }
+    },
+    {
+      "@id": "https://driedsandwich.github.io/jp-law-ages/ns#upTo",
+      "@type": "skos:Concept",
+      "skos:prefLabel": {
+        "@value": "まで",
+        "@language": "ja"
+      },
+      "skos:notation": "upTo",
+      "skos:inScheme": {
+        "@id": "https://driedsandwich.github.io/jp-law-ages/ns#relations"
+      }
+    },
+    {
+      "@id": "https://driedsandwich.github.io/jp-law-ages/ns#unclassified",
+      "@type": "skos:Concept",
+      "skos:prefLabel": {
+        "@value": "決められない",
+        "@language": "ja"
+      },
+      "skos:notation": "unclassified",
+      "skos:inScheme": {
+        "@id": "https://driedsandwich.github.io/jp-law-ages/ns#relations"
+      }
+    },
+    {
+      "@id": "https://driedsandwich.github.io/jp-law-ages/2027-01-01/law/325AC0000000226#a32-p3-n1",
+      "@type": [
+        "ns:AgeCondition",
+        "oa:Annotation"
+      ],
+      "schema:isPartOf": {
+        "@id": "https://driedsandwich.github.io/jp-law-ages/2027-01-01/law/325AC0000000226#legislation"
+      },
+      "schema:identifier": 308,
+      "schema:position": 1,
+      "ns:article": "32",
+      "ns:paragraph": "3",
+      "ns:inTable": false,
+      "ns:years": 15,
+      "ns:months": 0,
+      "ns:fullAge": false,
+      "ns:relation": {
+        "@id": "https://driedsandwich.github.io/jp-law-ages/ns#lessThan"
+      },
+      "ns:exceptionInSentence": true,
+      "ns:aiWho": "配偶者その他の親族",
+      "ns:aiFor": "青色事業専従者からの除外",
+      "ns:checked": "agreed",
+      "ns:apiElement": "MainProvision-Article_32-Paragraph_3",
+      "ns:sourceAnchor": "Mp-Ch_2-Se_1-Ss_2-Di_1-At_32-Pr_3",
+      "dcterms:source": {
+        "@id": "https://laws.e-gov.go.jp/law/325AC0000000226/20270101_508AC0000000002#Mp-Ch_2-Se_1-Ss_2-Di_1-At_32-Pr_3"
+      },
+      "prov:wasDerivedFrom": {
+        "@id": "https://laws.e-gov.go.jp/api/2/law_data/325AC0000000226_20270101_508AC0000000002?elm=MainProvision-Article_32-Paragraph_3"
+      },
+      "schema:duration": {
+        "@value": "P15Y",
+        "@type": "xsd:duration"
+      },
+      "oa:hasTarget": {
+        "@type": "oa:SpecificResource",
+        "oa:hasSource": {
+          "@type": "schema:CreativeWork",
+          "schema:text": {
+            "@value": "所得税法第二条第一項第四十号に規定する青色申告書（第八項及び次条第一項において「青色申告書」という。）を提出することにつき国の税務官署の承認を受けている所得割の納税義務者と生計を一にする配偶者その他の親族（年齢十五歳未満である者を除く。）で、専ら当該納税義務者の営む同法第五十六条に規定する事業に従事するもの（以下この項において「青色事業専従者」という。）が、当該事業から同法第五十七条第二項の書類に記載されている方法に従いその記載されている金額の範囲内において給与の支払を受けた場合には、同条第一項の規定による計算の例により当該納税義務者の不動産所得の金額、事業所得の金額又は山林所得の金額及び当該青色事業専従者の給与所得の金額を算定するものとする。",
+            "@language": "ja"
+          },
+          "dcterms:source": {
+            "@id": "https://laws.e-gov.go.jp/law/325AC0000000226/20270101_508AC0000000002#Mp-Ch_2-Se_1-Ss_2-Di_1-At_32-Pr_3"
+          }
+        },
+        "oa:hasSelector": [
+          {
+            "@type": "oa:TextQuoteSelector",
+            "oa:exact": "十五歳",
+            "oa:prefix": "税義務者と生計を一にする配偶者その他の親族（年齢",
+            "oa:suffix": "未満である者を除く。）で、専ら当該納税義務者の営"
+          },
+          {
+            "@type": "oa:TextPositionSelector",
+            "oa:start": 105,
+            "oa:end": 108
+          }
+        ]
+      }
+    },
+    {
+      "@id": "https://driedsandwich.github.io/jp-law-ages/2027-01-01/law/325AC0000000226#a32-p4-n1",
+      "@type": [
+        "ns:AgeCondition",
+        "oa:Annotation"
+      ],
+      "schema:isPartOf": {
+        "@id": "https://driedsandwich.github.io/jp-law-ages/2027-01-01/law/325AC0000000226#legislation"
+      },
+      "schema:identifier": 309,
+      "schema:position": 1,
+      "ns:article": "32",
+      "ns:paragraph": "4",
+      "ns:inTable": false,
+      "ns:years": 15,
+      "ns:months": 0,
+      "ns:fullAge": false,
+      "ns:relation": {
+        "@id": "https://driedsandwich.github.io/jp-law-ages/ns#lessThan"
+      },
+      "ns:exceptionInSentence": true,
+      "ns:aiWho": "配偶者その他の親族",
+      "ns:aiFor": "事業専従者からの除外",
+      "ns:checked": "agreed",
+      "ns:apiElement": "MainProvision-Article_32-Paragraph_4",
+      "ns:sourceAnchor": "Mp-Ch_2-Se_1-Ss_2-Di_1-At_32-Pr_4",
+      "dcterms:source": {
+        "@id": "https://laws.e-gov.go.jp/law/325AC0000000226/20270101_508AC0000000002#Mp-Ch_2-Se_1-Ss_2-Di_1-At_32-Pr_4"
+      },
+      "prov:wasDerivedFrom": {
+        "@id": "https://laws.e-gov.go.jp/api/2/law_data/325AC0000000226_20270101_508AC0000000002?elm=MainProvision-Article_32-Paragraph_4"
+      },
+      "schema:duration": {
+        "@value": "P15Y",
+        "@type": "xsd:duration"
+      },
+      "oa:hasTarget": {
+        "@type": "oa:SpecificResource",
+        "oa:hasSource": {
+          "@type": "schema:CreativeWork",
+          "schema:text": {
+            "@value": "所得割の納税義務者（前項の規定に該当する者を除く。）が所得税法第五十六条に規定する事業を経営している場合において、その納税義務者と生計を一にする配偶者その他の親族（年齢十五歳未満である者を除く。）で専ら当該事業に従事するもの（以下この節において「事業専従者」という。）があるときは、各事業専従者について、次の各号に掲げる金額のうちいずれか低い金額を当該事業に係る不動産所得の金額、事業所得の金額又は山林所得の金額の計算上必要経費とみなす。",
+            "@language": "ja"
+          },
+          "dcterms:source": {
+            "@id": "https://laws.e-gov.go.jp/law/325AC0000000226/20270101_508AC0000000002#Mp-Ch_2-Se_1-Ss_2-Di_1-At_32-Pr_4"
+          }
+        },
+        "oa:hasSelector": [
+          {
+            "@type": "oa:TextQuoteSelector",
+            "oa:exact": "十五歳",
+            "oa:prefix": "税義務者と生計を一にする配偶者その他の親族（年齢",
+            "oa:suffix": "未満である者を除く。）で専ら当該事業に従事するも"
+          },
+          {
+            "@type": "oa:TextPositionSelector",
+            "oa:start": 84,
+            "oa:end": 87
+          }
+        ]
+      }
+    },
+    {
+      "@id": "https://driedsandwich.github.io/jp-law-ages/2027-01-01/law/325AC0000000226#a32-p7-n1",
+      "@type": [
+        "ns:AgeCondition",
+        "oa:Annotation"
+      ],
+      "schema:isPartOf": {
+        "@id": "https://driedsandwich.github.io/jp-law-ages/2027-01-01/law/325AC0000000226#legislation"
+      },
+      "schema:identifier": 310,
+      "schema:position": 1,
+      "ns:article": "32",
+      "ns:paragraph": "7",
+      "ns:inTable": false,
+      "ns:years": 15,
+      "ns:months": 0,
+      "ns:fullAge": false,
+      "ns:relation": {
+        "@id": "https://driedsandwich.github.io/jp-law-ages/ns#lessThan"
+      },
+      "ns:exceptionInSentence": false,
+      "ns:aiWho": "親族",
+      "ns:aiFor": "前年末又は死亡当時の現況による年齢判定",
+      "ns:checked": "agreed",
+      "ns:apiElement": "MainProvision-Article_32-Paragraph_7",
+      "ns:sourceAnchor": "Mp-Ch_2-Se_1-Ss_2-Di_1-At_32-Pr_7",
+      "dcterms:source": {
+        "@id": "https://laws.e-gov.go.jp/law/325AC0000000226/20270101_508AC0000000002#Mp-Ch_2-Se_1-Ss_2-Di_1-At_32-Pr_7"
+      },
+      "prov:wasDerivedFrom": {
+        "@id": "https://laws.e-gov.go.jp/api/2/law_data/325AC0000000226_20270101_508AC0000000002?elm=MainProvision-Article_32-Paragraph_7"
+      },
+      "schema:duration": {
+        "@value": "P15Y",
+        "@type": "xsd:duration"
+      },
+      "oa:hasTarget": {
+        "@type": "oa:SpecificResource",
+        "oa:hasSource": {
+          "@type": "schema:CreativeWork",
+          "schema:text": {
+            "@value": "第三項又は第四項の場合において、これらの規定に規定する親族の年齢が十五歳未満であるかどうかの判定は、前年の十二月三十一日（前年の中途においてその者が死亡した場合には、死亡当時）の現況によるものとする。",
+            "@language": "ja"
+          },
+          "dcterms:source": {
+            "@id": "https://laws.e-gov.go.jp/law/325AC0000000226/20270101_508AC0000000002#Mp-Ch_2-Se_1-Ss_2-Di_1-At_32-Pr_7"
+          }
+        },
+        "oa:hasSelector": [
+          {
+            "@type": "oa:TextQuoteSelector",
+            "oa:exact": "十五歳",
+            "oa:prefix": "場合において、これらの規定に規定する親族の年齢が",
+            "oa:suffix": "未満であるかどうかの判定は、前年の十二月三十一日"
+          },
+          {
+            "@type": "oa:TextPositionSelector",
+            "oa:start": 33,
+            "oa:end": 36
+          }
+        ]
+      }
+    },
+    {
+      "@id": "https://driedsandwich.github.io/jp-law-ages/2027-01-01/law/325AC0000000226#a34-p1-i10-s1-n1",
+      "@type": [
+        "ns:AgeCondition",
+        "oa:Annotation"
+      ],
+      "schema:isPartOf": {
+        "@id": "https://driedsandwich.github.io/jp-law-ages/2027-01-01/law/325AC0000000226#legislation"
+      },
+      "schema:identifier": 311,
+      "schema:position": 1,
+      "ns:article": "34",
+      "ns:paragraph": "1",
+      "ns:item": "10",
+      "ns:subitem1": "1",
+      "ns:inTable": false,
+      "ns:years": 70,
+      "ns:months": 0,
+      "ns:fullAge": false,
+      "ns:relation": {
+        "@id": "https://driedsandwich.github.io/jp-law-ages/ns#atLeast"
+      },
+      "ns:exceptionInSentence": false,
+      "ns:aiWho": "控除対象配偶者",
+      "ns:aiFor": "老人控除対象配偶者に該当し三十八万円となること",
+      "ns:checked": "agreed",
+      "ns:apiElement": "MainProvision-Article_34-Paragraph_1-Item_10",
+      "ns:sourceAnchor": "Mp-Ch_2-Se_1-Ss_2-Di_1-At_34-Pr_1-It_10",
+      "dcterms:source": {
+        "@id": "https://laws.e-gov.go.jp/law/325AC0000000226/20270101_508AC0000000002#Mp-Ch_2-Se_1-Ss_2-Di_1-At_34-Pr_1-It_10"
+      },
+      "prov:wasDerivedFrom": {
+        "@id": "https://laws.e-gov.go.jp/api/2/law_data/325AC0000000226_20270101_508AC0000000002?elm=MainProvision-Article_34-Paragraph_1-Item_10"
+      },
+      "schema:duration": {
+        "@value": "P70Y",
+        "@type": "xsd:duration"
+      },
+      "oa:hasTarget": {
+        "@type": "oa:SpecificResource",
+        "oa:hasSource": {
+          "@type": "schema:CreativeWork",
+          "schema:text": {
+            "@value": "三十三万円（その控除対象配偶者が老人控除対象配偶者（控除対象配偶者のうち、年齢七十歳以上の者をいう。以下この条及び第三十七条第一号イにおいて同じ。）である場合には、三十八万円）",
+            "@language": "ja"
+          },
+          "dcterms:source": {
+            "@id": "https://laws.e-gov.go.jp/law/325AC0000000226/20270101_508AC0000000002#Mp-Ch_2-Se_1-Ss_2-Di_1-At_34-Pr_1-It_10"
+          }
+        },
+        "oa:hasSelector": [
+          {
+            "@type": "oa:TextQuoteSelector",
+            "oa:exact": "七十歳",
+            "oa:prefix": "が老人控除対象配偶者（控除対象配偶者のうち、年齢",
+            "oa:suffix": "以上の者をいう。以下この条及び第三十七条第一号イ"
+          },
+          {
+            "@type": "oa:TextPositionSelector",
+            "oa:start": 39,
+            "oa:end": 42
+          }
+        ]
+      }
+    },
+    {
+      "@id": "https://driedsandwich.github.io/jp-law-ages/2027-01-01/law/325AC0000000226#a34-p1-i11-n1",
+      "@type": [
+        "ns:AgeCondition",
+        "oa:Annotation"
+      ],
+      "schema:isPartOf": {
+        "@id": "https://driedsandwich.github.io/jp-law-ages/2027-01-01/law/325AC0000000226#legislation"
+      },
+      "schema:identifier": 312,
+      "schema:position": 1,
+      "ns:article": "34",
+      "ns:paragraph": "1",
+      "ns:item": "11",
+      "ns:inTable": false,
+      "ns:years": 19,
+      "ns:months": 0,
+      "ns:fullAge": false,
+      "ns:relation": {
+        "@id": "https://driedsandwich.github.io/jp-law-ages/ns#atLeast"
+      },
+      "ns:exceptionInSentence": false,
+      "ns:aiWho": "控除対象扶養親族",
+      "ns:aiFor": "特定扶養親族に該当し四十五万円となること",
+      "ns:checked": "agreed",
+      "ns:apiElement": "MainProvision-Article_34-Paragraph_1-Item_11",
+      "ns:sourceAnchor": "Mp-Ch_2-Se_1-Ss_2-Di_1-At_34-Pr_1-It_11",
+      "dcterms:source": {
+        "@id": "https://laws.e-gov.go.jp/law/325AC0000000226/20270101_508AC0000000002#Mp-Ch_2-Se_1-Ss_2-Di_1-At_34-Pr_1-It_11"
+      },
+      "prov:wasDerivedFrom": {
+        "@id": "https://laws.e-gov.go.jp/api/2/law_data/325AC0000000226_20270101_508AC0000000002?elm=MainProvision-Article_34-Paragraph_1-Item_11"
+      },
+      "schema:duration": {
+        "@value": "P19Y",
+        "@type": "xsd:duration"
+      },
+      "oa:hasTarget": {
+        "@type": "oa:SpecificResource",
+        "oa:hasSource": {
+          "@type": "schema:CreativeWork",
+          "schema:text": {
+            "@value": "各控除対象扶養親族につき三十三万円（その者が特定扶養親族（控除対象扶養親族のうち、年齢十九歳以上二十三歳未満の者をいう。第八項及び第三十七条において同じ。）である場合には四十五万円、その者が老人扶養親族（控除対象扶養親族のうち、年齢七十歳以上の者をいう。第四項及び第八項並びに第三十七条において同じ。）である場合には三十八万円）",
+            "@language": "ja"
+          },
+          "dcterms:source": {
+            "@id": "https://laws.e-gov.go.jp/law/325AC0000000226/20270101_508AC0000000002#Mp-Ch_2-Se_1-Ss_2-Di_1-At_34-Pr_1-It_11"
+          }
+        },
+        "oa:hasSelector": [
+          {
+            "@type": "oa:TextQuoteSelector",
+            "oa:exact": "十九歳",
+            "oa:prefix": "の者が特定扶養親族（控除対象扶養親族のうち、年齢",
+            "oa:suffix": "以上二十三歳未満の者をいう。第八項及び第三十七条"
+          },
+          {
+            "@type": "oa:TextPositionSelector",
+            "oa:start": 43,
+            "oa:end": 46
+          }
+        ]
+      }
+    },
+    {
+      "@id": "https://driedsandwich.github.io/jp-law-ages/2027-01-01/law/325AC0000000226#a34-p1-i11-n2",
+      "@type": [
+        "ns:AgeCondition",
+        "oa:Annotation"
+      ],
+      "schema:isPartOf": {
+        "@id": "https://driedsandwich.github.io/jp-law-ages/2027-01-01/law/325AC0000000226#legislation"
+      },
+      "schema:identifier": 313,
+      "schema:position": 2,
+      "ns:article": "34",
+      "ns:paragraph": "1",
+      "ns:item": "11",
+      "ns:inTable": false,
+      "ns:years": 23,
+      "ns:months": 0,
+      "ns:fullAge": false,
+      "ns:relation": {
+        "@id": "https://driedsandwich.github.io/jp-law-ages/ns#lessThan"
+      },
+      "ns:exceptionInSentence": false,
+      "ns:aiWho": "控除対象扶養親族",
+      "ns:aiFor": "特定扶養親族に該当し四十五万円となること",
+      "ns:checked": "agreed",
+      "ns:apiElement": "MainProvision-Article_34-Paragraph_1-Item_11",
+      "ns:sourceAnchor": "Mp-Ch_2-Se_1-Ss_2-Di_1-At_34-Pr_1-It_11",
+      "dcterms:source": {
+        "@id": "https://laws.e-gov.go.jp/law/325AC0000000226/20270101_508AC0000000002#Mp-Ch_2-Se_1-Ss_2-Di_1-At_34-Pr_1-It_11"
+      },
+      "prov:wasDerivedFrom": {
+        "@id": "https://laws.e-gov.go.jp/api/2/law_data/325AC0000000226_20270101_508AC0000000002?elm=MainProvision-Article_34-Paragraph_1-Item_11"
+      },
+      "schema:duration": {
+        "@value": "P23Y",
+        "@type": "xsd:duration"
+      },
+      "oa:hasTarget": {
+        "@type": "oa:SpecificResource",
+        "oa:hasSource": {
+          "@type": "schema:CreativeWork",
+          "schema:text": {
+            "@value": "各控除対象扶養親族につき三十三万円（その者が特定扶養親族（控除対象扶養親族のうち、年齢十九歳以上二十三歳未満の者をいう。第八項及び第三十七条において同じ。）である場合には四十五万円、その者が老人扶養親族（控除対象扶養親族のうち、年齢七十歳以上の者をいう。第四項及び第八項並びに第三十七条において同じ。）である場合には三十八万円）",
+            "@language": "ja"
+          },
+          "dcterms:source": {
+            "@id": "https://laws.e-gov.go.jp/law/325AC0000000226/20270101_508AC0000000002#Mp-Ch_2-Se_1-Ss_2-Di_1-At_34-Pr_1-It_11"
+          }
+        },
+        "oa:hasSelector": [
+          {
+            "@type": "oa:TextQuoteSelector",
+            "oa:exact": "二十三歳",
+            "oa:prefix": "扶養親族（控除対象扶養親族のうち、年齢十九歳以上",
+            "oa:suffix": "未満の者をいう。第八項及び第三十七条において同じ"
+          },
+          {
+            "@type": "oa:TextPositionSelector",
+            "oa:start": 48,
+            "oa:end": 52
+          }
+        ]
+      }
+    },
+    {
+      "@id": "https://driedsandwich.github.io/jp-law-ages/2027-01-01/law/325AC0000000226#a34-p1-i11-n3",
+      "@type": [
+        "ns:AgeCondition",
+        "oa:Annotation"
+      ],
+      "schema:isPartOf": {
+        "@id": "https://driedsandwich.github.io/jp-law-ages/2027-01-01/law/325AC0000000226#legislation"
+      },
+      "schema:identifier": 314,
+      "schema:position": 3,
+      "ns:article": "34",
+      "ns:paragraph": "1",
+      "ns:item": "11",
+      "ns:inTable": false,
+      "ns:years": 70,
+      "ns:months": 0,
+      "ns:fullAge": false,
+      "ns:relation": {
+        "@id": "https://driedsandwich.github.io/jp-law-ages/ns#atLeast"
+      },
+      "ns:exceptionInSentence": false,
+      "ns:aiWho": "控除対象扶養親族",
+      "ns:aiFor": "老人扶養親族に該当し三十八万円となること",
+      "ns:checked": "agreed",
+      "ns:apiElement": "MainProvision-Article_34-Paragraph_1-Item_11",
+      "ns:sourceAnchor": "Mp-Ch_2-Se_1-Ss_2-Di_1-At_34-Pr_1-It_11",
+      "dcterms:source": {
+        "@id": "https://laws.e-gov.go.jp/law/325AC0000000226/20270101_508AC0000000002#Mp-Ch_2-Se_1-Ss_2-Di_1-At_34-Pr_1-It_11"
+      },
+      "prov:wasDerivedFrom": {
+        "@id": "https://laws.e-gov.go.jp/api/2/law_data/325AC0000000226_20270101_508AC0000000002?elm=MainProvision-Article_34-Paragraph_1-Item_11"
+      },
+      "schema:duration": {
+        "@value": "P70Y",
+        "@type": "xsd:duration"
+      },
+      "oa:hasTarget": {
+        "@type": "oa:SpecificResource",
+        "oa:hasSource": {
+          "@type": "schema:CreativeWork",
+          "schema:text": {
+            "@value": "各控除対象扶養親族につき三十三万円（その者が特定扶養親族（控除対象扶養親族のうち、年齢十九歳以上二十三歳未満の者をいう。第八項及び第三十七条において同じ。）である場合には四十五万円、その者が老人扶養親族（控除対象扶養親族のうち、年齢七十歳以上の者をいう。第四項及び第八項並びに第三十七条において同じ。）である場合には三十八万円）",
+            "@language": "ja"
+          },
+          "dcterms:source": {
+            "@id": "https://laws.e-gov.go.jp/law/325AC0000000226/20270101_508AC0000000002#Mp-Ch_2-Se_1-Ss_2-Di_1-At_34-Pr_1-It_11"
+          }
+        },
+        "oa:hasSelector": [
+          {
+            "@type": "oa:TextQuoteSelector",
+            "oa:exact": "七十歳",
+            "oa:prefix": "の者が老人扶養親族（控除対象扶養親族のうち、年齢",
+            "oa:suffix": "以上の者をいう。第四項及び第八項並びに第三十七条"
+          },
+          {
+            "@type": "oa:TextPositionSelector",
+            "oa:start": 116,
+            "oa:end": 119
+          }
+        ]
+      }
+    },
+    {
+      "@id": "https://driedsandwich.github.io/jp-law-ages/2027-01-01/law/325AC0000000226#a34-p1-i11-s1-n1",
+      "@type": [
+        "ns:AgeCondition",
+        "oa:Annotation"
+      ],
+      "schema:isPartOf": {
+        "@id": "https://driedsandwich.github.io/jp-law-ages/2027-01-01/law/325AC0000000226#legislation"
+      },
+      "schema:identifier": 315,
+      "schema:position": 1,
+      "ns:article": "34",
+      "ns:paragraph": "1",
+      "ns:item": "11",
+      "ns:subitem1": "1",
+      "ns:inTable": false,
+      "ns:years": 16,
+      "ns:months": 0,
+      "ns:fullAge": false,
+      "ns:relation": {
+        "@id": "https://driedsandwich.github.io/jp-law-ages/ns#atLeast"
+      },
+      "ns:exceptionInSentence": false,
+      "ns:aiWho": "者",
+      "ns:aiFor": "所得控除の対象となる扶養親族の年齢の下限",
+      "ns:checked": "agreed",
+      "ns:apiElement": "MainProvision-Article_34-Paragraph_1-Item_11",
+      "ns:sourceAnchor": "Mp-Ch_2-Se_1-Ss_2-Di_1-At_34-Pr_1-It_11",
+      "ns:readWithParent": {
+        "@list": [
+          "for"
+        ]
+      },
+      "dcterms:source": {
+        "@id": "https://laws.e-gov.go.jp/law/325AC0000000226/20270101_508AC0000000002#Mp-Ch_2-Se_1-Ss_2-Di_1-At_34-Pr_1-It_11"
+      },
+      "prov:wasDerivedFrom": {
+        "@id": "https://laws.e-gov.go.jp/api/2/law_data/325AC0000000226_20270101_508AC0000000002?elm=MainProvision-Article_34-Paragraph_1-Item_11"
+      },
+      "schema:duration": {
+        "@value": "P16Y",
+        "@type": "xsd:duration"
+      },
+      "oa:hasTarget": {
+        "@type": "oa:SpecificResource",
+        "oa:hasSource": {
+          "@type": "schema:CreativeWork",
+          "schema:text": {
+            "@value": "年齢十六歳以上の者",
+            "@language": "ja"
+          },
+          "dcterms:source": {
+            "@id": "https://laws.e-gov.go.jp/law/325AC0000000226/20270101_508AC0000000002#Mp-Ch_2-Se_1-Ss_2-Di_1-At_34-Pr_1-It_11"
+          }
+        },
+        "oa:hasSelector": [
+          {
+            "@type": "oa:TextQuoteSelector",
+            "oa:exact": "十六歳",
+            "oa:prefix": "年齢",
+            "oa:suffix": "以上の者"
+          },
+          {
+            "@type": "oa:TextPositionSelector",
+            "oa:start": 2,
+            "oa:end": 5
+          }
+        ]
+      }
+    },
+    {
+      "@id": "https://driedsandwich.github.io/jp-law-ages/2027-01-01/law/325AC0000000226#a34-p1-i11-s2-n1",
+      "@type": [
+        "ns:AgeCondition",
+        "oa:Annotation"
+      ],
+      "schema:isPartOf": {
+        "@id": "https://driedsandwich.github.io/jp-law-ages/2027-01-01/law/325AC0000000226#legislation"
+      },
+      "schema:identifier": 316,
+      "schema:position": 1,
+      "ns:article": "34",
+      "ns:paragraph": "1",
+      "ns:item": "11",
+      "ns:subitem1": "2",
+      "ns:inTable": false,
+      "ns:years": 16,
+      "ns:months": 0,
+      "ns:fullAge": false,
+      "ns:relation": {
+        "@id": "https://driedsandwich.github.io/jp-law-ages/ns#atLeast"
+      },
+      "ns:exceptionInSentence": false,
+      "ns:aiWho": "者",
+      "ns:aiFor": "控除対象扶養親族の十六歳以上三十歳未満の下限",
+      "ns:checked": "agreed",
+      "ns:apiElement": "MainProvision-Article_34-Paragraph_1-Item_11",
+      "ns:sourceAnchor": "Mp-Ch_2-Se_1-Ss_2-Di_1-At_34-Pr_1-It_11",
+      "ns:readWithParent": {
+        "@list": [
+          "for"
+        ]
+      },
+      "dcterms:source": {
+        "@id": "https://laws.e-gov.go.jp/law/325AC0000000226/20270101_508AC0000000002#Mp-Ch_2-Se_1-Ss_2-Di_1-At_34-Pr_1-It_11"
+      },
+      "prov:wasDerivedFrom": {
+        "@id": "https://laws.e-gov.go.jp/api/2/law_data/325AC0000000226_20270101_508AC0000000002?elm=MainProvision-Article_34-Paragraph_1-Item_11"
+      },
+      "schema:duration": {
+        "@value": "P16Y",
+        "@type": "xsd:duration"
+      },
+      "oa:hasTarget": {
+        "@type": "oa:SpecificResource",
+        "oa:hasSource": {
+          "@type": "schema:CreativeWork",
+          "schema:text": {
+            "@value": "年齢十六歳以上三十歳未満の者及び年齢七十歳以上の者並びに年齢三十歳以上七十歳未満の者であつて次に掲げる者のいずれかに該当するもの",
+            "@language": "ja"
+          },
+          "dcterms:source": {
+            "@id": "https://laws.e-gov.go.jp/law/325AC0000000226/20270101_508AC0000000002#Mp-Ch_2-Se_1-Ss_2-Di_1-At_34-Pr_1-It_11"
+          }
+        },
+        "oa:hasSelector": [
+          {
+            "@type": "oa:TextQuoteSelector",
+            "oa:exact": "十六歳",
+            "oa:prefix": "年齢",
+            "oa:suffix": "以上三十歳未満の者及び年齢七十歳以上の者並びに年"
+          },
+          {
+            "@type": "oa:TextPositionSelector",
+            "oa:start": 2,
+            "oa:end": 5
+          }
+        ]
+      }
+    },
+    {
+      "@id": "https://driedsandwich.github.io/jp-law-ages/2027-01-01/law/325AC0000000226#a34-p1-i11-s2-n2",
+      "@type": [
+        "ns:AgeCondition",
+        "oa:Annotation"
+      ],
+      "schema:isPartOf": {
+        "@id": "https://driedsandwich.github.io/jp-law-ages/2027-01-01/law/325AC0000000226#legislation"
+      },
+      "schema:identifier": 317,
+      "schema:position": 2,
+      "ns:article": "34",
+      "ns:paragraph": "1",
+      "ns:item": "11",
+      "ns:subitem1": "2",
+      "ns:inTable": false,
+      "ns:years": 30,
+      "ns:months": 0,
+      "ns:fullAge": false,
+      "ns:relation": {
+        "@id": "https://driedsandwich.github.io/jp-law-ages/ns#lessThan"
+      },
+      "ns:exceptionInSentence": false,
+      "ns:aiWho": "者",
+      "ns:aiFor": "控除対象扶養親族の十六歳以上三十歳未満の上限",
+      "ns:checked": "agreed",
+      "ns:apiElement": "MainProvision-Article_34-Paragraph_1-Item_11",
+      "ns:sourceAnchor": "Mp-Ch_2-Se_1-Ss_2-Di_1-At_34-Pr_1-It_11",
+      "ns:readWithParent": {
+        "@list": [
+          "for"
+        ]
+      },
+      "dcterms:source": {
+        "@id": "https://laws.e-gov.go.jp/law/325AC0000000226/20270101_508AC0000000002#Mp-Ch_2-Se_1-Ss_2-Di_1-At_34-Pr_1-It_11"
+      },
+      "prov:wasDerivedFrom": {
+        "@id": "https://laws.e-gov.go.jp/api/2/law_data/325AC0000000226_20270101_508AC0000000002?elm=MainProvision-Article_34-Paragraph_1-Item_11"
+      },
+      "schema:duration": {
+        "@value": "P30Y",
+        "@type": "xsd:duration"
+      },
+      "oa:hasTarget": {
+        "@type": "oa:SpecificResource",
+        "oa:hasSource": {
+          "@type": "schema:CreativeWork",
+          "schema:text": {
+            "@value": "年齢十六歳以上三十歳未満の者及び年齢七十歳以上の者並びに年齢三十歳以上七十歳未満の者であつて次に掲げる者のいずれかに該当するもの",
+            "@language": "ja"
+          },
+          "dcterms:source": {
+            "@id": "https://laws.e-gov.go.jp/law/325AC0000000226/20270101_508AC0000000002#Mp-Ch_2-Se_1-Ss_2-Di_1-At_34-Pr_1-It_11"
+          }
+        },
+        "oa:hasSelector": [
+          {
+            "@type": "oa:TextQuoteSelector",
+            "oa:exact": "三十歳",
+            "oa:prefix": "年齢十六歳以上",
+            "oa:suffix": "未満の者及び年齢七十歳以上の者並びに年齢三十歳以"
+          },
+          {
+            "@type": "oa:TextPositionSelector",
+            "oa:start": 7,
+            "oa:end": 10
+          }
+        ]
+      }
+    },
+    {
+      "@id": "https://driedsandwich.github.io/jp-law-ages/2027-01-01/law/325AC0000000226#a34-p1-i11-s2-n3",
+      "@type": [
+        "ns:AgeCondition",
+        "oa:Annotation"
+      ],
+      "schema:isPartOf": {
+        "@id": "https://driedsandwich.github.io/jp-law-ages/2027-01-01/law/325AC0000000226#legislation"
+      },
+      "schema:identifier": 318,
+      "schema:position": 3,
+      "ns:article": "34",
+      "ns:paragraph": "1",
+      "ns:item": "11",
+      "ns:subitem1": "2",
+      "ns:inTable": false,
+      "ns:years": 70,
+      "ns:months": 0,
+      "ns:fullAge": false,
+      "ns:relation": {
+        "@id": "https://driedsandwich.github.io/jp-law-ages/ns#atLeast"
+      },
+      "ns:exceptionInSentence": false,
+      "ns:aiWho": "者",
+      "ns:aiFor": "控除対象扶養親族の七十歳以上の区分の下限",
+      "ns:checked": "agreed",
+      "ns:apiElement": "MainProvision-Article_34-Paragraph_1-Item_11",
+      "ns:sourceAnchor": "Mp-Ch_2-Se_1-Ss_2-Di_1-At_34-Pr_1-It_11",
+      "ns:readWithParent": {
+        "@list": [
+          "for"
+        ]
+      },
+      "dcterms:source": {
+        "@id": "https://laws.e-gov.go.jp/law/325AC0000000226/20270101_508AC0000000002#Mp-Ch_2-Se_1-Ss_2-Di_1-At_34-Pr_1-It_11"
+      },
+      "prov:wasDerivedFrom": {
+        "@id": "https://laws.e-gov.go.jp/api/2/law_data/325AC0000000226_20270101_508AC0000000002?elm=MainProvision-Article_34-Paragraph_1-Item_11"
+      },
+      "schema:duration": {
+        "@value": "P70Y",
+        "@type": "xsd:duration"
+      },
+      "oa:hasTarget": {
+        "@type": "oa:SpecificResource",
+        "oa:hasSource": {
+          "@type": "schema:CreativeWork",
+          "schema:text": {
+            "@value": "年齢十六歳以上三十歳未満の者及び年齢七十歳以上の者並びに年齢三十歳以上七十歳未満の者であつて次に掲げる者のいずれかに該当するもの",
+            "@language": "ja"
+          },
+          "dcterms:source": {
+            "@id": "https://laws.e-gov.go.jp/law/325AC0000000226/20270101_508AC0000000002#Mp-Ch_2-Se_1-Ss_2-Di_1-At_34-Pr_1-It_11"
+          }
+        },
+        "oa:hasSelector": [
+          {
+            "@type": "oa:TextQuoteSelector",
+            "oa:exact": "七十歳",
+            "oa:prefix": "年齢十六歳以上三十歳未満の者及び年齢",
+            "oa:suffix": "以上の者並びに年齢三十歳以上七十歳未満の者であつ"
+          },
+          {
+            "@type": "oa:TextPositionSelector",
+            "oa:start": 18,
+            "oa:end": 21
+          }
+        ]
+      }
+    },
+    {
+      "@id": "https://driedsandwich.github.io/jp-law-ages/2027-01-01/law/325AC0000000226#a34-p1-i11-s2-n4",
+      "@type": [
+        "ns:AgeCondition",
+        "oa:Annotation"
+      ],
+      "schema:isPartOf": {
+        "@id": "https://driedsandwich.github.io/jp-law-ages/2027-01-01/law/325AC0000000226#legislation"
+      },
+      "schema:identifier": 319,
+      "schema:position": 4,
+      "ns:article": "34",
+      "ns:paragraph": "1",
+      "ns:item": "11",
+      "ns:subitem1": "2",
+      "ns:inTable": false,
+      "ns:years": 30,
+      "ns:months": 0,
+      "ns:fullAge": false,
+      "ns:relation": {
+        "@id": "https://driedsandwich.github.io/jp-law-ages/ns#atLeast"
+      },
+      "ns:exceptionInSentence": false,
+      "ns:aiWho": "者",
+      "ns:aiFor": "次に掲げる者のいずれかへの該当が必要",
+      "ns:checked": "agreed",
+      "ns:apiElement": "MainProvision-Article_34-Paragraph_1-Item_11",
+      "ns:sourceAnchor": "Mp-Ch_2-Se_1-Ss_2-Di_1-At_34-Pr_1-It_11",
+      "dcterms:source": {
+        "@id": "https://laws.e-gov.go.jp/law/325AC0000000226/20270101_508AC0000000002#Mp-Ch_2-Se_1-Ss_2-Di_1-At_34-Pr_1-It_11"
+      },
+      "prov:wasDerivedFrom": {
+        "@id": "https://laws.e-gov.go.jp/api/2/law_data/325AC0000000226_20270101_508AC0000000002?elm=MainProvision-Article_34-Paragraph_1-Item_11"
+      },
+      "schema:duration": {
+        "@value": "P30Y",
+        "@type": "xsd:duration"
+      },
+      "oa:hasTarget": {
+        "@type": "oa:SpecificResource",
+        "oa:hasSource": {
+          "@type": "schema:CreativeWork",
+          "schema:text": {
+            "@value": "年齢十六歳以上三十歳未満の者及び年齢七十歳以上の者並びに年齢三十歳以上七十歳未満の者であつて次に掲げる者のいずれかに該当するもの",
+            "@language": "ja"
+          },
+          "dcterms:source": {
+            "@id": "https://laws.e-gov.go.jp/law/325AC0000000226/20270101_508AC0000000002#Mp-Ch_2-Se_1-Ss_2-Di_1-At_34-Pr_1-It_11"
+          }
+        },
+        "oa:hasSelector": [
+          {
+            "@type": "oa:TextQuoteSelector",
+            "oa:exact": "三十歳",
+            "oa:prefix": "上三十歳未満の者及び年齢七十歳以上の者並びに年齢",
+            "oa:suffix": "以上七十歳未満の者であつて次に掲げる者のいずれか"
+          },
+          {
+            "@type": "oa:TextPositionSelector",
+            "oa:start": 30,
+            "oa:end": 33
+          }
+        ]
+      }
+    },
+    {
+      "@id": "https://driedsandwich.github.io/jp-law-ages/2027-01-01/law/325AC0000000226#a34-p1-i11-s2-n5",
+      "@type": [
+        "ns:AgeCondition",
+        "oa:Annotation"
+      ],
+      "schema:isPartOf": {
+        "@id": "https://driedsandwich.github.io/jp-law-ages/2027-01-01/law/325AC0000000226#legislation"
+      },
+      "schema:identifier": 320,
+      "schema:position": 5,
+      "ns:article": "34",
+      "ns:paragraph": "1",
+      "ns:item": "11",
+      "ns:subitem1": "2",
+      "ns:inTable": false,
+      "ns:years": 70,
+      "ns:months": 0,
+      "ns:fullAge": false,
+      "ns:relation": {
+        "@id": "https://driedsandwich.github.io/jp-law-ages/ns#lessThan"
+      },
+      "ns:exceptionInSentence": false,
+      "ns:aiWho": "者",
+      "ns:aiFor": "次に掲げる者のいずれかへの該当が必要",
+      "ns:checked": "agreed",
+      "ns:apiElement": "MainProvision-Article_34-Paragraph_1-Item_11",
+      "ns:sourceAnchor": "Mp-Ch_2-Se_1-Ss_2-Di_1-At_34-Pr_1-It_11",
+      "dcterms:source": {
+        "@id": "https://laws.e-gov.go.jp/law/325AC0000000226/20270101_508AC0000000002#Mp-Ch_2-Se_1-Ss_2-Di_1-At_34-Pr_1-It_11"
+      },
+      "prov:wasDerivedFrom": {
+        "@id": "https://laws.e-gov.go.jp/api/2/law_data/325AC0000000226_20270101_508AC0000000002?elm=MainProvision-Article_34-Paragraph_1-Item_11"
+      },
+      "schema:duration": {
+        "@value": "P70Y",
+        "@type": "xsd:duration"
+      },
+      "oa:hasTarget": {
+        "@type": "oa:SpecificResource",
+        "oa:hasSource": {
+          "@type": "schema:CreativeWork",
+          "schema:text": {
+            "@value": "年齢十六歳以上三十歳未満の者及び年齢七十歳以上の者並びに年齢三十歳以上七十歳未満の者であつて次に掲げる者のいずれかに該当するもの",
+            "@language": "ja"
+          },
+          "dcterms:source": {
+            "@id": "https://laws.e-gov.go.jp/law/325AC0000000226/20270101_508AC0000000002#Mp-Ch_2-Se_1-Ss_2-Di_1-At_34-Pr_1-It_11"
+          }
+        },
+        "oa:hasSelector": [
+          {
+            "@type": "oa:TextQuoteSelector",
+            "oa:exact": "七十歳",
+            "oa:prefix": "満の者及び年齢七十歳以上の者並びに年齢三十歳以上",
+            "oa:suffix": "未満の者であつて次に掲げる者のいずれかに該当する"
+          },
+          {
+            "@type": "oa:TextPositionSelector",
+            "oa:start": 35,
+            "oa:end": 38
+          }
+        ]
+      }
+    },
+    {
+      "@id": "https://driedsandwich.github.io/jp-law-ages/2027-01-01/law/325AC0000000226#a34-p1-i12-n1",
+      "@type": [
+        "ns:AgeCondition",
+        "oa:Annotation"
+      ],
+      "schema:isPartOf": {
+        "@id": "https://driedsandwich.github.io/jp-law-ages/2027-01-01/law/325AC0000000226#legislation"
+      },
+      "schema:identifier": 321,
+      "schema:position": 1,
+      "ns:article": "34",
+      "ns:paragraph": "1",
+      "ns:item": "12",
+      "ns:inTable": false,
+      "ns:years": 19,
+      "ns:months": 0,
+      "ns:fullAge": false,
+      "ns:relation": {
+        "@id": "https://driedsandwich.github.io/jp-law-ages/ns#atLeast"
+      },
+      "ns:exceptionInSentence": true,
+      "ns:aiWho": "親族",
+      "ns:aiFor": "特定親族に該当するための年齢要件",
+      "ns:checked": "agreed",
+      "ns:apiElement": "MainProvision-Article_34-Paragraph_1-Item_12",
+      "ns:sourceAnchor": "Mp-Ch_2-Se_1-Ss_2-Di_1-At_34-Pr_1-It_12",
+      "dcterms:source": {
+        "@id": "https://laws.e-gov.go.jp/law/325AC0000000226/20270101_508AC0000000002#Mp-Ch_2-Se_1-Ss_2-Di_1-At_34-Pr_1-It_12"
+      },
+      "prov:wasDerivedFrom": {
+        "@id": "https://laws.e-gov.go.jp/api/2/law_data/325AC0000000226_20270101_508AC0000000002?elm=MainProvision-Article_34-Paragraph_1-Item_12"
+      },
+      "schema:duration": {
+        "@value": "P19Y",
+        "@type": "xsd:duration"
+      },
+      "oa:hasTarget": {
+        "@type": "oa:SpecificResource",
+        "oa:hasSource": {
+          "@type": "schema:CreativeWork",
+          "schema:text": {
+            "@value": "自己と生計を一にする年齢十九歳以上二十三歳未満の親族（自己の配偶者を除く。）及び児童福祉法第二十七条第一項第三号の規定により同法第六条の四に規定する里親に委託された児童（第三十二条第三項に規定する青色事業専従者に該当するもので同項に規定する給与の支払を受けるもの及び同条第四項に規定する事業専従者に該当するものを除き、前年の合計所得金額が百二十三万円以下であるものに限る。）で控除対象扶養親族に該当しないもの（以下この款において「特定親族」という。）を有する所得割の納税義務者（その特定親族が前号又はこの号に規定する所得割の納税義務者としてこれらの規定の適用を受けているものを除く。）",
+            "@language": "ja"
+          },
+          "dcterms:source": {
+            "@id": "https://laws.e-gov.go.jp/law/325AC0000000226/20270101_508AC0000000002#Mp-Ch_2-Se_1-Ss_2-Di_1-At_34-Pr_1-It_12"
+          }
+        },
+        "oa:hasSelector": [
+          {
+            "@type": "oa:TextQuoteSelector",
+            "oa:exact": "十九歳",
+            "oa:prefix": "自己と生計を一にする年齢",
+            "oa:suffix": "以上二十三歳未満の親族（自己の配偶者を除く。）及"
+          },
+          {
+            "@type": "oa:TextPositionSelector",
+            "oa:start": 12,
+            "oa:end": 15
+          }
+        ]
+      }
+    },
+    {
+      "@id": "https://driedsandwich.github.io/jp-law-ages/2027-01-01/law/325AC0000000226#a34-p1-i12-n2",
+      "@type": [
+        "ns:AgeCondition",
+        "oa:Annotation"
+      ],
+      "schema:isPartOf": {
+        "@id": "https://driedsandwich.github.io/jp-law-ages/2027-01-01/law/325AC0000000226#legislation"
+      },
+      "schema:identifier": 322,
+      "schema:position": 2,
+      "ns:article": "34",
+      "ns:paragraph": "1",
+      "ns:item": "12",
+      "ns:inTable": false,
+      "ns:years": 23,
+      "ns:months": 0,
+      "ns:fullAge": false,
+      "ns:relation": {
+        "@id": "https://driedsandwich.github.io/jp-law-ages/ns#lessThan"
+      },
+      "ns:exceptionInSentence": true,
+      "ns:aiWho": "親族",
+      "ns:aiFor": "特定親族に該当するための年齢要件",
+      "ns:checked": "agreed",
+      "ns:apiElement": "MainProvision-Article_34-Paragraph_1-Item_12",
+      "ns:sourceAnchor": "Mp-Ch_2-Se_1-Ss_2-Di_1-At_34-Pr_1-It_12",
+      "dcterms:source": {
+        "@id": "https://laws.e-gov.go.jp/law/325AC0000000226/20270101_508AC0000000002#Mp-Ch_2-Se_1-Ss_2-Di_1-At_34-Pr_1-It_12"
+      },
+      "prov:wasDerivedFrom": {
+        "@id": "https://laws.e-gov.go.jp/api/2/law_data/325AC0000000226_20270101_508AC0000000002?elm=MainProvision-Article_34-Paragraph_1-Item_12"
+      },
+      "schema:duration": {
+        "@value": "P23Y",
+        "@type": "xsd:duration"
+      },
+      "oa:hasTarget": {
+        "@type": "oa:SpecificResource",
+        "oa:hasSource": {
+          "@type": "schema:CreativeWork",
+          "schema:text": {
+            "@value": "自己と生計を一にする年齢十九歳以上二十三歳未満の親族（自己の配偶者を除く。）及び児童福祉法第二十七条第一項第三号の規定により同法第六条の四に規定する里親に委託された児童（第三十二条第三項に規定する青色事業専従者に該当するもので同項に規定する給与の支払を受けるもの及び同条第四項に規定する事業専従者に該当するものを除き、前年の合計所得金額が百二十三万円以下であるものに限る。）で控除対象扶養親族に該当しないもの（以下この款において「特定親族」という。）を有する所得割の納税義務者（その特定親族が前号又はこの号に規定する所得割の納税義務者としてこれらの規定の適用を受けているものを除く。）",
+            "@language": "ja"
+          },
+          "dcterms:source": {
+            "@id": "https://laws.e-gov.go.jp/law/325AC0000000226/20270101_508AC0000000002#Mp-Ch_2-Se_1-Ss_2-Di_1-At_34-Pr_1-It_12"
+          }
+        },
+        "oa:hasSelector": [
+          {
+            "@type": "oa:TextQuoteSelector",
+            "oa:exact": "二十三歳",
+            "oa:prefix": "自己と生計を一にする年齢十九歳以上",
+            "oa:suffix": "未満の親族（自己の配偶者を除く。）及び児童福祉法"
+          },
+          {
+            "@type": "oa:TextPositionSelector",
+            "oa:start": 17,
+            "oa:end": 21
+          }
+        ]
+      }
+    },
+    {
+      "@id": "https://driedsandwich.github.io/jp-law-ages/2027-01-01/law/325AC0000000226#a34-p7-i4-s3-n1",
+      "@type": [
+        "ns:AgeCondition",
+        "oa:Annotation"
+      ],
+      "schema:isPartOf": {
+        "@id": "https://driedsandwich.github.io/jp-law-ages/2027-01-01/law/325AC0000000226#legislation"
+      },
+      "schema:identifier": 323,
+      "schema:position": 1,
+      "ns:article": "34",
+      "ns:paragraph": "7",
+      "ns:item": "4",
+      "ns:subitem1": "3",
+      "ns:inTable": false,
+      "ns:years": 60,
+      "ns:months": 0,
+      "ns:fullAge": false,
+      "ns:relation": {
+        "@id": "https://driedsandwich.github.io/jp-law-ages/ns#reached"
+      },
+      "ns:exceptionInSentence": false,
+      "ns:aiWho": "当該年金の受取人",
+      "ns:aiFor": "契約で定める年金支払開始日の下限",
+      "ns:checked": "agreed",
+      "ns:apiElement": "MainProvision-Article_34-Paragraph_7-Item_4",
+      "ns:sourceAnchor": "Mp-Ch_2-Se_1-Ss_2-Di_1-At_34-Pr_7-It_4",
+      "dcterms:source": {
+        "@id": "https://laws.e-gov.go.jp/law/325AC0000000226/20270101_508AC0000000002#Mp-Ch_2-Se_1-Ss_2-Di_1-At_34-Pr_7-It_4"
+      },
+      "prov:wasDerivedFrom": {
+        "@id": "https://laws.e-gov.go.jp/api/2/law_data/325AC0000000226_20270101_508AC0000000002?elm=MainProvision-Article_34-Paragraph_7-Item_4"
+      },
+      "schema:duration": {
+        "@value": "P60Y",
+        "@type": "xsd:duration"
+      },
+      "oa:hasTarget": {
+        "@type": "oa:SpecificResource",
+        "oa:hasSource": {
+          "@type": "schema:CreativeWork",
+          "schema:text": {
+            "@value": "当該契約に基づくイに定める個人に対する年金の支払は、当該年金の受取人の年齢が六十歳に達した日以後の日で当該契約で定める日以後十年以上の期間又は当該受取人が生存している期間にわたつて定期に行うものであることその他の政令で定める要件",
+            "@language": "ja"
+          },
+          "dcterms:source": {
+            "@id": "https://laws.e-gov.go.jp/law/325AC0000000226/20270101_508AC0000000002#Mp-Ch_2-Se_1-Ss_2-Di_1-At_34-Pr_7-It_4"
+          }
+        },
+        "oa:hasSelector": [
+          {
+            "@type": "oa:TextQuoteSelector",
+            "oa:exact": "六十歳",
+            "oa:prefix": "人に対する年金の支払は、当該年金の受取人の年齢が",
+            "oa:suffix": "に達した日以後の日で当該契約で定める日以後十年以"
+          },
+          {
+            "@type": "oa:TextPositionSelector",
+            "oa:start": 38,
+            "oa:end": 41
+          }
+        ]
+      }
+    },
+    {
+      "@id": "https://driedsandwich.github.io/jp-law-ages/2027-01-01/law/325AC0000000226#a45_3_3-p1-i2-n1",
+      "@type": [
+        "ns:AgeCondition",
+        "oa:Annotation"
+      ],
+      "schema:isPartOf": {
+        "@id": "https://driedsandwich.github.io/jp-law-ages/2027-01-01/law/325AC0000000226#legislation"
+      },
+      "schema:identifier": 324,
+      "schema:position": 1,
+      "ns:article": "45_3_3",
+      "ns:paragraph": "1",
+      "ns:item": "2",
+      "ns:inTable": false,
+      "ns:years": 16,
+      "ns:months": 0,
+      "ns:fullAge": false,
+      "ns:relation": {
+        "@id": "https://driedsandwich.github.io/jp-law-ages/ns#lessThan"
+      },
+      "ns:exceptionInSentence": true,
+      "ns:aiWho": "扶養親族",
+      "ns:aiFor": "この号の扶養親族に含まれる条件",
+      "ns:checked": "agreed",
+      "ns:apiElement": "MainProvision-Article_45_3_3-Paragraph_1-Item_2",
+      "ns:sourceAnchor": "Mp-Ch_2-Se_1-Ss_2-Di_2-At_45_3_3-Pr_1-It_2",
+      "dcterms:source": {
+        "@id": "https://laws.e-gov.go.jp/law/325AC0000000226/20270101_508AC0000000002#Mp-Ch_2-Se_1-Ss_2-Di_2-At_45_3_3-Pr_1-It_2"
+      },
+      "prov:wasDerivedFrom": {
+        "@id": "https://laws.e-gov.go.jp/api/2/law_data/325AC0000000226_20270101_508AC0000000002?elm=MainProvision-Article_45_3_3-Paragraph_1-Item_2"
+      },
+      "schema:duration": {
+        "@value": "P16Y",
+        "@type": "xsd:duration"
+      },
+      "oa:hasTarget": {
+        "@type": "oa:SpecificResource",
+        "oa:hasSource": {
+          "@type": "schema:CreativeWork",
+          "schema:text": {
+            "@value": "この法律の施行地において公的年金等（所得税法第二百三条の七の規定の適用を受けるものを除く。）の支払を受ける第二十四条第一項第一号に掲げる者であつて、特定配偶者（所得割の納税義務者（合計所得金額が九百万円以下であるものに限る。）の自己と生計を一にする配偶者（合計所得金額が九十五万円以下であるものに限る。）をいう。次号及び次項第三号において同じ。）（退職手当等（第五十条の二に規定する退職手当等に限る。以下この号において同じ。）に係る所得を有する者に限る。）又は扶養親族（年齢十六歳未満の者又は控除対象扶養親族であつて退職手当等に係る所得を有する者に限る。）若しくは特定親族（退職手当等に係る所得を有する者であつて、合計所得金額が八十五万円以下であるものに限る。）を有する者",
+            "@language": "ja"
+          },
+          "dcterms:source": {
+            "@id": "https://laws.e-gov.go.jp/law/325AC0000000226/20270101_508AC0000000002#Mp-Ch_2-Se_1-Ss_2-Di_2-At_45_3_3-Pr_1-It_2"
+          }
+        },
+        "oa:hasSelector": [
+          {
+            "@type": "oa:TextQuoteSelector",
+            "oa:exact": "十六歳",
+            "oa:prefix": "に係る所得を有する者に限る。）又は扶養親族（年齢",
+            "oa:suffix": "未満の者又は控除対象扶養親族であつて退職手当等に"
+          },
+          {
+            "@type": "oa:TextPositionSelector",
+            "oa:start": 237,
+            "oa:end": 240
+          }
+        ]
+      }
+    },
+    {
+      "@id": "https://driedsandwich.github.io/jp-law-ages/2027-01-01/law/325AC0000000226#a45_3_3-p1-i3-n1",
+      "@type": [
+        "ns:AgeCondition",
+        "oa:Annotation"
+      ],
+      "schema:isPartOf": {
+        "@id": "https://driedsandwich.github.io/jp-law-ages/2027-01-01/law/325AC0000000226#legislation"
+      },
+      "schema:identifier": 325,
+      "schema:position": 1,
+      "ns:article": "45_3_3",
+      "ns:paragraph": "1",
+      "ns:item": "3",
+      "ns:inTable": false,
+      "ns:years": 16,
+      "ns:months": 0,
+      "ns:fullAge": false,
+      "ns:relation": {
+        "@id": "https://driedsandwich.github.io/jp-law-ages/ns#lessThan"
+      },
+      "ns:exceptionInSentence": true,
+      "ns:aiWho": "扶養親族",
+      "ns:aiFor": "この号の扶養親族に含まれる条件",
+      "ns:checked": "agreed",
+      "ns:apiElement": "MainProvision-Article_45_3_3-Paragraph_1-Item_3",
+      "ns:sourceAnchor": "Mp-Ch_2-Se_1-Ss_2-Di_2-At_45_3_3-Pr_1-It_3",
+      "dcterms:source": {
+        "@id": "https://laws.e-gov.go.jp/law/325AC0000000226/20270101_508AC0000000002#Mp-Ch_2-Se_1-Ss_2-Di_2-At_45_3_3-Pr_1-It_3"
+      },
+      "prov:wasDerivedFrom": {
+        "@id": "https://laws.e-gov.go.jp/api/2/law_data/325AC0000000226_20270101_508AC0000000002?elm=MainProvision-Article_45_3_3-Paragraph_1-Item_3"
+      },
+      "schema:duration": {
+        "@value": "P16Y",
+        "@type": "xsd:duration"
+      },
+      "oa:hasTarget": {
+        "@type": "oa:SpecificResource",
+        "oa:hasSource": {
+          "@type": "schema:CreativeWork",
+          "schema:text": {
+            "@value": "この法律の施行地において公的年金等（所得税法第二百三条の七の規定の適用を受けるものに限る。）の支払を受ける第二十四条第一項第一号に掲げる者（当該年中に支払を受けるべき当該公的年金等の額がその年最初に当該公的年金等の支払を受けるべき日の前日の現況において政令で定める金額に満たない者を除く。）であつて、障害者、寡婦若しくはひとり親に該当する者又は特定配偶者若しくは扶養親族（年齢十六歳未満の者又は控除対象扶養親族に限る。）若しくは特定親族（合計所得金額が八十五万円以下であるものに限る。）を有する者",
+            "@language": "ja"
+          },
+          "dcterms:source": {
+            "@id": "https://laws.e-gov.go.jp/law/325AC0000000226/20270101_508AC0000000002#Mp-Ch_2-Se_1-Ss_2-Di_2-At_45_3_3-Pr_1-It_3"
+          }
+        },
+        "oa:hasSelector": [
+          {
+            "@type": "oa:TextQuoteSelector",
+            "oa:exact": "十六歳",
+            "oa:prefix": "に該当する者又は特定配偶者若しくは扶養親族（年齢",
+            "oa:suffix": "未満の者又は控除対象扶養親族に限る。）若しくは特"
+          },
+          {
+            "@type": "oa:TextPositionSelector",
+            "oa:start": 188,
+            "oa:end": 191
+          }
+        ]
+      }
+    },
+    {
+      "@id": "https://driedsandwich.github.io/jp-law-ages/2027-01-01/law/325AC0000000226#a72_49_12-p2-n1",
+      "@type": [
+        "ns:AgeCondition",
+        "oa:Annotation"
+      ],
+      "schema:isPartOf": {
+        "@id": "https://driedsandwich.github.io/jp-law-ages/2027-01-01/law/325AC0000000226#legislation"
+      },
+      "schema:identifier": 326,
+      "schema:position": 1,
+      "ns:article": "72_49_12",
+      "ns:paragraph": "2",
+      "ns:inTable": false,
+      "ns:years": 15,
+      "ns:months": 0,
+      "ns:fullAge": false,
+      "ns:relation": {
+        "@id": "https://driedsandwich.github.io/jp-law-ages/ns#lessThan"
+      },
+      "ns:exceptionInSentence": true,
+      "ns:aiWho": "親族",
+      "ns:aiFor": "青色事業専従者からの除外",
+      "ns:checked": "agreed",
+      "ns:apiElement": "MainProvision-Article_72_49_12-Paragraph_2",
+      "ns:sourceAnchor": "Mp-Ch_2-Se_2-Ss_3-At_72_49_12-Pr_2",
+      "dcterms:source": {
+        "@id": "https://laws.e-gov.go.jp/law/325AC0000000226/20270101_508AC0000000002#Mp-Ch_2-Se_2-Ss_3-At_72_49_12-Pr_2"
+      },
+      "prov:wasDerivedFrom": {
+        "@id": "https://laws.e-gov.go.jp/api/2/law_data/325AC0000000226_20270101_508AC0000000002?elm=MainProvision-Article_72_49_12-Paragraph_2"
+      },
+      "schema:duration": {
+        "@value": "P15Y",
+        "@type": "xsd:duration"
+      },
+      "oa:hasTarget": {
+        "@type": "oa:SpecificResource",
+        "oa:hasSource": {
+          "@type": "schema:CreativeWork",
+          "schema:text": {
+            "@value": "事業を行う個人（所得税法第二条第一項第四十号に規定する青色申告書（以下この節において「個人の青色申告書」という。）を提出することにつき国の税務官署の承認を受けている者に限る。）と生計を一にする親族（当該年度の初日の属する年の前年の十二月三十一日（年の中途において当該親族の死亡又は当該事業の廃止があつた場合には、当該死亡又は廃止の時）において年齢が十五歳未満である者を除く。）で専ら当該個人の行う事業に従事するもの（以下この項において「青色事業専従者」という。）が当該事業から同法第五十七条第二項の書類に記載されている方法に従いその記載されている金額の範囲内において給与の支払を受けた場合には、同条第一項の規定による計算の例により当該個人の事業の所得を算定するものとする。",
+            "@language": "ja"
+          },
+          "dcterms:source": {
+            "@id": "https://laws.e-gov.go.jp/law/325AC0000000226/20270101_508AC0000000002#Mp-Ch_2-Se_2-Ss_3-At_72_49_12-Pr_2"
+          }
+        },
+        "oa:hasSelector": [
+          {
+            "@type": "oa:TextQuoteSelector",
+            "oa:exact": "十五歳",
+            "oa:prefix": "た場合には、当該死亡又は廃止の時）において年齢が",
+            "oa:suffix": "未満である者を除く。）で専ら当該個人の行う事業に"
+          },
+          {
+            "@type": "oa:TextPositionSelector",
+            "oa:start": 174,
+            "oa:end": 177
+          }
+        ]
+      }
+    },
+    {
+      "@id": "https://driedsandwich.github.io/jp-law-ages/2027-01-01/law/325AC0000000226#a72_49_12-p3-n1",
+      "@type": [
+        "ns:AgeCondition",
+        "oa:Annotation"
+      ],
+      "schema:isPartOf": {
+        "@id": "https://driedsandwich.github.io/jp-law-ages/2027-01-01/law/325AC0000000226#legislation"
+      },
+      "schema:identifier": 327,
+      "schema:position": 1,
+      "ns:article": "72_49_12",
+      "ns:paragraph": "3",
+      "ns:inTable": false,
+      "ns:years": 15,
+      "ns:months": 0,
+      "ns:fullAge": false,
+      "ns:relation": {
+        "@id": "https://driedsandwich.github.io/jp-law-ages/ns#lessThan"
+      },
+      "ns:exceptionInSentence": true,
+      "ns:aiWho": "親族",
+      "ns:aiFor": "事業専従者からの除外",
+      "ns:checked": "agreed",
+      "ns:apiElement": "MainProvision-Article_72_49_12-Paragraph_3",
+      "ns:sourceAnchor": "Mp-Ch_2-Se_2-Ss_3-At_72_49_12-Pr_3",
+      "dcterms:source": {
+        "@id": "https://laws.e-gov.go.jp/law/325AC0000000226/20270101_508AC0000000002#Mp-Ch_2-Se_2-Ss_3-At_72_49_12-Pr_3"
+      },
+      "prov:wasDerivedFrom": {
+        "@id": "https://laws.e-gov.go.jp/api/2/law_data/325AC0000000226_20270101_508AC0000000002?elm=MainProvision-Article_72_49_12-Paragraph_3"
+      },
+      "schema:duration": {
+        "@value": "P15Y",
+        "@type": "xsd:duration"
+      },
+      "oa:hasTarget": {
+        "@type": "oa:SpecificResource",
+        "oa:hasSource": {
+          "@type": "schema:CreativeWork",
+          "schema:text": {
+            "@value": "事業を行う個人（前項の規定に該当する者を除く。）と生計を一にする親族（当該年度の初日の属する年の前年の十二月三十一日（年の中途において当該親族の死亡又は当該事業の廃止があつた場合には、当該死亡又は廃止の時）において年齢が十五歳未満である者を除く。）で専ら当該個人の行う事業に従事するもの（以下この項において「事業専従者」という。）がある場合には、各事業専従者について、次に掲げる金額のうちいずれか低い金額を当該個人の事業の所得の計算上必要な経費とみなす。",
+            "@language": "ja"
+          },
+          "dcterms:source": {
+            "@id": "https://laws.e-gov.go.jp/law/325AC0000000226/20270101_508AC0000000002#Mp-Ch_2-Se_2-Ss_3-At_72_49_12-Pr_3"
+          }
+        },
+        "oa:hasSelector": [
+          {
+            "@type": "oa:TextQuoteSelector",
+            "oa:exact": "十五歳",
+            "oa:prefix": "た場合には、当該死亡又は廃止の時）において年齢が",
+            "oa:suffix": "未満である者を除く。）で専ら当該個人の行う事業に"
+          },
+          {
+            "@type": "oa:TextPositionSelector",
+            "oa:start": 110,
+            "oa:end": 113
+          }
+        ]
+      }
+    },
+    {
+      "@id": "https://driedsandwich.github.io/jp-law-ages/2027-01-01/law/325AC0000000226#a75_2-p1-i1-n1",
+      "@type": [
+        "ns:AgeCondition",
+        "oa:Annotation"
+      ],
+      "schema:isPartOf": {
+        "@id": "https://driedsandwich.github.io/jp-law-ages/2027-01-01/law/325AC0000000226#legislation"
+      },
+      "schema:identifier": 328,
+      "schema:position": 1,
+      "ns:article": "75_2",
+      "ns:paragraph": "1",
+      "ns:item": "1",
+      "ns:inTable": false,
+      "ns:years": 18,
+      "ns:months": 0,
+      "ns:fullAge": false,
+      "ns:relation": {
+        "@id": "https://driedsandwich.github.io/jp-law-ages/ns#lessThan"
+      },
+      "ns:exceptionInSentence": false,
+      "ns:aiWho": "者",
+      "ns:aiFor": "ゴルフ場利用税の非課税対象となるか",
+      "ns:checked": "agreed",
+      "ns:apiElement": "MainProvision-Article_75_2-Paragraph_1-Item_1",
+      "ns:sourceAnchor": "Mp-Ch_2-Se_6-Ss_1-At_75_2-Pr_1-It_1",
+      "ns:readWithParent": {
+        "@list": [
+          "for"
+        ]
+      },
+      "dcterms:source": {
+        "@id": "https://laws.e-gov.go.jp/law/325AC0000000226/20270101_508AC0000000002#Mp-Ch_2-Se_6-Ss_1-At_75_2-Pr_1-It_1"
+      },
+      "prov:wasDerivedFrom": {
+        "@id": "https://laws.e-gov.go.jp/api/2/law_data/325AC0000000226_20270101_508AC0000000002?elm=MainProvision-Article_75_2-Paragraph_1-Item_1"
+      },
+      "schema:duration": {
+        "@value": "P18Y",
+        "@type": "xsd:duration"
+      },
+      "oa:hasTarget": {
+        "@type": "oa:SpecificResource",
+        "oa:hasSource": {
+          "@type": "schema:CreativeWork",
+          "schema:text": {
+            "@value": "年齢十八歳未満の者",
+            "@language": "ja"
+          },
+          "dcterms:source": {
+            "@id": "https://laws.e-gov.go.jp/law/325AC0000000226/20270101_508AC0000000002#Mp-Ch_2-Se_6-Ss_1-At_75_2-Pr_1-It_1"
+          }
+        },
+        "oa:hasSelector": [
+          {
+            "@type": "oa:TextQuoteSelector",
+            "oa:exact": "十八歳",
+            "oa:prefix": "年齢",
+            "oa:suffix": "未満の者"
+          },
+          {
+            "@type": "oa:TextPositionSelector",
+            "oa:start": 2,
+            "oa:end": 5
+          }
+        ]
+      }
+    },
+    {
+      "@id": "https://driedsandwich.github.io/jp-law-ages/2027-01-01/law/325AC0000000226#a75_2-p1-i2-n1",
+      "@type": [
+        "ns:AgeCondition",
+        "oa:Annotation"
+      ],
+      "schema:isPartOf": {
+        "@id": "https://driedsandwich.github.io/jp-law-ages/2027-01-01/law/325AC0000000226#legislation"
+      },
+      "schema:identifier": 329,
+      "schema:position": 1,
+      "ns:article": "75_2",
+      "ns:paragraph": "1",
+      "ns:item": "2",
+      "ns:inTable": false,
+      "ns:years": 70,
+      "ns:months": 0,
+      "ns:fullAge": false,
+      "ns:relation": {
+        "@id": "https://driedsandwich.github.io/jp-law-ages/ns#atLeast"
+      },
+      "ns:exceptionInSentence": false,
+      "ns:aiWho": "者",
+      "ns:aiFor": "ゴルフ場利用税の非課税対象となるか",
+      "ns:checked": "agreed",
+      "ns:apiElement": "MainProvision-Article_75_2-Paragraph_1-Item_2",
+      "ns:sourceAnchor": "Mp-Ch_2-Se_6-Ss_1-At_75_2-Pr_1-It_2",
+      "ns:readWithParent": {
+        "@list": [
+          "for"
+        ]
+      },
+      "dcterms:source": {
+        "@id": "https://laws.e-gov.go.jp/law/325AC0000000226/20270101_508AC0000000002#Mp-Ch_2-Se_6-Ss_1-At_75_2-Pr_1-It_2"
+      },
+      "prov:wasDerivedFrom": {
+        "@id": "https://laws.e-gov.go.jp/api/2/law_data/325AC0000000226_20270101_508AC0000000002?elm=MainProvision-Article_75_2-Paragraph_1-Item_2"
+      },
+      "schema:duration": {
+        "@value": "P70Y",
+        "@type": "xsd:duration"
+      },
+      "oa:hasTarget": {
+        "@type": "oa:SpecificResource",
+        "oa:hasSource": {
+          "@type": "schema:CreativeWork",
+          "schema:text": {
+            "@value": "年齢七十歳以上の者",
+            "@language": "ja"
+          },
+          "dcterms:source": {
+            "@id": "https://laws.e-gov.go.jp/law/325AC0000000226/20270101_508AC0000000002#Mp-Ch_2-Se_6-Ss_1-At_75_2-Pr_1-It_2"
+          }
+        },
+        "oa:hasSelector": [
+          {
+            "@type": "oa:TextQuoteSelector",
+            "oa:exact": "七十歳",
+            "oa:prefix": "年齢",
+            "oa:suffix": "以上の者"
+          },
+          {
+            "@type": "oa:TextPositionSelector",
+            "oa:start": 2,
+            "oa:end": 5
+          }
+        ]
+      }
+    },
+    {
+      "@id": "https://driedsandwich.github.io/jp-law-ages/2027-01-01/law/325AC0000000226#a311-p1-i1-n1",
+      "@type": [
+        "ns:AgeCondition",
+        "oa:Annotation"
+      ],
+      "schema:isPartOf": {
+        "@id": "https://driedsandwich.github.io/jp-law-ages/2027-01-01/law/325AC0000000226#legislation"
+      },
+      "schema:identifier": 330,
+      "schema:position": 1,
+      "ns:article": "311",
+      "ns:paragraph": "1",
+      "ns:item": "1",
+      "ns:inTable": false,
+      "ns:years": 16,
+      "ns:months": 0,
+      "ns:fullAge": false,
+      "ns:relation": {
+        "@id": "https://driedsandwich.github.io/jp-law-ages/ns#lessThan"
+      },
+      "ns:exceptionInSentence": false,
+      "ns:aiWho": "扶養親族",
+      "ns:aiFor": "この規定の扶養親族に含まれる条件",
+      "ns:checked": "agreed",
+      "ns:apiElement": "MainProvision-Article_311-Paragraph_1-Item_1",
+      "ns:sourceAnchor": "Mp-Ch_3-Se_1-Ss_2-At_311-Pr_1-It_1",
+      "dcterms:source": {
+        "@id": "https://laws.e-gov.go.jp/law/325AC0000000226/20270101_508AC0000000002#Mp-Ch_3-Se_1-Ss_2-At_311-Pr_1-It_1"
+      },
+      "prov:wasDerivedFrom": {
+        "@id": "https://laws.e-gov.go.jp/api/2/law_data/325AC0000000226_20270101_508AC0000000002?elm=MainProvision-Article_311-Paragraph_1-Item_1"
+      },
+      "schema:duration": {
+        "@value": "P16Y",
+        "@type": "xsd:duration"
+      },
+      "oa:hasTarget": {
+        "@type": "oa:SpecificResource",
+        "oa:hasSource": {
+          "@type": "schema:CreativeWork",
+          "schema:text": {
+            "@value": "均等割を納付する義務がある同一生計配偶者又は扶養親族（年齢十六歳未満の者及び第三百十四条の二第一項第十一号に規定する控除対象扶養親族に限る。）",
+            "@language": "ja"
+          },
+          "dcterms:source": {
+            "@id": "https://laws.e-gov.go.jp/law/325AC0000000226/20270101_508AC0000000002#Mp-Ch_3-Se_1-Ss_2-At_311-Pr_1-It_1"
+          }
+        },
+        "oa:hasSelector": [
+          {
+            "@type": "oa:TextQuoteSelector",
+            "oa:exact": "十六歳",
+            "oa:prefix": "付する義務がある同一生計配偶者又は扶養親族（年齢",
+            "oa:suffix": "未満の者及び第三百十四条の二第一項第十一号に規定"
+          },
+          {
+            "@type": "oa:TextPositionSelector",
+            "oa:start": 29,
+            "oa:end": 32
+          }
+        ]
+      }
+    },
+    {
+      "@id": "https://driedsandwich.github.io/jp-law-ages/2027-01-01/law/325AC0000000226#a313-p3-n1",
+      "@type": [
+        "ns:AgeCondition",
+        "oa:Annotation"
+      ],
+      "schema:isPartOf": {
+        "@id": "https://driedsandwich.github.io/jp-law-ages/2027-01-01/law/325AC0000000226#legislation"
+      },
+      "schema:identifier": 331,
+      "schema:position": 1,
+      "ns:article": "313",
+      "ns:paragraph": "3",
+      "ns:inTable": false,
+      "ns:years": 15,
+      "ns:months": 0,
+      "ns:fullAge": false,
+      "ns:relation": {
+        "@id": "https://driedsandwich.github.io/jp-law-ages/ns#lessThan"
+      },
+      "ns:exceptionInSentence": true,
+      "ns:aiWho": "配偶者その他の親族",
+      "ns:aiFor": "青色事業専従者からの除外",
+      "ns:checked": "agreed",
+      "ns:apiElement": "MainProvision-Article_313-Paragraph_3",
+      "ns:sourceAnchor": "Mp-Ch_3-Se_1-Ss_2-At_313-Pr_3",
+      "dcterms:source": {
+        "@id": "https://laws.e-gov.go.jp/law/325AC0000000226/20270101_508AC0000000002#Mp-Ch_3-Se_1-Ss_2-At_313-Pr_3"
+      },
+      "prov:wasDerivedFrom": {
+        "@id": "https://laws.e-gov.go.jp/api/2/law_data/325AC0000000226_20270101_508AC0000000002?elm=MainProvision-Article_313-Paragraph_3"
+      },
+      "schema:duration": {
+        "@value": "P15Y",
+        "@type": "xsd:duration"
+      },
+      "oa:hasTarget": {
+        "@type": "oa:SpecificResource",
+        "oa:hasSource": {
+          "@type": "schema:CreativeWork",
+          "schema:text": {
+            "@value": "所得税法第二条第一項第四十号に規定する青色申告書（第八項及び次条第一項において「青色申告書」という。）を提出することにつき国の税務官署の承認を受けている所得割の納税義務者と生計を一にする配偶者その他の親族（年齢十五歳未満である者を除く。）で、専ら当該納税義務者の営む同法第五十六条に規定する事業に従事するもの（以下この項において「青色事業専従者」という。）が、当該事業から同法第五十七条第二項の書類に記載されている方法に従いその記載されている金額の範囲内において給与の支払を受けた場合には、同条第一項の規定による計算の例により当該納税義務者の不動産所得の金額、事業所得の金額又は山林所得の金額及び当該青色事業専従者の給与所得の金額を算定するものとする。",
+            "@language": "ja"
+          },
+          "dcterms:source": {
+            "@id": "https://laws.e-gov.go.jp/law/325AC0000000226/20270101_508AC0000000002#Mp-Ch_3-Se_1-Ss_2-At_313-Pr_3"
+          }
+        },
+        "oa:hasSelector": [
+          {
+            "@type": "oa:TextQuoteSelector",
+            "oa:exact": "十五歳",
+            "oa:prefix": "税義務者と生計を一にする配偶者その他の親族（年齢",
+            "oa:suffix": "未満である者を除く。）で、専ら当該納税義務者の営"
+          },
+          {
+            "@type": "oa:TextPositionSelector",
+            "oa:start": 105,
+            "oa:end": 108
+          }
+        ]
+      }
+    },
+    {
+      "@id": "https://driedsandwich.github.io/jp-law-ages/2027-01-01/law/325AC0000000226#a313-p4-n1",
+      "@type": [
+        "ns:AgeCondition",
+        "oa:Annotation"
+      ],
+      "schema:isPartOf": {
+        "@id": "https://driedsandwich.github.io/jp-law-ages/2027-01-01/law/325AC0000000226#legislation"
+      },
+      "schema:identifier": 332,
+      "schema:position": 1,
+      "ns:article": "313",
+      "ns:paragraph": "4",
+      "ns:inTable": false,
+      "ns:years": 15,
+      "ns:months": 0,
+      "ns:fullAge": false,
+      "ns:relation": {
+        "@id": "https://driedsandwich.github.io/jp-law-ages/ns#lessThan"
+      },
+      "ns:exceptionInSentence": true,
+      "ns:aiWho": "配偶者その他の親族",
+      "ns:aiFor": "事業専従者からの除外",
+      "ns:checked": "agreed",
+      "ns:apiElement": "MainProvision-Article_313-Paragraph_4",
+      "ns:sourceAnchor": "Mp-Ch_3-Se_1-Ss_2-At_313-Pr_4",
+      "dcterms:source": {
+        "@id": "https://laws.e-gov.go.jp/law/325AC0000000226/20270101_508AC0000000002#Mp-Ch_3-Se_1-Ss_2-At_313-Pr_4"
+      },
+      "prov:wasDerivedFrom": {
+        "@id": "https://laws.e-gov.go.jp/api/2/law_data/325AC0000000226_20270101_508AC0000000002?elm=MainProvision-Article_313-Paragraph_4"
+      },
+      "schema:duration": {
+        "@value": "P15Y",
+        "@type": "xsd:duration"
+      },
+      "oa:hasTarget": {
+        "@type": "oa:SpecificResource",
+        "oa:hasSource": {
+          "@type": "schema:CreativeWork",
+          "schema:text": {
+            "@value": "所得割の納税義務者（前項の規定に該当する者を除く。）が所得税法第五十六条に規定する事業を経営している場合において、その納税義務者と生計を一にする配偶者その他の親族（年齢十五歳未満である者を除く。）で専ら当該事業に従事するもの（以下この節において「事業専従者」という。）があるときは、各事業専従者について、次の各号に掲げる金額のうちいずれか低い金額を当該事業に係る不動産所得の金額、事業所得の金額又は山林所得の金額の計算上必要経費とみなす。",
+            "@language": "ja"
+          },
+          "dcterms:source": {
+            "@id": "https://laws.e-gov.go.jp/law/325AC0000000226/20270101_508AC0000000002#Mp-Ch_3-Se_1-Ss_2-At_313-Pr_4"
+          }
+        },
+        "oa:hasSelector": [
+          {
+            "@type": "oa:TextQuoteSelector",
+            "oa:exact": "十五歳",
+            "oa:prefix": "税義務者と生計を一にする配偶者その他の親族（年齢",
+            "oa:suffix": "未満である者を除く。）で専ら当該事業に従事するも"
+          },
+          {
+            "@type": "oa:TextPositionSelector",
+            "oa:start": 84,
+            "oa:end": 87
+          }
+        ]
+      }
+    },
+    {
+      "@id": "https://driedsandwich.github.io/jp-law-ages/2027-01-01/law/325AC0000000226#a313-p7-n1",
+      "@type": [
+        "ns:AgeCondition",
+        "oa:Annotation"
+      ],
+      "schema:isPartOf": {
+        "@id": "https://driedsandwich.github.io/jp-law-ages/2027-01-01/law/325AC0000000226#legislation"
+      },
+      "schema:identifier": 333,
+      "schema:position": 1,
+      "ns:article": "313",
+      "ns:paragraph": "7",
+      "ns:inTable": false,
+      "ns:years": 15,
+      "ns:months": 0,
+      "ns:fullAge": false,
+      "ns:relation": {
+        "@id": "https://driedsandwich.github.io/jp-law-ages/ns#lessThan"
+      },
+      "ns:exceptionInSentence": false,
+      "ns:aiWho": "親族",
+      "ns:aiFor": "前年末又は死亡当時の現況による年齢判定",
+      "ns:checked": "agreed",
+      "ns:apiElement": "MainProvision-Article_313-Paragraph_7",
+      "ns:sourceAnchor": "Mp-Ch_3-Se_1-Ss_2-At_313-Pr_7",
+      "dcterms:source": {
+        "@id": "https://laws.e-gov.go.jp/law/325AC0000000226/20270101_508AC0000000002#Mp-Ch_3-Se_1-Ss_2-At_313-Pr_7"
+      },
+      "prov:wasDerivedFrom": {
+        "@id": "https://laws.e-gov.go.jp/api/2/law_data/325AC0000000226_20270101_508AC0000000002?elm=MainProvision-Article_313-Paragraph_7"
+      },
+      "schema:duration": {
+        "@value": "P15Y",
+        "@type": "xsd:duration"
+      },
+      "oa:hasTarget": {
+        "@type": "oa:SpecificResource",
+        "oa:hasSource": {
+          "@type": "schema:CreativeWork",
+          "schema:text": {
+            "@value": "第三項又は第四項の場合において、これらの規定に規定する親族の年齢が十五歳未満であるかどうかの判定は、前年の十二月三十一日（前年の中途においてその者が死亡した場合には、死亡当時）の現況によるものとする。",
+            "@language": "ja"
+          },
+          "dcterms:source": {
+            "@id": "https://laws.e-gov.go.jp/law/325AC0000000226/20270101_508AC0000000002#Mp-Ch_3-Se_1-Ss_2-At_313-Pr_7"
+          }
+        },
+        "oa:hasSelector": [
+          {
+            "@type": "oa:TextQuoteSelector",
+            "oa:exact": "十五歳",
+            "oa:prefix": "場合において、これらの規定に規定する親族の年齢が",
+            "oa:suffix": "未満であるかどうかの判定は、前年の十二月三十一日"
+          },
+          {
+            "@type": "oa:TextPositionSelector",
+            "oa:start": 33,
+            "oa:end": 36
+          }
+        ]
+      }
+    },
+    {
+      "@id": "https://driedsandwich.github.io/jp-law-ages/2027-01-01/law/325AC0000000226#a314_2-p1-i10-s1-n1",
+      "@type": [
+        "ns:AgeCondition",
+        "oa:Annotation"
+      ],
+      "schema:isPartOf": {
+        "@id": "https://driedsandwich.github.io/jp-law-ages/2027-01-01/law/325AC0000000226#legislation"
+      },
+      "schema:identifier": 334,
+      "schema:position": 1,
+      "ns:article": "314_2",
+      "ns:paragraph": "1",
+      "ns:item": "10",
+      "ns:subitem1": "1",
+      "ns:inTable": false,
+      "ns:years": 70,
+      "ns:months": 0,
+      "ns:fullAge": false,
+      "ns:relation": {
+        "@id": "https://driedsandwich.github.io/jp-law-ages/ns#atLeast"
+      },
+      "ns:exceptionInSentence": false,
+      "ns:aiWho": "控除対象配偶者",
+      "ns:aiFor": "老人控除対象配偶者に該当し三十八万円となること",
+      "ns:checked": "agreed",
+      "ns:apiElement": "MainProvision-Article_314_2-Paragraph_1-Item_10",
+      "ns:sourceAnchor": "Mp-Ch_3-Se_1-Ss_2-At_314_2-Pr_1-It_10",
+      "dcterms:source": {
+        "@id": "https://laws.e-gov.go.jp/law/325AC0000000226/20270101_508AC0000000002#Mp-Ch_3-Se_1-Ss_2-At_314_2-Pr_1-It_10"
+      },
+      "prov:wasDerivedFrom": {
+        "@id": "https://laws.e-gov.go.jp/api/2/law_data/325AC0000000226_20270101_508AC0000000002?elm=MainProvision-Article_314_2-Paragraph_1-Item_10"
+      },
+      "schema:duration": {
+        "@value": "P70Y",
+        "@type": "xsd:duration"
+      },
+      "oa:hasTarget": {
+        "@type": "oa:SpecificResource",
+        "oa:hasSource": {
+          "@type": "schema:CreativeWork",
+          "schema:text": {
+            "@value": "三十三万円（その控除対象配偶者が老人控除対象配偶者（控除対象配偶者のうち、年齢七十歳以上の者をいう。以下この条及び第三百十四条の六第一号イにおいて同じ。）である場合には、三十八万円）",
+            "@language": "ja"
+          },
+          "dcterms:source": {
+            "@id": "https://laws.e-gov.go.jp/law/325AC0000000226/20270101_508AC0000000002#Mp-Ch_3-Se_1-Ss_2-At_314_2-Pr_1-It_10"
+          }
+        },
+        "oa:hasSelector": [
+          {
+            "@type": "oa:TextQuoteSelector",
+            "oa:exact": "七十歳",
+            "oa:prefix": "が老人控除対象配偶者（控除対象配偶者のうち、年齢",
+            "oa:suffix": "以上の者をいう。以下この条及び第三百十四条の六第"
+          },
+          {
+            "@type": "oa:TextPositionSelector",
+            "oa:start": 39,
+            "oa:end": 42
+          }
+        ]
+      }
+    },
+    {
+      "@id": "https://driedsandwich.github.io/jp-law-ages/2027-01-01/law/325AC0000000226#a314_2-p1-i11-n1",
+      "@type": [
+        "ns:AgeCondition",
+        "oa:Annotation"
+      ],
+      "schema:isPartOf": {
+        "@id": "https://driedsandwich.github.io/jp-law-ages/2027-01-01/law/325AC0000000226#legislation"
+      },
+      "schema:identifier": 335,
+      "schema:position": 1,
+      "ns:article": "314_2",
+      "ns:paragraph": "1",
+      "ns:item": "11",
+      "ns:inTable": false,
+      "ns:years": 19,
+      "ns:months": 0,
+      "ns:fullAge": false,
+      "ns:relation": {
+        "@id": "https://driedsandwich.github.io/jp-law-ages/ns#atLeast"
+      },
+      "ns:exceptionInSentence": false,
+      "ns:aiWho": "控除対象扶養親族",
+      "ns:aiFor": "特定扶養親族に該当し四十五万円となること",
+      "ns:checked": "agreed",
+      "ns:apiElement": "MainProvision-Article_314_2-Paragraph_1-Item_11",
+      "ns:sourceAnchor": "Mp-Ch_3-Se_1-Ss_2-At_314_2-Pr_1-It_11",
+      "dcterms:source": {
+        "@id": "https://laws.e-gov.go.jp/law/325AC0000000226/20270101_508AC0000000002#Mp-Ch_3-Se_1-Ss_2-At_314_2-Pr_1-It_11"
+      },
+      "prov:wasDerivedFrom": {
+        "@id": "https://laws.e-gov.go.jp/api/2/law_data/325AC0000000226_20270101_508AC0000000002?elm=MainProvision-Article_314_2-Paragraph_1-Item_11"
+      },
+      "schema:duration": {
+        "@value": "P19Y",
+        "@type": "xsd:duration"
+      },
+      "oa:hasTarget": {
+        "@type": "oa:SpecificResource",
+        "oa:hasSource": {
+          "@type": "schema:CreativeWork",
+          "schema:text": {
+            "@value": "各控除対象扶養親族につき三十三万円（その者が特定扶養親族（控除対象扶養親族のうち、年齢十九歳以上二十三歳未満の者をいう。第八項及び第三百十四条の六において同じ。）である場合には四十五万円、その者が老人扶養親族（控除対象扶養親族のうち、年齢七十歳以上の者をいう。第四項及び第八項並びに第三百十四条の六において同じ。）である場合には三十八万円）",
+            "@language": "ja"
+          },
+          "dcterms:source": {
+            "@id": "https://laws.e-gov.go.jp/law/325AC0000000226/20270101_508AC0000000002#Mp-Ch_3-Se_1-Ss_2-At_314_2-Pr_1-It_11"
+          }
+        },
+        "oa:hasSelector": [
+          {
+            "@type": "oa:TextQuoteSelector",
+            "oa:exact": "十九歳",
+            "oa:prefix": "の者が特定扶養親族（控除対象扶養親族のうち、年齢",
+            "oa:suffix": "以上二十三歳未満の者をいう。第八項及び第三百十四"
+          },
+          {
+            "@type": "oa:TextPositionSelector",
+            "oa:start": 43,
+            "oa:end": 46
+          }
+        ]
+      }
+    },
+    {
+      "@id": "https://driedsandwich.github.io/jp-law-ages/2027-01-01/law/325AC0000000226#a314_2-p1-i11-n2",
+      "@type": [
+        "ns:AgeCondition",
+        "oa:Annotation"
+      ],
+      "schema:isPartOf": {
+        "@id": "https://driedsandwich.github.io/jp-law-ages/2027-01-01/law/325AC0000000226#legislation"
+      },
+      "schema:identifier": 336,
+      "schema:position": 2,
+      "ns:article": "314_2",
+      "ns:paragraph": "1",
+      "ns:item": "11",
+      "ns:inTable": false,
+      "ns:years": 23,
+      "ns:months": 0,
+      "ns:fullAge": false,
+      "ns:relation": {
+        "@id": "https://driedsandwich.github.io/jp-law-ages/ns#lessThan"
+      },
+      "ns:exceptionInSentence": false,
+      "ns:aiWho": "控除対象扶養親族",
+      "ns:aiFor": "特定扶養親族に該当し四十五万円となること",
+      "ns:checked": "agreed",
+      "ns:apiElement": "MainProvision-Article_314_2-Paragraph_1-Item_11",
+      "ns:sourceAnchor": "Mp-Ch_3-Se_1-Ss_2-At_314_2-Pr_1-It_11",
+      "dcterms:source": {
+        "@id": "https://laws.e-gov.go.jp/law/325AC0000000226/20270101_508AC0000000002#Mp-Ch_3-Se_1-Ss_2-At_314_2-Pr_1-It_11"
+      },
+      "prov:wasDerivedFrom": {
+        "@id": "https://laws.e-gov.go.jp/api/2/law_data/325AC0000000226_20270101_508AC0000000002?elm=MainProvision-Article_314_2-Paragraph_1-Item_11"
+      },
+      "schema:duration": {
+        "@value": "P23Y",
+        "@type": "xsd:duration"
+      },
+      "oa:hasTarget": {
+        "@type": "oa:SpecificResource",
+        "oa:hasSource": {
+          "@type": "schema:CreativeWork",
+          "schema:text": {
+            "@value": "各控除対象扶養親族につき三十三万円（その者が特定扶養親族（控除対象扶養親族のうち、年齢十九歳以上二十三歳未満の者をいう。第八項及び第三百十四条の六において同じ。）である場合には四十五万円、その者が老人扶養親族（控除対象扶養親族のうち、年齢七十歳以上の者をいう。第四項及び第八項並びに第三百十四条の六において同じ。）である場合には三十八万円）",
+            "@language": "ja"
+          },
+          "dcterms:source": {
+            "@id": "https://laws.e-gov.go.jp/law/325AC0000000226/20270101_508AC0000000002#Mp-Ch_3-Se_1-Ss_2-At_314_2-Pr_1-It_11"
+          }
+        },
+        "oa:hasSelector": [
+          {
+            "@type": "oa:TextQuoteSelector",
+            "oa:exact": "二十三歳",
+            "oa:prefix": "扶養親族（控除対象扶養親族のうち、年齢十九歳以上",
+            "oa:suffix": "未満の者をいう。第八項及び第三百十四条の六におい"
+          },
+          {
+            "@type": "oa:TextPositionSelector",
+            "oa:start": 48,
+            "oa:end": 52
+          }
+        ]
+      }
+    },
+    {
+      "@id": "https://driedsandwich.github.io/jp-law-ages/2027-01-01/law/325AC0000000226#a314_2-p1-i11-n3",
+      "@type": [
+        "ns:AgeCondition",
+        "oa:Annotation"
+      ],
+      "schema:isPartOf": {
+        "@id": "https://driedsandwich.github.io/jp-law-ages/2027-01-01/law/325AC0000000226#legislation"
+      },
+      "schema:identifier": 337,
+      "schema:position": 3,
+      "ns:article": "314_2",
+      "ns:paragraph": "1",
+      "ns:item": "11",
+      "ns:inTable": false,
+      "ns:years": 70,
+      "ns:months": 0,
+      "ns:fullAge": false,
+      "ns:relation": {
+        "@id": "https://driedsandwich.github.io/jp-law-ages/ns#atLeast"
+      },
+      "ns:exceptionInSentence": false,
+      "ns:aiWho": "控除対象扶養親族",
+      "ns:aiFor": "老人扶養親族に該当し三十八万円となること",
+      "ns:checked": "agreed",
+      "ns:apiElement": "MainProvision-Article_314_2-Paragraph_1-Item_11",
+      "ns:sourceAnchor": "Mp-Ch_3-Se_1-Ss_2-At_314_2-Pr_1-It_11",
+      "dcterms:source": {
+        "@id": "https://laws.e-gov.go.jp/law/325AC0000000226/20270101_508AC0000000002#Mp-Ch_3-Se_1-Ss_2-At_314_2-Pr_1-It_11"
+      },
+      "prov:wasDerivedFrom": {
+        "@id": "https://laws.e-gov.go.jp/api/2/law_data/325AC0000000226_20270101_508AC0000000002?elm=MainProvision-Article_314_2-Paragraph_1-Item_11"
+      },
+      "schema:duration": {
+        "@value": "P70Y",
+        "@type": "xsd:duration"
+      },
+      "oa:hasTarget": {
+        "@type": "oa:SpecificResource",
+        "oa:hasSource": {
+          "@type": "schema:CreativeWork",
+          "schema:text": {
+            "@value": "各控除対象扶養親族につき三十三万円（その者が特定扶養親族（控除対象扶養親族のうち、年齢十九歳以上二十三歳未満の者をいう。第八項及び第三百十四条の六において同じ。）である場合には四十五万円、その者が老人扶養親族（控除対象扶養親族のうち、年齢七十歳以上の者をいう。第四項及び第八項並びに第三百十四条の六において同じ。）である場合には三十八万円）",
+            "@language": "ja"
+          },
+          "dcterms:source": {
+            "@id": "https://laws.e-gov.go.jp/law/325AC0000000226/20270101_508AC0000000002#Mp-Ch_3-Se_1-Ss_2-At_314_2-Pr_1-It_11"
+          }
+        },
+        "oa:hasSelector": [
+          {
+            "@type": "oa:TextQuoteSelector",
+            "oa:exact": "七十歳",
+            "oa:prefix": "の者が老人扶養親族（控除対象扶養親族のうち、年齢",
+            "oa:suffix": "以上の者をいう。第四項及び第八項並びに第三百十四"
+          },
+          {
+            "@type": "oa:TextPositionSelector",
+            "oa:start": 119,
+            "oa:end": 122
+          }
+        ]
+      }
+    },
+    {
+      "@id": "https://driedsandwich.github.io/jp-law-ages/2027-01-01/law/325AC0000000226#a314_2-p1-i11-s1-n1",
+      "@type": [
+        "ns:AgeCondition",
+        "oa:Annotation"
+      ],
+      "schema:isPartOf": {
+        "@id": "https://driedsandwich.github.io/jp-law-ages/2027-01-01/law/325AC0000000226#legislation"
+      },
+      "schema:identifier": 338,
+      "schema:position": 1,
+      "ns:article": "314_2",
+      "ns:paragraph": "1",
+      "ns:item": "11",
+      "ns:subitem1": "1",
+      "ns:inTable": false,
+      "ns:years": 16,
+      "ns:months": 0,
+      "ns:fullAge": false,
+      "ns:relation": {
+        "@id": "https://driedsandwich.github.io/jp-law-ages/ns#atLeast"
+      },
+      "ns:exceptionInSentence": false,
+      "ns:aiWho": "者",
+      "ns:aiFor": "控除対象扶養親族に該当するか",
+      "ns:checked": "agreed",
+      "ns:apiElement": "MainProvision-Article_314_2-Paragraph_1-Item_11",
+      "ns:sourceAnchor": "Mp-Ch_3-Se_1-Ss_2-At_314_2-Pr_1-It_11",
+      "ns:readWithParent": {
+        "@list": [
+          "for"
+        ]
+      },
+      "dcterms:source": {
+        "@id": "https://laws.e-gov.go.jp/law/325AC0000000226/20270101_508AC0000000002#Mp-Ch_3-Se_1-Ss_2-At_314_2-Pr_1-It_11"
+      },
+      "prov:wasDerivedFrom": {
+        "@id": "https://laws.e-gov.go.jp/api/2/law_data/325AC0000000226_20270101_508AC0000000002?elm=MainProvision-Article_314_2-Paragraph_1-Item_11"
+      },
+      "schema:duration": {
+        "@value": "P16Y",
+        "@type": "xsd:duration"
+      },
+      "oa:hasTarget": {
+        "@type": "oa:SpecificResource",
+        "oa:hasSource": {
+          "@type": "schema:CreativeWork",
+          "schema:text": {
+            "@value": "年齢十六歳以上の者",
+            "@language": "ja"
+          },
+          "dcterms:source": {
+            "@id": "https://laws.e-gov.go.jp/law/325AC0000000226/20270101_508AC0000000002#Mp-Ch_3-Se_1-Ss_2-At_314_2-Pr_1-It_11"
+          }
+        },
+        "oa:hasSelector": [
+          {
+            "@type": "oa:TextQuoteSelector",
+            "oa:exact": "十六歳",
+            "oa:prefix": "年齢",
+            "oa:suffix": "以上の者"
+          },
+          {
+            "@type": "oa:TextPositionSelector",
+            "oa:start": 2,
+            "oa:end": 5
+          }
+        ]
+      }
+    },
+    {
+      "@id": "https://driedsandwich.github.io/jp-law-ages/2027-01-01/law/325AC0000000226#a314_2-p1-i11-s2-n1",
+      "@type": [
+        "ns:AgeCondition",
+        "oa:Annotation"
+      ],
+      "schema:isPartOf": {
+        "@id": "https://driedsandwich.github.io/jp-law-ages/2027-01-01/law/325AC0000000226#legislation"
+      },
+      "schema:identifier": 339,
+      "schema:position": 1,
+      "ns:article": "314_2",
+      "ns:paragraph": "1",
+      "ns:item": "11",
+      "ns:subitem1": "2",
+      "ns:inTable": false,
+      "ns:years": 16,
+      "ns:months": 0,
+      "ns:fullAge": false,
+      "ns:relation": {
+        "@id": "https://driedsandwich.github.io/jp-law-ages/ns#atLeast"
+      },
+      "ns:exceptionInSentence": false,
+      "ns:aiWho": "者",
+      "ns:aiFor": "控除対象扶養親族に該当するか",
+      "ns:checked": "agreed",
+      "ns:apiElement": "MainProvision-Article_314_2-Paragraph_1-Item_11",
+      "ns:sourceAnchor": "Mp-Ch_3-Se_1-Ss_2-At_314_2-Pr_1-It_11",
+      "ns:readWithParent": {
+        "@list": [
+          "for"
+        ]
+      },
+      "dcterms:source": {
+        "@id": "https://laws.e-gov.go.jp/law/325AC0000000226/20270101_508AC0000000002#Mp-Ch_3-Se_1-Ss_2-At_314_2-Pr_1-It_11"
+      },
+      "prov:wasDerivedFrom": {
+        "@id": "https://laws.e-gov.go.jp/api/2/law_data/325AC0000000226_20270101_508AC0000000002?elm=MainProvision-Article_314_2-Paragraph_1-Item_11"
+      },
+      "schema:duration": {
+        "@value": "P16Y",
+        "@type": "xsd:duration"
+      },
+      "oa:hasTarget": {
+        "@type": "oa:SpecificResource",
+        "oa:hasSource": {
+          "@type": "schema:CreativeWork",
+          "schema:text": {
+            "@value": "年齢十六歳以上三十歳未満の者及び年齢七十歳以上の者並びに年齢三十歳以上七十歳未満の者であつて次に掲げる者のいずれかに該当するもの",
+            "@language": "ja"
+          },
+          "dcterms:source": {
+            "@id": "https://laws.e-gov.go.jp/law/325AC0000000226/20270101_508AC0000000002#Mp-Ch_3-Se_1-Ss_2-At_314_2-Pr_1-It_11"
+          }
+        },
+        "oa:hasSelector": [
+          {
+            "@type": "oa:TextQuoteSelector",
+            "oa:exact": "十六歳",
+            "oa:prefix": "年齢",
+            "oa:suffix": "以上三十歳未満の者及び年齢七十歳以上の者並びに年"
+          },
+          {
+            "@type": "oa:TextPositionSelector",
+            "oa:start": 2,
+            "oa:end": 5
+          }
+        ]
+      }
+    },
+    {
+      "@id": "https://driedsandwich.github.io/jp-law-ages/2027-01-01/law/325AC0000000226#a314_2-p1-i11-s2-n2",
+      "@type": [
+        "ns:AgeCondition",
+        "oa:Annotation"
+      ],
+      "schema:isPartOf": {
+        "@id": "https://driedsandwich.github.io/jp-law-ages/2027-01-01/law/325AC0000000226#legislation"
+      },
+      "schema:identifier": 340,
+      "schema:position": 2,
+      "ns:article": "314_2",
+      "ns:paragraph": "1",
+      "ns:item": "11",
+      "ns:subitem1": "2",
+      "ns:inTable": false,
+      "ns:years": 30,
+      "ns:months": 0,
+      "ns:fullAge": false,
+      "ns:relation": {
+        "@id": "https://driedsandwich.github.io/jp-law-ages/ns#lessThan"
+      },
+      "ns:exceptionInSentence": false,
+      "ns:aiWho": "者",
+      "ns:aiFor": "控除対象扶養親族に該当するか",
+      "ns:checked": "agreed",
+      "ns:apiElement": "MainProvision-Article_314_2-Paragraph_1-Item_11",
+      "ns:sourceAnchor": "Mp-Ch_3-Se_1-Ss_2-At_314_2-Pr_1-It_11",
+      "ns:readWithParent": {
+        "@list": [
+          "for"
+        ]
+      },
+      "dcterms:source": {
+        "@id": "https://laws.e-gov.go.jp/law/325AC0000000226/20270101_508AC0000000002#Mp-Ch_3-Se_1-Ss_2-At_314_2-Pr_1-It_11"
+      },
+      "prov:wasDerivedFrom": {
+        "@id": "https://laws.e-gov.go.jp/api/2/law_data/325AC0000000226_20270101_508AC0000000002?elm=MainProvision-Article_314_2-Paragraph_1-Item_11"
+      },
+      "schema:duration": {
+        "@value": "P30Y",
+        "@type": "xsd:duration"
+      },
+      "oa:hasTarget": {
+        "@type": "oa:SpecificResource",
+        "oa:hasSource": {
+          "@type": "schema:CreativeWork",
+          "schema:text": {
+            "@value": "年齢十六歳以上三十歳未満の者及び年齢七十歳以上の者並びに年齢三十歳以上七十歳未満の者であつて次に掲げる者のいずれかに該当するもの",
+            "@language": "ja"
+          },
+          "dcterms:source": {
+            "@id": "https://laws.e-gov.go.jp/law/325AC0000000226/20270101_508AC0000000002#Mp-Ch_3-Se_1-Ss_2-At_314_2-Pr_1-It_11"
+          }
+        },
+        "oa:hasSelector": [
+          {
+            "@type": "oa:TextQuoteSelector",
+            "oa:exact": "三十歳",
+            "oa:prefix": "年齢十六歳以上",
+            "oa:suffix": "未満の者及び年齢七十歳以上の者並びに年齢三十歳以"
+          },
+          {
+            "@type": "oa:TextPositionSelector",
+            "oa:start": 7,
+            "oa:end": 10
+          }
+        ]
+      }
+    },
+    {
+      "@id": "https://driedsandwich.github.io/jp-law-ages/2027-01-01/law/325AC0000000226#a314_2-p1-i11-s2-n3",
+      "@type": [
+        "ns:AgeCondition",
+        "oa:Annotation"
+      ],
+      "schema:isPartOf": {
+        "@id": "https://driedsandwich.github.io/jp-law-ages/2027-01-01/law/325AC0000000226#legislation"
+      },
+      "schema:identifier": 341,
+      "schema:position": 3,
+      "ns:article": "314_2",
+      "ns:paragraph": "1",
+      "ns:item": "11",
+      "ns:subitem1": "2",
+      "ns:inTable": false,
+      "ns:years": 70,
+      "ns:months": 0,
+      "ns:fullAge": false,
+      "ns:relation": {
+        "@id": "https://driedsandwich.github.io/jp-law-ages/ns#atLeast"
+      },
+      "ns:exceptionInSentence": false,
+      "ns:aiWho": "者",
+      "ns:aiFor": "控除対象扶養親族に該当するか",
+      "ns:checked": "agreed",
+      "ns:apiElement": "MainProvision-Article_314_2-Paragraph_1-Item_11",
+      "ns:sourceAnchor": "Mp-Ch_3-Se_1-Ss_2-At_314_2-Pr_1-It_11",
+      "ns:readWithParent": {
+        "@list": [
+          "for"
+        ]
+      },
+      "dcterms:source": {
+        "@id": "https://laws.e-gov.go.jp/law/325AC0000000226/20270101_508AC0000000002#Mp-Ch_3-Se_1-Ss_2-At_314_2-Pr_1-It_11"
+      },
+      "prov:wasDerivedFrom": {
+        "@id": "https://laws.e-gov.go.jp/api/2/law_data/325AC0000000226_20270101_508AC0000000002?elm=MainProvision-Article_314_2-Paragraph_1-Item_11"
+      },
+      "schema:duration": {
+        "@value": "P70Y",
+        "@type": "xsd:duration"
+      },
+      "oa:hasTarget": {
+        "@type": "oa:SpecificResource",
+        "oa:hasSource": {
+          "@type": "schema:CreativeWork",
+          "schema:text": {
+            "@value": "年齢十六歳以上三十歳未満の者及び年齢七十歳以上の者並びに年齢三十歳以上七十歳未満の者であつて次に掲げる者のいずれかに該当するもの",
+            "@language": "ja"
+          },
+          "dcterms:source": {
+            "@id": "https://laws.e-gov.go.jp/law/325AC0000000226/20270101_508AC0000000002#Mp-Ch_3-Se_1-Ss_2-At_314_2-Pr_1-It_11"
+          }
+        },
+        "oa:hasSelector": [
+          {
+            "@type": "oa:TextQuoteSelector",
+            "oa:exact": "七十歳",
+            "oa:prefix": "年齢十六歳以上三十歳未満の者及び年齢",
+            "oa:suffix": "以上の者並びに年齢三十歳以上七十歳未満の者であつ"
+          },
+          {
+            "@type": "oa:TextPositionSelector",
+            "oa:start": 18,
+            "oa:end": 21
+          }
+        ]
+      }
+    },
+    {
+      "@id": "https://driedsandwich.github.io/jp-law-ages/2027-01-01/law/325AC0000000226#a314_2-p1-i11-s2-n4",
+      "@type": [
+        "ns:AgeCondition",
+        "oa:Annotation"
+      ],
+      "schema:isPartOf": {
+        "@id": "https://driedsandwich.github.io/jp-law-ages/2027-01-01/law/325AC0000000226#legislation"
+      },
+      "schema:identifier": 342,
+      "schema:position": 4,
+      "ns:article": "314_2",
+      "ns:paragraph": "1",
+      "ns:item": "11",
+      "ns:subitem1": "2",
+      "ns:inTable": false,
+      "ns:years": 30,
+      "ns:months": 0,
+      "ns:fullAge": false,
+      "ns:relation": {
+        "@id": "https://driedsandwich.github.io/jp-law-ages/ns#atLeast"
+      },
+      "ns:exceptionInSentence": false,
+      "ns:aiWho": "者",
+      "ns:aiFor": "次に掲げる者のいずれかへの該当が必要",
+      "ns:checked": "agreed",
+      "ns:apiElement": "MainProvision-Article_314_2-Paragraph_1-Item_11",
+      "ns:sourceAnchor": "Mp-Ch_3-Se_1-Ss_2-At_314_2-Pr_1-It_11",
+      "dcterms:source": {
+        "@id": "https://laws.e-gov.go.jp/law/325AC0000000226/20270101_508AC0000000002#Mp-Ch_3-Se_1-Ss_2-At_314_2-Pr_1-It_11"
+      },
+      "prov:wasDerivedFrom": {
+        "@id": "https://laws.e-gov.go.jp/api/2/law_data/325AC0000000226_20270101_508AC0000000002?elm=MainProvision-Article_314_2-Paragraph_1-Item_11"
+      },
+      "schema:duration": {
+        "@value": "P30Y",
+        "@type": "xsd:duration"
+      },
+      "oa:hasTarget": {
+        "@type": "oa:SpecificResource",
+        "oa:hasSource": {
+          "@type": "schema:CreativeWork",
+          "schema:text": {
+            "@value": "年齢十六歳以上三十歳未満の者及び年齢七十歳以上の者並びに年齢三十歳以上七十歳未満の者であつて次に掲げる者のいずれかに該当するもの",
+            "@language": "ja"
+          },
+          "dcterms:source": {
+            "@id": "https://laws.e-gov.go.jp/law/325AC0000000226/20270101_508AC0000000002#Mp-Ch_3-Se_1-Ss_2-At_314_2-Pr_1-It_11"
+          }
+        },
+        "oa:hasSelector": [
+          {
+            "@type": "oa:TextQuoteSelector",
+            "oa:exact": "三十歳",
+            "oa:prefix": "上三十歳未満の者及び年齢七十歳以上の者並びに年齢",
+            "oa:suffix": "以上七十歳未満の者であつて次に掲げる者のいずれか"
+          },
+          {
+            "@type": "oa:TextPositionSelector",
+            "oa:start": 30,
+            "oa:end": 33
+          }
+        ]
+      }
+    },
+    {
+      "@id": "https://driedsandwich.github.io/jp-law-ages/2027-01-01/law/325AC0000000226#a314_2-p1-i11-s2-n5",
+      "@type": [
+        "ns:AgeCondition",
+        "oa:Annotation"
+      ],
+      "schema:isPartOf": {
+        "@id": "https://driedsandwich.github.io/jp-law-ages/2027-01-01/law/325AC0000000226#legislation"
+      },
+      "schema:identifier": 343,
+      "schema:position": 5,
+      "ns:article": "314_2",
+      "ns:paragraph": "1",
+      "ns:item": "11",
+      "ns:subitem1": "2",
+      "ns:inTable": false,
+      "ns:years": 70,
+      "ns:months": 0,
+      "ns:fullAge": false,
+      "ns:relation": {
+        "@id": "https://driedsandwich.github.io/jp-law-ages/ns#lessThan"
+      },
+      "ns:exceptionInSentence": false,
+      "ns:aiWho": "者",
+      "ns:aiFor": "次に掲げる者のいずれかへの該当が必要",
+      "ns:checked": "agreed",
+      "ns:apiElement": "MainProvision-Article_314_2-Paragraph_1-Item_11",
+      "ns:sourceAnchor": "Mp-Ch_3-Se_1-Ss_2-At_314_2-Pr_1-It_11",
+      "dcterms:source": {
+        "@id": "https://laws.e-gov.go.jp/law/325AC0000000226/20270101_508AC0000000002#Mp-Ch_3-Se_1-Ss_2-At_314_2-Pr_1-It_11"
+      },
+      "prov:wasDerivedFrom": {
+        "@id": "https://laws.e-gov.go.jp/api/2/law_data/325AC0000000226_20270101_508AC0000000002?elm=MainProvision-Article_314_2-Paragraph_1-Item_11"
+      },
+      "schema:duration": {
+        "@value": "P70Y",
+        "@type": "xsd:duration"
+      },
+      "oa:hasTarget": {
+        "@type": "oa:SpecificResource",
+        "oa:hasSource": {
+          "@type": "schema:CreativeWork",
+          "schema:text": {
+            "@value": "年齢十六歳以上三十歳未満の者及び年齢七十歳以上の者並びに年齢三十歳以上七十歳未満の者であつて次に掲げる者のいずれかに該当するもの",
+            "@language": "ja"
+          },
+          "dcterms:source": {
+            "@id": "https://laws.e-gov.go.jp/law/325AC0000000226/20270101_508AC0000000002#Mp-Ch_3-Se_1-Ss_2-At_314_2-Pr_1-It_11"
+          }
+        },
+        "oa:hasSelector": [
+          {
+            "@type": "oa:TextQuoteSelector",
+            "oa:exact": "七十歳",
+            "oa:prefix": "満の者及び年齢七十歳以上の者並びに年齢三十歳以上",
+            "oa:suffix": "未満の者であつて次に掲げる者のいずれかに該当する"
+          },
+          {
+            "@type": "oa:TextPositionSelector",
+            "oa:start": 35,
+            "oa:end": 38
+          }
+        ]
+      }
+    },
+    {
+      "@id": "https://driedsandwich.github.io/jp-law-ages/2027-01-01/law/325AC0000000226#a314_2-p1-i12-n1",
+      "@type": [
+        "ns:AgeCondition",
+        "oa:Annotation"
+      ],
+      "schema:isPartOf": {
+        "@id": "https://driedsandwich.github.io/jp-law-ages/2027-01-01/law/325AC0000000226#legislation"
+      },
+      "schema:identifier": 344,
+      "schema:position": 1,
+      "ns:article": "314_2",
+      "ns:paragraph": "1",
+      "ns:item": "12",
+      "ns:inTable": false,
+      "ns:years": 19,
+      "ns:months": 0,
+      "ns:fullAge": false,
+      "ns:relation": {
+        "@id": "https://driedsandwich.github.io/jp-law-ages/ns#atLeast"
+      },
+      "ns:exceptionInSentence": true,
+      "ns:aiWho": "親族",
+      "ns:aiFor": "特定親族に該当するための年齢要件",
+      "ns:checked": "agreed",
+      "ns:apiElement": "MainProvision-Article_314_2-Paragraph_1-Item_12",
+      "ns:sourceAnchor": "Mp-Ch_3-Se_1-Ss_2-At_314_2-Pr_1-It_12",
+      "dcterms:source": {
+        "@id": "https://laws.e-gov.go.jp/law/325AC0000000226/20270101_508AC0000000002#Mp-Ch_3-Se_1-Ss_2-At_314_2-Pr_1-It_12"
+      },
+      "prov:wasDerivedFrom": {
+        "@id": "https://laws.e-gov.go.jp/api/2/law_data/325AC0000000226_20270101_508AC0000000002?elm=MainProvision-Article_314_2-Paragraph_1-Item_12"
+      },
+      "schema:duration": {
+        "@value": "P19Y",
+        "@type": "xsd:duration"
+      },
+      "oa:hasTarget": {
+        "@type": "oa:SpecificResource",
+        "oa:hasSource": {
+          "@type": "schema:CreativeWork",
+          "schema:text": {
+            "@value": "自己と生計を一にする年齢十九歳以上二十三歳未満の親族（自己の配偶者を除く。）及び児童福祉法第二十七条第一項第三号の規定により同法第六条の四に規定する里親に委託された児童（第三百十三条第三項に規定する青色事業専従者に該当するもので同項に規定する給与の支払を受けるもの及び同条第四項に規定する事業専従者に該当するものを除き、前年の合計所得金額が百二十三万円以下であるものに限る。）で控除対象扶養親族に該当しないもの（以下この節において「特定親族」という。）を有する所得割の納税義務者（その特定親族が前号又はこの号に規定する所得割の納税義務者としてこれらの規定の適用を受けているものを除く。）",
+            "@language": "ja"
+          },
+          "dcterms:source": {
+            "@id": "https://laws.e-gov.go.jp/law/325AC0000000226/20270101_508AC0000000002#Mp-Ch_3-Se_1-Ss_2-At_314_2-Pr_1-It_12"
+          }
+        },
+        "oa:hasSelector": [
+          {
+            "@type": "oa:TextQuoteSelector",
+            "oa:exact": "十九歳",
+            "oa:prefix": "自己と生計を一にする年齢",
+            "oa:suffix": "以上二十三歳未満の親族（自己の配偶者を除く。）及"
+          },
+          {
+            "@type": "oa:TextPositionSelector",
+            "oa:start": 12,
+            "oa:end": 15
+          }
+        ]
+      }
+    },
+    {
+      "@id": "https://driedsandwich.github.io/jp-law-ages/2027-01-01/law/325AC0000000226#a314_2-p1-i12-n2",
+      "@type": [
+        "ns:AgeCondition",
+        "oa:Annotation"
+      ],
+      "schema:isPartOf": {
+        "@id": "https://driedsandwich.github.io/jp-law-ages/2027-01-01/law/325AC0000000226#legislation"
+      },
+      "schema:identifier": 345,
+      "schema:position": 2,
+      "ns:article": "314_2",
+      "ns:paragraph": "1",
+      "ns:item": "12",
+      "ns:inTable": false,
+      "ns:years": 23,
+      "ns:months": 0,
+      "ns:fullAge": false,
+      "ns:relation": {
+        "@id": "https://driedsandwich.github.io/jp-law-ages/ns#lessThan"
+      },
+      "ns:exceptionInSentence": true,
+      "ns:aiWho": "親族",
+      "ns:aiFor": "特定親族に該当するための年齢要件",
+      "ns:checked": "agreed",
+      "ns:apiElement": "MainProvision-Article_314_2-Paragraph_1-Item_12",
+      "ns:sourceAnchor": "Mp-Ch_3-Se_1-Ss_2-At_314_2-Pr_1-It_12",
+      "dcterms:source": {
+        "@id": "https://laws.e-gov.go.jp/law/325AC0000000226/20270101_508AC0000000002#Mp-Ch_3-Se_1-Ss_2-At_314_2-Pr_1-It_12"
+      },
+      "prov:wasDerivedFrom": {
+        "@id": "https://laws.e-gov.go.jp/api/2/law_data/325AC0000000226_20270101_508AC0000000002?elm=MainProvision-Article_314_2-Paragraph_1-Item_12"
+      },
+      "schema:duration": {
+        "@value": "P23Y",
+        "@type": "xsd:duration"
+      },
+      "oa:hasTarget": {
+        "@type": "oa:SpecificResource",
+        "oa:hasSource": {
+          "@type": "schema:CreativeWork",
+          "schema:text": {
+            "@value": "自己と生計を一にする年齢十九歳以上二十三歳未満の親族（自己の配偶者を除く。）及び児童福祉法第二十七条第一項第三号の規定により同法第六条の四に規定する里親に委託された児童（第三百十三条第三項に規定する青色事業専従者に該当するもので同項に規定する給与の支払を受けるもの及び同条第四項に規定する事業専従者に該当するものを除き、前年の合計所得金額が百二十三万円以下であるものに限る。）で控除対象扶養親族に該当しないもの（以下この節において「特定親族」という。）を有する所得割の納税義務者（その特定親族が前号又はこの号に規定する所得割の納税義務者としてこれらの規定の適用を受けているものを除く。）",
+            "@language": "ja"
+          },
+          "dcterms:source": {
+            "@id": "https://laws.e-gov.go.jp/law/325AC0000000226/20270101_508AC0000000002#Mp-Ch_3-Se_1-Ss_2-At_314_2-Pr_1-It_12"
+          }
+        },
+        "oa:hasSelector": [
+          {
+            "@type": "oa:TextQuoteSelector",
+            "oa:exact": "二十三歳",
+            "oa:prefix": "自己と生計を一にする年齢十九歳以上",
+            "oa:suffix": "未満の親族（自己の配偶者を除く。）及び児童福祉法"
+          },
+          {
+            "@type": "oa:TextPositionSelector",
+            "oa:start": 17,
+            "oa:end": 21
+          }
+        ]
+      }
+    },
+    {
+      "@id": "https://driedsandwich.github.io/jp-law-ages/2027-01-01/law/325AC0000000226#a314_2-p7-i4-s3-n1",
+      "@type": [
+        "ns:AgeCondition",
+        "oa:Annotation"
+      ],
+      "schema:isPartOf": {
+        "@id": "https://driedsandwich.github.io/jp-law-ages/2027-01-01/law/325AC0000000226#legislation"
+      },
+      "schema:identifier": 346,
+      "schema:position": 1,
+      "ns:article": "314_2",
+      "ns:paragraph": "7",
+      "ns:item": "4",
+      "ns:subitem1": "3",
+      "ns:inTable": false,
+      "ns:years": 60,
+      "ns:months": 0,
+      "ns:fullAge": false,
+      "ns:relation": {
+        "@id": "https://driedsandwich.github.io/jp-law-ages/ns#reached"
+      },
+      "ns:exceptionInSentence": false,
+      "ns:aiWho": "当該年金の受取人",
+      "ns:aiFor": "契約で定める年金支払開始日の下限",
+      "ns:checked": "agreed",
+      "ns:apiElement": "MainProvision-Article_314_2-Paragraph_7-Item_4",
+      "ns:sourceAnchor": "Mp-Ch_3-Se_1-Ss_2-At_314_2-Pr_7-It_4",
+      "dcterms:source": {
+        "@id": "https://laws.e-gov.go.jp/law/325AC0000000226/20270101_508AC0000000002#Mp-Ch_3-Se_1-Ss_2-At_314_2-Pr_7-It_4"
+      },
+      "prov:wasDerivedFrom": {
+        "@id": "https://laws.e-gov.go.jp/api/2/law_data/325AC0000000226_20270101_508AC0000000002?elm=MainProvision-Article_314_2-Paragraph_7-Item_4"
+      },
+      "schema:duration": {
+        "@value": "P60Y",
+        "@type": "xsd:duration"
+      },
+      "oa:hasTarget": {
+        "@type": "oa:SpecificResource",
+        "oa:hasSource": {
+          "@type": "schema:CreativeWork",
+          "schema:text": {
+            "@value": "当該契約に基づくイに定める個人に対する年金の支払は、当該年金の受取人の年齢が六十歳に達した日以後の日で当該契約で定める日以後十年以上の期間又は当該受取人が生存している期間にわたつて定期に行うものであることその他の政令で定める要件",
+            "@language": "ja"
+          },
+          "dcterms:source": {
+            "@id": "https://laws.e-gov.go.jp/law/325AC0000000226/20270101_508AC0000000002#Mp-Ch_3-Se_1-Ss_2-At_314_2-Pr_7-It_4"
+          }
+        },
+        "oa:hasSelector": [
+          {
+            "@type": "oa:TextQuoteSelector",
+            "oa:exact": "六十歳",
+            "oa:prefix": "人に対する年金の支払は、当該年金の受取人の年齢が",
+            "oa:suffix": "に達した日以後の日で当該契約で定める日以後十年以"
+          },
+          {
+            "@type": "oa:TextPositionSelector",
+            "oa:start": 38,
+            "oa:end": 41
+          }
+        ]
+      }
+    },
+    {
+      "@id": "https://driedsandwich.github.io/jp-law-ages/2027-01-01/law/325AC0000000226#a317_3_3-p1-i2-n1",
+      "@type": [
+        "ns:AgeCondition",
+        "oa:Annotation"
+      ],
+      "schema:isPartOf": {
+        "@id": "https://driedsandwich.github.io/jp-law-ages/2027-01-01/law/325AC0000000226#legislation"
+      },
+      "schema:identifier": 347,
+      "schema:position": 1,
+      "ns:article": "317_3_3",
+      "ns:paragraph": "1",
+      "ns:item": "2",
+      "ns:inTable": false,
+      "ns:years": 16,
+      "ns:months": 0,
+      "ns:fullAge": false,
+      "ns:relation": {
+        "@id": "https://driedsandwich.github.io/jp-law-ages/ns#lessThan"
+      },
+      "ns:exceptionInSentence": true,
+      "ns:aiWho": "扶養親族",
+      "ns:aiFor": "この号の扶養親族に含まれる条件",
+      "ns:checked": "agreed",
+      "ns:apiElement": "MainProvision-Article_317_3_3-Paragraph_1-Item_2",
+      "ns:sourceAnchor": "Mp-Ch_3-Se_1-Ss_3-At_317_3_3-Pr_1-It_2",
+      "dcterms:source": {
+        "@id": "https://laws.e-gov.go.jp/law/325AC0000000226/20270101_508AC0000000002#Mp-Ch_3-Se_1-Ss_3-At_317_3_3-Pr_1-It_2"
+      },
+      "prov:wasDerivedFrom": {
+        "@id": "https://laws.e-gov.go.jp/api/2/law_data/325AC0000000226_20270101_508AC0000000002?elm=MainProvision-Article_317_3_3-Paragraph_1-Item_2"
+      },
+      "schema:duration": {
+        "@value": "P16Y",
+        "@type": "xsd:duration"
+      },
+      "oa:hasTarget": {
+        "@type": "oa:SpecificResource",
+        "oa:hasSource": {
+          "@type": "schema:CreativeWork",
+          "schema:text": {
+            "@value": "この法律の施行地において公的年金等（所得税法第二百三条の七の規定の適用を受けるものを除く。）の支払を受ける第二百九十四条第一項第一号に掲げる者であつて、特定配偶者（所得割の納税義務者（合計所得金額が九百万円以下であるものに限る。）の自己と生計を一にする配偶者（合計所得金額が九十五万円以下であるものに限る。）をいう。次号及び次項第三号において同じ。）（退職手当等（第三百二十八条に規定する退職手当等に限る。以下この号において同じ。）に係る所得を有する者に限る。）又は扶養親族（年齢十六歳未満の者又は控除対象扶養親族であつて退職手当等に係る所得を有する者に限る。）若しくは特定親族（退職手当等に係る所得を有する者であつて、合計所得金額が八十五万円以下であるものに限る。）を有する者",
+            "@language": "ja"
+          },
+          "dcterms:source": {
+            "@id": "https://laws.e-gov.go.jp/law/325AC0000000226/20270101_508AC0000000002#Mp-Ch_3-Se_1-Ss_3-At_317_3_3-Pr_1-It_2"
+          }
+        },
+        "oa:hasSelector": [
+          {
+            "@type": "oa:TextQuoteSelector",
+            "oa:exact": "十六歳",
+            "oa:prefix": "に係る所得を有する者に限る。）又は扶養親族（年齢",
+            "oa:suffix": "未満の者又は控除対象扶養親族であつて退職手当等に"
+          },
+          {
+            "@type": "oa:TextPositionSelector",
+            "oa:start": 240,
+            "oa:end": 243
+          }
+        ]
+      }
+    },
+    {
+      "@id": "https://driedsandwich.github.io/jp-law-ages/2027-01-01/law/325AC0000000226#a317_3_3-p1-i3-n1",
+      "@type": [
+        "ns:AgeCondition",
+        "oa:Annotation"
+      ],
+      "schema:isPartOf": {
+        "@id": "https://driedsandwich.github.io/jp-law-ages/2027-01-01/law/325AC0000000226#legislation"
+      },
+      "schema:identifier": 348,
+      "schema:position": 1,
+      "ns:article": "317_3_3",
+      "ns:paragraph": "1",
+      "ns:item": "3",
+      "ns:inTable": false,
+      "ns:years": 16,
+      "ns:months": 0,
+      "ns:fullAge": false,
+      "ns:relation": {
+        "@id": "https://driedsandwich.github.io/jp-law-ages/ns#lessThan"
+      },
+      "ns:exceptionInSentence": true,
+      "ns:aiWho": "扶養親族",
+      "ns:aiFor": "この号の扶養親族に含まれる条件",
+      "ns:checked": "agreed",
+      "ns:apiElement": "MainProvision-Article_317_3_3-Paragraph_1-Item_3",
+      "ns:sourceAnchor": "Mp-Ch_3-Se_1-Ss_3-At_317_3_3-Pr_1-It_3",
+      "dcterms:source": {
+        "@id": "https://laws.e-gov.go.jp/law/325AC0000000226/20270101_508AC0000000002#Mp-Ch_3-Se_1-Ss_3-At_317_3_3-Pr_1-It_3"
+      },
+      "prov:wasDerivedFrom": {
+        "@id": "https://laws.e-gov.go.jp/api/2/law_data/325AC0000000226_20270101_508AC0000000002?elm=MainProvision-Article_317_3_3-Paragraph_1-Item_3"
+      },
+      "schema:duration": {
+        "@value": "P16Y",
+        "@type": "xsd:duration"
+      },
+      "oa:hasTarget": {
+        "@type": "oa:SpecificResource",
+        "oa:hasSource": {
+          "@type": "schema:CreativeWork",
+          "schema:text": {
+            "@value": "この法律の施行地において公的年金等（所得税法第二百三条の七の規定の適用を受けるものに限る。）の支払を受ける第二百九十四条第一項第一号に掲げる者（当該年中に支払を受けるべき当該公的年金等の額がその年最初に当該公的年金等の支払を受けるべき日の前日の現況において政令で定める金額に満たない者を除く。）であつて、障害者、寡婦若しくはひとり親に該当する者又は特定配偶者若しくは扶養親族（年齢十六歳未満の者又は控除対象扶養親族に限る。）若しくは特定親族（合計所得金額が八十五万円以下であるものに限る。）を有する者",
+            "@language": "ja"
+          },
+          "dcterms:source": {
+            "@id": "https://laws.e-gov.go.jp/law/325AC0000000226/20270101_508AC0000000002#Mp-Ch_3-Se_1-Ss_3-At_317_3_3-Pr_1-It_3"
+          }
+        },
+        "oa:hasSelector": [
+          {
+            "@type": "oa:TextQuoteSelector",
+            "oa:exact": "十六歳",
+            "oa:prefix": "に該当する者又は特定配偶者若しくは扶養親族（年齢",
+            "oa:suffix": "未満の者又は控除対象扶養親族に限る。）若しくは特"
+          },
+          {
+            "@type": "oa:TextPositionSelector",
+            "oa:start": 190,
+            "oa:end": 193
+          }
+        ]
+      }
+    },
+    {
+      "@id": "https://driedsandwich.github.io/jp-law-ages/2027-01-01/law/325AC0000000226#a321_3-p4-n1",
+      "@type": [
+        "ns:AgeCondition",
+        "oa:Annotation"
+      ],
+      "schema:isPartOf": {
+        "@id": "https://driedsandwich.github.io/jp-law-ages/2027-01-01/law/325AC0000000226#legislation"
+      },
+      "schema:identifier": 349,
+      "schema:position": 1,
+      "ns:article": "321_3",
+      "ns:paragraph": "4",
+      "ns:inTable": false,
+      "ns:years": 65,
+      "ns:months": 0,
+      "ns:fullAge": false,
+      "ns:relation": {
+        "@id": "https://driedsandwich.github.io/jp-law-ages/ns#atLeast"
+      },
+      "ns:exceptionInSentence": false,
+      "ns:aiWho": "第一項の給与所得者",
+      "ns:aiFor": "給与所得以外を給与所得及び公的年金等に係る所得以外と読み替え",
+      "ns:checked": "agreed",
+      "ns:apiElement": "MainProvision-Article_321_3-Paragraph_4",
+      "ns:sourceAnchor": "Mp-Ch_3-Se_1-Ss_4-At_321_3-Pr_4",
+      "dcterms:source": {
+        "@id": "https://laws.e-gov.go.jp/law/325AC0000000226/20270101_508AC0000000002#Mp-Ch_3-Se_1-Ss_4-At_321_3-Pr_4"
+      },
+      "prov:wasDerivedFrom": {
+        "@id": "https://laws.e-gov.go.jp/api/2/law_data/325AC0000000226_20270101_508AC0000000002?elm=MainProvision-Article_321_3-Paragraph_4"
+      },
+      "schema:duration": {
+        "@value": "P65Y",
+        "@type": "xsd:duration"
+      },
+      "oa:hasTarget": {
+        "@type": "oa:SpecificResource",
+        "oa:hasSource": {
+          "@type": "schema:CreativeWork",
+          "schema:text": {
+            "@value": "第一項の給与所得者が前年中において公的年金等の支払を受けた者であり、かつ、当該年度の初日において第三百二十一条の七の二第一項に規定する老齢等年金給付の支払を受けている年齢六十五歳以上の者である場合における前二項の規定の適用については、これらの規定中「給与所得以外」とあるのは、「給与所得及び公的年金等に係る所得以外」とする。",
+            "@language": "ja"
+          },
+          "dcterms:source": {
+            "@id": "https://laws.e-gov.go.jp/law/325AC0000000226/20270101_508AC0000000002#Mp-Ch_3-Se_1-Ss_4-At_321_3-Pr_4"
+          }
+        },
+        "oa:hasSelector": [
+          {
+            "@type": "oa:TextQuoteSelector",
+            "oa:exact": "六十五歳",
+            "oa:prefix": "項に規定する老齢等年金給付の支払を受けている年齢",
+            "oa:suffix": "以上の者である場合における前二項の規定の適用につ"
+          },
+          {
+            "@type": "oa:TextPositionSelector",
+            "oa:start": 85,
+            "oa:end": 89
+          }
+        ]
+      }
+    },
+    {
+      "@id": "https://driedsandwich.github.io/jp-law-ages/2027-01-01/law/325AC0000000226#a321_7_2-p1-n1",
+      "@type": [
+        "ns:AgeCondition",
+        "oa:Annotation"
+      ],
+      "schema:isPartOf": {
+        "@id": "https://driedsandwich.github.io/jp-law-ages/2027-01-01/law/325AC0000000226#legislation"
+      },
+      "schema:identifier": 350,
+      "schema:position": 1,
+      "ns:article": "321_7_2",
+      "ns:paragraph": "1",
+      "ns:inTable": false,
+      "ns:years": 65,
+      "ns:months": 0,
+      "ns:fullAge": false,
+      "ns:relation": {
+        "@id": "https://driedsandwich.github.io/jp-law-ages/ns#atLeast"
+      },
+      "ns:exceptionInSentence": true,
+      "ns:aiWho": "納税義務者",
+      "ns:aiFor": "特別徴収対象年金所得者に該当するための年齢要件",
+      "ns:checked": "agreed",
+      "ns:apiElement": "MainProvision-Article_321_7_2-Paragraph_1",
+      "ns:sourceAnchor": "Mp-Ch_3-Se_1-Ss_4-At_321_7_2-Pr_1",
+      "dcterms:source": {
+        "@id": "https://laws.e-gov.go.jp/law/325AC0000000226/20270101_508AC0000000002#Mp-Ch_3-Se_1-Ss_4-At_321_7_2-Pr_1"
+      },
+      "prov:wasDerivedFrom": {
+        "@id": "https://laws.e-gov.go.jp/api/2/law_data/325AC0000000226_20270101_508AC0000000002?elm=MainProvision-Article_321_7_2-Paragraph_1"
+      },
+      "schema:duration": {
+        "@value": "P65Y",
+        "@type": "xsd:duration"
+      },
+      "oa:hasTarget": {
+        "@type": "oa:SpecificResource",
+        "oa:hasSource": {
+          "@type": "schema:CreativeWork",
+          "schema:text": {
+            "@value": "市町村は、納税義務者が前年中において公的年金等の支払を受けた者であり、かつ、当該年度の初日において老齢等年金給付（国民年金法（昭和三十四年法律第百四十一号）による老齢基礎年金その他の同法又は厚生年金保険法（昭和二十九年法律第百十五号）による老齢を支給事由とする年金たる給付であつて政令で定めるもの及びこれらの年金たる給付に類する老齢又は退職を支給事由とする年金たる給付であつて政令で定めるものをいう。以下この節において同じ。）の支払を受けている年齢六十五歳以上の者（特別徴収の方法によつて徴収することが著しく困難であると認めるものその他の政令で定めるものを除く。以下この節において「特別徴収対象年金所得者」という。）である場合においては、当該納税義務者に対して課する個人の市町村民税のうち当該納税義務者の前年中の公的年金等に係る所得に係る所得割額及び均等割額の合算額（当該納税義務者に係る均等割額を第三百二十一条の三第一項の規定により特別徴収の方法によつて徴収する場合においては、公的年金等に係る所得に係る所得割額。以下この節において同じ。）の二分の一に相当する額（当該額に百円未満の端数があるときはその端数金額を切り捨て、当該額が百円未満であるときは百円とする。以下この節において「年金所得に係る特別徴収税額」という。）を当該年度の初日の属する年の十月一日から翌年の三月三十一日までの間に支払われる老齢等年金給付から当該老齢等年金給付の支払の際に特別徴収の方法によつて徴収するものとする。",
+            "@language": "ja"
+          },
+          "dcterms:source": {
+            "@id": "https://laws.e-gov.go.jp/law/325AC0000000226/20270101_508AC0000000002#Mp-Ch_3-Se_1-Ss_4-At_321_7_2-Pr_1"
+          }
+        },
+        "oa:hasSelector": [
+          {
+            "@type": "oa:TextQuoteSelector",
+            "oa:exact": "六十五歳",
+            "oa:prefix": "以下この節において同じ。）の支払を受けている年齢",
+            "oa:suffix": "以上の者（特別徴収の方法によつて徴収することが著"
+          },
+          {
+            "@type": "oa:TextPositionSelector",
+            "oa:start": 224,
+            "oa:end": 228
+          }
+        ]
+      }
+    },
+    {
+      "@id": "https://driedsandwich.github.io/jp-law-ages/2027-01-01/law/325AC0000000226#a321_7_3-p1-n1",
+      "@type": [
+        "ns:AgeCondition",
+        "oa:Annotation"
+      ],
+      "schema:isPartOf": {
+        "@id": "https://driedsandwich.github.io/jp-law-ages/2027-01-01/law/325AC0000000226#legislation"
+      },
+      "schema:identifier": 351,
+      "schema:position": 1,
+      "ns:article": "321_7_3",
+      "ns:paragraph": "1",
+      "ns:inTable": false,
+      "ns:years": 65,
+      "ns:months": 0,
+      "ns:fullAge": false,
+      "ns:relation": {
+        "@id": "https://driedsandwich.github.io/jp-law-ages/ns#atLeast"
+      },
+      "ns:exceptionInSentence": false,
+      "ns:aiWho": "老齢等年金給付の支払を受けているもの",
+      "ns:aiFor": "年金保険者から市町村長への通知対象",
+      "ns:checked": "agreed",
+      "ns:apiElement": "MainProvision-Article_321_7_3-Paragraph_1",
+      "ns:sourceAnchor": "Mp-Ch_3-Se_1-Ss_4-At_321_7_3-Pr_1",
+      "dcterms:source": {
+        "@id": "https://laws.e-gov.go.jp/law/325AC0000000226/20270101_508AC0000000002#Mp-Ch_3-Se_1-Ss_4-At_321_7_3-Pr_1"
+      },
+      "prov:wasDerivedFrom": {
+        "@id": "https://laws.e-gov.go.jp/api/2/law_data/325AC0000000226_20270101_508AC0000000002?elm=MainProvision-Article_321_7_3-Paragraph_1"
+      },
+      "schema:duration": {
+        "@value": "P65Y",
+        "@type": "xsd:duration"
+      },
+      "oa:hasTarget": {
+        "@type": "oa:SpecificResource",
+        "oa:hasSource": {
+          "@type": "schema:CreativeWork",
+          "schema:text": {
+            "@value": "当該年度の初日において年齢六十五歳以上の者であつて老齢等年金給付の支払を受けているものに対し当該老齢等年金給付の支払をする者（以下この条から第三百二十一条の七の十一までにおいて「年金保険者」という。）は、当該年度の初日の属する年の五月二十五日までに、当該年度の初日において当該老齢等年金給付の支払を受けている者の氏名、住所、性別、生年月日その他総務省令で定める事項、当該老齢等年金給付の種類及び年額並びに当該老齢等年金給付の支払を行う年金保険者の名称を、当該老齢等年金給付の支払を受けている者が当該年度の初日において住所を有する市町村の長に通知しなければならない。",
+            "@language": "ja"
+          },
+          "dcterms:source": {
+            "@id": "https://laws.e-gov.go.jp/law/325AC0000000226/20270101_508AC0000000002#Mp-Ch_3-Se_1-Ss_4-At_321_7_3-Pr_1"
+          }
+        },
+        "oa:hasSelector": [
+          {
+            "@type": "oa:TextQuoteSelector",
+            "oa:exact": "六十五歳",
+            "oa:prefix": "当該年度の初日において年齢",
+            "oa:suffix": "以上の者であつて老齢等年金給付の支払を受けている"
+          },
+          {
+            "@type": "oa:TextPositionSelector",
+            "oa:start": 13,
+            "oa:end": 17
+          }
+        ]
+      }
+    },
+    {
+      "@id": "https://driedsandwich.github.io/jp-law-ages/2027-01-01/law/325AC0000000226#a485_13-p1-n2",
+      "@type": [
+        "ns:AgeCondition",
+        "oa:Annotation"
+      ],
+      "schema:isPartOf": {
+        "@id": "https://driedsandwich.github.io/jp-law-ages/2027-01-01/law/325AC0000000226#legislation"
+      },
+      "schema:identifier": 353,
+      "schema:position": 2,
+      "ns:article": "485_13",
+      "ns:paragraph": "1",
+      "ns:inTable": false,
+      "ns:years": 20,
+      "ns:months": 0,
+      "ns:fullAge": false,
+      "ns:relation": {
+        "@id": "https://driedsandwich.github.io/jp-law-ages/ns#atLeast"
+      },
+      "ns:exceptionInSentence": false,
+      "ns:aiWho": "当該市町村以外の市町村に居住する者",
+      "ns:aiFor": "市外からの従業・通学者をたばこ消費基礎人口に算入する範囲",
+      "ns:checked": "agreed",
+      "ns:apiElement": "MainProvision-Article_485_13-Paragraph_1",
+      "ns:sourceAnchor": "Mp-Ch_3-Se_4-Ss_4-At_485_13-Pr_1",
+      "dcterms:source": {
+        "@id": "https://laws.e-gov.go.jp/law/325AC0000000226/20270101_508AC0000000002#Mp-Ch_3-Se_4-Ss_4-At_485_13-Pr_1"
+      },
+      "prov:wasDerivedFrom": {
+        "@id": "https://laws.e-gov.go.jp/api/2/law_data/325AC0000000226_20270101_508AC0000000002?elm=MainProvision-Article_485_13-Paragraph_1"
+      },
+      "schema:duration": {
+        "@value": "P20Y",
+        "@type": "xsd:duration"
+      },
+      "oa:hasTarget": {
+        "@type": "oa:SpecificResource",
+        "oa:hasSource": {
+          "@type": "schema:CreativeWork",
+          "schema:text": {
+            "@value": "市町村（特別区を含む。以下この項において同じ。）は、当該市町村に納付された当該年度のたばこ税（特別区たばこ税を含む。以下この項において同じ。）の額に相当する額が、当該年度の前々年度の全国のたばこ税の額の合計額に当該市町村のたばこ消費基礎人口（公表された最近の国勢調査の結果による当該市町村の二十歳以上の人口及び当該市町村以外の市町村に居住する者であつて当該市町村において従業し、又は当該市町村へ通学する者のうち二十歳以上のものの人口の合計をいう。以下この条において同じ。）に二を乗じて得た数を全国のたばこ消費基礎人口の合計で除して得た割合を乗じて得た額（次項において「たばこ税に係る課税定額」という。）を超える場合には、当該超える部分に相当する額を、政令で定めるところにより、当該市町村を包括する道府県に対して当該年度の翌年度に交付するものとする。",
+            "@language": "ja"
+          },
+          "dcterms:source": {
+            "@id": "https://laws.e-gov.go.jp/law/325AC0000000226/20270101_508AC0000000002#Mp-Ch_3-Se_4-Ss_4-At_485_13-Pr_1"
+          }
+        },
+        "oa:hasSelector": [
+          {
+            "@type": "oa:TextQuoteSelector",
+            "oa:exact": "二十歳",
+            "oa:prefix": "において従業し、又は当該市町村へ通学する者のうち",
+            "oa:suffix": "以上のものの人口の合計をいう。以下この条において"
+          },
+          {
+            "@type": "oa:TextPositionSelector",
+            "oa:start": 205,
+            "oa:end": 208
+          }
+        ]
+      }
+    },
+    {
+      "@id": "https://driedsandwich.github.io/jp-law-ages/2027-01-01/law/325AC0000000226#a701_31-p1-i5-n1",
+      "@type": [
+        "ns:AgeCondition",
+        "oa:Annotation"
+      ],
+      "schema:isPartOf": {
+        "@id": "https://driedsandwich.github.io/jp-law-ages/2027-01-01/law/325AC0000000226#legislation"
+      },
+      "schema:identifier": 354,
+      "schema:position": 1,
+      "ns:article": "701_31",
+      "ns:paragraph": "1",
+      "ns:item": "5",
+      "ns:inTable": false,
+      "ns:years": 65,
+      "ns:months": 0,
+      "ns:fullAge": false,
+      "ns:relation": {
+        "@id": "https://driedsandwich.github.io/jp-law-ages/ns#atLeast"
+      },
+      "ns:exceptionInSentence": true,
+      "ns:aiWho": "従業者",
+      "ns:aiFor": "役員を除き給与等の総額の算定対象から除外",
+      "ns:checked": "agreed",
+      "ns:apiElement": "MainProvision-Article_701_31-Paragraph_1-Item_5",
+      "ns:sourceAnchor": "Mp-Ch_4-Se_5-Ss_1-At_701_31-Pr_1-It_5",
+      "dcterms:source": {
+        "@id": "https://laws.e-gov.go.jp/law/325AC0000000226/20270101_508AC0000000002#Mp-Ch_4-Se_5-Ss_1-At_701_31-Pr_1-It_5"
+      },
+      "prov:wasDerivedFrom": {
+        "@id": "https://laws.e-gov.go.jp/api/2/law_data/325AC0000000226_20270101_508AC0000000002?elm=MainProvision-Article_701_31-Paragraph_1-Item_5"
+      },
+      "schema:duration": {
+        "@value": "P65Y",
+        "@type": "xsd:duration"
+      },
+      "oa:hasTarget": {
+        "@type": "oa:SpecificResource",
+        "oa:hasSource": {
+          "@type": "schema:CreativeWork",
+          "schema:text": {
+            "@value": "事務所又は事業所（以下この節において「事業所等」という。）の従業者（役員を含むものとし、政令で定める障害者（次項において「障害者」という。）及び年齢六十五歳以上の者（役員を除く。）を除く。以下この号及び第七百一条の四十三において同じ。）に対して支払われる俸給、給料、賃金及び賞与並びにこれらの性質を有する給与（以下この号及び次項において「給与等」という。）の総額（事業所等の従業者のうちに、第三百十三条第四項に規定する事業専従者がある場合には、その者に係る同条第五項に規定する事業専従者控除額を含むものとし、年齢五十五歳以上六十五歳未満の者のうち雇用保険法（昭和四十九年法律第百十六号）その他の法令の規定に基づく国の雇用に関する助成に係る者で政令で定めるもの（次項において「雇用改善助成対象者」という。）がある場合には、その者の給与等の額の二分の一に相当する額を除く。）をいう。",
+            "@language": "ja"
+          },
+          "dcterms:source": {
+            "@id": "https://laws.e-gov.go.jp/law/325AC0000000226/20270101_508AC0000000002#Mp-Ch_4-Se_5-Ss_1-At_701_31-Pr_1-It_5"
+          }
+        },
+        "oa:hasSelector": [
+          {
+            "@type": "oa:TextQuoteSelector",
+            "oa:exact": "六十五歳",
+            "oa:prefix": "障害者（次項において「障害者」という。）及び年齢",
+            "oa:suffix": "以上の者（役員を除く。）を除く。以下この号及び第"
+          },
+          {
+            "@type": "oa:TextPositionSelector",
+            "oa:start": 74,
+            "oa:end": 78
+          }
+        ]
+      }
+    },
+    {
+      "@id": "https://driedsandwich.github.io/jp-law-ages/2027-01-01/law/325AC0000000226#a701_31-p1-i5-n2",
+      "@type": [
+        "ns:AgeCondition",
+        "oa:Annotation"
+      ],
+      "schema:isPartOf": {
+        "@id": "https://driedsandwich.github.io/jp-law-ages/2027-01-01/law/325AC0000000226#legislation"
+      },
+      "schema:identifier": 355,
+      "schema:position": 2,
+      "ns:article": "701_31",
+      "ns:paragraph": "1",
+      "ns:item": "5",
+      "ns:inTable": false,
+      "ns:years": 55,
+      "ns:months": 0,
+      "ns:fullAge": false,
+      "ns:relation": {
+        "@id": "https://driedsandwich.github.io/jp-law-ages/ns#atLeast"
+      },
+      "ns:exceptionInSentence": true,
+      "ns:aiWho": "従業者",
+      "ns:aiFor": "雇用改善助成対象者の給与等の半額を総額から除外",
+      "ns:checked": "agreed",
+      "ns:apiElement": "MainProvision-Article_701_31-Paragraph_1-Item_5",
+      "ns:sourceAnchor": "Mp-Ch_4-Se_5-Ss_1-At_701_31-Pr_1-It_5",
+      "dcterms:source": {
+        "@id": "https://laws.e-gov.go.jp/law/325AC0000000226/20270101_508AC0000000002#Mp-Ch_4-Se_5-Ss_1-At_701_31-Pr_1-It_5"
+      },
+      "prov:wasDerivedFrom": {
+        "@id": "https://laws.e-gov.go.jp/api/2/law_data/325AC0000000226_20270101_508AC0000000002?elm=MainProvision-Article_701_31-Paragraph_1-Item_5"
+      },
+      "schema:duration": {
+        "@value": "P55Y",
+        "@type": "xsd:duration"
+      },
+      "oa:hasTarget": {
+        "@type": "oa:SpecificResource",
+        "oa:hasSource": {
+          "@type": "schema:CreativeWork",
+          "schema:text": {
+            "@value": "事務所又は事業所（以下この節において「事業所等」という。）の従業者（役員を含むものとし、政令で定める障害者（次項において「障害者」という。）及び年齢六十五歳以上の者（役員を除く。）を除く。以下この号及び第七百一条の四十三において同じ。）に対して支払われる俸給、給料、賃金及び賞与並びにこれらの性質を有する給与（以下この号及び次項において「給与等」という。）の総額（事業所等の従業者のうちに、第三百十三条第四項に規定する事業専従者がある場合には、その者に係る同条第五項に規定する事業専従者控除額を含むものとし、年齢五十五歳以上六十五歳未満の者のうち雇用保険法（昭和四十九年法律第百十六号）その他の法令の規定に基づく国の雇用に関する助成に係る者で政令で定めるもの（次項において「雇用改善助成対象者」という。）がある場合には、その者の給与等の額の二分の一に相当する額を除く。）をいう。",
+            "@language": "ja"
+          },
+          "dcterms:source": {
+            "@id": "https://laws.e-gov.go.jp/law/325AC0000000226/20270101_508AC0000000002#Mp-Ch_4-Se_5-Ss_1-At_701_31-Pr_1-It_5"
+          }
+        },
+        "oa:hasSelector": [
+          {
+            "@type": "oa:TextQuoteSelector",
+            "oa:exact": "五十五歳",
+            "oa:prefix": "項に規定する事業専従者控除額を含むものとし、年齢",
+            "oa:suffix": "以上六十五歳未満の者のうち雇用保険法（昭和四十九"
+          },
+          {
+            "@type": "oa:TextPositionSelector",
+            "oa:start": 256,
+            "oa:end": 260
+          }
+        ]
+      }
+    },
+    {
+      "@id": "https://driedsandwich.github.io/jp-law-ages/2027-01-01/law/325AC0000000226#a701_31-p1-i5-n3",
+      "@type": [
+        "ns:AgeCondition",
+        "oa:Annotation"
+      ],
+      "schema:isPartOf": {
+        "@id": "https://driedsandwich.github.io/jp-law-ages/2027-01-01/law/325AC0000000226#legislation"
+      },
+      "schema:identifier": 356,
+      "schema:position": 3,
+      "ns:article": "701_31",
+      "ns:paragraph": "1",
+      "ns:item": "5",
+      "ns:inTable": false,
+      "ns:years": 65,
+      "ns:months": 0,
+      "ns:fullAge": false,
+      "ns:relation": {
+        "@id": "https://driedsandwich.github.io/jp-law-ages/ns#lessThan"
+      },
+      "ns:exceptionInSentence": true,
+      "ns:aiWho": "従業者",
+      "ns:aiFor": "雇用改善助成対象者の給与等の半額を総額から除外",
+      "ns:checked": "agreed",
+      "ns:apiElement": "MainProvision-Article_701_31-Paragraph_1-Item_5",
+      "ns:sourceAnchor": "Mp-Ch_4-Se_5-Ss_1-At_701_31-Pr_1-It_5",
+      "dcterms:source": {
+        "@id": "https://laws.e-gov.go.jp/law/325AC0000000226/20270101_508AC0000000002#Mp-Ch_4-Se_5-Ss_1-At_701_31-Pr_1-It_5"
+      },
+      "prov:wasDerivedFrom": {
+        "@id": "https://laws.e-gov.go.jp/api/2/law_data/325AC0000000226_20270101_508AC0000000002?elm=MainProvision-Article_701_31-Paragraph_1-Item_5"
+      },
+      "schema:duration": {
+        "@value": "P65Y",
+        "@type": "xsd:duration"
+      },
+      "oa:hasTarget": {
+        "@type": "oa:SpecificResource",
+        "oa:hasSource": {
+          "@type": "schema:CreativeWork",
+          "schema:text": {
+            "@value": "事務所又は事業所（以下この節において「事業所等」という。）の従業者（役員を含むものとし、政令で定める障害者（次項において「障害者」という。）及び年齢六十五歳以上の者（役員を除く。）を除く。以下この号及び第七百一条の四十三において同じ。）に対して支払われる俸給、給料、賃金及び賞与並びにこれらの性質を有する給与（以下この号及び次項において「給与等」という。）の総額（事業所等の従業者のうちに、第三百十三条第四項に規定する事業専従者がある場合には、その者に係る同条第五項に規定する事業専従者控除額を含むものとし、年齢五十五歳以上六十五歳未満の者のうち雇用保険法（昭和四十九年法律第百十六号）その他の法令の規定に基づく国の雇用に関する助成に係る者で政令で定めるもの（次項において「雇用改善助成対象者」という。）がある場合には、その者の給与等の額の二分の一に相当する額を除く。）をいう。",
+            "@language": "ja"
+          },
+          "dcterms:source": {
+            "@id": "https://laws.e-gov.go.jp/law/325AC0000000226/20270101_508AC0000000002#Mp-Ch_4-Se_5-Ss_1-At_701_31-Pr_1-It_5"
+          }
+        },
+        "oa:hasSelector": [
+          {
+            "@type": "oa:TextQuoteSelector",
+            "oa:exact": "六十五歳",
+            "oa:prefix": "事業専従者控除額を含むものとし、年齢五十五歳以上",
+            "oa:suffix": "未満の者のうち雇用保険法（昭和四十九年法律第百十"
+          },
+          {
+            "@type": "oa:TextPositionSelector",
+            "oa:start": 262,
+            "oa:end": 266
+          }
+        ]
+      }
+    },
+    {
+      "@id": "https://driedsandwich.github.io/jp-law-ages/2027-01-01/law/325AC0000000226#a701_31-p2-n1",
+      "@type": [
+        "ns:AgeCondition",
+        "oa:Annotation"
+      ],
+      "schema:isPartOf": {
+        "@id": "https://driedsandwich.github.io/jp-law-ages/2027-01-01/law/325AC0000000226#legislation"
+      },
+      "schema:identifier": 357,
+      "schema:position": 1,
+      "ns:article": "701_31",
+      "ns:paragraph": "2",
+      "ns:inTable": false,
+      "ns:years": 65,
+      "ns:months": 0,
+      "ns:fullAge": false,
+      "ns:relation": {
+        "@id": "https://driedsandwich.github.io/jp-law-ages/ns#atLeast"
+      },
+      "ns:exceptionInSentence": false,
+      "ns:aiWho": "者",
+      "ns:aiFor": "給与等が支払われる時の現況による年齢判定",
+      "ns:checked": "agreed",
+      "ns:apiElement": "MainProvision-Article_701_31-Paragraph_2",
+      "ns:sourceAnchor": "Mp-Ch_4-Se_5-Ss_1-At_701_31-Pr_2",
+      "dcterms:source": {
+        "@id": "https://laws.e-gov.go.jp/law/325AC0000000226/20270101_508AC0000000002#Mp-Ch_4-Se_5-Ss_1-At_701_31-Pr_2"
+      },
+      "prov:wasDerivedFrom": {
+        "@id": "https://laws.e-gov.go.jp/api/2/law_data/325AC0000000226_20270101_508AC0000000002?elm=MainProvision-Article_701_31-Paragraph_2"
+      },
+      "schema:duration": {
+        "@value": "P65Y",
+        "@type": "xsd:duration"
+      },
+      "oa:hasTarget": {
+        "@type": "oa:SpecificResource",
+        "oa:hasSource": {
+          "@type": "schema:CreativeWork",
+          "schema:text": {
+            "@value": "前項第五号の場合において、障害者、年齢六十五歳以上の者又は雇用改善助成対象者であるかどうかの判定は、その者に対して給与等が支払われる時の現況によるものとする。",
+            "@language": "ja"
+          },
+          "dcterms:source": {
+            "@id": "https://laws.e-gov.go.jp/law/325AC0000000226/20270101_508AC0000000002#Mp-Ch_4-Se_5-Ss_1-At_701_31-Pr_2"
+          }
+        },
+        "oa:hasSelector": [
+          {
+            "@type": "oa:TextQuoteSelector",
+            "oa:exact": "六十五歳",
+            "oa:prefix": "前項第五号の場合において、障害者、年齢",
+            "oa:suffix": "以上の者又は雇用改善助成対象者であるかどうかの判"
+          },
+          {
+            "@type": "oa:TextPositionSelector",
+            "oa:start": 19,
+            "oa:end": 23
+          }
+        ]
+      }
+    },
+    {
+      "@id": "https://driedsandwich.github.io/jp-law-ages/2027-01-01/law/325AC0000000226#a703_4-p30-n1",
+      "@type": [
+        "ns:AgeCondition",
+        "oa:Annotation"
+      ],
+      "schema:isPartOf": {
+        "@id": "https://driedsandwich.github.io/jp-law-ages/2027-01-01/law/325AC0000000226#legislation"
+      },
+      "schema:identifier": 362,
+      "schema:position": 1,
+      "ns:article": "703_4",
+      "ns:paragraph": "30",
+      "ns:inTable": false,
+      "ns:years": 18,
+      "ns:months": 0,
+      "ns:fullAge": false,
+      "ns:relation": {
+        "@id": "https://driedsandwich.github.io/jp-law-ages/ns#fiscalYearEndAfterReaching"
+      },
+      "ns:exceptionInSentence": false,
+      "ns:aiWho": "当該世帯に属する被保険者",
+      "ns:aiFor": "十八歳以上被保険者均等割額の算定対象",
+      "ns:checked": "agreed",
+      "ns:apiElement": "MainProvision-Article_703_4-Paragraph_30",
+      "ns:sourceAnchor": "Mp-Ch_4-Se_7-At_703_4-Pr_30",
+      "dcterms:source": {
+        "@id": "https://laws.e-gov.go.jp/law/325AC0000000226/20270101_508AC0000000002#Mp-Ch_4-Se_7-At_703_4-Pr_30"
+      },
+      "prov:wasDerivedFrom": {
+        "@id": "https://laws.e-gov.go.jp/api/2/law_data/325AC0000000226_20270101_508AC0000000002?elm=MainProvision-Article_703_4-Paragraph_30"
+      },
+      "schema:duration": {
+        "@value": "P18Y",
+        "@type": "xsd:duration"
+      },
+      "oa:hasTarget": {
+        "@type": "oa:SpecificResource",
+        "oa:hasSource": {
+          "@type": "schema:CreativeWork",
+          "schema:text": {
+            "@value": "国民健康保険税の納税義務者に対する課税額のうち子ども・子育て支援納付金課税額は、前項各号に掲げる標準子ども・子育て支援納付金課税総額の区分に応じ、当該納税義務者及びその世帯に属する被保険者につき算定した所得割額、資産割額、被保険者均等割額又は世帯別平等割額の合算額に、当該世帯に属する十八歳に達する日以後の最初の三月三十一日の翌日以後である被保険者（第三十五項において「十八歳以上被保険者」という。）につき算定した十八歳以上被保険者均等割額を加算した額とする。",
+            "@language": "ja"
+          },
+          "dcterms:source": {
+            "@id": "https://laws.e-gov.go.jp/law/325AC0000000226/20270101_508AC0000000002#Mp-Ch_4-Se_7-At_703_4-Pr_30"
+          }
+        },
+        "oa:hasSelector": [
+          {
+            "@type": "oa:TextQuoteSelector",
+            "oa:exact": "十八歳",
+            "oa:prefix": "額又は世帯別平等割額の合算額に、当該世帯に属する",
+            "oa:suffix": "に達する日以後の最初の三月三十一日の翌日以後であ"
+          },
+          {
+            "@type": "oa:TextPositionSelector",
+            "oa:start": 142,
+            "oa:end": 145
+          }
+        ]
+      }
+    },
+    {
+      "@id": "https://driedsandwich.github.io/jp-law-ages/2027-01-01/law/325AC0000000226#a703_5-p2-n1",
+      "@type": [
+        "ns:AgeCondition",
+        "oa:Annotation"
+      ],
+      "schema:isPartOf": {
+        "@id": "https://driedsandwich.github.io/jp-law-ages/2027-01-01/law/325AC0000000226#legislation"
+      },
+      "schema:identifier": 370,
+      "schema:position": 1,
+      "ns:article": "703_5",
+      "ns:paragraph": "2",
+      "ns:inTable": false,
+      "ns:years": 6,
+      "ns:months": 0,
+      "ns:fullAge": false,
+      "ns:relation": {
+        "@id": "https://driedsandwich.github.io/jp-law-ages/ns#fiscalYearEndAfterReaching"
+      },
+      "ns:exceptionInSentence": false,
+      "ns:aiWho": "被保険者",
+      "ns:aiFor": "被保険者均等割額の減額",
+      "ns:checked": "agreed",
+      "ns:apiElement": "MainProvision-Article_703_5-Paragraph_2",
+      "ns:sourceAnchor": "Mp-Ch_4-Se_7-At_703_5-Pr_2",
+      "dcterms:source": {
+        "@id": "https://laws.e-gov.go.jp/law/325AC0000000226/20270101_508AC0000000002#Mp-Ch_4-Se_7-At_703_5-Pr_2"
+      },
+      "prov:wasDerivedFrom": {
+        "@id": "https://laws.e-gov.go.jp/api/2/law_data/325AC0000000226_20270101_508AC0000000002?elm=MainProvision-Article_703_5-Paragraph_2"
+      },
+      "schema:duration": {
+        "@value": "P6Y",
+        "@type": "xsd:duration"
+      },
+      "oa:hasTarget": {
+        "@type": "oa:SpecificResource",
+        "oa:hasSource": {
+          "@type": "schema:CreativeWork",
+          "schema:text": {
+            "@value": "市町村は、国民健康保険税の納税義務者の属する世帯内に六歳に達する日以後の最初の三月三十一日以前である被保険者がある場合には、政令で定める基準に従い当該市町村の条例で定めるところにより、当該納税義務者に対して課する被保険者均等割額を減額するものとする。",
+            "@language": "ja"
+          },
+          "dcterms:source": {
+            "@id": "https://laws.e-gov.go.jp/law/325AC0000000226/20270101_508AC0000000002#Mp-Ch_4-Se_7-At_703_5-Pr_2"
+          }
+        },
+        "oa:hasSelector": [
+          {
+            "@type": "oa:TextQuoteSelector",
+            "oa:exact": "六歳",
+            "oa:prefix": "村は、国民健康保険税の納税義務者の属する世帯内に",
+            "oa:suffix": "に達する日以後の最初の三月三十一日以前である被保"
+          },
+          {
+            "@type": "oa:TextPositionSelector",
+            "oa:start": 26,
+            "oa:end": 28
+          }
+        ]
+      }
+    },
+    {
+      "@id": "https://driedsandwich.github.io/jp-law-ages/2027-01-01/law/325AC0000000226#a703_5-p4-n1",
+      "@type": [
+        "ns:AgeCondition",
+        "oa:Annotation"
+      ],
+      "schema:isPartOf": {
+        "@id": "https://driedsandwich.github.io/jp-law-ages/2027-01-01/law/325AC0000000226#legislation"
+      },
+      "schema:identifier": 372,
+      "schema:position": 1,
+      "ns:article": "703_5",
+      "ns:paragraph": "4",
+      "ns:inTable": false,
+      "ns:years": 18,
+      "ns:months": 0,
+      "ns:fullAge": false,
+      "ns:relation": {
+        "@id": "https://driedsandwich.github.io/jp-law-ages/ns#fiscalYearEndAfterReaching"
+      },
+      "ns:exceptionInSentence": false,
+      "ns:aiWho": "被保険者",
+      "ns:aiFor": "前条第三十項の被保険者均等割額の減額",
+      "ns:checked": "agreed",
+      "ns:apiElement": "MainProvision-Article_703_5-Paragraph_4",
+      "ns:sourceAnchor": "Mp-Ch_4-Se_7-At_703_5-Pr_4",
+      "dcterms:source": {
+        "@id": "https://laws.e-gov.go.jp/law/325AC0000000226/20270101_508AC0000000002#Mp-Ch_4-Se_7-At_703_5-Pr_4"
+      },
+      "prov:wasDerivedFrom": {
+        "@id": "https://laws.e-gov.go.jp/api/2/law_data/325AC0000000226_20270101_508AC0000000002?elm=MainProvision-Article_703_5-Paragraph_4"
+      },
+      "schema:duration": {
+        "@value": "P18Y",
+        "@type": "xsd:duration"
+      },
+      "oa:hasTarget": {
+        "@type": "oa:SpecificResource",
+        "oa:hasSource": {
+          "@type": "schema:CreativeWork",
+          "schema:text": {
+            "@value": "市町村は、国民健康保険税の納税義務者の属する世帯内に十八歳に達する日以後の最初の三月三十一日以前である被保険者がある場合には、政令で定める基準に従い当該市町村の条例で定めるところにより、当該納税義務者に対して課する前条第三十項の被保険者均等割額を減額するものとする。",
+            "@language": "ja"
+          },
+          "dcterms:source": {
+            "@id": "https://laws.e-gov.go.jp/law/325AC0000000226/20270101_508AC0000000002#Mp-Ch_4-Se_7-At_703_5-Pr_4"
+          }
+        },
+        "oa:hasSelector": [
+          {
+            "@type": "oa:TextQuoteSelector",
+            "oa:exact": "十八歳",
+            "oa:prefix": "村は、国民健康保険税の納税義務者の属する世帯内に",
+            "oa:suffix": "に達する日以後の最初の三月三十一日以前である被保"
+          },
+          {
+            "@type": "oa:TextPositionSelector",
+            "oa:start": 26,
+            "oa:end": 29
+          }
+        ]
+      }
+    },
+    {
+      "@id": "https://driedsandwich.github.io/jp-law-ages/2027-01-01/law/325AC0000000226#a706-p2-n1",
+      "@type": [
+        "ns:AgeCondition",
+        "oa:Annotation"
+      ],
+      "schema:isPartOf": {
+        "@id": "https://driedsandwich.github.io/jp-law-ages/2027-01-01/law/325AC0000000226#legislation"
+      },
+      "schema:identifier": 373,
+      "schema:position": 1,
+      "ns:article": "706",
+      "ns:paragraph": "2",
+      "ns:inTable": false,
+      "ns:years": 65,
+      "ns:months": 0,
+      "ns:fullAge": false,
+      "ns:relation": {
+        "@id": "https://driedsandwich.github.io/jp-law-ages/ns#atLeast"
+      },
+      "ns:exceptionInSentence": true,
+      "ns:aiWho": "被保険者である世帯主",
+      "ns:aiFor": "国民健康保険税の特別徴収",
+      "ns:checked": "agreed",
+      "ns:apiElement": "MainProvision-Article_706-Paragraph_2",
+      "ns:sourceAnchor": "Mp-Ch_4-Se_7-At_706-Pr_2",
+      "dcterms:source": {
+        "@id": "https://laws.e-gov.go.jp/law/325AC0000000226/20270101_508AC0000000002#Mp-Ch_4-Se_7-At_706-Pr_2"
+      },
+      "prov:wasDerivedFrom": {
+        "@id": "https://laws.e-gov.go.jp/api/2/law_data/325AC0000000226_20270101_508AC0000000002?elm=MainProvision-Article_706-Paragraph_2"
+      },
+      "schema:duration": {
+        "@value": "P65Y",
+        "@type": "xsd:duration"
+      },
+      "oa:hasTarget": {
+        "@type": "oa:SpecificResource",
+        "oa:hasSource": {
+          "@type": "schema:CreativeWork",
+          "schema:text": {
+            "@value": "前項の規定にかかわらず、市町村は、当該年度の初日において、当該市町村の国民健康保険税の納税義務者が老齢等年金給付（国民年金法による老齢基礎年金その他の同法又は厚生年金保険法による老齢、障害又は死亡を支給事由とする年金たる給付であつて政令で定めるもの及びこれらの年金たる給付に類する老齢若しくは退職、障害又は死亡を支給事由とする年金たる給付であつて政令で定めるものをいう。以下この節において同じ。）の支払を受けている年齢六十五歳以上の被保険者である世帯主（災害その他の特別の事情があることにより、特別徴収の方法によつて国民健康保険税を徴収することが著しく困難であると認めるものその他政令で定めるものを除く。以下この節において「特別徴収対象被保険者」という。）である場合には、当該世帯主に対して課する国民健康保険税を特別徴収の方法によつて徴収するものとする。",
+            "@language": "ja"
+          },
+          "dcterms:source": {
+            "@id": "https://laws.e-gov.go.jp/law/325AC0000000226/20270101_508AC0000000002#Mp-Ch_4-Se_7-At_706-Pr_2"
+          }
+        },
+        "oa:hasSelector": [
+          {
+            "@type": "oa:TextQuoteSelector",
+            "oa:exact": "六十五歳",
+            "oa:prefix": "以下この節において同じ。）の支払を受けている年齢",
+            "oa:suffix": "以上の被保険者である世帯主（災害その他の特別の事"
+          },
+          {
+            "@type": "oa:TextPositionSelector",
+            "oa:start": 209,
+            "oa:end": 213
+          }
+        ]
+      }
+    }
+  ]
+}

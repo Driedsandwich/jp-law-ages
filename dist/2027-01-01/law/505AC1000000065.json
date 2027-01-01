@@ -1,0 +1,55 @@
+{
+  "metadata": {
+    "reference_date": "2027-01-01",
+    "attribution": "出典：e-Gov 法令検索（https://laws.e-gov.go.jp/）の法令データ、公共データ利用規約（第1.0版）。条文から年齢の条件を取り出して加工したのは、この作品の作者です。",
+    "source_site": "https://laws.e-gov.go.jp/",
+    "data_license": "https://creativecommons.org/licenses/by/4.0/",
+    "data_notice": "データは CC BY 4.0（https://creativecommons.org/licenses/by/4.0/）。",
+    "scope": "法律の本則だけ。附則・別表・政令・省令・「成年」のように歳の字を使わない書き方は入っていない。",
+    "program_license": "https://opensource.org/license/mit",
+    "program_notice": "プログラムは MIT。"
+  },
+  "law": {
+    "law_id": "505AC1000000065",
+    "law": "共生社会の実現を推進するための認知症基本法",
+    "law_num": "令和五年法律第六十五号",
+    "in_force_since": "20240101",
+    "revision": "505AC1000000065_20240101_000000000000000",
+    "count": 1,
+    "url": "https://driedsandwich.github.io/jp-law-ages/2027-01-01/law/505AC1000000065"
+  },
+  "conditions": [
+    {
+      "no": 2647,
+      "law_id": "505AC1000000065",
+      "law": "共生社会の実現を推進するための認知症基本法",
+      "law_num": "令和五年法律第六十五号",
+      "in_force_since": "20240101",
+      "article": "16",
+      "paragraph": "2",
+      "in_table": false,
+      "age": 65,
+      "months": 0,
+      "age_text": "六十五歳",
+      "full_age": false,
+      "relation": "lessThan",
+      "start": 20,
+      "end": 24,
+      "sentence": "国及び地方公共団体は、若年性認知症の人（六十五歳未満で認知症となった者をいう。以下この項において同じ。）その他の認知症の人の意欲及び能力に応じた雇用の継続、円滑な就職等に資するよう、事業主に対する若年性認知症の人その他の認知症の人の就労に関する啓発及び知識の普及その他の必要な施策を講ずるものとする。",
+      "role": "condition",
+      "exception_in_sentence": false,
+      "who": "認知症となった者",
+      "for": "若年性認知症の人の定義",
+      "checked": "agreed",
+      "source": "https://laws.e-gov.go.jp/law/505AC1000000065/20240101_000000000000000#Mp-Ch_3-At_16-Pr_2",
+      "elm": "MainProvision-Article_16-Paragraph_2",
+      "revision": "505AC1000000065_20240101_000000000000000",
+      "anchor": "Mp-Ch_3-At_16-Pr_2",
+      "place_order": 1,
+      "fragment": "a16-p2-n1",
+      "uri": "https://driedsandwich.github.io/jp-law-ages/2027-01-01/law/505AC1000000065#a16-p2-n1",
+      "duration": "P65Y",
+      "api_url": "https://laws.e-gov.go.jp/api/2/law_data/505AC1000000065_20240101_000000000000000?elm=MainProvision-Article_16-Paragraph_2"
+    }
+  ]
+}

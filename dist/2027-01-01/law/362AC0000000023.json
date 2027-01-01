@@ -1,0 +1,56 @@
+{
+  "metadata": {
+    "reference_date": "2027-01-01",
+    "attribution": "出典：e-Gov 法令検索（https://laws.e-gov.go.jp/）の法令データ、公共データ利用規約（第1.0版）。条文から年齢の条件を取り出して加工したのは、この作品の作者です。",
+    "source_site": "https://laws.e-gov.go.jp/",
+    "data_license": "https://creativecommons.org/licenses/by/4.0/",
+    "data_notice": "データは CC BY 4.0（https://creativecommons.org/licenses/by/4.0/）。",
+    "scope": "法律の本則だけ。附則・別表・政令・省令・「成年」のように歳の字を使わない書き方は入っていない。",
+    "program_license": "https://opensource.org/license/mit",
+    "program_notice": "プログラムは MIT。"
+  },
+  "law": {
+    "law_id": "362AC0000000023",
+    "law": "地域雇用開発促進法",
+    "law_num": "昭和六十二年法律第二十三号",
+    "in_force_since": "20250601",
+    "revision": "362AC0000000023_20250601_504AC0000000068",
+    "count": 1,
+    "url": "https://driedsandwich.github.io/jp-law-ages/2027-01-01/law/362AC0000000023"
+  },
+  "conditions": [
+    {
+      "no": 2040,
+      "law_id": "362AC0000000023",
+      "law": "地域雇用開発促進法",
+      "law_num": "昭和六十二年法律第二十三号",
+      "in_force_since": "20250601",
+      "article": "2",
+      "paragraph": "2",
+      "item": "2",
+      "in_table": false,
+      "age": 15,
+      "months": 0,
+      "age_text": "十五歳",
+      "full_age": false,
+      "relation": "atLeast",
+      "start": 14,
+      "end": 17,
+      "sentence": "その地域内に居住する労働者（十五歳以上の者に限る。）その他の就業の意思及び能力を有する者として厚生労働省令で定める者の総数に対する当該地域内に居住する求職者の数の割合が相当程度に高く、かつ、当該求職者の総数に比し著しく雇用機会が不足しているため、当該求職者がその地域内において就職することが著しく困難な状況にあること。",
+      "role": "condition",
+      "exception_in_sentence": false,
+      "who": "労働者",
+      "for": "求職者の割合の分母に算入する労働者の範囲",
+      "checked": "agreed",
+      "source": "https://laws.e-gov.go.jp/law/362AC0000000023/20250601_504AC0000000068#Mp-Ch_1-At_2-Pr_2-It_2",
+      "elm": "MainProvision-Article_2-Paragraph_2-Item_2",
+      "revision": "362AC0000000023_20250601_504AC0000000068",
+      "anchor": "Mp-Ch_1-At_2-Pr_2-It_2",
+      "place_order": 1,
+      "fragment": "a2-p2-i2-n1",
+      "uri": "https://driedsandwich.github.io/jp-law-ages/2027-01-01/law/362AC0000000023#a2-p2-i2-n1",
+      "duration": "P15Y",
+      "api_url": "https://laws.e-gov.go.jp/api/2/law_data/362AC0000000023_20250601_504AC0000000068?elm=MainProvision-Article_2-Paragraph_2-Item_2"
+    }
+  ]
+}

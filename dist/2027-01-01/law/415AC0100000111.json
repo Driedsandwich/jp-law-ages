@@ -1,0 +1,60 @@
+{
+  "metadata": {
+    "reference_date": "2027-01-01",
+    "attribution": "出典：e-Gov 法令検索（https://laws.e-gov.go.jp/）の法令データ、公共データ利用規約（第1.0版）。条文から年齢の条件を取り出して加工したのは、この作品の作者です。",
+    "source_site": "https://laws.e-gov.go.jp/",
+    "data_license": "https://creativecommons.org/licenses/by/4.0/",
+    "data_notice": "データは CC BY 4.0（https://creativecommons.org/licenses/by/4.0/）。",
+    "scope": "法律の本則だけ。附則・別表・政令・省令・「成年」のように歳の字を使わない書き方は入っていない。",
+    "program_license": "https://opensource.org/license/mit",
+    "program_notice": "プログラムは MIT。"
+  },
+  "law": {
+    "law_id": "415AC0100000111",
+    "law": "性同一性障害者の性別の取扱いの特例に関する法律",
+    "law_num": "平成十五年法律第百十一号",
+    "in_force_since": "20220401",
+    "revision": "415AC0100000111_20220401_430AC0000000059",
+    "count": 1,
+    "url": "https://driedsandwich.github.io/jp-law-ages/2027-01-01/law/415AC0100000111"
+  },
+  "conditions": [
+    {
+      "no": 2269,
+      "law_id": "415AC0100000111",
+      "law": "性同一性障害者の性別の取扱いの特例に関する法律",
+      "law_num": "平成十五年法律第百十一号",
+      "in_force_since": "20220401",
+      "article": "3",
+      "paragraph": "1",
+      "item": "1",
+      "in_table": false,
+      "age": 18,
+      "months": 0,
+      "age_text": "十八歳",
+      "full_age": false,
+      "relation": "atLeast",
+      "start": 0,
+      "end": 3,
+      "sentence": "十八歳以上であること。",
+      "role": "condition",
+      "exception_in_sentence": false,
+      "who": "性同一性障害者",
+      "for": "性別の取扱いの変更の審判をするための要件",
+      "checked": "agreed",
+      "source": "https://laws.e-gov.go.jp/law/415AC0100000111/20220401_430AC0000000059#Mp-At_3-Pr_1-It_1",
+      "elm": "MainProvision-Article_3-Paragraph_1-Item_1",
+      "revision": "415AC0100000111_20220401_430AC0000000059",
+      "anchor": "Mp-At_3-Pr_1-It_1",
+      "read_with_parent": [
+        "who",
+        "for"
+      ],
+      "place_order": 1,
+      "fragment": "a3-p1-i1-n1",
+      "uri": "https://driedsandwich.github.io/jp-law-ages/2027-01-01/law/415AC0100000111#a3-p1-i1-n1",
+      "duration": "P18Y",
+      "api_url": "https://laws.e-gov.go.jp/api/2/law_data/415AC0100000111_20220401_430AC0000000059?elm=MainProvision-Article_3-Paragraph_1-Item_1"
+    }
+  ]
+}

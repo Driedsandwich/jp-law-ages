@@ -1,0 +1,67 @@
+{
+  "metadata": {
+    "reference_date": "2027-01-01",
+    "attribution": "出典：e-Gov 法令検索（https://laws.e-gov.go.jp/）の法令データ、公共データ利用規約（第1.0版）。条文から年齢の条件を取り出して加工したのは、この作品の作者です。",
+    "source_site": "https://laws.e-gov.go.jp/",
+    "data_license": "https://creativecommons.org/licenses/by/4.0/",
+    "data_notice": "データは CC BY 4.0（https://creativecommons.org/licenses/by/4.0/）。",
+    "scope": "法律の本則だけ。附則・別表・政令・省令・「成年」のように歳の字を使わない書き方は入っていない。",
+    "program_license": "https://opensource.org/license/mit",
+    "program_notice": "プログラムは MIT。"
+  },
+  "age": 10,
+  "count": 1,
+  "by_relation": {
+    "lessThan": 0,
+    "atLeast": 1,
+    "reached": 0,
+    "fiscalYearEndAfterReaching": 0,
+    "turning": 0,
+    "atMost": 0,
+    "exact": 0,
+    "moreThan": 0,
+    "upTo": 0,
+    "unclassified": 0
+  },
+  "url": "https://driedsandwich.github.io/jp-law-ages/2027-01-01/age/10.html",
+  "groups": [
+    {
+      "count": 1,
+      "conditions": [
+        {
+          "no": 621,
+          "law_id": "333AC0000000006",
+          "law": "銃砲刀剣類所持等取締法",
+          "law_num": "昭和三十三年法律第六号",
+          "in_force_since": "20250901",
+          "article": "9_13",
+          "paragraph": "1",
+          "in_table": false,
+          "age": 10,
+          "months": 0,
+          "age_text": "十歳",
+          "full_age": false,
+          "relation": "atLeast",
+          "start": 60,
+          "end": 62,
+          "sentence": "政令で定める運動競技会の空気銃射撃競技に参加する選手又はその候補者として適当であるとして政令で定める者から推薦された者で十歳以上十八歳未満であるもののうち、指定射撃場において、第四条第一項第五号の二の規定による許可を受けた猟銃等射撃指導員の指導の下に当該空気銃射撃競技のための空気銃の射撃の練習を行い又は当該空気銃射撃競技に参加するため、当該猟銃等射撃指導員の監督を受けて当該許可に係る空気銃を所持しようとする者は、あらかじめ、内閣府令で定めるところにより、住所地を管轄する都道府県公安委員会に、その住所、氏名及び生年月日、当該猟銃等射撃指導員の氏名その他の内閣府令で定める事項を記載した認定申請書及び内閣府令で定める添付書類を提出して、その資格の認定を受けなければならない。",
+          "role": "condition",
+          "exception_in_sentence": false,
+          "who": "推薦された者",
+          "for": "資格の認定を受けなければならない者の範囲",
+          "checked": "agreed",
+          "source": "https://laws.e-gov.go.jp/law/333AC0000000006/20250901_507AC0000000028#Mp-Ch_2-At_9_13-Pr_1",
+          "elm": "MainProvision-Article_9_13-Paragraph_1",
+          "revision": "333AC0000000006_20250901_507AC0000000028",
+          "anchor": "Mp-Ch_2-At_9_13-Pr_1",
+          "place_order": 1,
+          "fragment": "a9_13-p1-n1",
+          "uri": "https://driedsandwich.github.io/jp-law-ages/2027-01-01/law/333AC0000000006#a9_13-p1-n1",
+          "duration": "P10Y",
+          "api_url": "https://laws.e-gov.go.jp/api/2/law_data/333AC0000000006_20250901_507AC0000000028?elm=MainProvision-Article_9_13-Paragraph_1"
+        }
+      ],
+      "relation": "atLeast"
+    }
+  ]
+}
