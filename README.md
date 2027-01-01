@@ -22,6 +22,10 @@
 
 出典: e-Gov 法令検索（https://laws.e-gov.go.jp/ ）の法令データ、公共データ利用規約（第 1.0 版）。条文から年齢の条件を取り出して加工しました。データは CC BY 4.0、プログラムは MIT です。
 
+法律ごとの外のデータへのつながり（input/law_links.json）は、Wikidata（CC0）と、国立国会図書館の Web NDL Authorities から取得した典拠データ、日本法令索引の番号（Wikidata にある値）です。190 本のうち、Wikidata が 152 本、日本法令索引が 150 本、典拠が 74 本つながっています。Wikidata とは e-Gov の法令 ID の一致で、典拠とは法律の題の一致でつなぎ、典拠の注記が前の法律だと言う 3 本は今の法律の典拠に替えました。
+
+SPARQL を試す頁は、同梱した Oxigraph 0.5.14（vendor/oxigraph、MIT）で動きます。
+
 ## 作り直し方
 
 Python 3.11 以上で、このフォルダから実行します。公開先は dist/ の中身です。題・土台の URL・基準日は config.json にあります。

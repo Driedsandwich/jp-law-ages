@@ -110,3 +110,15 @@ main,.site,footer{padding-inline:16px}
 @media print{.pick,.site nav,.more>summary{display:none}}
 .split{text-align:center;margin:10px 0 0;color:var(--sub)}.split b{color:var(--ink)}
 .stopped{margin-left:8px;padding:1px 7px;border:1px solid currentColor;border-radius:4px;font-size:12px;color:var(--sub)}
+.examples{list-style:none;margin:0 0 24px;padding:0;display:flex;flex-wrap:wrap;gap:10px}
+#sparql button{min-height:44px;padding:8px 16px;border:1px solid var(--ink);border-radius:4px;background:var(--bg);color:var(--ink);font:inherit;font-size:15px;line-height:1.5;text-align:left;cursor:pointer}
+#sparql button:hover{background:var(--panel)}
+#sparql #run{background:var(--ink);color:var(--bg);font-weight:700}
+#sparql button:disabled{opacity:.5;cursor:default}
+#sparql label{display:block;margin-bottom:6px;font-size:15px}
+#sparql textarea{display:block;width:100%;padding:14px 16px;border:1px solid var(--sub);border-radius:4px;background:var(--panel);color:var(--ink);font:14px/1.7 ui-monospace,Menlo,Consolas,monospace;white-space:pre;overflow:auto;resize:vertical}
+#result{max-height:70vh;overflow:auto}
+#result table{width:100%;border-collapse:collapse;font-size:14px}
+#result th{position:sticky;top:0;background:var(--panel);text-align:left;white-space:nowrap}
+#result th,#result td{padding:8px 12px 8px 8px;border-bottom:1px solid var(--line);vertical-align:top;min-width:9em;max-width:30em}
+#result td a{display:block;max-width:15em;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}

@@ -1,0 +1,832 @@
+{
+ "129AC0000000089": {
+  "wikidata": "Q10372494",
+  "ndl_authorities": [
+   "http://id.ndl.go.jp/auth/ndlsh/00567683"
+  ]
+ },
+ "133AC1000000033": {
+  "wikidata": "Q11519480",
+  "ndl_law_index": "0000005989"
+ },
+ "140AC0000000045": {
+  "wikidata": "Q2750187",
+  "ndl_law_index": "0000009467",
+  "ndl_authorities": [
+   "http://id.ndl.go.jp/auth/ndlsh/00565337"
+  ]
+ },
+ "141AC0000000053": {
+  "wikidata": "Q11392210",
+  "ndl_law_index": "0000010006"
+ },
+ "211AC0000000070": {
+  "wikidata": "Q11387188",
+  "ndl_law_index": "0000017560",
+  "ndl_authorities": [
+   "http://id.ndl.go.jp/auth/ndlna/00565517"
+  ]
+ },
+ "211AC1000000020": {
+  "wikidata": "Q11519482",
+  "ndl_law_index": "0000017343"
+ },
+ "212AC0000000048": {
+  "wikidata": "Q11492289",
+  "ndl_law_index": "0000018241",
+  "ndl_authorities": [
+   "http://id.ndl.go.jp/auth/ndlna/00630902"
+  ]
+ },
+ "212AC0000000050": {
+  "wikidata": "Q11658223",
+  "ndl_law_index": "0000018246"
+ },
+ "314AC0000000073": {
+  "wikidata": "Q11613993",
+  "ndl_law_index": "0000028630",
+  "ndl_authorities": [
+   "http://id.ndl.go.jp/auth/ndlna/00639516"
+  ]
+ },
+ "322AC0000000003": {
+  "wikidata": "Q1324733",
+  "ndl_law_index": "0000038621",
+  "ndl_authorities": [
+   "http://id.ndl.go.jp/auth/ndlna/00566730"
+  ]
+ },
+ "322AC0000000026": {
+  "wikidata": "Q11448276",
+  "ndl_law_index": "0000038769",
+  "ndl_authorities": [
+   "http://id.ndl.go.jp/auth/ndlna/00975986"
+  ]
+ },
+ "322AC0000000049": {
+  "wikidata": "Q6467194",
+  "ndl_law_index": "0000038809",
+  "ndl_authorities": [
+   "http://id.ndl.go.jp/auth/ndlsh/00569610"
+  ]
+ },
+ "322AC0000000050": {
+  "wikidata": "Q11399884",
+  "ndl_law_index": "0000038810",
+  "ndl_authorities": [
+   "http://id.ndl.go.jp/auth/ndlna/00648020"
+  ]
+ },
+ "322AC0000000054": {
+  "wikidata": "Q574705",
+  "ndl_law_index": "0000038819"
+ },
+ "322AC0000000059": {
+  "wikidata": "Q11626662",
+  "ndl_law_index": "0000038839",
+  "ndl_authorities": [
+   "http://id.ndl.go.jp/auth/ndlsh/00569959"
+  ]
+ },
+ "322AC0000000061": {
+  "wikidata": "Q11540930",
+  "ndl_law_index": "0000038838",
+  "ndl_authorities": [
+   "http://id.ndl.go.jp/auth/ndlna/00633441"
+  ]
+ },
+ "322AC0000000067": {
+  "wikidata": "Q2480675",
+  "ndl_law_index": "0000038849",
+  "ndl_authorities": [
+   "http://id.ndl.go.jp/auth/ndlsh/00572987"
+  ]
+ },
+ "322AC0000000073": {
+  "wikidata": "Q11381336",
+  "ndl_law_index": "0000038856"
+ },
+ "322AC0000000100": {
+  "wikidata": "Q11613999",
+  "ndl_law_index": "0000039230",
+  "ndl_authorities": [
+   "http://id.ndl.go.jp/auth/ndlsh/00570669"
+  ]
+ },
+ "322AC0000000120": {
+  "wikidata": "Q11420737",
+  "ndl_law_index": "0000039319",
+  "ndl_authorities": [
+   "http://id.ndl.go.jp/auth/ndlsh/00566282"
+  ]
+ },
+ "322AC0000000164": {
+  "wikidata": "Q11388807",
+  "ndl_law_index": "0000039438",
+  "ndl_authorities": [
+   "http://id.ndl.go.jp/auth/ndlna/00636119"
+  ]
+ },
+ "322AC1000000085": {
+  "wikidata": "Q11420446",
+  "ndl_law_index": "0000038904"
+ },
+ "322AC1000000136": {
+  "wikidata": "Q11515704",
+  "ndl_law_index": "0000039371"
+ },
+ "323AC0000000068": {
+  "wikidata": "Q11371115",
+  "ndl_law_index": "0000040125",
+  "ndl_authorities": [
+   "http://id.ndl.go.jp/auth/ndlna/001153107"
+  ]
+ },
+ "323AC0000000109": {
+  "wikidata": "Q11424429",
+  "ndl_law_index": "0000040175",
+  "ndl_authorities": [
+   "http://id.ndl.go.jp/auth/ndlna/00572983"
+  ]
+ },
+ "323AC0000000122": {
+  "wikidata": "Q5001968",
+  "ndl_law_index": "0000040208"
+ },
+ "323AC0000000131": {
+  "wikidata": "Q97379434",
+  "ndl_law_index": "0000040192",
+  "ndl_authorities": [
+   "http://id.ndl.go.jp/auth/ndlsh/00565477"
+  ]
+ },
+ "323AC0000000147": {
+  "wikidata": "Q11540925",
+  "ndl_law_index": "0000040217"
+ },
+ "323AC0000000158": {
+  "wikidata": "Q17217017",
+  "ndl_law_index": "0000040235",
+  "ndl_authorities": [
+   "http://id.ndl.go.jp/auth/ndlsh/00565298"
+  ]
+ },
+ "323AC0000000168": {
+  "wikidata": "Q11036352",
+  "ndl_law_index": "0000040252",
+  "ndl_authorities": [
+   "http://id.ndl.go.jp/auth/ndlsh/00572254"
+  ]
+ },
+ "323AC1000000005": {
+  "wikidata": "Q11421242",
+  "ndl_law_index": "0000039895"
+ },
+ "323AC1000000209": {
+  "wikidata": "Q11613144",
+  "ndl_law_index": "0000040358",
+  "ndl_authorities": [
+   "http://id.ndl.go.jp/auth/ndlna/00574884"
+  ]
+ },
+ "324AC0000000121": {
+  "wikidata": "Q11548290",
+  "ndl_law_index": "0000041387",
+  "ndl_authorities": [
+   "http://id.ndl.go.jp/auth/ndlna/00567747"
+  ]
+ },
+ "324AC0000000147": {
+  "wikidata": "Q11499449",
+  "ndl_law_index": "0000041408",
+  "ndl_authorities": [
+   "http://id.ndl.go.jp/auth/ndlna/00632620"
+  ]
+ },
+ "324AC0000000187": {
+  "wikidata": "Q11558725",
+  "ndl_law_index": "0000041515",
+  "ndl_authorities": [
+   "http://id.ndl.go.jp/auth/ndlna/00564701"
+  ]
+ },
+ "324AC0000000267": {
+  "wikidata": "Q11565352",
+  "ndl_law_index": "0000041895",
+  "ndl_authorities": [
+   "http://id.ndl.go.jp/auth/ndlsh/00562673"
+  ]
+ },
+ "324AC0000000270": {
+  "wikidata": "Q11594734",
+  "ndl_law_index": "0000041899",
+  "ndl_authorities": [
+   "http://id.ndl.go.jp/auth/ndlna/00636064"
+  ]
+ },
+ "324AC1000000283": {
+  "wikidata": "Q11637218",
+  "ndl_law_index": "0000041938",
+  "ndl_authorities": [
+   "http://id.ndl.go.jp/auth/ndlna/00638098"
+  ]
+ },
+ "325AC0000000073": {
+  "wikidata": "Q11582329",
+  "ndl_law_index": "0000042356",
+  "ndl_authorities": [
+   "http://id.ndl.go.jp/auth/ndlna/00639844"
+  ]
+ },
+ "325AC0000000144": {
+  "wikidata": "Q11574610",
+  "ndl_law_index": "0000042522",
+  "ndl_authorities": [
+   "http://id.ndl.go.jp/auth/ndlna/00638438"
+  ]
+ },
+ "325AC0000000147": {
+  "wikidata": "Q3678382",
+  "ndl_law_index": "0000042516",
+  "ndl_authorities": [
+   "http://id.ndl.go.jp/auth/ndlsh/00566457"
+  ]
+ },
+ "325AC0000000149": {
+  "wikidata": "Q11566969",
+  "ndl_law_index": "0000042512",
+  "ndl_authorities": [
+   "http://id.ndl.go.jp/auth/ndlna/00930947"
+  ]
+ },
+ "325AC0000000226": {
+  "wikidata": "Q11424401",
+  "ndl_law_index": "0000042780",
+  "ndl_authorities": [
+   "http://id.ndl.go.jp/auth/ndlna/00572985"
+  ]
+ },
+ "325AC0000000303": {
+  "wikidata": "Q11547346",
+  "ndl_law_index": "0000043050",
+  "ndl_authorities": [
+   "http://id.ndl.go.jp/auth/ndlna/00561655"
+  ]
+ },
+ "325AC1000000095": {
+  "wikidata": "Q11353084",
+  "ndl_law_index": "0000042413"
+ },
+ "325AC1000000100": {
+  "wikidata": "Q11392186",
+  "ndl_law_index": "0000042425",
+  "ndl_authorities": [
+   "http://id.ndl.go.jp/auth/ndlna/00633732"
+  ]
+ },
+ "325AC1000000208": {
+  "wikidata": "Q11459465",
+  "ndl_law_index": "0000042644"
+ },
+ "326AC0000000045": {
+  "wikidata": "Q11588317",
+  "ndl_law_index": "0000043387",
+  "ndl_authorities": [
+   "http://id.ndl.go.jp/auth/ndlsh/00571860"
+  ]
+ },
+ "326AC0000000149": {
+  "wikidata": "Q11614319",
+  "ndl_law_index": "0000043555",
+  "ndl_authorities": [
+   "http://id.ndl.go.jp/auth/ndlna/00639525"
+  ]
+ },
+ "326AC0000000191": {
+  "wikidata": "Q11420739",
+  "ndl_law_index": "0000043702",
+  "ndl_authorities": [
+   "http://id.ndl.go.jp/auth/ndlna/00634500"
+  ]
+ },
+ "326AC0000000267": {
+  "wikidata": "Q11504490",
+  "ndl_law_index": "0000044032"
+ },
+ "326AC1000000242": {
+  "wikidata": "Q11214453",
+  "ndl_law_index": "0000043791",
+  "ndl_authorities": [
+   "http://id.ndl.go.jp/auth/ndlna/00629333"
+  ]
+ },
+ "326CO0000000319": {
+  "wikidata": "Q11395544",
+  "ndl_law_index": "0000043964"
+ },
+ "327AC0000000093": {
+  "wikidata": "Q11423928",
+  "ndl_law_index": "0000044629"
+ },
+ "327AC0000000127": {
+  "wikidata": "Q1342907",
+  "ndl_law_index": "0000044704",
+  "ndl_authorities": [
+   "http://id.ndl.go.jp/auth/ndlna/00987323"
+  ]
+ },
+ "327AC0000000231": {
+  "wikidata": "Q11613896",
+  "ndl_law_index": "0000044973",
+  "ndl_authorities": [
+   "http://id.ndl.go.jp/auth/ndlsh/00566341"
+  ]
+ },
+ "328AC0000000245": {
+  "wikidata": "Q11594735",
+  "ndl_law_index": "0000046202"
+ },
+ "329AC0000000115": {
+  "wikidata": "Q11409307",
+  "ndl_law_index": "0000046989",
+  "ndl_authorities": [
+   "http://id.ndl.go.jp/auth/ndlna/00633744"
+  ]
+ },
+ "329AC0000000151": {
+  "wikidata": "Q11507571",
+  "ndl_law_index": "0000047055"
+ },
+ "329AC0000000165": {
+  "wikidata": "Q11163270",
+  "ndl_law_index": "0000047092",
+  "ndl_authorities": [
+   "http://id.ndl.go.jp/auth/ndlna/00636217"
+  ]
+ },
+ "332AC0000000026": {
+  "wikidata": "Q11596027",
+  "ndl_law_index": "0000049319",
+  "ndl_authorities": [
+   "http://id.ndl.go.jp/auth/ndlna/00639778"
+  ]
+ },
+ "332AC0000000109": {
+  "ndl_authorities": [
+   "http://id.ndl.go.jp/auth/ndlna/033970578"
+  ]
+ },
+ "332AC0000000167": {
+  "wikidata": "Q11498914",
+  "ndl_law_index": "0000049591"
+ },
+ "333AC0000000006": {
+  "wikidata": "Q11650171",
+  "ndl_law_index": "0000050122"
+ },
+ "333AC0000000128": {
+  "wikidata": "Q11420732",
+  "ndl_law_index": "0000050350",
+  "ndl_authorities": [
+   "http://id.ndl.go.jp/auth/ndlna/00634499"
+  ]
+ },
+ "333AC0000000192": {
+  "wikidata": "Q6973006",
+  "ndl_law_index": "0000050795",
+  "ndl_authorities": [
+   "http://id.ndl.go.jp/auth/ndlna/00634616"
+  ]
+ },
+ "334AC0000000141": {
+  "wikidata": "Q11421119",
+  "ndl_law_index": "0000051267",
+  "ndl_authorities": [
+   "http://id.ndl.go.jp/auth/ndlna/00634625"
+  ]
+ },
+ "334AC0000000160": {
+  "wikidata": "Q11363916",
+  "ndl_law_index": "0000051333",
+  "ndl_authorities": [
+   "http://id.ndl.go.jp/auth/ndlna/00641256"
+  ]
+ },
+ "335AC0000000037": {
+  "wikidata": "Q11584629",
+  "ndl_law_index": "0000051955",
+  "ndl_authorities": [
+   "http://id.ndl.go.jp/auth/ndlna/00638477"
+  ]
+ },
+ "335AC0000000105": {
+  "wikidata": "Q11641816",
+  "ndl_law_index": "0000052161",
+  "ndl_authorities": [
+   "http://id.ndl.go.jp/auth/ndlsh/00561702"
+  ]
+ },
+ "335AC0000000145": {
+  "wikidata": "Q7180723",
+  "ndl_law_index": "0000052269"
+ },
+ "336AC0000000238": {
+  "wikidata": "Q11388793",
+  "ndl_law_index": "0000053349",
+  "ndl_authorities": [
+   "http://id.ndl.go.jp/auth/ndlna/00636117"
+  ]
+ },
+ "337AC0000000152": {
+  "wikidata": "Q11424356",
+  "ndl_law_index": "0000054168",
+  "ndl_authorities": [
+   "http://id.ndl.go.jp/auth/ndlna/00641033"
+  ]
+ },
+ "338AC0000000133": {
+  "wikidata": "Q11610633",
+  "ndl_law_index": "0000054981",
+  "ndl_authorities": [
+   "http://id.ndl.go.jp/auth/ndlna/00648035"
+  ]
+ },
+ "339AC0000000129": {
+  "wikidata": "Q11547220",
+  "ndl_law_index": "0000055842"
+ },
+ "339AC0000000134": {
+  "wikidata": "Q11570741",
+  "ndl_law_index": "0000055859"
+ },
+ "340AC0000000033": {
+  "wikidata": "Q11496755",
+  "ndl_law_index": "0000056417",
+  "ndl_authorities": [
+   "http://id.ndl.go.jp/auth/ndlsh/00572314"
+  ]
+ },
+ "340AC0000000102": {
+  "wikidata": "Q11463665",
+  "ndl_law_index": "0000056644",
+  "ndl_authorities": [
+   "http://id.ndl.go.jp/auth/ndlna/00636925"
+  ]
+ },
+ "340AC0000000141": {
+  "wikidata": "Q11547219",
+  "ndl_law_index": "0000056847",
+  "ndl_authorities": [
+   "http://id.ndl.go.jp/auth/ndlna/00987453"
+  ]
+ },
+ "342AC0000000121": {
+  "wikidata": "Q11424355",
+  "ndl_law_index": "0000058508",
+  "ndl_authorities": [
+   "http://id.ndl.go.jp/auth/ndlna/00641034"
+  ]
+ },
+ "346AC0000000068": {
+  "wikidata": "Q11669887",
+  "ndl_law_index": "0000061607"
+ },
+ "346AC0000000073": {
+  "wikidata": "Q11388792",
+  "ndl_law_index": "0000061613",
+  "ndl_authorities": [
+   "http://id.ndl.go.jp/auth/ndlna/00574697"
+  ]
+ },
+ "346AC0000000092": {
+  "wikidata": "Q11400576",
+  "ndl_law_index": "0000061643",
+  "ndl_authorities": [
+   "http://id.ndl.go.jp/auth/ndlna/00632718"
+  ]
+ },
+ "347AC0000000117": {
+  "wikidata": "Q11632287",
+  "ndl_law_index": "0000062723",
+  "ndl_authorities": [
+   "http://id.ndl.go.jp/auth/ndlna/00633369"
+  ]
+ },
+ "348AC0000000111": {
+  "wikidata": "Q11392003",
+  "ndl_law_index": "0000063824"
+ },
+ "349AC0000000116": {
+  "wikidata": "Q11659351",
+  "ndl_law_index": "0000064796",
+  "ndl_authorities": [
+   "http://id.ndl.go.jp/auth/ndlna/00633592"
+  ]
+ },
+ "350AC0000000057": {
+  "wikidata": "Q11612672",
+  "ndl_law_index": "0000065228"
+ },
+ "355AC0000000069": {
+  "wikidata": "Q11422439",
+  "ndl_law_index": "0000068768"
+ },
+ "357AC0000000080": {
+  "wikidata": "Q17228457",
+  "ndl_law_index": "0000070478"
+ },
+ "359AC0000000068": {
+  "wikidata": "Q11271255",
+  "ndl_law_index": "0000071811"
+ },
+ "362AC0000000023": {
+  "wikidata": "Q111468308",
+  "ndl_law_index": "0000073843"
+ },
+ "401AC0000000083": {
+  "wikidata": "Q11634686",
+  "ndl_law_index": "0000076026"
+ },
+ "402AC1000000049": {
+  "wikidata": "Q11420451",
+  "ndl_law_index": "0000076483"
+ },
+ "403AC0000000071": {
+  "wikidata": "Q11507567",
+  "ndl_law_index": "0000077285"
+ },
+ "403AC0000000076": {
+  "wikidata": "Q11611636",
+  "ndl_law_index": "0000077287"
+ },
+ "403AC0000000077": {
+  "wikidata": "Q11515000",
+  "ndl_law_index": "0000077297"
+ },
+ "406AC0000000117": {
+  "wikidata": "Q11409552",
+  "ndl_law_index": "0000080639",
+  "ndl_authorities": [
+   "http://id.ndl.go.jp/auth/ndlna/00633467"
+  ]
+ },
+ "408AC0000000109": {
+  "wikidata": "Q98650633",
+  "ndl_law_index": "0000082297",
+  "ndl_authorities": [
+   "http://id.ndl.go.jp/auth/ndlsh/00567693"
+  ]
+ },
+ "409AC0000000109": {
+  "wikidata": "Q11634613",
+  "ndl_law_index": "0000083637"
+ },
+ "409AC0000000123": {
+  "wikidata": "Q11377477",
+  "ndl_law_index": "0000083684",
+  "ndl_authorities": [
+   "http://id.ndl.go.jp/auth/ndlna/00863501"
+  ]
+ },
+ "410AC0000000114": {
+  "wikidata": "Q11143511",
+  "ndl_law_index": "0000084666",
+  "ndl_authorities": [
+   "http://id.ndl.go.jp/auth/ndlna/00979392"
+  ]
+ },
+ "410AC1000000063": {
+  "wikidata": "Q11313188",
+  "ndl_law_index": "0000084179"
+ },
+ "411AC0000000100": {
+  "wikidata": "Q11420655",
+  "ndl_law_index": "0000085736"
+ },
+ "411AC0000000225": {
+  "wikidata": "Q11547874",
+  "ndl_law_index": "0000086310",
+  "ndl_authorities": [
+   "http://id.ndl.go.jp/auth/ndlna/00797333"
+  ]
+ },
+ "411AC0100000052": {
+  "wikidata": "Q4251291",
+  "ndl_law_index": "0000085553"
+ },
+ "412AC1000000082": {
+  "wikidata": "Q11388811",
+  "ndl_law_index": "0000087025"
+ },
+ "413AC0000000026": {
+  "wikidata": "Q11673328",
+  "ndl_law_index": "0000090029"
+ },
+ "413AC0000000050": {
+  "wikidata": "Q111384484",
+  "ndl_law_index": "0000090338"
+ },
+ "413AC0000000088": {
+  "wikidata": "Q11587803",
+  "ndl_law_index": "0000090431",
+  "ndl_authorities": [
+   "http://id.ndl.go.jp/auth/ndlna/00864424"
+  ]
+ },
+ "413AC0100000031": {
+  "wikidata": "Q11643950",
+  "ndl_law_index": "0000090053"
+ },
+ "413AC1000000154": {
+  "wikidata": "Q11447823",
+  "ndl_law_index": "0000091248",
+  "ndl_authorities": [
+   "http://id.ndl.go.jp/auth/ndlna/00922734"
+  ]
+ },
+ "414AC0000000066": {
+  "wikidata": "Q11422400",
+  "ndl_law_index": "0000092665"
+ },
+ "414AC0000000088": {
+  "wikidata": "Q11675048",
+  "ndl_law_index": "0000092935"
+ },
+ "414AC0000000103": {
+  "wikidata": "Q11387200",
+  "ndl_law_index": "0000093056",
+  "ndl_authorities": [
+   "http://id.ndl.go.jp/auth/ndlna/00900341"
+  ]
+ },
+ "414AC1000000143": {
+  "wikidata": "Q11401904",
+  "ndl_law_index": "0000093629"
+ },
+ "415AC0000000083": {
+  "wikidata": "Q11287537",
+  "ndl_law_index": "0000095393"
+ },
+ "415AC0000000109": {
+  "wikidata": "Q11375906",
+  "ndl_law_index": "0000095666",
+  "ndl_authorities": [
+   "http://id.ndl.go.jp/auth/ndlna/00949578"
+  ]
+ },
+ "415AC0100000111": {
+  "wikidata": "Q11491598",
+  "ndl_law_index": "0000095667"
+ },
+ "416AC0000000063": {
+  "wikidata": "Q11626652",
+  "ndl_law_index": "0000098254"
+ },
+ "416AC1000000166": {
+  "wikidata": "Q11570927",
+  "ndl_law_index": "0000099720"
+ },
+ "416AC1000000167": {
+  "wikidata": "Q11579093",
+  "ndl_law_index": "0000099723",
+  "ndl_authorities": [
+   "http://id.ndl.go.jp/auth/ndlna/00997303"
+  ]
+ },
+ "417AC0000000050": {
+  "wikidata": "Q11396331",
+  "ndl_law_index": "0000102180"
+ },
+ "417AC0000000123": {
+  "wikidata": "Q11658982",
+  "ndl_law_index": "0000103921"
+ },
+ "417AC1000000124": {
+  "wikidata": "Q11673329",
+  "ndl_law_index": "0000103969"
+ },
+ "418AC0000000004": {
+  "wikidata": "Q11587151",
+  "ndl_law_index": "0000104743"
+ },
+ "418AC0000000051": {
+  "wikidata": "Q11598530",
+  "ndl_law_index": "0000106766"
+ },
+ "418AC0000000077": {
+  "wikidata": "Q11464820",
+  "ndl_law_index": "0000106869"
+ },
+ "419AC0000000088": {
+  "wikidata": "Q11515139",
+  "ndl_law_index": "0000110381",
+  "ndl_authorities": [
+   "http://id.ndl.go.jp/auth/ndlna/00634055"
+  ]
+ },
+ "419AC1000000051": {
+  "wikidata": "Q11507586",
+  "ndl_law_index": "0000110146"
+ },
+ "419AC1000000112": {
+  "wikidata": "Q118445160",
+  "ndl_law_index": "0000110592"
+ },
+ "420AC0000000068": {
+  "wikidata": "Q11420735",
+  "ndl_law_index": "0000114029"
+ },
+ "420AC1000000079": {
+  "wikidata": "Q11661140",
+  "ndl_law_index": "0000114078"
+ },
+ "422AC0000000019": {
+  "wikidata": "Q11482892",
+  "ndl_law_index": "0000119807"
+ },
+ "422AC1000000042": {
+  "wikidata": "Q11239193",
+  "ndl_law_index": "0000120527"
+ },
+ "423AC0000000040": {
+  "wikidata": "Q11527153",
+  "ndl_law_index": "0000122882"
+ },
+ "423AC0000000052": {
+  "wikidata": "Q11455374",
+  "ndl_law_index": "0000123032",
+  "ndl_authorities": [
+   "http://id.ndl.go.jp/auth/ndlna/001101910"
+  ]
+ },
+ "423AC0000000107": {
+  "wikidata": "Q11482901",
+  "ndl_law_index": "0000123973"
+ },
+ "423AC1000000079": {
+  "wikidata": "Q11659000",
+  "ndl_law_index": "0000123244"
+ },
+ "424AC0000000065": {
+  "wikidata": "Q22125035",
+  "ndl_law_index": "0000127378"
+ },
+ "425AC0000000075": {
+  "wikidata": "Q18700967",
+  "ndl_law_index": "0000130697"
+ },
+ "425AC1000000109": {
+  "wikidata": "Q22127119",
+  "ndl_law_index": "0000130904"
+ },
+ "426AC0000000058": {
+  "wikidata": "Q11464724",
+  "ndl_law_index": "0000132824",
+  "ndl_authorities": [
+   "http://id.ndl.go.jp/auth/ndlna/001192438"
+  ]
+ },
+ "426AC0000000137": {
+  "wikidata": "Q96278441",
+  "ndl_law_index": "0000134068"
+ },
+ "428AC0100000110": {
+  "wikidata": "Q113992962",
+  "ndl_law_index": "0000140875"
+ },
+ "428AC1000000105": {
+  "wikidata": "Q97173324",
+  "ndl_law_index": "0000140849"
+ },
+ "429AC0000000063": {
+  "wikidata": "Q30935738",
+  "ndl_law_index": "0000142588"
+ },
+ "430AC0000000016": {
+  "wikidata": "Q97961916",
+  "ndl_law_index": "0000145114"
+ },
+ "430AC0000000080": {
+  "wikidata": "Q85882300",
+  "ndl_law_index": "0000145747"
+ },
+ "503AC1000000019": {
+  "wikidata": "Q110491936",
+  "ndl_law_index": "0000153921"
+ },
+ "505AC0000000067": {
+  "wikidata": "Q120759222",
+  "ndl_law_index": "0000161545"
+ },
+ "505AC1000000065": {
+  "wikidata": "Q122170799",
+  "ndl_law_index": "0000161542"
+ },
+ "507AC0000000070": {
+  "wikidata": "Q140711468",
+  "ndl_law_index": "0000168066"
+ },
+ "507AC1000000096": {
+  "wikidata": "Q140067561"
+ }
+}

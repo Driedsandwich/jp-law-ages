@@ -1,0 +1,161 @@
+<!doctype html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>SPARQL を試す｜何歳何条</title>
+<link rel="canonical" href="https://driedsandwich.github.io/jp-law-ages/sparql.html">
+<meta name="description" content="SPARQL を試す。「18 歳で何が変わる？」に条文で答えるオープンデータ。いまの日本の法律に書かれた年齢の条件を、年齢と法律の名前から引けます。">
+<meta property="og:url" content="https://driedsandwich.github.io/jp-law-ages/sparql.html">
+<meta property="og:type" content="website">
+<meta property="og:title" content="SPARQL を試す｜何歳何条">
+<meta property="og:description" content="SPARQL を試す。「18 歳で何が変わる？」に条文で答えるオープンデータ。いまの日本の法律に書かれた年齢の条件を、年齢と法律の名前から引けます。">
+<meta property="og:image" content="https://driedsandwich.github.io/jp-law-ages/og.png">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="stylesheet" href="https://driedsandwich.github.io/jp-law-ages/style.css">
+<script type="application/ld+json">
+{
+  "@context": {
+    "schema": "https://schema.org/",
+    "dcterms": "http://purl.org/dc/terms/",
+    "dcat": "http://www.w3.org/ns/dcat#",
+    "prov": "http://www.w3.org/ns/prov#",
+    "oa": "http://www.w3.org/ns/oa#",
+    "skos": "http://www.w3.org/2004/02/skos/core#",
+    "eli": "http://data.europa.eu/eli/ontology#",
+    "rdf": "http://www.w3.org/1999/02/22-rdf-syntax-ns#",
+    "rdfs": "http://www.w3.org/2000/01/rdf-schema#",
+    "xsd": "http://www.w3.org/2001/XMLSchema#",
+    "sh": "http://www.w3.org/ns/shacl#",
+    "ns": "https://driedsandwich.github.io/jp-law-ages/ns#"
+  },
+  "@graph": [
+    {
+      "@id": "https://driedsandwich.github.io/jp-law-ages/sparql.html",
+      "@type": "schema:WebPage",
+      "dcterms:source": {
+        "@id": "https://laws.e-gov.go.jp/"
+      },
+      "dcterms:license": {
+        "@id": "https://creativecommons.org/licenses/by/4.0/"
+      },
+      "dcterms:rights": [
+        {
+          "@value": "出典：e-Gov 法令検索（https://laws.e-gov.go.jp/）の法令データ、公共データ利用規約（第1.0版）。条文から年齢の条件を取り出して加工したのは、この作品の作者です。",
+          "@language": "ja"
+        },
+        {
+          "@value": "法律ごとの外のデータへのつながりは、Wikidata（CC0）と、国立国会図書館の Web NDL Authorities から取得した典拠データ、日本法令索引の番号（Wikidata にある値）です。Wikidata とは e-Gov の法令 ID の一致で、典拠とは法律の題の一致でつなぎました。",
+          "@language": "ja"
+        },
+        {
+          "@value": "データは CC BY 4.0（https://creativecommons.org/licenses/by/4.0/）。",
+          "@language": "ja"
+        },
+        {
+          "@value": "プログラムは MIT。",
+          "@language": "ja"
+        }
+      ],
+      "dcterms:description": {
+        "@value": "見ているのは法律の本則だけです。附則、別表、政令、省令は入っていません。「成年」や「出生の日から三年」のように、年齢の数字を書かない条文も入っていません。",
+        "@language": "ja"
+      },
+      "schema:name": {
+        "@value": "SPARQL を試す",
+        "@language": "ja"
+      }
+    }
+  ]
+}
+</script>
+</head>
+<body>
+<header class="site"><p class="brand"><a href="https://driedsandwich.github.io/jp-law-ages/">何歳何条</a></p><nav aria-label="全体"><a href="https://driedsandwich.github.io/jp-law-ages/2027-01-01/law/index.html">法律の名前で引く</a><a href="https://driedsandwich.github.io/jp-law-ages/2027-01-01/data/index.html">データを受け取る</a><a href="https://driedsandwich.github.io/jp-law-ages/ai.html">AI から使う</a></nav></header>
+<main class="plain">
+<h1>SPARQL を試す</h1>
+<p class="lead">このデータに、SPARQL（つながったデータに問い合わせる言葉）で質問できます。例を押すと、そのまま動きます。</p>
+<div id="sparql" data-source="2027-01-01/data/conditions.ttl">
+<ul class="examples">
+<li><button type="button" data-query="PREFIX ns: &lt;https://driedsandwich.github.io/jp-law-ages/ns#&gt;
+PREFIX schema: &lt;https://schema.org/&gt;
+PREFIX oa: &lt;http://www.w3.org/ns/oa#&gt;
+PREFIX dcterms: &lt;http://purl.org/dc/terms/&gt;
+
+SELECT ?法律 ?何が決まる ?条文 ?出典 WHERE {
+  ?条件 ns:years 18 ;
+        ns:relation ns:lessThan ;
+        schema:isPartOf/schema:name ?法律 ;
+        oa:hasTarget/oa:hasSource/schema:text ?条文 ;
+        dcterms:source ?出典 .
+  OPTIONAL { ?条件 ns:aiFor ?何が決まる }
+}
+ORDER BY ?法律">18 歳に満たない人の決まりを、法律の名前つきで</button></li>
+<li><button type="button" data-query="PREFIX ns: &lt;https://driedsandwich.github.io/jp-law-ages/ns#&gt;
+PREFIX schema: &lt;https://schema.org/&gt;
+PREFIX oa: &lt;http://www.w3.org/ns/oa#&gt;
+PREFIX dcterms: &lt;http://purl.org/dc/terms/&gt;
+
+SELECT ?法律 (COUNT(?条件) AS ?件数) ?項目 WHERE {
+  ?条件 a ns:AgeCondition ; schema:isPartOf ?l .
+  ?l schema:name ?法律 .
+  OPTIONAL { ?l schema:sameAs ?項目 }
+}
+GROUP BY ?法律 ?項目
+ORDER BY DESC(?件数)">年齢の条件が多い法律と、その Wikidata の項目</button></li>
+<li><button type="button" data-query="PREFIX ns: &lt;https://driedsandwich.github.io/jp-law-ages/ns#&gt;
+PREFIX schema: &lt;https://schema.org/&gt;
+PREFIX oa: &lt;http://www.w3.org/ns/oa#&gt;
+PREFIX dcterms: &lt;http://purl.org/dc/terms/&gt;
+
+SELECT ?法律 (COUNT(DISTINCT ?a) AS ?十八歳) (COUNT(DISTINCT ?b) AS ?二十歳) WHERE {
+  ?a ns:years 18 ; schema:isPartOf ?l .
+  ?b ns:years 20 ; schema:isPartOf ?l .
+  ?l schema:name ?法律 .
+}
+GROUP BY ?法律
+ORDER BY ?法律">20 歳と 18 歳の両方が出てくる法律</button></li>
+<li><button type="button" data-query="PREFIX ns: &lt;https://driedsandwich.github.io/jp-law-ages/ns#&gt;
+PREFIX schema: &lt;https://schema.org/&gt;
+PREFIX oa: &lt;http://www.w3.org/ns/oa#&gt;
+PREFIX dcterms: &lt;http://purl.org/dc/terms/&gt;
+
+SELECT ?法律 ?年齢 ?条文 ?出典 WHERE {
+  ?条件 ns:writtenWith &quot;年&quot; ;
+        ns:years ?年齢 ;
+        schema:isPartOf/schema:name ?法律 ;
+        oa:hasTarget/oa:hasSource/schema:text ?条文 ;
+        dcterms:source ?出典 .
+}
+ORDER BY ?法律 ?年齢">「歳」でなく「年」と書く条文</button></li>
+</ul>
+<label for="query">問い合わせ（書き換えて使えます）</label>
+<textarea id="query" rows="14" spellcheck="false">PREFIX ns: &lt;https://driedsandwich.github.io/jp-law-ages/ns#&gt;
+PREFIX schema: &lt;https://schema.org/&gt;
+PREFIX oa: &lt;http://www.w3.org/ns/oa#&gt;
+PREFIX dcterms: &lt;http://purl.org/dc/terms/&gt;
+
+SELECT ?法律 ?何が決まる ?条文 ?出典 WHERE {
+  ?条件 ns:years 18 ;
+        ns:relation ns:lessThan ;
+        schema:isPartOf/schema:name ?法律 ;
+        oa:hasTarget/oa:hasSource/schema:text ?条文 ;
+        dcterms:source ?出典 .
+  OPTIONAL { ?条件 ns:aiFor ?何が決まる }
+}
+ORDER BY ?法律</textarea>
+<p class="act"><button type="button" id="run">実行する</button> <button type="button" id="save" hidden>結果を CSV で受け取る</button> <span role="status"></span></p>
+<div id="result" tabindex="0" role="region" aria-label="結果"></div>
+<noscript><p>この頁は JavaScript を使います。</p></noscript>
+</div>
+<p>問い合わせは、あなたのブラウザーの中だけで動きます。最初の 1 回に、約 2MBを読み込みます。ほかのサイトのデータへまたがる問い合わせ（SERVICE）はできません。手元の道具で使う時は <a href="https://driedsandwich.github.io/jp-law-ages/2027-01-01/data/conditions.ttl">Turtle</a> を受け取ってください。</p>
+<p>動かしている部品は <a href="https://github.com/oxigraph/oxigraph">Oxigraph</a> 0.5.14（<a href="vendor/oxigraph/LICENSE-MIT.txt">MIT</a>）です。</p>
+<script type="module" src="sparql.js"></script>
+</main>
+<footer>
+<p>出典：e-Gov 法令検索（https://laws.e-gov.go.jp/）の法令データ、公共データ利用規約（第1.0版）。条文から年齢の条件を取り出して加工したのは、この作品の作者です。法律ごとの外のデータへのつながりは、Wikidata（CC0）と、国立国会図書館の Web NDL Authorities から取得した典拠データ、日本法令索引の番号（Wikidata にある値）です。Wikidata とは e-Gov の法令 ID の一致で、典拠とは法律の題の一致でつなぎました。</p>
+<p>データは <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a>。プログラムは <a href="https://opensource.org/license/mit">MIT</a>。</p>
+<p>見ているのは法律の本則だけです。附則、別表、政令、省令は入っていません。「成年」や「出生の日から三年」のように、年齢の数字を書かない条文も入っていません。</p>
+</footer>
+</body>
+</html>

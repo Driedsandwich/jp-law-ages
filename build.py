@@ -12,6 +12,7 @@ from tempfile import TemporaryDirectory
 from urllib.parse import quote, urlencode, urlsplit
 from xml.etree import ElementTree as ET
 
+import sparql_page
 import view
 
 ROOT = Path(__file__).resolve().parent
@@ -23,6 +24,10 @@ ATTRIBUTION = (
     "公共データ利用規約（第1.0版）。条文から年齢の条件を取り出して加工したのは、この作品の作者です。"
 )
 SCOPE = "見ているのは法律の本則だけです。附則、別表、政令、省令は入っていません。「成年」や「出生の日から三年」のように、年齢の数字を書かない条文も入っていません。"
+LINKS_NOTE = (
+    "法律ごとの外のデータへのつながりは、Wikidata（CC0）と、国立国会図書館の Web NDL Authorities から取得した典拠データ、"
+    "日本法令索引の番号（Wikidata にある値）です。Wikidata とは e-Gov の法令 ID の一致で、典拠とは法律の題の一致でつなぎました。"
+)
 DATA_LICENSE = f"データは CC BY 4.0（{CC_BY}）。"
 PROGRAM = "プログラムは MIT。"
 INTERPRETATION = (
@@ -61,6 +66,7 @@ INPUT_FIELDS = (
 )
 ABOUT = "「18 歳で何が変わる？」に条文で答えるオープンデータ。いまの日本の法律に書かれた年齢の条件を、年齢と法律の名前から引けます。"
 LAW_NOTES = json.loads(Path(__file__).with_name("law_notes.json").read_text(encoding="utf-8"))
+LAW_LINKS = json.loads(Path(__file__).with_name("input").joinpath("law_links.json").read_text(encoding="utf-8"))
 LAW_FIELDS = ("law_id", "law", "law_num", "in_force_since", "revision")
 RECORD_FIELDS = INPUT_FIELDS + ("place_order", "fragment", "uri", "duration", "api_url")
 METADATA = {
@@ -68,6 +74,7 @@ METADATA = {
     "source_site": EGOV,
     "data_license": CC_BY,
     "data_notice": DATA_LICENSE,
+    "links_notice": LINKS_NOTE,
     "scope": SCOPE,
     "program_license": MIT,
     "program_notice": PROGRAM,
@@ -292,7 +299,7 @@ def rdf_metadata():
     return {
         "dcterms:source": iri(EGOV),
         "dcterms:license": iri(CC_BY),
-        "dcterms:rights": [ja(ATTRIBUTION), ja(DATA_LICENSE), ja(PROGRAM)],
+        "dcterms:rights": [ja(ATTRIBUTION), ja(LINKS_NOTE), ja(DATA_LICENSE), ja(PROGRAM)],
         "dcterms:description": ja(SCOPE),
     }
 
@@ -328,6 +335,18 @@ def relation_nodes(settings):
     }) for key, label in RELATIONS.items())]
 
 
+def law_links(law_id):
+    """外のデータの、同じ法律を指す番号と頁。[(種類, 表の名, URI)]"""
+    found = LAW_LINKS.get(law_id, {})
+    links = []
+    if "wikidata" in found:
+        links.append(("wikidata", "Wikidata " + found["wikidata"], "http://www.wikidata.org/entity/" + found["wikidata"]))
+    if "ndl_law_index" in found:
+        links.append(("ndl_law_index", "日本法令索引（制定と改正の経過）", "https://hourei.ndl.go.jp/#/detail?lawId=" + found["ndl_law_index"]))
+    links.extend(("ndl_authorities", "国立国会図書館の典拠", uri) for uri in found.get("ndl_authorities", ()))
+    return links
+
+
 def law_node(settings, law):
     url = settings.url(settings.law_path(law["law_id"]))
     node = resource(url + "#legislation", "schema:Legislation", **{
@@ -341,10 +360,16 @@ def law_node(settings, law):
     ):
         if field in law:
             node[predicate] = convert(law[field])
+    see_also = [iri(uri) for kind, _, uri in law_links(law["law_id"]) if kind != "wikidata"]
+    same_as = [iri(uri) for kind, _, uri in law_links(law["law_id"]) if kind == "wikidata"]
     if law["law_id"] in LAW_NOTES:
         note = LAW_NOTES[law["law_id"]]
         node["rdfs:comment"] = ja(note["note"])
-        node["rdfs:seeAlso"] = iri(note["source"])
+        see_also.append(iri(note["source"]))
+    if same_as:
+        node["schema:sameAs"] = same_as
+    if see_also:
+        node["rdfs:seeAlso"] = see_also
     return node
 
 
@@ -479,7 +504,7 @@ def html_page(settings, path, title, main, nodes, full=False):
     about = f"{title}。{ABOUT}" if title != settings.title else ABOUT
     canonical = "" if path == "404.html" else f'\n<link rel="canonical" href="{escape(url)}">'
     footer = (
-        f'<footer>\n<p>{escape(ATTRIBUTION)}</p>\n'
+        f'<footer>\n<p>{escape(ATTRIBUTION)}{escape(LINKS_NOTE)}</p>\n'
         f'<p>データは {link(CC_BY, "CC BY 4.0")}。'
         f'プログラムは {link(MIT, "MIT")}。</p>\n<p>{escape(SCOPE)}</p>\n</footer>'
     )
@@ -617,6 +642,8 @@ def law_files(root, settings, law, rows, laws_rdf):
     if law["law_id"] in LAW_NOTES:
         note = LAW_NOTES[law["law_id"]]
         info.append(("注意", escape(note["note"]) + link(note["source"], "停止を決めた法律")))
+    if law_links(law["law_id"]):
+        info.append(("同じ法律のほかのデータ", "　".join(link(uri, label) for _, label, uri in law_links(law["law_id"]))))
     if "in_force_since" in law:
         value = iso_date(law["in_force_since"])
         info.append(("この版の施行日", f'<time datetime="{escape(value)}">{escape(value)}</time>'))
@@ -808,6 +835,47 @@ def shape_file(root, settings):
     put(root, "shapes.ttl", shapes_base + turtle(settings, [metadata]) + content)
 
 
+def sparql_examples(settings):
+    head = f"PREFIX ns: <{settings.ns}>\nPREFIX schema: <https://schema.org/>\nPREFIX oa: <http://www.w3.org/ns/oa#>\nPREFIX dcterms: <http://purl.org/dc/terms/>\n"
+    return (
+        ("18 歳に満たない人の決まりを、法律の名前つきで", head + """
+SELECT ?法律 ?何が決まる ?条文 ?出典 WHERE {
+  ?条件 ns:years 18 ;
+        ns:relation ns:lessThan ;
+        schema:isPartOf/schema:name ?法律 ;
+        oa:hasTarget/oa:hasSource/schema:text ?条文 ;
+        dcterms:source ?出典 .
+  OPTIONAL { ?条件 ns:aiFor ?何が決まる }
+}
+ORDER BY ?法律"""),
+        ("年齢の条件が多い法律と、その Wikidata の項目", head + """
+SELECT ?法律 (COUNT(?条件) AS ?件数) ?項目 WHERE {
+  ?条件 a ns:AgeCondition ; schema:isPartOf ?l .
+  ?l schema:name ?法律 .
+  OPTIONAL { ?l schema:sameAs ?項目 }
+}
+GROUP BY ?法律 ?項目
+ORDER BY DESC(?件数)"""),
+        ("20 歳と 18 歳の両方が出てくる法律", head + """
+SELECT ?法律 (COUNT(DISTINCT ?a) AS ?十八歳) (COUNT(DISTINCT ?b) AS ?二十歳) WHERE {
+  ?a ns:years 18 ; schema:isPartOf ?l .
+  ?b ns:years 20 ; schema:isPartOf ?l .
+  ?l schema:name ?法律 .
+}
+GROUP BY ?法律
+ORDER BY ?法律"""),
+        ("「歳」でなく「年」と書く条文", head + """
+SELECT ?法律 ?年齢 ?条文 ?出典 WHERE {
+  ?条件 ns:writtenWith "年" ;
+        ns:years ?年齢 ;
+        schema:isPartOf/schema:name ?法律 ;
+        oa:hasTarget/oa:hasSource/schema:text ?条文 ;
+        dcterms:source ?出典 .
+}
+ORDER BY ?法律 ?年齢"""),
+    )
+
+
 def text_files(root, settings, counts, age_stats, urls):
     number = 18 if 18 in age_stats else next(iter(age_stats), None)
     example = "この版に年齢の一覧に載る条件はありません。"
@@ -849,6 +917,7 @@ def text_files(root, settings, counts, age_stats, urls):
 who と for は AI の要約。出典の source は e-Gov の版を固定した条文の頁。api_url で同じ版と要素のデータを取得できる。
 
 {ATTRIBUTION}
+{LINKS_NOTE}
 {DATA_LICENSE}
 {PROGRAM}
 """
@@ -912,7 +981,7 @@ def catalog_pages(root, settings, totals, ages, laws, laws_rdf, distributions, f
             link(settings.url(path), title) for path, title in (
                 ("ns.html", "言葉と比べ方の説明"), ("ns.ttl", "語彙（Turtle）"),
                 ("shapes.ttl", "データの形の検査（SHACL）"), ("llms.txt", "データを読むための案内（llms.txt）"),
-                ("sitemap.xml", "サイトマップ（XML）"),
+                ("sparql.html", "ブラウザーの中で SPARQL を試す"), ("sitemap.xml", "サイトマップ（XML）"),
             )
         )
     )
@@ -929,7 +998,7 @@ def render(root, settings, rows):
         by_law[row["law_id"]].append(row)
         by_age[row["age"]].append(row)
     laws = {
-        key: law_metadata(by_law[key]) | {"count": len(by_law[key]), "url": settings.url(settings.law_path(key))}
+        key: law_metadata(by_law[key]) | {"count": len(by_law[key]), "url": settings.url(settings.law_path(key)), "links": LAW_LINKS.get(key, {})}
         for key in sorted(by_law)
     }
     laws_rdf = {key: law_node(settings, law) for key, law in laws.items()}
@@ -975,10 +1044,15 @@ def render(root, settings, rows):
     vocabulary_files(root, settings)
     shape_file(root, settings)
     urls = [
-        settings.url(), settings.url("ai.html"), settings.url("ns"), settings.url(settings.data_path()),
+        settings.url(), settings.url("ai.html"), settings.url("sparql.html"), settings.url("ns"), settings.url(settings.data_path()),
         settings.url(settings.snapshot + "age/index.html"), settings.url(settings.snapshot + "law/index.html"),
         *(entry["url"] for entry in ages.values()), *(entry["url"] for entry in laws.values()),
     ]
+    put(root, "sparql.html", html_page(settings, "sparql.html", "SPARQL を試す", sparql_page.content(
+        settings.data_path("conditions.ttl"), "、約 2MB", sparql_examples(settings),
+        "手元の道具で使う時は " + link(settings.url(settings.data_path("conditions.ttl")), "Turtle") + " を受け取ってください。",
+    ), [page_node(settings.url("sparql.html"), "SPARQL を試す")]))
+    sparql_page.assets(root)
     text_files(root, settings, totals, ages, urls)
     put(root, "404.html", html_page(settings, "404.html", "頁が見つかりません", home(settings), [
         page_node(settings.url("404.html"), "頁が見つかりません"),

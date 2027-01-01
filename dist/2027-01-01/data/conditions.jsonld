@@ -29,6 +29,10 @@
           "@language": "ja"
         },
         {
+          "@value": "法律ごとの外のデータへのつながりは、Wikidata（CC0）と、国立国会図書館の Web NDL Authorities から取得した典拠データ、日本法令索引の番号（Wikidata にある値）です。Wikidata とは e-Gov の法令 ID の一致で、典拠とは法律の題の一致でつなぎました。",
+          "@language": "ja"
+        },
+        {
           "@value": "データは CC BY 4.0（https://creativecommons.org/licenses/by/4.0/）。",
           "@language": "ja"
         },
@@ -7266,6 +7270,10 @@
           "@language": "ja"
         },
         {
+          "@value": "法律ごとの外のデータへのつながりは、Wikidata（CC0）と、国立国会図書館の Web NDL Authorities から取得した典拠データ、日本法令索引の番号（Wikidata にある値）です。Wikidata とは e-Gov の法令 ID の一致で、典拠とは法律の題の一致でつなぎました。",
+          "@language": "ja"
+        },
+        {
           "@value": "データは CC BY 4.0（https://creativecommons.org/licenses/by/4.0/）。",
           "@language": "ja"
         },
@@ -7301,6 +7309,10 @@
       "dcterms:rights": [
         {
           "@value": "出典：e-Gov 法令検索（https://laws.e-gov.go.jp/）の法令データ、公共データ利用規約（第1.0版）。条文から年齢の条件を取り出して加工したのは、この作品の作者です。",
+          "@language": "ja"
+        },
+        {
+          "@value": "法律ごとの外のデータへのつながりは、Wikidata（CC0）と、国立国会図書館の Web NDL Authorities から取得した典拠データ、日本法令索引の番号（Wikidata にある値）です。Wikidata とは e-Gov の法令 ID の一致で、典拠とは法律の題の一致でつなぎました。",
           "@language": "ja"
         },
         {
@@ -7342,6 +7354,10 @@
           "@language": "ja"
         },
         {
+          "@value": "法律ごとの外のデータへのつながりは、Wikidata（CC0）と、国立国会図書館の Web NDL Authorities から取得した典拠データ、日本法令索引の番号（Wikidata にある値）です。Wikidata とは e-Gov の法令 ID の一致で、典拠とは法律の題の一致でつなぎました。",
+          "@language": "ja"
+        },
+        {
           "@value": "データは CC BY 4.0（https://creativecommons.org/licenses/by/4.0/）。",
           "@language": "ja"
         },
@@ -7377,6 +7393,10 @@
       "dcterms:rights": [
         {
           "@value": "出典：e-Gov 法令検索（https://laws.e-gov.go.jp/）の法令データ、公共データ利用規約（第1.0版）。条文から年齢の条件を取り出して加工したのは、この作品の作者です。",
+          "@language": "ja"
+        },
+        {
+          "@value": "法律ごとの外のデータへのつながりは、Wikidata（CC0）と、国立国会図書館の Web NDL Authorities から取得した典拠データ、日本法令索引の番号（Wikidata にある値）です。Wikidata とは e-Gov の法令 ID の一致で、典拠とは法律の題の一致でつなぎました。",
           "@language": "ja"
         },
         {
@@ -7418,6 +7438,10 @@
           "@language": "ja"
         },
         {
+          "@value": "法律ごとの外のデータへのつながりは、Wikidata（CC0）と、国立国会図書館の Web NDL Authorities から取得した典拠データ、日本法令索引の番号（Wikidata にある値）です。Wikidata とは e-Gov の法令 ID の一致で、典拠とは法律の題の一致でつなぎました。",
+          "@language": "ja"
+        },
+        {
           "@value": "データは CC BY 4.0（https://creativecommons.org/licenses/by/4.0/）。",
           "@language": "ja"
         },
@@ -7456,6 +7480,10 @@
           "@language": "ja"
         },
         {
+          "@value": "法律ごとの外のデータへのつながりは、Wikidata（CC0）と、国立国会図書館の Web NDL Authorities から取得した典拠データ、日本法令索引の番号（Wikidata にある値）です。Wikidata とは e-Gov の法令 ID の一致で、典拠とは法律の題の一致でつなぎました。",
+          "@language": "ja"
+        },
+        {
           "@value": "データは CC BY 4.0（https://creativecommons.org/licenses/by/4.0/）。",
           "@language": "ja"
         },
@@ -7491,6 +7519,10 @@
       "dcterms:rights": [
         {
           "@value": "出典：e-Gov 法令検索（https://laws.e-gov.go.jp/）の法令データ、公共データ利用規約（第1.0版）。条文から年齢の条件を取り出して加工したのは、この作品の作者です。",
+          "@language": "ja"
+        },
+        {
+          "@value": "法律ごとの外のデータへのつながりは、Wikidata（CC0）と、国立国会図書館の Web NDL Authorities から取得した典拠データ、日本法令索引の番号（Wikidata にある値）です。Wikidata とは e-Gov の法令 ID の一致で、典拠とは法律の題の一致でつなぎました。",
           "@language": "ja"
         },
         {
@@ -7677,7 +7709,17 @@
       "eli:first_date_entry_in_force": {
         "@value": "2026-06-24",
         "@type": "xsd:date"
-      }
+      },
+      "schema:sameAs": [
+        {
+          "@id": "http://www.wikidata.org/entity/Q10372494"
+        }
+      ],
+      "rdfs:seeAlso": [
+        {
+          "@id": "http://id.ndl.go.jp/auth/ndlsh/00567683"
+        }
+      ]
     },
     {
       "@id": "https://driedsandwich.github.io/jp-law-ages/2027-01-01/law/133AC1000000033#legislation",
@@ -7695,7 +7737,17 @@
       "eli:first_date_entry_in_force": {
         "@value": "2022-04-01",
         "@type": "xsd:date"
-      }
+      },
+      "schema:sameAs": [
+        {
+          "@id": "http://www.wikidata.org/entity/Q11519480"
+        }
+      ],
+      "rdfs:seeAlso": [
+        {
+          "@id": "https://hourei.ndl.go.jp/#/detail?lawId=0000005989"
+        }
+      ]
     },
     {
       "@id": "https://driedsandwich.github.io/jp-law-ages/2027-01-01/law/140AC0000000045#legislation",
@@ -7713,7 +7765,20 @@
       "eli:first_date_entry_in_force": {
         "@value": "2026-05-21",
         "@type": "xsd:date"
-      }
+      },
+      "schema:sameAs": [
+        {
+          "@id": "http://www.wikidata.org/entity/Q2750187"
+        }
+      ],
+      "rdfs:seeAlso": [
+        {
+          "@id": "https://hourei.ndl.go.jp/#/detail?lawId=0000009467"
+        },
+        {
+          "@id": "http://id.ndl.go.jp/auth/ndlsh/00565337"
+        }
+      ]
     },
     {
       "@id": "https://driedsandwich.github.io/jp-law-ages/2027-01-01/law/141AC0000000053#legislation",
@@ -7731,7 +7796,17 @@
       "eli:first_date_entry_in_force": {
         "@value": "2026-12-18",
         "@type": "xsd:date"
-      }
+      },
+      "schema:sameAs": [
+        {
+          "@id": "http://www.wikidata.org/entity/Q11392210"
+        }
+      ],
+      "rdfs:seeAlso": [
+        {
+          "@id": "https://hourei.ndl.go.jp/#/detail?lawId=0000010006"
+        }
+      ]
     },
     {
       "@id": "https://driedsandwich.github.io/jp-law-ages/2027-01-01/law/210AC0000000102#legislation",
@@ -7767,7 +7842,20 @@
       "eli:first_date_entry_in_force": {
         "@value": "2026-10-01",
         "@type": "xsd:date"
-      }
+      },
+      "schema:sameAs": [
+        {
+          "@id": "http://www.wikidata.org/entity/Q11387188"
+        }
+      ],
+      "rdfs:seeAlso": [
+        {
+          "@id": "https://hourei.ndl.go.jp/#/detail?lawId=0000017560"
+        },
+        {
+          "@id": "http://id.ndl.go.jp/auth/ndlna/00565517"
+        }
+      ]
     },
     {
       "@id": "https://driedsandwich.github.io/jp-law-ages/2027-01-01/law/211AC1000000020#legislation",
@@ -7785,7 +7873,17 @@
       "eli:first_date_entry_in_force": {
         "@value": "2022-04-01",
         "@type": "xsd:date"
-      }
+      },
+      "schema:sameAs": [
+        {
+          "@id": "http://www.wikidata.org/entity/Q11519482"
+        }
+      ],
+      "rdfs:seeAlso": [
+        {
+          "@id": "https://hourei.ndl.go.jp/#/detail?lawId=0000017343"
+        }
+      ]
     },
     {
       "@id": "https://driedsandwich.github.io/jp-law-ages/2027-01-01/law/212AC0000000048#legislation",
@@ -7803,7 +7901,20 @@
       "eli:first_date_entry_in_force": {
         "@value": "2026-06-24",
         "@type": "xsd:date"
-      }
+      },
+      "schema:sameAs": [
+        {
+          "@id": "http://www.wikidata.org/entity/Q11492289"
+        }
+      ],
+      "rdfs:seeAlso": [
+        {
+          "@id": "https://hourei.ndl.go.jp/#/detail?lawId=0000018241"
+        },
+        {
+          "@id": "http://id.ndl.go.jp/auth/ndlna/00630902"
+        }
+      ]
     },
     {
       "@id": "https://driedsandwich.github.io/jp-law-ages/2027-01-01/law/212AC0000000050#legislation",
@@ -7826,9 +7937,19 @@
         "@value": "この法律は昭和 18 年から施行が停止されています。",
         "@language": "ja"
       },
-      "rdfs:seeAlso": {
-        "@id": "https://laws.e-gov.go.jp/law/318AC0000000088"
-      }
+      "schema:sameAs": [
+        {
+          "@id": "http://www.wikidata.org/entity/Q11658223"
+        }
+      ],
+      "rdfs:seeAlso": [
+        {
+          "@id": "https://hourei.ndl.go.jp/#/detail?lawId=0000018246"
+        },
+        {
+          "@id": "https://laws.e-gov.go.jp/law/318AC0000000088"
+        }
+      ]
     },
     {
       "@id": "https://driedsandwich.github.io/jp-law-ages/2027-01-01/law/314AC0000000073#legislation",
@@ -7846,7 +7967,20 @@
       "eli:first_date_entry_in_force": {
         "@value": "2026-10-01",
         "@type": "xsd:date"
-      }
+      },
+      "schema:sameAs": [
+        {
+          "@id": "http://www.wikidata.org/entity/Q11613993"
+        }
+      ],
+      "rdfs:seeAlso": [
+        {
+          "@id": "https://hourei.ndl.go.jp/#/detail?lawId=0000028630"
+        },
+        {
+          "@id": "http://id.ndl.go.jp/auth/ndlna/00639516"
+        }
+      ]
     },
     {
       "@id": "https://driedsandwich.github.io/jp-law-ages/2027-01-01/law/322AC0000000003#legislation",
@@ -7864,7 +7998,20 @@
       "eli:first_date_entry_in_force": {
         "@value": "2026-10-24",
         "@type": "xsd:date"
-      }
+      },
+      "schema:sameAs": [
+        {
+          "@id": "http://www.wikidata.org/entity/Q1324733"
+        }
+      ],
+      "rdfs:seeAlso": [
+        {
+          "@id": "https://hourei.ndl.go.jp/#/detail?lawId=0000038621"
+        },
+        {
+          "@id": "http://id.ndl.go.jp/auth/ndlna/00566730"
+        }
+      ]
     },
     {
       "@id": "https://driedsandwich.github.io/jp-law-ages/2027-01-01/law/322AC0000000026#legislation",
@@ -7882,7 +8029,20 @@
       "eli:first_date_entry_in_force": {
         "@value": "2026-12-25",
         "@type": "xsd:date"
-      }
+      },
+      "schema:sameAs": [
+        {
+          "@id": "http://www.wikidata.org/entity/Q11448276"
+        }
+      ],
+      "rdfs:seeAlso": [
+        {
+          "@id": "https://hourei.ndl.go.jp/#/detail?lawId=0000038769"
+        },
+        {
+          "@id": "http://id.ndl.go.jp/auth/ndlna/00975986"
+        }
+      ]
     },
     {
       "@id": "https://driedsandwich.github.io/jp-law-ages/2027-01-01/law/322AC0000000049#legislation",
@@ -7900,7 +8060,20 @@
       "eli:first_date_entry_in_force": {
         "@value": "2026-07-17",
         "@type": "xsd:date"
-      }
+      },
+      "schema:sameAs": [
+        {
+          "@id": "http://www.wikidata.org/entity/Q6467194"
+        }
+      ],
+      "rdfs:seeAlso": [
+        {
+          "@id": "https://hourei.ndl.go.jp/#/detail?lawId=0000038809"
+        },
+        {
+          "@id": "http://id.ndl.go.jp/auth/ndlsh/00569610"
+        }
+      ]
     },
     {
       "@id": "https://driedsandwich.github.io/jp-law-ages/2027-01-01/law/322AC0000000050#legislation",
@@ -7918,7 +8091,20 @@
       "eli:first_date_entry_in_force": {
         "@value": "2026-07-17",
         "@type": "xsd:date"
-      }
+      },
+      "schema:sameAs": [
+        {
+          "@id": "http://www.wikidata.org/entity/Q11399884"
+        }
+      ],
+      "rdfs:seeAlso": [
+        {
+          "@id": "https://hourei.ndl.go.jp/#/detail?lawId=0000038810"
+        },
+        {
+          "@id": "http://id.ndl.go.jp/auth/ndlna/00648020"
+        }
+      ]
     },
     {
       "@id": "https://driedsandwich.github.io/jp-law-ages/2027-01-01/law/322AC0000000054#legislation",
@@ -7936,7 +8122,17 @@
       "eli:first_date_entry_in_force": {
         "@value": "2026-05-21",
         "@type": "xsd:date"
-      }
+      },
+      "schema:sameAs": [
+        {
+          "@id": "http://www.wikidata.org/entity/Q574705"
+        }
+      ],
+      "rdfs:seeAlso": [
+        {
+          "@id": "https://hourei.ndl.go.jp/#/detail?lawId=0000038819"
+        }
+      ]
     },
     {
       "@id": "https://driedsandwich.github.io/jp-law-ages/2027-01-01/law/322AC0000000059#legislation",
@@ -7954,7 +8150,20 @@
       "eli:first_date_entry_in_force": {
         "@value": "2026-05-21",
         "@type": "xsd:date"
-      }
+      },
+      "schema:sameAs": [
+        {
+          "@id": "http://www.wikidata.org/entity/Q11626662"
+        }
+      ],
+      "rdfs:seeAlso": [
+        {
+          "@id": "https://hourei.ndl.go.jp/#/detail?lawId=0000038839"
+        },
+        {
+          "@id": "http://id.ndl.go.jp/auth/ndlsh/00569959"
+        }
+      ]
     },
     {
       "@id": "https://driedsandwich.github.io/jp-law-ages/2027-01-01/law/322AC0000000061#legislation",
@@ -7972,7 +8181,20 @@
       "eli:first_date_entry_in_force": {
         "@value": "2025-06-01",
         "@type": "xsd:date"
-      }
+      },
+      "schema:sameAs": [
+        {
+          "@id": "http://www.wikidata.org/entity/Q11540930"
+        }
+      ],
+      "rdfs:seeAlso": [
+        {
+          "@id": "https://hourei.ndl.go.jp/#/detail?lawId=0000038838"
+        },
+        {
+          "@id": "http://id.ndl.go.jp/auth/ndlna/00633441"
+        }
+      ]
     },
     {
       "@id": "https://driedsandwich.github.io/jp-law-ages/2027-01-01/law/322AC0000000067#legislation",
@@ -7990,7 +8212,20 @@
       "eli:first_date_entry_in_force": {
         "@value": "2027-01-01",
         "@type": "xsd:date"
-      }
+      },
+      "schema:sameAs": [
+        {
+          "@id": "http://www.wikidata.org/entity/Q2480675"
+        }
+      ],
+      "rdfs:seeAlso": [
+        {
+          "@id": "https://hourei.ndl.go.jp/#/detail?lawId=0000038849"
+        },
+        {
+          "@id": "http://id.ndl.go.jp/auth/ndlsh/00572987"
+        }
+      ]
     },
     {
       "@id": "https://driedsandwich.github.io/jp-law-ages/2027-01-01/law/322AC0000000073#legislation",
@@ -8008,7 +8243,17 @@
       "eli:first_date_entry_in_force": {
         "@value": "2025-06-01",
         "@type": "xsd:date"
-      }
+      },
+      "schema:sameAs": [
+        {
+          "@id": "http://www.wikidata.org/entity/Q11381336"
+        }
+      ],
+      "rdfs:seeAlso": [
+        {
+          "@id": "https://hourei.ndl.go.jp/#/detail?lawId=0000038856"
+        }
+      ]
     },
     {
       "@id": "https://driedsandwich.github.io/jp-law-ages/2027-01-01/law/322AC0000000100#legislation",
@@ -8026,7 +8271,20 @@
       "eli:first_date_entry_in_force": {
         "@value": "2026-05-13",
         "@type": "xsd:date"
-      }
+      },
+      "schema:sameAs": [
+        {
+          "@id": "http://www.wikidata.org/entity/Q11613999"
+        }
+      ],
+      "rdfs:seeAlso": [
+        {
+          "@id": "https://hourei.ndl.go.jp/#/detail?lawId=0000039230"
+        },
+        {
+          "@id": "http://id.ndl.go.jp/auth/ndlsh/00570669"
+        }
+      ]
     },
     {
       "@id": "https://driedsandwich.github.io/jp-law-ages/2027-01-01/law/322AC0000000120#legislation",
@@ -8044,7 +8302,20 @@
       "eli:first_date_entry_in_force": {
         "@value": "2026-11-02",
         "@type": "xsd:date"
-      }
+      },
+      "schema:sameAs": [
+        {
+          "@id": "http://www.wikidata.org/entity/Q11420737"
+        }
+      ],
+      "rdfs:seeAlso": [
+        {
+          "@id": "https://hourei.ndl.go.jp/#/detail?lawId=0000039319"
+        },
+        {
+          "@id": "http://id.ndl.go.jp/auth/ndlsh/00566282"
+        }
+      ]
     },
     {
       "@id": "https://driedsandwich.github.io/jp-law-ages/2027-01-01/law/322AC0000000164#legislation",
@@ -8062,7 +8333,20 @@
       "eli:first_date_entry_in_force": {
         "@value": "2026-12-25",
         "@type": "xsd:date"
-      }
+      },
+      "schema:sameAs": [
+        {
+          "@id": "http://www.wikidata.org/entity/Q11388807"
+        }
+      ],
+      "rdfs:seeAlso": [
+        {
+          "@id": "https://hourei.ndl.go.jp/#/detail?lawId=0000039438"
+        },
+        {
+          "@id": "http://id.ndl.go.jp/auth/ndlna/00636119"
+        }
+      ]
     },
     {
       "@id": "https://driedsandwich.github.io/jp-law-ages/2027-01-01/law/322AC1000000085#legislation",
@@ -8080,7 +8364,17 @@
       "eli:first_date_entry_in_force": {
         "@value": "2025-10-01",
         "@type": "xsd:date"
-      }
+      },
+      "schema:sameAs": [
+        {
+          "@id": "http://www.wikidata.org/entity/Q11420446"
+        }
+      ],
+      "rdfs:seeAlso": [
+        {
+          "@id": "https://hourei.ndl.go.jp/#/detail?lawId=0000038904"
+        }
+      ]
     },
     {
       "@id": "https://driedsandwich.github.io/jp-law-ages/2027-01-01/law/322AC1000000136#legislation",
@@ -8098,7 +8392,17 @@
       "eli:first_date_entry_in_force": {
         "@value": "2025-06-01",
         "@type": "xsd:date"
-      }
+      },
+      "schema:sameAs": [
+        {
+          "@id": "http://www.wikidata.org/entity/Q11515704"
+        }
+      ],
+      "rdfs:seeAlso": [
+        {
+          "@id": "https://hourei.ndl.go.jp/#/detail?lawId=0000039371"
+        }
+      ]
     },
     {
       "@id": "https://driedsandwich.github.io/jp-law-ages/2027-01-01/law/323AC0000000068#legislation",
@@ -8116,7 +8420,20 @@
       "eli:first_date_entry_in_force": {
         "@value": "2027-01-01",
         "@type": "xsd:date"
-      }
+      },
+      "schema:sameAs": [
+        {
+          "@id": "http://www.wikidata.org/entity/Q11371115"
+        }
+      ],
+      "rdfs:seeAlso": [
+        {
+          "@id": "https://hourei.ndl.go.jp/#/detail?lawId=0000040125"
+        },
+        {
+          "@id": "http://id.ndl.go.jp/auth/ndlna/001153107"
+        }
+      ]
     },
     {
       "@id": "https://driedsandwich.github.io/jp-law-ages/2027-01-01/law/323AC0000000109#legislation",
@@ -8134,7 +8451,20 @@
       "eli:first_date_entry_in_force": {
         "@value": "2026-06-03",
         "@type": "xsd:date"
-      }
+      },
+      "schema:sameAs": [
+        {
+          "@id": "http://www.wikidata.org/entity/Q11424429"
+        }
+      ],
+      "rdfs:seeAlso": [
+        {
+          "@id": "https://hourei.ndl.go.jp/#/detail?lawId=0000040175"
+        },
+        {
+          "@id": "http://id.ndl.go.jp/auth/ndlna/00572983"
+        }
+      ]
     },
     {
       "@id": "https://driedsandwich.github.io/jp-law-ages/2027-01-01/law/323AC0000000122#legislation",
@@ -8152,7 +8482,17 @@
       "eli:first_date_entry_in_force": {
         "@value": "2026-12-18",
         "@type": "xsd:date"
-      }
+      },
+      "schema:sameAs": [
+        {
+          "@id": "http://www.wikidata.org/entity/Q5001968"
+        }
+      ],
+      "rdfs:seeAlso": [
+        {
+          "@id": "https://hourei.ndl.go.jp/#/detail?lawId=0000040208"
+        }
+      ]
     },
     {
       "@id": "https://driedsandwich.github.io/jp-law-ages/2027-01-01/law/323AC0000000131#legislation",
@@ -8170,7 +8510,20 @@
       "eli:first_date_entry_in_force": {
         "@value": "2026-10-20",
         "@type": "xsd:date"
-      }
+      },
+      "schema:sameAs": [
+        {
+          "@id": "http://www.wikidata.org/entity/Q97379434"
+        }
+      ],
+      "rdfs:seeAlso": [
+        {
+          "@id": "https://hourei.ndl.go.jp/#/detail?lawId=0000040192"
+        },
+        {
+          "@id": "http://id.ndl.go.jp/auth/ndlsh/00565477"
+        }
+      ]
     },
     {
       "@id": "https://driedsandwich.github.io/jp-law-ages/2027-01-01/law/323AC0000000147#legislation",
@@ -8188,7 +8541,17 @@
       "eli:first_date_entry_in_force": {
         "@value": "2026-06-24",
         "@type": "xsd:date"
-      }
+      },
+      "schema:sameAs": [
+        {
+          "@id": "http://www.wikidata.org/entity/Q11540925"
+        }
+      ],
+      "rdfs:seeAlso": [
+        {
+          "@id": "https://hourei.ndl.go.jp/#/detail?lawId=0000040217"
+        }
+      ]
     },
     {
       "@id": "https://driedsandwich.github.io/jp-law-ages/2027-01-01/law/323AC0000000158#legislation",
@@ -8206,7 +8569,20 @@
       "eli:first_date_entry_in_force": {
         "@value": "2026-12-18",
         "@type": "xsd:date"
-      }
+      },
+      "schema:sameAs": [
+        {
+          "@id": "http://www.wikidata.org/entity/Q17217017"
+        }
+      ],
+      "rdfs:seeAlso": [
+        {
+          "@id": "https://hourei.ndl.go.jp/#/detail?lawId=0000040235"
+        },
+        {
+          "@id": "http://id.ndl.go.jp/auth/ndlsh/00565298"
+        }
+      ]
     },
     {
       "@id": "https://driedsandwich.github.io/jp-law-ages/2027-01-01/law/323AC0000000168#legislation",
@@ -8224,7 +8600,20 @@
       "eli:first_date_entry_in_force": {
         "@value": "2026-06-24",
         "@type": "xsd:date"
-      }
+      },
+      "schema:sameAs": [
+        {
+          "@id": "http://www.wikidata.org/entity/Q11036352"
+        }
+      ],
+      "rdfs:seeAlso": [
+        {
+          "@id": "https://hourei.ndl.go.jp/#/detail?lawId=0000040252"
+        },
+        {
+          "@id": "http://id.ndl.go.jp/auth/ndlsh/00572254"
+        }
+      ]
     },
     {
       "@id": "https://driedsandwich.github.io/jp-law-ages/2027-01-01/law/323AC1000000005#legislation",
@@ -8242,7 +8631,17 @@
       "eli:first_date_entry_in_force": {
         "@value": "2026-10-01",
         "@type": "xsd:date"
-      }
+      },
+      "schema:sameAs": [
+        {
+          "@id": "http://www.wikidata.org/entity/Q11421242"
+        }
+      ],
+      "rdfs:seeAlso": [
+        {
+          "@id": "https://hourei.ndl.go.jp/#/detail?lawId=0000039895"
+        }
+      ]
     },
     {
       "@id": "https://driedsandwich.github.io/jp-law-ages/2027-01-01/law/323AC1000000209#legislation",
@@ -8260,7 +8659,20 @@
       "eli:first_date_entry_in_force": {
         "@value": "2026-12-18",
         "@type": "xsd:date"
-      }
+      },
+      "schema:sameAs": [
+        {
+          "@id": "http://www.wikidata.org/entity/Q11613144"
+        }
+      ],
+      "rdfs:seeAlso": [
+        {
+          "@id": "https://hourei.ndl.go.jp/#/detail?lawId=0000040358"
+        },
+        {
+          "@id": "http://id.ndl.go.jp/auth/ndlna/00574884"
+        }
+      ]
     },
     {
       "@id": "https://driedsandwich.github.io/jp-law-ages/2027-01-01/law/324AC0000000121#legislation",
@@ -8278,7 +8690,20 @@
       "eli:first_date_entry_in_force": {
         "@value": "2025-06-01",
         "@type": "xsd:date"
-      }
+      },
+      "schema:sameAs": [
+        {
+          "@id": "http://www.wikidata.org/entity/Q11548290"
+        }
+      ],
+      "rdfs:seeAlso": [
+        {
+          "@id": "https://hourei.ndl.go.jp/#/detail?lawId=0000041387"
+        },
+        {
+          "@id": "http://id.ndl.go.jp/auth/ndlna/00567747"
+        }
+      ]
     },
     {
       "@id": "https://driedsandwich.github.io/jp-law-ages/2027-01-01/law/324AC0000000147#legislation",
@@ -8296,7 +8721,20 @@
       "eli:first_date_entry_in_force": {
         "@value": "2026-04-01",
         "@type": "xsd:date"
-      }
+      },
+      "schema:sameAs": [
+        {
+          "@id": "http://www.wikidata.org/entity/Q11499449"
+        }
+      ],
+      "rdfs:seeAlso": [
+        {
+          "@id": "https://hourei.ndl.go.jp/#/detail?lawId=0000041408"
+        },
+        {
+          "@id": "http://id.ndl.go.jp/auth/ndlna/00632620"
+        }
+      ]
     },
     {
       "@id": "https://driedsandwich.github.io/jp-law-ages/2027-01-01/law/324AC0000000187#legislation",
@@ -8314,7 +8752,20 @@
       "eli:first_date_entry_in_force": {
         "@value": "2026-12-18",
         "@type": "xsd:date"
-      }
+      },
+      "schema:sameAs": [
+        {
+          "@id": "http://www.wikidata.org/entity/Q11558725"
+        }
+      ],
+      "rdfs:seeAlso": [
+        {
+          "@id": "https://hourei.ndl.go.jp/#/detail?lawId=0000041515"
+        },
+        {
+          "@id": "http://id.ndl.go.jp/auth/ndlna/00564701"
+        }
+      ]
     },
     {
       "@id": "https://driedsandwich.github.io/jp-law-ages/2027-01-01/law/324AC0000000267#legislation",
@@ -8332,7 +8783,20 @@
       "eli:first_date_entry_in_force": {
         "@value": "2026-04-01",
         "@type": "xsd:date"
-      }
+      },
+      "schema:sameAs": [
+        {
+          "@id": "http://www.wikidata.org/entity/Q11565352"
+        }
+      ],
+      "rdfs:seeAlso": [
+        {
+          "@id": "https://hourei.ndl.go.jp/#/detail?lawId=0000041895"
+        },
+        {
+          "@id": "http://id.ndl.go.jp/auth/ndlsh/00562673"
+        }
+      ]
     },
     {
       "@id": "https://driedsandwich.github.io/jp-law-ages/2027-01-01/law/324AC0000000270#legislation",
@@ -8350,7 +8814,20 @@
       "eli:first_date_entry_in_force": {
         "@value": "2026-05-21",
         "@type": "xsd:date"
-      }
+      },
+      "schema:sameAs": [
+        {
+          "@id": "http://www.wikidata.org/entity/Q11594734"
+        }
+      ],
+      "rdfs:seeAlso": [
+        {
+          "@id": "https://hourei.ndl.go.jp/#/detail?lawId=0000041899"
+        },
+        {
+          "@id": "http://id.ndl.go.jp/auth/ndlna/00636064"
+        }
+      ]
     },
     {
       "@id": "https://driedsandwich.github.io/jp-law-ages/2027-01-01/law/324AC1000000283#legislation",
@@ -8368,7 +8845,20 @@
       "eli:first_date_entry_in_force": {
         "@value": "2026-06-24",
         "@type": "xsd:date"
-      }
+      },
+      "schema:sameAs": [
+        {
+          "@id": "http://www.wikidata.org/entity/Q11637218"
+        }
+      ],
+      "rdfs:seeAlso": [
+        {
+          "@id": "https://hourei.ndl.go.jp/#/detail?lawId=0000041938"
+        },
+        {
+          "@id": "http://id.ndl.go.jp/auth/ndlna/00638098"
+        }
+      ]
     },
     {
       "@id": "https://driedsandwich.github.io/jp-law-ages/2027-01-01/law/325AC0000000073#legislation",
@@ -8386,7 +8876,20 @@
       "eli:first_date_entry_in_force": {
         "@value": "2027-01-01",
         "@type": "xsd:date"
-      }
+      },
+      "schema:sameAs": [
+        {
+          "@id": "http://www.wikidata.org/entity/Q11582329"
+        }
+      ],
+      "rdfs:seeAlso": [
+        {
+          "@id": "https://hourei.ndl.go.jp/#/detail?lawId=0000042356"
+        },
+        {
+          "@id": "http://id.ndl.go.jp/auth/ndlna/00639844"
+        }
+      ]
     },
     {
       "@id": "https://driedsandwich.github.io/jp-law-ages/2027-01-01/law/325AC0000000144#legislation",
@@ -8404,7 +8907,20 @@
       "eli:first_date_entry_in_force": {
         "@value": "2026-10-01",
         "@type": "xsd:date"
-      }
+      },
+      "schema:sameAs": [
+        {
+          "@id": "http://www.wikidata.org/entity/Q11574610"
+        }
+      ],
+      "rdfs:seeAlso": [
+        {
+          "@id": "https://hourei.ndl.go.jp/#/detail?lawId=0000042522"
+        },
+        {
+          "@id": "http://id.ndl.go.jp/auth/ndlna/00638438"
+        }
+      ]
     },
     {
       "@id": "https://driedsandwich.github.io/jp-law-ages/2027-01-01/law/325AC0000000147#legislation",
@@ -8422,7 +8938,20 @@
       "eli:first_date_entry_in_force": {
         "@value": "2025-06-01",
         "@type": "xsd:date"
-      }
+      },
+      "schema:sameAs": [
+        {
+          "@id": "http://www.wikidata.org/entity/Q3678382"
+        }
+      ],
+      "rdfs:seeAlso": [
+        {
+          "@id": "https://hourei.ndl.go.jp/#/detail?lawId=0000042516"
+        },
+        {
+          "@id": "http://id.ndl.go.jp/auth/ndlsh/00566457"
+        }
+      ]
     },
     {
       "@id": "https://driedsandwich.github.io/jp-law-ages/2027-01-01/law/325AC0000000149#legislation",
@@ -8440,7 +8969,20 @@
       "eli:first_date_entry_in_force": {
         "@value": "2025-06-01",
         "@type": "xsd:date"
-      }
+      },
+      "schema:sameAs": [
+        {
+          "@id": "http://www.wikidata.org/entity/Q11566969"
+        }
+      ],
+      "rdfs:seeAlso": [
+        {
+          "@id": "https://hourei.ndl.go.jp/#/detail?lawId=0000042512"
+        },
+        {
+          "@id": "http://id.ndl.go.jp/auth/ndlna/00930947"
+        }
+      ]
     },
     {
       "@id": "https://driedsandwich.github.io/jp-law-ages/2027-01-01/law/325AC0000000226#legislation",
@@ -8458,7 +9000,20 @@
       "eli:first_date_entry_in_force": {
         "@value": "2027-01-01",
         "@type": "xsd:date"
-      }
+      },
+      "schema:sameAs": [
+        {
+          "@id": "http://www.wikidata.org/entity/Q11424401"
+        }
+      ],
+      "rdfs:seeAlso": [
+        {
+          "@id": "https://hourei.ndl.go.jp/#/detail?lawId=0000042780"
+        },
+        {
+          "@id": "http://id.ndl.go.jp/auth/ndlna/00572985"
+        }
+      ]
     },
     {
       "@id": "https://driedsandwich.github.io/jp-law-ages/2027-01-01/law/325AC0000000303#legislation",
@@ -8476,7 +9031,20 @@
       "eli:first_date_entry_in_force": {
         "@value": "2025-06-01",
         "@type": "xsd:date"
-      }
+      },
+      "schema:sameAs": [
+        {
+          "@id": "http://www.wikidata.org/entity/Q11547346"
+        }
+      ],
+      "rdfs:seeAlso": [
+        {
+          "@id": "https://hourei.ndl.go.jp/#/detail?lawId=0000043050"
+        },
+        {
+          "@id": "http://id.ndl.go.jp/auth/ndlna/00561655"
+        }
+      ]
     },
     {
       "@id": "https://driedsandwich.github.io/jp-law-ages/2027-01-01/law/325AC1000000095#legislation",
@@ -8494,7 +9062,17 @@
       "eli:first_date_entry_in_force": {
         "@value": "2026-11-18",
         "@type": "xsd:date"
-      }
+      },
+      "schema:sameAs": [
+        {
+          "@id": "http://www.wikidata.org/entity/Q11353084"
+        }
+      ],
+      "rdfs:seeAlso": [
+        {
+          "@id": "https://hourei.ndl.go.jp/#/detail?lawId=0000042413"
+        }
+      ]
     },
     {
       "@id": "https://driedsandwich.github.io/jp-law-ages/2027-01-01/law/325AC1000000100#legislation",
@@ -8512,7 +9090,20 @@
       "eli:first_date_entry_in_force": {
         "@value": "2026-09-03",
         "@type": "xsd:date"
-      }
+      },
+      "schema:sameAs": [
+        {
+          "@id": "http://www.wikidata.org/entity/Q11392186"
+        }
+      ],
+      "rdfs:seeAlso": [
+        {
+          "@id": "https://hourei.ndl.go.jp/#/detail?lawId=0000042425"
+        },
+        {
+          "@id": "http://id.ndl.go.jp/auth/ndlna/00633732"
+        }
+      ]
     },
     {
       "@id": "https://driedsandwich.github.io/jp-law-ages/2027-01-01/law/325AC1000000208#legislation",
@@ -8530,7 +9121,17 @@
       "eli:first_date_entry_in_force": {
         "@value": "2026-12-18",
         "@type": "xsd:date"
-      }
+      },
+      "schema:sameAs": [
+        {
+          "@id": "http://www.wikidata.org/entity/Q11459465"
+        }
+      ],
+      "rdfs:seeAlso": [
+        {
+          "@id": "https://hourei.ndl.go.jp/#/detail?lawId=0000042644"
+        }
+      ]
     },
     {
       "@id": "https://driedsandwich.github.io/jp-law-ages/2027-01-01/law/326AC0000000045#legislation",
@@ -8548,7 +9149,20 @@
       "eli:first_date_entry_in_force": {
         "@value": "2026-06-25",
         "@type": "xsd:date"
-      }
+      },
+      "schema:sameAs": [
+        {
+          "@id": "http://www.wikidata.org/entity/Q11588317"
+        }
+      ],
+      "rdfs:seeAlso": [
+        {
+          "@id": "https://hourei.ndl.go.jp/#/detail?lawId=0000043387"
+        },
+        {
+          "@id": "http://id.ndl.go.jp/auth/ndlsh/00571860"
+        }
+      ]
     },
     {
       "@id": "https://driedsandwich.github.io/jp-law-ages/2027-01-01/law/326AC0000000149#legislation",
@@ -8566,7 +9180,20 @@
       "eli:first_date_entry_in_force": {
         "@value": "2026-02-14",
         "@type": "xsd:date"
-      }
+      },
+      "schema:sameAs": [
+        {
+          "@id": "http://www.wikidata.org/entity/Q11614319"
+        }
+      ],
+      "rdfs:seeAlso": [
+        {
+          "@id": "https://hourei.ndl.go.jp/#/detail?lawId=0000043555"
+        },
+        {
+          "@id": "http://id.ndl.go.jp/auth/ndlna/00639525"
+        }
+      ]
     },
     {
       "@id": "https://driedsandwich.github.io/jp-law-ages/2027-01-01/law/326AC0000000191#legislation",
@@ -8584,7 +9211,20 @@
       "eli:first_date_entry_in_force": {
         "@value": "2026-11-18",
         "@type": "xsd:date"
-      }
+      },
+      "schema:sameAs": [
+        {
+          "@id": "http://www.wikidata.org/entity/Q11420739"
+        }
+      ],
+      "rdfs:seeAlso": [
+        {
+          "@id": "https://hourei.ndl.go.jp/#/detail?lawId=0000043702"
+        },
+        {
+          "@id": "http://id.ndl.go.jp/auth/ndlna/00634500"
+        }
+      ]
     },
     {
       "@id": "https://driedsandwich.github.io/jp-law-ages/2027-01-01/law/326AC0000000267#legislation",
@@ -8602,7 +9242,17 @@
       "eli:first_date_entry_in_force": {
         "@value": "2026-11-02",
         "@type": "xsd:date"
-      }
+      },
+      "schema:sameAs": [
+        {
+          "@id": "http://www.wikidata.org/entity/Q11504490"
+        }
+      ],
+      "rdfs:seeAlso": [
+        {
+          "@id": "https://hourei.ndl.go.jp/#/detail?lawId=0000044032"
+        }
+      ]
     },
     {
       "@id": "https://driedsandwich.github.io/jp-law-ages/2027-01-01/law/326AC1000000242#legislation",
@@ -8620,7 +9270,20 @@
       "eli:first_date_entry_in_force": {
         "@value": "2025-06-01",
         "@type": "xsd:date"
-      }
+      },
+      "schema:sameAs": [
+        {
+          "@id": "http://www.wikidata.org/entity/Q11214453"
+        }
+      ],
+      "rdfs:seeAlso": [
+        {
+          "@id": "https://hourei.ndl.go.jp/#/detail?lawId=0000043791"
+        },
+        {
+          "@id": "http://id.ndl.go.jp/auth/ndlna/00629333"
+        }
+      ]
     },
     {
       "@id": "https://driedsandwich.github.io/jp-law-ages/2027-01-01/law/326CO0000000319#legislation",
@@ -8638,7 +9301,17 @@
       "eli:first_date_entry_in_force": {
         "@value": "2026-12-18",
         "@type": "xsd:date"
-      }
+      },
+      "schema:sameAs": [
+        {
+          "@id": "http://www.wikidata.org/entity/Q11395544"
+        }
+      ],
+      "rdfs:seeAlso": [
+        {
+          "@id": "https://hourei.ndl.go.jp/#/detail?lawId=0000043964"
+        }
+      ]
     },
     {
       "@id": "https://driedsandwich.github.io/jp-law-ages/2027-01-01/law/327AC0000000093#legislation",
@@ -8656,7 +9329,17 @@
       "eli:first_date_entry_in_force": {
         "@value": "2026-04-01",
         "@type": "xsd:date"
-      }
+      },
+      "schema:sameAs": [
+        {
+          "@id": "http://www.wikidata.org/entity/Q11423928"
+        }
+      ],
+      "rdfs:seeAlso": [
+        {
+          "@id": "https://hourei.ndl.go.jp/#/detail?lawId=0000044629"
+        }
+      ]
     },
     {
       "@id": "https://driedsandwich.github.io/jp-law-ages/2027-01-01/law/327AC0000000127#legislation",
@@ -8674,7 +9357,20 @@
       "eli:first_date_entry_in_force": {
         "@value": "2025-06-01",
         "@type": "xsd:date"
-      }
+      },
+      "schema:sameAs": [
+        {
+          "@id": "http://www.wikidata.org/entity/Q1342907"
+        }
+      ],
+      "rdfs:seeAlso": [
+        {
+          "@id": "https://hourei.ndl.go.jp/#/detail?lawId=0000044704"
+        },
+        {
+          "@id": "http://id.ndl.go.jp/auth/ndlna/00987323"
+        }
+      ]
     },
     {
       "@id": "https://driedsandwich.github.io/jp-law-ages/2027-01-01/law/327AC0000000231#legislation",
@@ -8692,7 +9388,20 @@
       "eli:first_date_entry_in_force": {
         "@value": "2025-12-01",
         "@type": "xsd:date"
-      }
+      },
+      "schema:sameAs": [
+        {
+          "@id": "http://www.wikidata.org/entity/Q11613896"
+        }
+      ],
+      "rdfs:seeAlso": [
+        {
+          "@id": "https://hourei.ndl.go.jp/#/detail?lawId=0000044973"
+        },
+        {
+          "@id": "http://id.ndl.go.jp/auth/ndlsh/00566341"
+        }
+      ]
     },
     {
       "@id": "https://driedsandwich.github.io/jp-law-ages/2027-01-01/law/327AC0000000266#legislation",
@@ -8746,7 +9455,17 @@
       "eli:first_date_entry_in_force": {
         "@value": "2026-10-01",
         "@type": "xsd:date"
-      }
+      },
+      "schema:sameAs": [
+        {
+          "@id": "http://www.wikidata.org/entity/Q11594735"
+        }
+      ],
+      "rdfs:seeAlso": [
+        {
+          "@id": "https://hourei.ndl.go.jp/#/detail?lawId=0000046202"
+        }
+      ]
     },
     {
       "@id": "https://driedsandwich.github.io/jp-law-ages/2027-01-01/law/328AC0000000265#legislation",
@@ -8782,7 +9501,20 @@
       "eli:first_date_entry_in_force": {
         "@value": "2026-12-01",
         "@type": "xsd:date"
-      }
+      },
+      "schema:sameAs": [
+        {
+          "@id": "http://www.wikidata.org/entity/Q11409307"
+        }
+      ],
+      "rdfs:seeAlso": [
+        {
+          "@id": "https://hourei.ndl.go.jp/#/detail?lawId=0000046989"
+        },
+        {
+          "@id": "http://id.ndl.go.jp/auth/ndlna/00633744"
+        }
+      ]
     },
     {
       "@id": "https://driedsandwich.github.io/jp-law-ages/2027-01-01/law/329AC0000000149#legislation",
@@ -8818,7 +9550,17 @@
       "eli:first_date_entry_in_force": {
         "@value": "2026-05-21",
         "@type": "xsd:date"
-      }
+      },
+      "schema:sameAs": [
+        {
+          "@id": "http://www.wikidata.org/entity/Q11507571"
+        }
+      ],
+      "rdfs:seeAlso": [
+        {
+          "@id": "https://hourei.ndl.go.jp/#/detail?lawId=0000047055"
+        }
+      ]
     },
     {
       "@id": "https://driedsandwich.github.io/jp-law-ages/2027-01-01/law/329AC0000000165#legislation",
@@ -8836,7 +9578,20 @@
       "eli:first_date_entry_in_force": {
         "@value": "2027-01-01",
         "@type": "xsd:date"
-      }
+      },
+      "schema:sameAs": [
+        {
+          "@id": "http://www.wikidata.org/entity/Q11163270"
+        }
+      ],
+      "rdfs:seeAlso": [
+        {
+          "@id": "https://hourei.ndl.go.jp/#/detail?lawId=0000047092"
+        },
+        {
+          "@id": "http://id.ndl.go.jp/auth/ndlna/00636217"
+        }
+      ]
     },
     {
       "@id": "https://driedsandwich.github.io/jp-law-ages/2027-01-01/law/329AC0000000188#legislation",
@@ -8890,7 +9645,20 @@
       "eli:first_date_entry_in_force": {
         "@value": "2027-01-01",
         "@type": "xsd:date"
-      }
+      },
+      "schema:sameAs": [
+        {
+          "@id": "http://www.wikidata.org/entity/Q11596027"
+        }
+      ],
+      "rdfs:seeAlso": [
+        {
+          "@id": "https://hourei.ndl.go.jp/#/detail?lawId=0000049319"
+        },
+        {
+          "@id": "http://id.ndl.go.jp/auth/ndlna/00639778"
+        }
+      ]
     },
     {
       "@id": "https://driedsandwich.github.io/jp-law-ages/2027-01-01/law/332AC0000000109#legislation",
@@ -8908,7 +9676,12 @@
       "eli:first_date_entry_in_force": {
         "@value": "2020-04-01",
         "@type": "xsd:date"
-      }
+      },
+      "rdfs:seeAlso": [
+        {
+          "@id": "http://id.ndl.go.jp/auth/ndlna/033970578"
+        }
+      ]
     },
     {
       "@id": "https://driedsandwich.github.io/jp-law-ages/2027-01-01/law/332AC0000000167#legislation",
@@ -8926,7 +9699,17 @@
       "eli:first_date_entry_in_force": {
         "@value": "2025-06-01",
         "@type": "xsd:date"
-      }
+      },
+      "schema:sameAs": [
+        {
+          "@id": "http://www.wikidata.org/entity/Q11498914"
+        }
+      ],
+      "rdfs:seeAlso": [
+        {
+          "@id": "https://hourei.ndl.go.jp/#/detail?lawId=0000049591"
+        }
+      ]
     },
     {
       "@id": "https://driedsandwich.github.io/jp-law-ages/2027-01-01/law/333AC0000000006#legislation",
@@ -8944,7 +9727,17 @@
       "eli:first_date_entry_in_force": {
         "@value": "2025-09-01",
         "@type": "xsd:date"
-      }
+      },
+      "schema:sameAs": [
+        {
+          "@id": "http://www.wikidata.org/entity/Q11650171"
+        }
+      ],
+      "rdfs:seeAlso": [
+        {
+          "@id": "https://hourei.ndl.go.jp/#/detail?lawId=0000050122"
+        }
+      ]
     },
     {
       "@id": "https://driedsandwich.github.io/jp-law-ages/2027-01-01/law/333AC0000000126#legislation",
@@ -8980,7 +9773,20 @@
       "eli:first_date_entry_in_force": {
         "@value": "2026-12-18",
         "@type": "xsd:date"
-      }
+      },
+      "schema:sameAs": [
+        {
+          "@id": "http://www.wikidata.org/entity/Q11420732"
+        }
+      ],
+      "rdfs:seeAlso": [
+        {
+          "@id": "https://hourei.ndl.go.jp/#/detail?lawId=0000050350"
+        },
+        {
+          "@id": "http://id.ndl.go.jp/auth/ndlna/00634499"
+        }
+      ]
     },
     {
       "@id": "https://driedsandwich.github.io/jp-law-ages/2027-01-01/law/333AC0000000129#legislation",
@@ -9016,7 +9822,20 @@
       "eli:first_date_entry_in_force": {
         "@value": "2026-10-01",
         "@type": "xsd:date"
-      }
+      },
+      "schema:sameAs": [
+        {
+          "@id": "http://www.wikidata.org/entity/Q6973006"
+        }
+      ],
+      "rdfs:seeAlso": [
+        {
+          "@id": "https://hourei.ndl.go.jp/#/detail?lawId=0000050795"
+        },
+        {
+          "@id": "http://id.ndl.go.jp/auth/ndlna/00634616"
+        }
+      ]
     },
     {
       "@id": "https://driedsandwich.github.io/jp-law-ages/2027-01-01/law/334AC0000000141#legislation",
@@ -9034,7 +9853,20 @@
       "eli:first_date_entry_in_force": {
         "@value": "2026-10-01",
         "@type": "xsd:date"
-      }
+      },
+      "schema:sameAs": [
+        {
+          "@id": "http://www.wikidata.org/entity/Q11421119"
+        }
+      ],
+      "rdfs:seeAlso": [
+        {
+          "@id": "https://hourei.ndl.go.jp/#/detail?lawId=0000051267"
+        },
+        {
+          "@id": "http://id.ndl.go.jp/auth/ndlna/00634625"
+        }
+      ]
     },
     {
       "@id": "https://driedsandwich.github.io/jp-law-ages/2027-01-01/law/334AC0000000160#legislation",
@@ -9052,7 +9884,20 @@
       "eli:first_date_entry_in_force": {
         "@value": "2026-12-18",
         "@type": "xsd:date"
-      }
+      },
+      "schema:sameAs": [
+        {
+          "@id": "http://www.wikidata.org/entity/Q11363916"
+        }
+      ],
+      "rdfs:seeAlso": [
+        {
+          "@id": "https://hourei.ndl.go.jp/#/detail?lawId=0000051333"
+        },
+        {
+          "@id": "http://id.ndl.go.jp/auth/ndlna/00641256"
+        }
+      ]
     },
     {
       "@id": "https://driedsandwich.github.io/jp-law-ages/2027-01-01/law/335AC0000000037#legislation",
@@ -9070,7 +9915,20 @@
       "eli:first_date_entry_in_force": {
         "@value": "2026-06-24",
         "@type": "xsd:date"
-      }
+      },
+      "schema:sameAs": [
+        {
+          "@id": "http://www.wikidata.org/entity/Q11584629"
+        }
+      ],
+      "rdfs:seeAlso": [
+        {
+          "@id": "https://hourei.ndl.go.jp/#/detail?lawId=0000051955"
+        },
+        {
+          "@id": "http://id.ndl.go.jp/auth/ndlna/00638477"
+        }
+      ]
     },
     {
       "@id": "https://driedsandwich.github.io/jp-law-ages/2027-01-01/law/335AC0000000105#legislation",
@@ -9088,7 +9946,20 @@
       "eli:first_date_entry_in_force": {
         "@value": "2026-12-18",
         "@type": "xsd:date"
-      }
+      },
+      "schema:sameAs": [
+        {
+          "@id": "http://www.wikidata.org/entity/Q11641816"
+        }
+      ],
+      "rdfs:seeAlso": [
+        {
+          "@id": "https://hourei.ndl.go.jp/#/detail?lawId=0000052161"
+        },
+        {
+          "@id": "http://id.ndl.go.jp/auth/ndlsh/00561702"
+        }
+      ]
     },
     {
       "@id": "https://driedsandwich.github.io/jp-law-ages/2027-01-01/law/335AC0000000145#legislation",
@@ -9106,7 +9977,17 @@
       "eli:first_date_entry_in_force": {
         "@value": "2026-05-21",
         "@type": "xsd:date"
-      }
+      },
+      "schema:sameAs": [
+        {
+          "@id": "http://www.wikidata.org/entity/Q7180723"
+        }
+      ],
+      "rdfs:seeAlso": [
+        {
+          "@id": "https://hourei.ndl.go.jp/#/detail?lawId=0000052269"
+        }
+      ]
     },
     {
       "@id": "https://driedsandwich.github.io/jp-law-ages/2027-01-01/law/336AC0000000238#legislation",
@@ -9124,7 +10005,20 @@
       "eli:first_date_entry_in_force": {
         "@value": "2025-06-01",
         "@type": "xsd:date"
-      }
+      },
+      "schema:sameAs": [
+        {
+          "@id": "http://www.wikidata.org/entity/Q11388793"
+        }
+      ],
+      "rdfs:seeAlso": [
+        {
+          "@id": "https://hourei.ndl.go.jp/#/detail?lawId=0000053349"
+        },
+        {
+          "@id": "http://id.ndl.go.jp/auth/ndlna/00636117"
+        }
+      ]
     },
     {
       "@id": "https://driedsandwich.github.io/jp-law-ages/2027-01-01/law/337AC0000000152#legislation",
@@ -9142,7 +10036,20 @@
       "eli:first_date_entry_in_force": {
         "@value": "2026-11-20",
         "@type": "xsd:date"
-      }
+      },
+      "schema:sameAs": [
+        {
+          "@id": "http://www.wikidata.org/entity/Q11424356"
+        }
+      ],
+      "rdfs:seeAlso": [
+        {
+          "@id": "https://hourei.ndl.go.jp/#/detail?lawId=0000054168"
+        },
+        {
+          "@id": "http://id.ndl.go.jp/auth/ndlna/00641033"
+        }
+      ]
     },
     {
       "@id": "https://driedsandwich.github.io/jp-law-ages/2027-01-01/law/337AC0000000153#legislation",
@@ -9178,7 +10085,20 @@
       "eli:first_date_entry_in_force": {
         "@value": "2026-12-18",
         "@type": "xsd:date"
-      }
+      },
+      "schema:sameAs": [
+        {
+          "@id": "http://www.wikidata.org/entity/Q11610633"
+        }
+      ],
+      "rdfs:seeAlso": [
+        {
+          "@id": "https://hourei.ndl.go.jp/#/detail?lawId=0000054981"
+        },
+        {
+          "@id": "http://id.ndl.go.jp/auth/ndlna/00648035"
+        }
+      ]
     },
     {
       "@id": "https://driedsandwich.github.io/jp-law-ages/2027-01-01/law/339AC0000000129#legislation",
@@ -9196,7 +10116,17 @@
       "eli:first_date_entry_in_force": {
         "@value": "2026-04-01",
         "@type": "xsd:date"
-      }
+      },
+      "schema:sameAs": [
+        {
+          "@id": "http://www.wikidata.org/entity/Q11547220"
+        }
+      ],
+      "rdfs:seeAlso": [
+        {
+          "@id": "https://hourei.ndl.go.jp/#/detail?lawId=0000055842"
+        }
+      ]
     },
     {
       "@id": "https://driedsandwich.github.io/jp-law-ages/2027-01-01/law/339AC0000000134#legislation",
@@ -9214,7 +10144,17 @@
       "eli:first_date_entry_in_force": {
         "@value": "2025-06-01",
         "@type": "xsd:date"
-      }
+      },
+      "schema:sameAs": [
+        {
+          "@id": "http://www.wikidata.org/entity/Q11570741"
+        }
+      ],
+      "rdfs:seeAlso": [
+        {
+          "@id": "https://hourei.ndl.go.jp/#/detail?lawId=0000055859"
+        }
+      ]
     },
     {
       "@id": "https://driedsandwich.github.io/jp-law-ages/2027-01-01/law/340AC0000000033#legislation",
@@ -9232,7 +10172,20 @@
       "eli:first_date_entry_in_force": {
         "@value": "2027-01-01",
         "@type": "xsd:date"
-      }
+      },
+      "schema:sameAs": [
+        {
+          "@id": "http://www.wikidata.org/entity/Q11496755"
+        }
+      ],
+      "rdfs:seeAlso": [
+        {
+          "@id": "https://hourei.ndl.go.jp/#/detail?lawId=0000056417"
+        },
+        {
+          "@id": "http://id.ndl.go.jp/auth/ndlsh/00572314"
+        }
+      ]
     },
     {
       "@id": "https://driedsandwich.github.io/jp-law-ages/2027-01-01/law/340AC0000000101#legislation",
@@ -9268,7 +10221,20 @@
       "eli:first_date_entry_in_force": {
         "@value": "2021-06-17",
         "@type": "xsd:date"
-      }
+      },
+      "schema:sameAs": [
+        {
+          "@id": "http://www.wikidata.org/entity/Q11463665"
+        }
+      ],
+      "rdfs:seeAlso": [
+        {
+          "@id": "https://hourei.ndl.go.jp/#/detail?lawId=0000056644"
+        },
+        {
+          "@id": "http://id.ndl.go.jp/auth/ndlna/00636925"
+        }
+      ]
     },
     {
       "@id": "https://driedsandwich.github.io/jp-law-ages/2027-01-01/law/340AC0000000141#legislation",
@@ -9286,7 +10252,20 @@
       "eli:first_date_entry_in_force": {
         "@value": "2026-10-01",
         "@type": "xsd:date"
-      }
+      },
+      "schema:sameAs": [
+        {
+          "@id": "http://www.wikidata.org/entity/Q11547219"
+        }
+      ],
+      "rdfs:seeAlso": [
+        {
+          "@id": "https://hourei.ndl.go.jp/#/detail?lawId=0000056847"
+        },
+        {
+          "@id": "http://id.ndl.go.jp/auth/ndlna/00987453"
+        }
+      ]
     },
     {
       "@id": "https://driedsandwich.github.io/jp-law-ages/2027-01-01/law/342AC0000000104#legislation",
@@ -9358,7 +10337,20 @@
       "eli:first_date_entry_in_force": {
         "@value": "2026-11-20",
         "@type": "xsd:date"
-      }
+      },
+      "schema:sameAs": [
+        {
+          "@id": "http://www.wikidata.org/entity/Q11424355"
+        }
+      ],
+      "rdfs:seeAlso": [
+        {
+          "@id": "https://hourei.ndl.go.jp/#/detail?lawId=0000058508"
+        },
+        {
+          "@id": "http://id.ndl.go.jp/auth/ndlna/00641034"
+        }
+      ]
     },
     {
       "@id": "https://driedsandwich.github.io/jp-law-ages/2027-01-01/law/344AC0000000094#legislation",
@@ -9394,7 +10386,17 @@
       "eli:first_date_entry_in_force": {
         "@value": "2022-10-01",
         "@type": "xsd:date"
-      }
+      },
+      "schema:sameAs": [
+        {
+          "@id": "http://www.wikidata.org/entity/Q11669887"
+        }
+      ],
+      "rdfs:seeAlso": [
+        {
+          "@id": "https://hourei.ndl.go.jp/#/detail?lawId=0000061607"
+        }
+      ]
     },
     {
       "@id": "https://driedsandwich.github.io/jp-law-ages/2027-01-01/law/346AC0000000073#legislation",
@@ -9412,7 +10414,20 @@
       "eli:first_date_entry_in_force": {
         "@value": "2025-06-01",
         "@type": "xsd:date"
-      }
+      },
+      "schema:sameAs": [
+        {
+          "@id": "http://www.wikidata.org/entity/Q11388792"
+        }
+      ],
+      "rdfs:seeAlso": [
+        {
+          "@id": "https://hourei.ndl.go.jp/#/detail?lawId=0000061613"
+        },
+        {
+          "@id": "http://id.ndl.go.jp/auth/ndlna/00574697"
+        }
+      ]
     },
     {
       "@id": "https://driedsandwich.github.io/jp-law-ages/2027-01-01/law/346AC0000000092#legislation",
@@ -9430,7 +10445,20 @@
       "eli:first_date_entry_in_force": {
         "@value": "2022-04-01",
         "@type": "xsd:date"
-      }
+      },
+      "schema:sameAs": [
+        {
+          "@id": "http://www.wikidata.org/entity/Q11400576"
+        }
+      ],
+      "rdfs:seeAlso": [
+        {
+          "@id": "https://hourei.ndl.go.jp/#/detail?lawId=0000061643"
+        },
+        {
+          "@id": "http://id.ndl.go.jp/auth/ndlna/00632718"
+        }
+      ]
     },
     {
       "@id": "https://driedsandwich.github.io/jp-law-ages/2027-01-01/law/347AC0000000117#legislation",
@@ -9448,7 +10476,20 @@
       "eli:first_date_entry_in_force": {
         "@value": "2026-12-18",
         "@type": "xsd:date"
-      }
+      },
+      "schema:sameAs": [
+        {
+          "@id": "http://www.wikidata.org/entity/Q11632287"
+        }
+      ],
+      "rdfs:seeAlso": [
+        {
+          "@id": "https://hourei.ndl.go.jp/#/detail?lawId=0000062723"
+        },
+        {
+          "@id": "http://id.ndl.go.jp/auth/ndlna/00633369"
+        }
+      ]
     },
     {
       "@id": "https://driedsandwich.github.io/jp-law-ages/2027-01-01/law/348AC0000000111#legislation",
@@ -9466,7 +10507,17 @@
       "eli:first_date_entry_in_force": {
         "@value": "2025-06-01",
         "@type": "xsd:date"
-      }
+      },
+      "schema:sameAs": [
+        {
+          "@id": "http://www.wikidata.org/entity/Q11392003"
+        }
+      ],
+      "rdfs:seeAlso": [
+        {
+          "@id": "https://hourei.ndl.go.jp/#/detail?lawId=0000063824"
+        }
+      ]
     },
     {
       "@id": "https://driedsandwich.github.io/jp-law-ages/2027-01-01/law/349AC0000000116#legislation",
@@ -9484,7 +10535,20 @@
       "eli:first_date_entry_in_force": {
         "@value": "2026-05-13",
         "@type": "xsd:date"
-      }
+      },
+      "schema:sameAs": [
+        {
+          "@id": "http://www.wikidata.org/entity/Q11659351"
+        }
+      ],
+      "rdfs:seeAlso": [
+        {
+          "@id": "https://hourei.ndl.go.jp/#/detail?lawId=0000064796"
+        },
+        {
+          "@id": "http://id.ndl.go.jp/auth/ndlna/00633592"
+        }
+      ]
     },
     {
       "@id": "https://driedsandwich.github.io/jp-law-ages/2027-01-01/law/350AC0000000057#legislation",
@@ -9502,7 +10566,17 @@
       "eli:first_date_entry_in_force": {
         "@value": "2025-06-01",
         "@type": "xsd:date"
-      }
+      },
+      "schema:sameAs": [
+        {
+          "@id": "http://www.wikidata.org/entity/Q11612672"
+        }
+      ],
+      "rdfs:seeAlso": [
+        {
+          "@id": "https://hourei.ndl.go.jp/#/detail?lawId=0000065228"
+        }
+      ]
     },
     {
       "@id": "https://driedsandwich.github.io/jp-law-ages/2027-01-01/law/355AC0000000069#legislation",
@@ -9520,7 +10594,17 @@
       "eli:first_date_entry_in_force": {
         "@value": "2026-05-21",
         "@type": "xsd:date"
-      }
+      },
+      "schema:sameAs": [
+        {
+          "@id": "http://www.wikidata.org/entity/Q11422439"
+        }
+      ],
+      "rdfs:seeAlso": [
+        {
+          "@id": "https://hourei.ndl.go.jp/#/detail?lawId=0000068768"
+        }
+      ]
     },
     {
       "@id": "https://driedsandwich.github.io/jp-law-ages/2027-01-01/law/357AC0000000080#legislation",
@@ -9538,7 +10622,17 @@
       "eli:first_date_entry_in_force": {
         "@value": "2026-10-01",
         "@type": "xsd:date"
-      }
+      },
+      "schema:sameAs": [
+        {
+          "@id": "http://www.wikidata.org/entity/Q17228457"
+        }
+      ],
+      "rdfs:seeAlso": [
+        {
+          "@id": "https://hourei.ndl.go.jp/#/detail?lawId=0000070478"
+        }
+      ]
     },
     {
       "@id": "https://driedsandwich.github.io/jp-law-ages/2027-01-01/law/359AC0000000068#legislation",
@@ -9556,7 +10650,17 @@
       "eli:first_date_entry_in_force": {
         "@value": "2025-06-01",
         "@type": "xsd:date"
-      }
+      },
+      "schema:sameAs": [
+        {
+          "@id": "http://www.wikidata.org/entity/Q11271255"
+        }
+      ],
+      "rdfs:seeAlso": [
+        {
+          "@id": "https://hourei.ndl.go.jp/#/detail?lawId=0000071811"
+        }
+      ]
     },
     {
       "@id": "https://driedsandwich.github.io/jp-law-ages/2027-01-01/law/361AC0000000076#legislation",
@@ -9592,7 +10696,17 @@
       "eli:first_date_entry_in_force": {
         "@value": "2025-06-01",
         "@type": "xsd:date"
-      }
+      },
+      "schema:sameAs": [
+        {
+          "@id": "http://www.wikidata.org/entity/Q111468308"
+        }
+      ],
+      "rdfs:seeAlso": [
+        {
+          "@id": "https://hourei.ndl.go.jp/#/detail?lawId=0000073843"
+        }
+      ]
     },
     {
       "@id": "https://driedsandwich.github.io/jp-law-ages/2027-01-01/law/401AC0000000083#legislation",
@@ -9610,7 +10724,17 @@
       "eli:first_date_entry_in_force": {
         "@value": "2026-12-18",
         "@type": "xsd:date"
-      }
+      },
+      "schema:sameAs": [
+        {
+          "@id": "http://www.wikidata.org/entity/Q11634686"
+        }
+      ],
+      "rdfs:seeAlso": [
+        {
+          "@id": "https://hourei.ndl.go.jp/#/detail?lawId=0000076026"
+        }
+      ]
     },
     {
       "@id": "https://driedsandwich.github.io/jp-law-ages/2027-01-01/law/402AC1000000049#legislation",
@@ -9628,7 +10752,17 @@
       "eli:first_date_entry_in_force": {
         "@value": "2026-11-18",
         "@type": "xsd:date"
-      }
+      },
+      "schema:sameAs": [
+        {
+          "@id": "http://www.wikidata.org/entity/Q11420451"
+        }
+      ],
+      "rdfs:seeAlso": [
+        {
+          "@id": "https://hourei.ndl.go.jp/#/detail?lawId=0000076483"
+        }
+      ]
     },
     {
       "@id": "https://driedsandwich.github.io/jp-law-ages/2027-01-01/law/403AC0000000071#legislation",
@@ -9646,7 +10780,17 @@
       "eli:first_date_entry_in_force": {
         "@value": "2026-06-14",
         "@type": "xsd:date"
-      }
+      },
+      "schema:sameAs": [
+        {
+          "@id": "http://www.wikidata.org/entity/Q11507567"
+        }
+      ],
+      "rdfs:seeAlso": [
+        {
+          "@id": "https://hourei.ndl.go.jp/#/detail?lawId=0000077285"
+        }
+      ]
     },
     {
       "@id": "https://driedsandwich.github.io/jp-law-ages/2027-01-01/law/403AC0000000076#legislation",
@@ -9664,7 +10808,17 @@
       "eli:first_date_entry_in_force": {
         "@value": "2026-10-01",
         "@type": "xsd:date"
-      }
+      },
+      "schema:sameAs": [
+        {
+          "@id": "http://www.wikidata.org/entity/Q11611636"
+        }
+      ],
+      "rdfs:seeAlso": [
+        {
+          "@id": "https://hourei.ndl.go.jp/#/detail?lawId=0000077287"
+        }
+      ]
     },
     {
       "@id": "https://driedsandwich.github.io/jp-law-ages/2027-01-01/law/403AC0000000077#legislation",
@@ -9682,7 +10836,17 @@
       "eli:first_date_entry_in_force": {
         "@value": "2026-12-18",
         "@type": "xsd:date"
-      }
+      },
+      "schema:sameAs": [
+        {
+          "@id": "http://www.wikidata.org/entity/Q11515000"
+        }
+      ],
+      "rdfs:seeAlso": [
+        {
+          "@id": "https://hourei.ndl.go.jp/#/detail?lawId=0000077297"
+        }
+      ]
     },
     {
       "@id": "https://driedsandwich.github.io/jp-law-ages/2027-01-01/law/403AC0000000109#legislation",
@@ -9772,7 +10936,20 @@
       "eli:first_date_entry_in_force": {
         "@value": "2026-10-01",
         "@type": "xsd:date"
-      }
+      },
+      "schema:sameAs": [
+        {
+          "@id": "http://www.wikidata.org/entity/Q11409552"
+        }
+      ],
+      "rdfs:seeAlso": [
+        {
+          "@id": "https://hourei.ndl.go.jp/#/detail?lawId=0000080639"
+        },
+        {
+          "@id": "http://id.ndl.go.jp/auth/ndlna/00633467"
+        }
+      ]
     },
     {
       "@id": "https://driedsandwich.github.io/jp-law-ages/2027-01-01/law/406AC1000000030#legislation",
@@ -9808,7 +10985,20 @@
       "eli:first_date_entry_in_force": {
         "@value": "2026-06-24",
         "@type": "xsd:date"
-      }
+      },
+      "schema:sameAs": [
+        {
+          "@id": "http://www.wikidata.org/entity/Q98650633"
+        }
+      ],
+      "rdfs:seeAlso": [
+        {
+          "@id": "https://hourei.ndl.go.jp/#/detail?lawId=0000082297"
+        },
+        {
+          "@id": "http://id.ndl.go.jp/auth/ndlsh/00567693"
+        }
+      ]
     },
     {
       "@id": "https://driedsandwich.github.io/jp-law-ages/2027-01-01/law/409AC0000000109#legislation",
@@ -9831,9 +11021,19 @@
         "@value": "この法律は平成 10 年から、附則の一部を除いて施行が停止されています。",
         "@language": "ja"
       },
-      "rdfs:seeAlso": {
-        "@id": "https://laws.e-gov.go.jp/law/410AC0000000150"
-      }
+      "schema:sameAs": [
+        {
+          "@id": "http://www.wikidata.org/entity/Q11634613"
+        }
+      ],
+      "rdfs:seeAlso": [
+        {
+          "@id": "https://hourei.ndl.go.jp/#/detail?lawId=0000083637"
+        },
+        {
+          "@id": "https://laws.e-gov.go.jp/law/410AC0000000150"
+        }
+      ]
     },
     {
       "@id": "https://driedsandwich.github.io/jp-law-ages/2027-01-01/law/409AC0000000123#legislation",
@@ -9851,7 +11051,20 @@
       "eli:first_date_entry_in_force": {
         "@value": "2026-12-18",
         "@type": "xsd:date"
-      }
+      },
+      "schema:sameAs": [
+        {
+          "@id": "http://www.wikidata.org/entity/Q11377477"
+        }
+      ],
+      "rdfs:seeAlso": [
+        {
+          "@id": "https://hourei.ndl.go.jp/#/detail?lawId=0000083684"
+        },
+        {
+          "@id": "http://id.ndl.go.jp/auth/ndlna/00863501"
+        }
+      ]
     },
     {
       "@id": "https://driedsandwich.github.io/jp-law-ages/2027-01-01/law/409AC0000000124#legislation",
@@ -9887,7 +11100,20 @@
       "eli:first_date_entry_in_force": {
         "@value": "2026-12-18",
         "@type": "xsd:date"
-      }
+      },
+      "schema:sameAs": [
+        {
+          "@id": "http://www.wikidata.org/entity/Q11143511"
+        }
+      ],
+      "rdfs:seeAlso": [
+        {
+          "@id": "https://hourei.ndl.go.jp/#/detail?lawId=0000084666"
+        },
+        {
+          "@id": "http://id.ndl.go.jp/auth/ndlna/00979392"
+        }
+      ]
     },
     {
       "@id": "https://driedsandwich.github.io/jp-law-ages/2027-01-01/law/410AC1000000063#legislation",
@@ -9905,7 +11131,17 @@
       "eli:first_date_entry_in_force": {
         "@value": "2025-06-01",
         "@type": "xsd:date"
-      }
+      },
+      "schema:sameAs": [
+        {
+          "@id": "http://www.wikidata.org/entity/Q11313188"
+        }
+      ],
+      "rdfs:seeAlso": [
+        {
+          "@id": "https://hourei.ndl.go.jp/#/detail?lawId=0000084179"
+        }
+      ]
     },
     {
       "@id": "https://driedsandwich.github.io/jp-law-ages/2027-01-01/law/411AC0000000100#legislation",
@@ -9923,7 +11159,17 @@
       "eli:first_date_entry_in_force": {
         "@value": "2025-06-26",
         "@type": "xsd:date"
-      }
+      },
+      "schema:sameAs": [
+        {
+          "@id": "http://www.wikidata.org/entity/Q11420655"
+        }
+      ],
+      "rdfs:seeAlso": [
+        {
+          "@id": "https://hourei.ndl.go.jp/#/detail?lawId=0000085736"
+        }
+      ]
     },
     {
       "@id": "https://driedsandwich.github.io/jp-law-ages/2027-01-01/law/411AC0000000167#legislation",
@@ -9959,7 +11205,20 @@
       "eli:first_date_entry_in_force": {
         "@value": "2026-05-21",
         "@type": "xsd:date"
-      }
+      },
+      "schema:sameAs": [
+        {
+          "@id": "http://www.wikidata.org/entity/Q11547874"
+        }
+      ],
+      "rdfs:seeAlso": [
+        {
+          "@id": "https://hourei.ndl.go.jp/#/detail?lawId=0000086310"
+        },
+        {
+          "@id": "http://id.ndl.go.jp/auth/ndlna/00797333"
+        }
+      ]
     },
     {
       "@id": "https://driedsandwich.github.io/jp-law-ages/2027-01-01/law/411AC0100000052#legislation",
@@ -9977,7 +11236,17 @@
       "eli:first_date_entry_in_force": {
         "@value": "2025-06-01",
         "@type": "xsd:date"
-      }
+      },
+      "schema:sameAs": [
+        {
+          "@id": "http://www.wikidata.org/entity/Q4251291"
+        }
+      ],
+      "rdfs:seeAlso": [
+        {
+          "@id": "https://hourei.ndl.go.jp/#/detail?lawId=0000085553"
+        }
+      ]
     },
     {
       "@id": "https://driedsandwich.github.io/jp-law-ages/2027-01-01/law/412AC1000000082#legislation",
@@ -9995,7 +11264,17 @@
       "eli:first_date_entry_in_force": {
         "@value": "2026-10-01",
         "@type": "xsd:date"
-      }
+      },
+      "schema:sameAs": [
+        {
+          "@id": "http://www.wikidata.org/entity/Q11388811"
+        }
+      ],
+      "rdfs:seeAlso": [
+        {
+          "@id": "https://hourei.ndl.go.jp/#/detail?lawId=0000087025"
+        }
+      ]
     },
     {
       "@id": "https://driedsandwich.github.io/jp-law-ages/2027-01-01/law/413AC0000000026#legislation",
@@ -10013,7 +11292,17 @@
       "eli:first_date_entry_in_force": {
         "@value": "2025-10-01",
         "@type": "xsd:date"
-      }
+      },
+      "schema:sameAs": [
+        {
+          "@id": "http://www.wikidata.org/entity/Q11673328"
+        }
+      ],
+      "rdfs:seeAlso": [
+        {
+          "@id": "https://hourei.ndl.go.jp/#/detail?lawId=0000090029"
+        }
+      ]
     },
     {
       "@id": "https://driedsandwich.github.io/jp-law-ages/2027-01-01/law/413AC0000000050#legislation",
@@ -10031,7 +11320,17 @@
       "eli:first_date_entry_in_force": {
         "@value": "2026-12-01",
         "@type": "xsd:date"
-      }
+      },
+      "schema:sameAs": [
+        {
+          "@id": "http://www.wikidata.org/entity/Q111384484"
+        }
+      ],
+      "rdfs:seeAlso": [
+        {
+          "@id": "https://hourei.ndl.go.jp/#/detail?lawId=0000090338"
+        }
+      ]
     },
     {
       "@id": "https://driedsandwich.github.io/jp-law-ages/2027-01-01/law/413AC0000000088#legislation",
@@ -10049,7 +11348,20 @@
       "eli:first_date_entry_in_force": {
         "@value": "2026-12-01",
         "@type": "xsd:date"
-      }
+      },
+      "schema:sameAs": [
+        {
+          "@id": "http://www.wikidata.org/entity/Q11587803"
+        }
+      ],
+      "rdfs:seeAlso": [
+        {
+          "@id": "https://hourei.ndl.go.jp/#/detail?lawId=0000090431"
+        },
+        {
+          "@id": "http://id.ndl.go.jp/auth/ndlna/00864424"
+        }
+      ]
     },
     {
       "@id": "https://driedsandwich.github.io/jp-law-ages/2027-01-01/law/413AC0100000031#legislation",
@@ -10067,7 +11379,17 @@
       "eli:first_date_entry_in_force": {
         "@value": "2026-06-24",
         "@type": "xsd:date"
-      }
+      },
+      "schema:sameAs": [
+        {
+          "@id": "http://www.wikidata.org/entity/Q11643950"
+        }
+      ],
+      "rdfs:seeAlso": [
+        {
+          "@id": "https://hourei.ndl.go.jp/#/detail?lawId=0000090053"
+        }
+      ]
     },
     {
       "@id": "https://driedsandwich.github.io/jp-law-ages/2027-01-01/law/413AC1000000154#legislation",
@@ -10085,7 +11407,20 @@
       "eli:first_date_entry_in_force": {
         "@value": "2001-12-12",
         "@type": "xsd:date"
-      }
+      },
+      "schema:sameAs": [
+        {
+          "@id": "http://www.wikidata.org/entity/Q11447823"
+        }
+      ],
+      "rdfs:seeAlso": [
+        {
+          "@id": "https://hourei.ndl.go.jp/#/detail?lawId=0000091248"
+        },
+        {
+          "@id": "http://id.ndl.go.jp/auth/ndlna/00922734"
+        }
+      ]
     },
     {
       "@id": "https://driedsandwich.github.io/jp-law-ages/2027-01-01/law/414AC0000000066#legislation",
@@ -10103,7 +11438,17 @@
       "eli:first_date_entry_in_force": {
         "@value": "2026-05-21",
         "@type": "xsd:date"
-      }
+      },
+      "schema:sameAs": [
+        {
+          "@id": "http://www.wikidata.org/entity/Q11422400"
+        }
+      ],
+      "rdfs:seeAlso": [
+        {
+          "@id": "https://hourei.ndl.go.jp/#/detail?lawId=0000092665"
+        }
+      ]
     },
     {
       "@id": "https://driedsandwich.github.io/jp-law-ages/2027-01-01/law/414AC0000000088#legislation",
@@ -10121,7 +11466,17 @@
       "eli:first_date_entry_in_force": {
         "@value": "2026-07-01",
         "@type": "xsd:date"
-      }
+      },
+      "schema:sameAs": [
+        {
+          "@id": "http://www.wikidata.org/entity/Q11675048"
+        }
+      ],
+      "rdfs:seeAlso": [
+        {
+          "@id": "https://hourei.ndl.go.jp/#/detail?lawId=0000092935"
+        }
+      ]
     },
     {
       "@id": "https://driedsandwich.github.io/jp-law-ages/2027-01-01/law/414AC0000000103#legislation",
@@ -10139,7 +11494,20 @@
       "eli:first_date_entry_in_force": {
         "@value": "2025-12-12",
         "@type": "xsd:date"
-      }
+      },
+      "schema:sameAs": [
+        {
+          "@id": "http://www.wikidata.org/entity/Q11387200"
+        }
+      ],
+      "rdfs:seeAlso": [
+        {
+          "@id": "https://hourei.ndl.go.jp/#/detail?lawId=0000093056"
+        },
+        {
+          "@id": "http://id.ndl.go.jp/auth/ndlna/00900341"
+        }
+      ]
     },
     {
       "@id": "https://driedsandwich.github.io/jp-law-ages/2027-01-01/law/414AC0000000127#legislation",
@@ -10193,7 +11561,17 @@
       "eli:first_date_entry_in_force": {
         "@value": "2015-01-01",
         "@type": "xsd:date"
-      }
+      },
+      "schema:sameAs": [
+        {
+          "@id": "http://www.wikidata.org/entity/Q11401904"
+        }
+      ],
+      "rdfs:seeAlso": [
+        {
+          "@id": "https://hourei.ndl.go.jp/#/detail?lawId=0000093629"
+        }
+      ]
     },
     {
       "@id": "https://driedsandwich.github.io/jp-law-ages/2027-01-01/law/415AC0000000083#legislation",
@@ -10211,7 +11589,17 @@
       "eli:first_date_entry_in_force": {
         "@value": "2026-06-24",
         "@type": "xsd:date"
-      }
+      },
+      "schema:sameAs": [
+        {
+          "@id": "http://www.wikidata.org/entity/Q11287537"
+        }
+      ],
+      "rdfs:seeAlso": [
+        {
+          "@id": "https://hourei.ndl.go.jp/#/detail?lawId=0000095393"
+        }
+      ]
     },
     {
       "@id": "https://driedsandwich.github.io/jp-law-ages/2027-01-01/law/415AC0000000109#legislation",
@@ -10229,7 +11617,20 @@
       "eli:first_date_entry_in_force": {
         "@value": "2026-06-24",
         "@type": "xsd:date"
-      }
+      },
+      "schema:sameAs": [
+        {
+          "@id": "http://www.wikidata.org/entity/Q11375906"
+        }
+      ],
+      "rdfs:seeAlso": [
+        {
+          "@id": "https://hourei.ndl.go.jp/#/detail?lawId=0000095666"
+        },
+        {
+          "@id": "http://id.ndl.go.jp/auth/ndlna/00949578"
+        }
+      ]
     },
     {
       "@id": "https://driedsandwich.github.io/jp-law-ages/2027-01-01/law/415AC0100000111#legislation",
@@ -10247,7 +11648,17 @@
       "eli:first_date_entry_in_force": {
         "@value": "2022-04-01",
         "@type": "xsd:date"
-      }
+      },
+      "schema:sameAs": [
+        {
+          "@id": "http://www.wikidata.org/entity/Q11491598"
+        }
+      ],
+      "rdfs:seeAlso": [
+        {
+          "@id": "https://hourei.ndl.go.jp/#/detail?lawId=0000095667"
+        }
+      ]
     },
     {
       "@id": "https://driedsandwich.github.io/jp-law-ages/2027-01-01/law/416AC0000000063#legislation",
@@ -10265,7 +11676,17 @@
       "eli:first_date_entry_in_force": {
         "@value": "2026-07-24",
         "@type": "xsd:date"
-      }
+      },
+      "schema:sameAs": [
+        {
+          "@id": "http://www.wikidata.org/entity/Q11626652"
+        }
+      ],
+      "rdfs:seeAlso": [
+        {
+          "@id": "https://hourei.ndl.go.jp/#/detail?lawId=0000098254"
+        }
+      ]
     },
     {
       "@id": "https://driedsandwich.github.io/jp-law-ages/2027-01-01/law/416AC1000000166#legislation",
@@ -10283,7 +11704,17 @@
       "eli:first_date_entry_in_force": {
         "@value": "2025-06-01",
         "@type": "xsd:date"
-      }
+      },
+      "schema:sameAs": [
+        {
+          "@id": "http://www.wikidata.org/entity/Q11570927"
+        }
+      ],
+      "rdfs:seeAlso": [
+        {
+          "@id": "https://hourei.ndl.go.jp/#/detail?lawId=0000099720"
+        }
+      ]
     },
     {
       "@id": "https://driedsandwich.github.io/jp-law-ages/2027-01-01/law/416AC1000000167#legislation",
@@ -10301,7 +11732,20 @@
       "eli:first_date_entry_in_force": {
         "@value": "2016-08-01",
         "@type": "xsd:date"
-      }
+      },
+      "schema:sameAs": [
+        {
+          "@id": "http://www.wikidata.org/entity/Q11579093"
+        }
+      ],
+      "rdfs:seeAlso": [
+        {
+          "@id": "https://hourei.ndl.go.jp/#/detail?lawId=0000099723"
+        },
+        {
+          "@id": "http://id.ndl.go.jp/auth/ndlna/00997303"
+        }
+      ]
     },
     {
       "@id": "https://driedsandwich.github.io/jp-law-ages/2027-01-01/law/417AC0000000050#legislation",
@@ -10319,7 +11763,17 @@
       "eli:first_date_entry_in_force": {
         "@value": "2026-05-21",
         "@type": "xsd:date"
-      }
+      },
+      "schema:sameAs": [
+        {
+          "@id": "http://www.wikidata.org/entity/Q11396331"
+        }
+      ],
+      "rdfs:seeAlso": [
+        {
+          "@id": "https://hourei.ndl.go.jp/#/detail?lawId=0000102180"
+        }
+      ]
     },
     {
       "@id": "https://driedsandwich.github.io/jp-law-ages/2027-01-01/law/417AC0000000123#legislation",
@@ -10337,7 +11791,17 @@
       "eli:first_date_entry_in_force": {
         "@value": "2026-12-18",
         "@type": "xsd:date"
-      }
+      },
+      "schema:sameAs": [
+        {
+          "@id": "http://www.wikidata.org/entity/Q11658982"
+        }
+      ],
+      "rdfs:seeAlso": [
+        {
+          "@id": "https://hourei.ndl.go.jp/#/detail?lawId=0000103921"
+        }
+      ]
     },
     {
       "@id": "https://driedsandwich.github.io/jp-law-ages/2027-01-01/law/417AC1000000124#legislation",
@@ -10355,7 +11819,17 @@
       "eli:first_date_entry_in_force": {
         "@value": "2025-06-01",
         "@type": "xsd:date"
-      }
+      },
+      "schema:sameAs": [
+        {
+          "@id": "http://www.wikidata.org/entity/Q11673329"
+        }
+      ],
+      "rdfs:seeAlso": [
+        {
+          "@id": "https://hourei.ndl.go.jp/#/detail?lawId=0000103969"
+        }
+      ]
     },
     {
       "@id": "https://driedsandwich.github.io/jp-law-ages/2027-01-01/law/418AC0000000004#legislation",
@@ -10373,7 +11847,17 @@
       "eli:first_date_entry_in_force": {
         "@value": "2026-10-01",
         "@type": "xsd:date"
-      }
+      },
+      "schema:sameAs": [
+        {
+          "@id": "http://www.wikidata.org/entity/Q11587151"
+        }
+      ],
+      "rdfs:seeAlso": [
+        {
+          "@id": "https://hourei.ndl.go.jp/#/detail?lawId=0000104743"
+        }
+      ]
     },
     {
       "@id": "https://driedsandwich.github.io/jp-law-ages/2027-01-01/law/418AC0000000051#legislation",
@@ -10391,7 +11875,17 @@
       "eli:first_date_entry_in_force": {
         "@value": "2026-11-02",
         "@type": "xsd:date"
-      }
+      },
+      "schema:sameAs": [
+        {
+          "@id": "http://www.wikidata.org/entity/Q11598530"
+        }
+      ],
+      "rdfs:seeAlso": [
+        {
+          "@id": "https://hourei.ndl.go.jp/#/detail?lawId=0000106766"
+        }
+      ]
     },
     {
       "@id": "https://driedsandwich.github.io/jp-law-ages/2027-01-01/law/418AC0000000077#legislation",
@@ -10409,7 +11903,17 @@
       "eli:first_date_entry_in_force": {
         "@value": "2026-12-25",
         "@type": "xsd:date"
-      }
+      },
+      "schema:sameAs": [
+        {
+          "@id": "http://www.wikidata.org/entity/Q11464820"
+        }
+      ],
+      "rdfs:seeAlso": [
+        {
+          "@id": "https://hourei.ndl.go.jp/#/detail?lawId=0000106869"
+        }
+      ]
     },
     {
       "@id": "https://driedsandwich.github.io/jp-law-ages/2027-01-01/law/419AC0000000037#legislation",
@@ -10445,7 +11949,20 @@
       "eli:first_date_entry_in_force": {
         "@value": "2026-12-01",
         "@type": "xsd:date"
-      }
+      },
+      "schema:sameAs": [
+        {
+          "@id": "http://www.wikidata.org/entity/Q11515139"
+        }
+      ],
+      "rdfs:seeAlso": [
+        {
+          "@id": "https://hourei.ndl.go.jp/#/detail?lawId=0000110381"
+        },
+        {
+          "@id": "http://id.ndl.go.jp/auth/ndlna/00634055"
+        }
+      ]
     },
     {
       "@id": "https://driedsandwich.github.io/jp-law-ages/2027-01-01/law/419AC0000000104#legislation",
@@ -10481,7 +11998,17 @@
       "eli:first_date_entry_in_force": {
         "@value": "2026-10-31",
         "@type": "xsd:date"
-      }
+      },
+      "schema:sameAs": [
+        {
+          "@id": "http://www.wikidata.org/entity/Q11507586"
+        }
+      ],
+      "rdfs:seeAlso": [
+        {
+          "@id": "https://hourei.ndl.go.jp/#/detail?lawId=0000110146"
+        }
+      ]
     },
     {
       "@id": "https://driedsandwich.github.io/jp-law-ages/2027-01-01/law/419AC1000000112#legislation",
@@ -10499,7 +12026,17 @@
       "eli:first_date_entry_in_force": {
         "@value": "2025-10-01",
         "@type": "xsd:date"
-      }
+      },
+      "schema:sameAs": [
+        {
+          "@id": "http://www.wikidata.org/entity/Q118445160"
+        }
+      ],
+      "rdfs:seeAlso": [
+        {
+          "@id": "https://hourei.ndl.go.jp/#/detail?lawId=0000110592"
+        }
+      ]
     },
     {
       "@id": "https://driedsandwich.github.io/jp-law-ages/2027-01-01/law/420AC0000000068#legislation",
@@ -10517,7 +12054,17 @@
       "eli:first_date_entry_in_force": {
         "@value": "2008-07-11",
         "@type": "xsd:date"
-      }
+      },
+      "schema:sameAs": [
+        {
+          "@id": "http://www.wikidata.org/entity/Q11420735"
+        }
+      ],
+      "rdfs:seeAlso": [
+        {
+          "@id": "https://hourei.ndl.go.jp/#/detail?lawId=0000114029"
+        }
+      ]
     },
     {
       "@id": "https://driedsandwich.github.io/jp-law-ages/2027-01-01/law/420AC1000000079#legislation",
@@ -10535,7 +12082,17 @@
       "eli:first_date_entry_in_force": {
         "@value": "2026-06-24",
         "@type": "xsd:date"
-      }
+      },
+      "schema:sameAs": [
+        {
+          "@id": "http://www.wikidata.org/entity/Q11661140"
+        }
+      ],
+      "rdfs:seeAlso": [
+        {
+          "@id": "https://hourei.ndl.go.jp/#/detail?lawId=0000114078"
+        }
+      ]
     },
     {
       "@id": "https://driedsandwich.github.io/jp-law-ages/2027-01-01/law/421AC0000000098#legislation",
@@ -10571,7 +12128,17 @@
       "eli:first_date_entry_in_force": {
         "@value": "2025-06-01",
         "@type": "xsd:date"
-      }
+      },
+      "schema:sameAs": [
+        {
+          "@id": "http://www.wikidata.org/entity/Q11482892"
+        }
+      ],
+      "rdfs:seeAlso": [
+        {
+          "@id": "https://hourei.ndl.go.jp/#/detail?lawId=0000119807"
+        }
+      ]
     },
     {
       "@id": "https://driedsandwich.github.io/jp-law-ages/2027-01-01/law/422AC1000000042#legislation",
@@ -10589,7 +12156,17 @@
       "eli:first_date_entry_in_force": {
         "@value": "2020-04-01",
         "@type": "xsd:date"
-      }
+      },
+      "schema:sameAs": [
+        {
+          "@id": "http://www.wikidata.org/entity/Q11239193"
+        }
+      ],
+      "rdfs:seeAlso": [
+        {
+          "@id": "https://hourei.ndl.go.jp/#/detail?lawId=0000120527"
+        }
+      ]
     },
     {
       "@id": "https://driedsandwich.github.io/jp-law-ages/2027-01-01/law/423AC0000000029#legislation",
@@ -10625,7 +12202,17 @@
       "eli:first_date_entry_in_force": {
         "@value": "2025-10-01",
         "@type": "xsd:date"
-      }
+      },
+      "schema:sameAs": [
+        {
+          "@id": "http://www.wikidata.org/entity/Q11527153"
+        }
+      ],
+      "rdfs:seeAlso": [
+        {
+          "@id": "https://hourei.ndl.go.jp/#/detail?lawId=0000122882"
+        }
+      ]
     },
     {
       "@id": "https://driedsandwich.github.io/jp-law-ages/2027-01-01/law/423AC0000000052#legislation",
@@ -10643,7 +12230,20 @@
       "eli:first_date_entry_in_force": {
         "@value": "2026-06-24",
         "@type": "xsd:date"
-      }
+      },
+      "schema:sameAs": [
+        {
+          "@id": "http://www.wikidata.org/entity/Q11455374"
+        }
+      ],
+      "rdfs:seeAlso": [
+        {
+          "@id": "https://hourei.ndl.go.jp/#/detail?lawId=0000123032"
+        },
+        {
+          "@id": "http://id.ndl.go.jp/auth/ndlna/001101910"
+        }
+      ]
     },
     {
       "@id": "https://driedsandwich.github.io/jp-law-ages/2027-01-01/law/423AC0000000107#legislation",
@@ -10661,7 +12261,17 @@
       "eli:first_date_entry_in_force": {
         "@value": "2025-06-01",
         "@type": "xsd:date"
-      }
+      },
+      "schema:sameAs": [
+        {
+          "@id": "http://www.wikidata.org/entity/Q11482901"
+        }
+      ],
+      "rdfs:seeAlso": [
+        {
+          "@id": "https://hourei.ndl.go.jp/#/detail?lawId=0000123973"
+        }
+      ]
     },
     {
       "@id": "https://driedsandwich.github.io/jp-law-ages/2027-01-01/law/423AC0000000126#legislation",
@@ -10697,7 +12307,17 @@
       "eli:first_date_entry_in_force": {
         "@value": "2025-10-01",
         "@type": "xsd:date"
-      }
+      },
+      "schema:sameAs": [
+        {
+          "@id": "http://www.wikidata.org/entity/Q11659000"
+        }
+      ],
+      "rdfs:seeAlso": [
+        {
+          "@id": "https://hourei.ndl.go.jp/#/detail?lawId=0000123244"
+        }
+      ]
     },
     {
       "@id": "https://driedsandwich.github.io/jp-law-ages/2027-01-01/law/424AC0000000065#legislation",
@@ -10715,7 +12335,17 @@
       "eli:first_date_entry_in_force": {
         "@value": "2026-12-18",
         "@type": "xsd:date"
-      }
+      },
+      "schema:sameAs": [
+        {
+          "@id": "http://www.wikidata.org/entity/Q22125035"
+        }
+      ],
+      "rdfs:seeAlso": [
+        {
+          "@id": "https://hourei.ndl.go.jp/#/detail?lawId=0000127378"
+        }
+      ]
     },
     {
       "@id": "https://driedsandwich.github.io/jp-law-ages/2027-01-01/law/425AC0000000048#legislation",
@@ -10751,7 +12381,17 @@
       "eli:first_date_entry_in_force": {
         "@value": "2025-06-01",
         "@type": "xsd:date"
-      }
+      },
+      "schema:sameAs": [
+        {
+          "@id": "http://www.wikidata.org/entity/Q18700967"
+        }
+      ],
+      "rdfs:seeAlso": [
+        {
+          "@id": "https://hourei.ndl.go.jp/#/detail?lawId=0000130697"
+        }
+      ]
     },
     {
       "@id": "https://driedsandwich.github.io/jp-law-ages/2027-01-01/law/425AC0000000112#legislation",
@@ -10805,7 +12445,17 @@
       "eli:first_date_entry_in_force": {
         "@value": "2022-04-01",
         "@type": "xsd:date"
-      }
+      },
+      "schema:sameAs": [
+        {
+          "@id": "http://www.wikidata.org/entity/Q22127119"
+        }
+      ],
+      "rdfs:seeAlso": [
+        {
+          "@id": "https://hourei.ndl.go.jp/#/detail?lawId=0000130904"
+        }
+      ]
     },
     {
       "@id": "https://driedsandwich.github.io/jp-law-ages/2027-01-01/law/426AC0000000057#legislation",
@@ -10841,7 +12491,20 @@
       "eli:first_date_entry_in_force": {
         "@value": "2026-06-24",
         "@type": "xsd:date"
-      }
+      },
+      "schema:sameAs": [
+        {
+          "@id": "http://www.wikidata.org/entity/Q11464724"
+        }
+      ],
+      "rdfs:seeAlso": [
+        {
+          "@id": "https://hourei.ndl.go.jp/#/detail?lawId=0000132824"
+        },
+        {
+          "@id": "http://id.ndl.go.jp/auth/ndlna/001192438"
+        }
+      ]
     },
     {
       "@id": "https://driedsandwich.github.io/jp-law-ages/2027-01-01/law/426AC0000000137#legislation",
@@ -10859,7 +12522,17 @@
       "eli:first_date_entry_in_force": {
         "@value": "2015-04-01",
         "@type": "xsd:date"
-      }
+      },
+      "schema:sameAs": [
+        {
+          "@id": "http://www.wikidata.org/entity/Q96278441"
+        }
+      ],
+      "rdfs:seeAlso": [
+        {
+          "@id": "https://hourei.ndl.go.jp/#/detail?lawId=0000134068"
+        }
+      ]
     },
     {
       "@id": "https://driedsandwich.github.io/jp-law-ages/2027-01-01/law/428AC0100000110#legislation",
@@ -10877,7 +12550,17 @@
       "eli:first_date_entry_in_force": {
         "@value": "2025-10-01",
         "@type": "xsd:date"
-      }
+      },
+      "schema:sameAs": [
+        {
+          "@id": "http://www.wikidata.org/entity/Q113992962"
+        }
+      ],
+      "rdfs:seeAlso": [
+        {
+          "@id": "https://hourei.ndl.go.jp/#/detail?lawId=0000140875"
+        }
+      ]
     },
     {
       "@id": "https://driedsandwich.github.io/jp-law-ages/2027-01-01/law/428AC1000000105#legislation",
@@ -10895,7 +12578,17 @@
       "eli:first_date_entry_in_force": {
         "@value": "2023-04-01",
         "@type": "xsd:date"
-      }
+      },
+      "schema:sameAs": [
+        {
+          "@id": "http://www.wikidata.org/entity/Q97173324"
+        }
+      ],
+      "rdfs:seeAlso": [
+        {
+          "@id": "https://hourei.ndl.go.jp/#/detail?lawId=0000140849"
+        }
+      ]
     },
     {
       "@id": "https://driedsandwich.github.io/jp-law-ages/2027-01-01/law/429AC0000000063#legislation",
@@ -10913,7 +12606,17 @@
       "eli:first_date_entry_in_force": {
         "@value": "2019-06-13",
         "@type": "xsd:date"
-      }
+      },
+      "schema:sameAs": [
+        {
+          "@id": "http://www.wikidata.org/entity/Q30935738"
+        }
+      ],
+      "rdfs:seeAlso": [
+        {
+          "@id": "https://hourei.ndl.go.jp/#/detail?lawId=0000142588"
+        }
+      ]
     },
     {
       "@id": "https://driedsandwich.github.io/jp-law-ages/2027-01-01/law/430AC0000000016#legislation",
@@ -10931,7 +12634,17 @@
       "eli:first_date_entry_in_force": {
         "@value": "2026-07-01",
         "@type": "xsd:date"
-      }
+      },
+      "schema:sameAs": [
+        {
+          "@id": "http://www.wikidata.org/entity/Q97961916"
+        }
+      ],
+      "rdfs:seeAlso": [
+        {
+          "@id": "https://hourei.ndl.go.jp/#/detail?lawId=0000145114"
+        }
+      ]
     },
     {
       "@id": "https://driedsandwich.github.io/jp-law-ages/2027-01-01/law/430AC0000000080#legislation",
@@ -10949,7 +12662,17 @@
       "eli:first_date_entry_in_force": {
         "@value": "2026-07-10",
         "@type": "xsd:date"
-      }
+      },
+      "schema:sameAs": [
+        {
+          "@id": "http://www.wikidata.org/entity/Q85882300"
+        }
+      ],
+      "rdfs:seeAlso": [
+        {
+          "@id": "https://hourei.ndl.go.jp/#/detail?lawId=0000145747"
+        }
+      ]
     },
     {
       "@id": "https://driedsandwich.github.io/jp-law-ages/2027-01-01/law/501AC1000000048#legislation",
@@ -11003,7 +12726,17 @@
       "eli:first_date_entry_in_force": {
         "@value": "2023-04-01",
         "@type": "xsd:date"
-      }
+      },
+      "schema:sameAs": [
+        {
+          "@id": "http://www.wikidata.org/entity/Q110491936"
+        }
+      ],
+      "rdfs:seeAlso": [
+        {
+          "@id": "https://hourei.ndl.go.jp/#/detail?lawId=0000153921"
+        }
+      ]
     },
     {
       "@id": "https://driedsandwich.github.io/jp-law-ages/2027-01-01/law/503AC1000000057#legislation",
@@ -11039,7 +12772,17 @@
       "eli:first_date_entry_in_force": {
         "@value": "2026-05-21",
         "@type": "xsd:date"
-      }
+      },
+      "schema:sameAs": [
+        {
+          "@id": "http://www.wikidata.org/entity/Q120759222"
+        }
+      ],
+      "rdfs:seeAlso": [
+        {
+          "@id": "https://hourei.ndl.go.jp/#/detail?lawId=0000161545"
+        }
+      ]
     },
     {
       "@id": "https://driedsandwich.github.io/jp-law-ages/2027-01-01/law/505AC1000000065#legislation",
@@ -11057,7 +12800,17 @@
       "eli:first_date_entry_in_force": {
         "@value": "2024-01-01",
         "@type": "xsd:date"
-      }
+      },
+      "schema:sameAs": [
+        {
+          "@id": "http://www.wikidata.org/entity/Q122170799"
+        }
+      ],
+      "rdfs:seeAlso": [
+        {
+          "@id": "https://hourei.ndl.go.jp/#/detail?lawId=0000161542"
+        }
+      ]
     },
     {
       "@id": "https://driedsandwich.github.io/jp-law-ages/2027-01-01/law/507AC0000000070#legislation",
@@ -11075,7 +12828,17 @@
       "eli:first_date_entry_in_force": {
         "@value": "2026-10-01",
         "@type": "xsd:date"
-      }
+      },
+      "schema:sameAs": [
+        {
+          "@id": "http://www.wikidata.org/entity/Q140711468"
+        }
+      ],
+      "rdfs:seeAlso": [
+        {
+          "@id": "https://hourei.ndl.go.jp/#/detail?lawId=0000168066"
+        }
+      ]
     },
     {
       "@id": "https://driedsandwich.github.io/jp-law-ages/2027-01-01/law/507AC1000000096#legislation",
@@ -11093,7 +12856,12 @@
       "eli:first_date_entry_in_force": {
         "@value": "2026-04-01",
         "@type": "xsd:date"
-      }
+      },
+      "schema:sameAs": [
+        {
+          "@id": "http://www.wikidata.org/entity/Q140067561"
+        }
+      ]
     },
     {
       "@id": "https://driedsandwich.github.io/jp-law-ages/2027-01-01/law/129AC0000000089#a4-p1-n1",

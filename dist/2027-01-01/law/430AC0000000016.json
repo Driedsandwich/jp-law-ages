@@ -5,6 +5,7 @@
     "source_site": "https://laws.e-gov.go.jp/",
     "data_license": "https://creativecommons.org/licenses/by/4.0/",
     "data_notice": "データは CC BY 4.0（https://creativecommons.org/licenses/by/4.0/）。",
+    "links_notice": "法律ごとの外のデータへのつながりは、Wikidata（CC0）と、国立国会図書館の Web NDL Authorities から取得した典拠データ、日本法令索引の番号（Wikidata にある値）です。Wikidata とは e-Gov の法令 ID の一致で、典拠とは法律の題の一致でつなぎました。",
     "scope": "見ているのは法律の本則だけです。附則、別表、政令、省令は入っていません。「成年」や「出生の日から三年」のように、年齢の数字を書かない条文も入っていません。",
     "program_license": "https://opensource.org/license/mit",
     "program_notice": "プログラムは MIT。"
@@ -16,7 +17,11 @@
     "in_force_since": "20260701",
     "revision": "430AC0000000016_20260701_508AC0000000012",
     "count": 1,
-    "url": "https://driedsandwich.github.io/jp-law-ages/2027-01-01/law/430AC0000000016"
+    "url": "https://driedsandwich.github.io/jp-law-ages/2027-01-01/law/430AC0000000016",
+    "links": {
+      "wikidata": "Q97961916",
+      "ndl_law_index": "0000145114"
+    }
   },
   "conditions": [
     {

@@ -15,7 +15,7 @@
   a schema:WebPage ;
   dcterms:source <https://laws.e-gov.go.jp/> ;
   dcterms:license <https://creativecommons.org/licenses/by/4.0/> ;
-  dcterms:rights "出典：e-Gov 法令検索（https://laws.e-gov.go.jp/）の法令データ、公共データ利用規約（第1.0版）。条文から年齢の条件を取り出して加工したのは、この作品の作者です。"@ja, "データは CC BY 4.0（https://creativecommons.org/licenses/by/4.0/）。"@ja, "プログラムは MIT。"@ja ;
+  dcterms:rights "出典：e-Gov 法令検索（https://laws.e-gov.go.jp/）の法令データ、公共データ利用規約（第1.0版）。条文から年齢の条件を取り出して加工したのは、この作品の作者です。"@ja, "法律ごとの外のデータへのつながりは、Wikidata（CC0）と、国立国会図書館の Web NDL Authorities から取得した典拠データ、日本法令索引の番号（Wikidata にある値）です。Wikidata とは e-Gov の法令 ID の一致で、典拠とは法律の題の一致でつなぎました。"@ja, "データは CC BY 4.0（https://creativecommons.org/licenses/by/4.0/）。"@ja, "プログラムは MIT。"@ja ;
   dcterms:description "見ているのは法律の本則だけです。附則、別表、政令、省令は入っていません。「成年」や「出生の日から三年」のように、年齢の数字を書かない条文も入っていません。"@ja ;
   schema:name "勤労者財産形成促進法"@ja ;
   schema:mainEntity <https://driedsandwich.github.io/jp-law-ages/2027-01-01/law/346AC0000000092#legislation> .
@@ -27,13 +27,15 @@
   schema:name "勤労者財産形成促進法"@ja ;
   schema:identifier "昭和四十六年法律第九十二号" ;
   schema:version "346AC0000000092_20220401_504AC0000000007" ;
-  eli:first_date_entry_in_force "2022-04-01"^^xsd:date .
+  eli:first_date_entry_in_force "2022-04-01"^^xsd:date ;
+  schema:sameAs <http://www.wikidata.org/entity/Q11400576> ;
+  rdfs:seeAlso <https://hourei.ndl.go.jp/#/detail?lawId=0000061643>, <http://id.ndl.go.jp/auth/ndlna/00632718> .
 
 <https://driedsandwich.github.io/jp-law-ages/2027-01-01/law/346AC0000000092.json>
   a dcat:Distribution ;
   dcterms:source <https://laws.e-gov.go.jp/> ;
   dcterms:license <https://creativecommons.org/licenses/by/4.0/> ;
-  dcterms:rights "出典：e-Gov 法令検索（https://laws.e-gov.go.jp/）の法令データ、公共データ利用規約（第1.0版）。条文から年齢の条件を取り出して加工したのは、この作品の作者です。"@ja, "データは CC BY 4.0（https://creativecommons.org/licenses/by/4.0/）。"@ja, "プログラムは MIT。"@ja ;
+  dcterms:rights "出典：e-Gov 法令検索（https://laws.e-gov.go.jp/）の法令データ、公共データ利用規約（第1.0版）。条文から年齢の条件を取り出して加工したのは、この作品の作者です。"@ja, "法律ごとの外のデータへのつながりは、Wikidata（CC0）と、国立国会図書館の Web NDL Authorities から取得した典拠データ、日本法令索引の番号（Wikidata にある値）です。Wikidata とは e-Gov の法令 ID の一致で、典拠とは法律の題の一致でつなぎました。"@ja, "データは CC BY 4.0（https://creativecommons.org/licenses/by/4.0/）。"@ja, "プログラムは MIT。"@ja ;
   dcterms:description "見ているのは法律の本則だけです。附則、別表、政令、省令は入っていません。「成年」や「出生の日から三年」のように、年齢の数字を書かない条文も入っていません。"@ja ;
   dcterms:title "JSON"@ja ;
   dcat:downloadURL <https://driedsandwich.github.io/jp-law-ages/2027-01-01/law/346AC0000000092.json> ;
@@ -43,7 +45,7 @@
   a dcat:Distribution ;
   dcterms:source <https://laws.e-gov.go.jp/> ;
   dcterms:license <https://creativecommons.org/licenses/by/4.0/> ;
-  dcterms:rights "出典：e-Gov 法令検索（https://laws.e-gov.go.jp/）の法令データ、公共データ利用規約（第1.0版）。条文から年齢の条件を取り出して加工したのは、この作品の作者です。"@ja, "データは CC BY 4.0（https://creativecommons.org/licenses/by/4.0/）。"@ja, "プログラムは MIT。"@ja ;
+  dcterms:rights "出典：e-Gov 法令検索（https://laws.e-gov.go.jp/）の法令データ、公共データ利用規約（第1.0版）。条文から年齢の条件を取り出して加工したのは、この作品の作者です。"@ja, "法律ごとの外のデータへのつながりは、Wikidata（CC0）と、国立国会図書館の Web NDL Authorities から取得した典拠データ、日本法令索引の番号（Wikidata にある値）です。Wikidata とは e-Gov の法令 ID の一致で、典拠とは法律の題の一致でつなぎました。"@ja, "データは CC BY 4.0（https://creativecommons.org/licenses/by/4.0/）。"@ja, "プログラムは MIT。"@ja ;
   dcterms:description "見ているのは法律の本則だけです。附則、別表、政令、省令は入っていません。「成年」や「出生の日から三年」のように、年齢の数字を書かない条文も入っていません。"@ja ;
   dcterms:title "JSON-LD"@ja ;
   dcat:downloadURL <https://driedsandwich.github.io/jp-law-ages/2027-01-01/law/346AC0000000092.jsonld> ;
@@ -53,7 +55,7 @@
   a dcat:Distribution ;
   dcterms:source <https://laws.e-gov.go.jp/> ;
   dcterms:license <https://creativecommons.org/licenses/by/4.0/> ;
-  dcterms:rights "出典：e-Gov 法令検索（https://laws.e-gov.go.jp/）の法令データ、公共データ利用規約（第1.0版）。条文から年齢の条件を取り出して加工したのは、この作品の作者です。"@ja, "データは CC BY 4.0（https://creativecommons.org/licenses/by/4.0/）。"@ja, "プログラムは MIT。"@ja ;
+  dcterms:rights "出典：e-Gov 法令検索（https://laws.e-gov.go.jp/）の法令データ、公共データ利用規約（第1.0版）。条文から年齢の条件を取り出して加工したのは、この作品の作者です。"@ja, "法律ごとの外のデータへのつながりは、Wikidata（CC0）と、国立国会図書館の Web NDL Authorities から取得した典拠データ、日本法令索引の番号（Wikidata にある値）です。Wikidata とは e-Gov の法令 ID の一致で、典拠とは法律の題の一致でつなぎました。"@ja, "データは CC BY 4.0（https://creativecommons.org/licenses/by/4.0/）。"@ja, "プログラムは MIT。"@ja ;
   dcterms:description "見ているのは法律の本則だけです。附則、別表、政令、省令は入っていません。「成年」や「出生の日から三年」のように、年齢の数字を書かない条文も入っていません。"@ja ;
   dcterms:title "Turtle"@ja ;
   dcat:downloadURL <https://driedsandwich.github.io/jp-law-ages/2027-01-01/law/346AC0000000092.ttl> ;

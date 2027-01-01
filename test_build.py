@@ -89,9 +89,11 @@ class HTML(HTMLParser):
             self.script = None
 
     def linked_data(self):
-        if len(self.scripts) != 1 or self.scripts[0][0] != "application/ld+json":
+        found = [text for kind, text in self.scripts if kind == "application/ld+json"]
+        others = [kind for kind, _ in self.scripts if kind != "application/ld+json"]
+        if len(found) != 1 or others not in ([], ["module"]):
             raise AssertionError("Expected one JSON-LD script")
-        return json.loads(self.scripts[0][1])
+        return json.loads(found[0])
 
 
 def target_path(parsed, base, files):

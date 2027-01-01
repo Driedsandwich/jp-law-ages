@@ -5,6 +5,7 @@
     "source_site": "https://laws.e-gov.go.jp/",
     "data_license": "https://creativecommons.org/licenses/by/4.0/",
     "data_notice": "データは CC BY 4.0（https://creativecommons.org/licenses/by/4.0/）。",
+    "links_notice": "法律ごとの外のデータへのつながりは、Wikidata（CC0）と、国立国会図書館の Web NDL Authorities から取得した典拠データ、日本法令索引の番号（Wikidata にある値）です。Wikidata とは e-Gov の法令 ID の一致で、典拠とは法律の題の一致でつなぎました。",
     "scope": "見ているのは法律の本則だけです。附則、別表、政令、省令は入っていません。「成年」や「出生の日から三年」のように、年齢の数字を書かない条文も入っていません。",
     "program_license": "https://opensource.org/license/mit",
     "program_notice": "プログラムは MIT。"
@@ -28,7 +29,13 @@
       "in_force_since": "20260624",
       "revision": "129AC0000000089_20260624_508AC0000000045",
       "count": 20,
-      "url": "https://driedsandwich.github.io/jp-law-ages/2027-01-01/law/129AC0000000089"
+      "url": "https://driedsandwich.github.io/jp-law-ages/2027-01-01/law/129AC0000000089",
+      "links": {
+        "wikidata": "Q10372494",
+        "ndl_authorities": [
+          "http://id.ndl.go.jp/auth/ndlsh/00567683"
+        ]
+      }
     },
     {
       "law_id": "133AC1000000033",
@@ -37,7 +44,11 @@
       "in_force_since": "20220401",
       "revision": "133AC1000000033_20220401_430AC0000000059",
       "count": 3,
-      "url": "https://driedsandwich.github.io/jp-law-ages/2027-01-01/law/133AC1000000033"
+      "url": "https://driedsandwich.github.io/jp-law-ages/2027-01-01/law/133AC1000000033",
+      "links": {
+        "wikidata": "Q11519480",
+        "ndl_law_index": "0000005989"
+      }
     },
     {
       "law_id": "140AC0000000045",
@@ -46,7 +57,14 @@
       "in_force_since": "20260521",
       "revision": "140AC0000000045_20260521_507AC0000000039",
       "count": 16,
-      "url": "https://driedsandwich.github.io/jp-law-ages/2027-01-01/law/140AC0000000045"
+      "url": "https://driedsandwich.github.io/jp-law-ages/2027-01-01/law/140AC0000000045",
+      "links": {
+        "wikidata": "Q2750187",
+        "ndl_law_index": "0000009467",
+        "ndl_authorities": [
+          "http://id.ndl.go.jp/auth/ndlsh/00565337"
+        ]
+      }
     },
     {
       "law_id": "141AC0000000053",
@@ -55,7 +73,11 @@
       "in_force_since": "20261218",
       "revision": "141AC0000000053_20261218_508AC0000000098",
       "count": 1,
-      "url": "https://driedsandwich.github.io/jp-law-ages/2027-01-01/law/141AC0000000053"
+      "url": "https://driedsandwich.github.io/jp-law-ages/2027-01-01/law/141AC0000000053",
+      "links": {
+        "wikidata": "Q11392210",
+        "ndl_law_index": "0000010006"
+      }
     },
     {
       "law_id": "210AC0000000102",
@@ -64,7 +86,8 @@
       "in_force_since": "20230401",
       "revision": "210AC0000000102_20230401_503AC0000000061",
       "count": 1,
-      "url": "https://driedsandwich.github.io/jp-law-ages/2027-01-01/law/210AC0000000102"
+      "url": "https://driedsandwich.github.io/jp-law-ages/2027-01-01/law/210AC0000000102",
+      "links": {}
     },
     {
       "law_id": "211AC0000000070",
@@ -73,7 +96,14 @@
       "in_force_since": "20261001",
       "revision": "211AC0000000070_20261001_507AC0000000087",
       "count": 13,
-      "url": "https://driedsandwich.github.io/jp-law-ages/2027-01-01/law/211AC0000000070"
+      "url": "https://driedsandwich.github.io/jp-law-ages/2027-01-01/law/211AC0000000070",
+      "links": {
+        "wikidata": "Q11387188",
+        "ndl_law_index": "0000017560",
+        "ndl_authorities": [
+          "http://id.ndl.go.jp/auth/ndlna/00565517"
+        ]
+      }
     },
     {
       "law_id": "211AC1000000020",
@@ -82,7 +112,11 @@
       "in_force_since": "20220401",
       "revision": "211AC1000000020_20220401_430AC0000000059",
       "count": 4,
-      "url": "https://driedsandwich.github.io/jp-law-ages/2027-01-01/law/211AC1000000020"
+      "url": "https://driedsandwich.github.io/jp-law-ages/2027-01-01/law/211AC1000000020",
+      "links": {
+        "wikidata": "Q11519482",
+        "ndl_law_index": "0000017343"
+      }
     },
     {
       "law_id": "212AC0000000048",
@@ -91,7 +125,14 @@
       "in_force_since": "20260624",
       "revision": "212AC0000000048_20260624_508AC0000000046",
       "count": 6,
-      "url": "https://driedsandwich.github.io/jp-law-ages/2027-01-01/law/212AC0000000048"
+      "url": "https://driedsandwich.github.io/jp-law-ages/2027-01-01/law/212AC0000000048",
+      "links": {
+        "wikidata": "Q11492289",
+        "ndl_law_index": "0000018241",
+        "ndl_authorities": [
+          "http://id.ndl.go.jp/auth/ndlna/00630902"
+        ]
+      }
     },
     {
       "law_id": "212AC0000000050",
@@ -100,7 +141,11 @@
       "in_force_since": "20230401",
       "revision": "212AC0000000050_20230401_503AC0000000061",
       "count": 2,
-      "url": "https://driedsandwich.github.io/jp-law-ages/2027-01-01/law/212AC0000000050"
+      "url": "https://driedsandwich.github.io/jp-law-ages/2027-01-01/law/212AC0000000050",
+      "links": {
+        "wikidata": "Q11658223",
+        "ndl_law_index": "0000018246"
+      }
     },
     {
       "law_id": "314AC0000000073",
@@ -109,7 +154,14 @@
       "in_force_since": "20261001",
       "revision": "314AC0000000073_20261001_507AC0000000087",
       "count": 20,
-      "url": "https://driedsandwich.github.io/jp-law-ages/2027-01-01/law/314AC0000000073"
+      "url": "https://driedsandwich.github.io/jp-law-ages/2027-01-01/law/314AC0000000073",
+      "links": {
+        "wikidata": "Q11613993",
+        "ndl_law_index": "0000028630",
+        "ndl_authorities": [
+          "http://id.ndl.go.jp/auth/ndlna/00639516"
+        ]
+      }
     },
     {
       "law_id": "322AC0000000003",
@@ -118,7 +170,14 @@
       "in_force_since": "20261024",
       "revision": "322AC0000000003_20261024_508AC0000000066",
       "count": 3,
-      "url": "https://driedsandwich.github.io/jp-law-ages/2027-01-01/law/322AC0000000003"
+      "url": "https://driedsandwich.github.io/jp-law-ages/2027-01-01/law/322AC0000000003",
+      "links": {
+        "wikidata": "Q1324733",
+        "ndl_law_index": "0000038621",
+        "ndl_authorities": [
+          "http://id.ndl.go.jp/auth/ndlna/00566730"
+        ]
+      }
     },
     {
       "law_id": "322AC0000000026",
@@ -127,7 +186,14 @@
       "in_force_since": "20261225",
       "revision": "322AC0000000026_20261225_506AC0000000069",
       "count": 6,
-      "url": "https://driedsandwich.github.io/jp-law-ages/2027-01-01/law/322AC0000000026"
+      "url": "https://driedsandwich.github.io/jp-law-ages/2027-01-01/law/322AC0000000026",
+      "links": {
+        "wikidata": "Q11448276",
+        "ndl_law_index": "0000038769",
+        "ndl_authorities": [
+          "http://id.ndl.go.jp/auth/ndlna/00975986"
+        ]
+      }
     },
     {
       "law_id": "322AC0000000049",
@@ -136,7 +202,14 @@
       "in_force_since": "20260717",
       "revision": "322AC0000000049_20260717_508AC0000000060",
       "count": 20,
-      "url": "https://driedsandwich.github.io/jp-law-ages/2027-01-01/law/322AC0000000049"
+      "url": "https://driedsandwich.github.io/jp-law-ages/2027-01-01/law/322AC0000000049",
+      "links": {
+        "wikidata": "Q6467194",
+        "ndl_law_index": "0000038809",
+        "ndl_authorities": [
+          "http://id.ndl.go.jp/auth/ndlsh/00569610"
+        ]
+      }
     },
     {
       "law_id": "322AC0000000050",
@@ -145,7 +218,14 @@
       "in_force_since": "20260717",
       "revision": "322AC0000000050_20260717_508AC0000000060",
       "count": 11,
-      "url": "https://driedsandwich.github.io/jp-law-ages/2027-01-01/law/322AC0000000050"
+      "url": "https://driedsandwich.github.io/jp-law-ages/2027-01-01/law/322AC0000000050",
+      "links": {
+        "wikidata": "Q11399884",
+        "ndl_law_index": "0000038810",
+        "ndl_authorities": [
+          "http://id.ndl.go.jp/auth/ndlna/00648020"
+        ]
+      }
     },
     {
       "law_id": "322AC0000000054",
@@ -154,7 +234,11 @@
       "in_force_since": "20260521",
       "revision": "322AC0000000054_20260521_505AC0000000063",
       "count": 2,
-      "url": "https://driedsandwich.github.io/jp-law-ages/2027-01-01/law/322AC0000000054"
+      "url": "https://driedsandwich.github.io/jp-law-ages/2027-01-01/law/322AC0000000054",
+      "links": {
+        "wikidata": "Q574705",
+        "ndl_law_index": "0000038819"
+      }
     },
     {
       "law_id": "322AC0000000059",
@@ -163,7 +247,14 @@
       "in_force_since": "20260521",
       "revision": "322AC0000000059_20260521_505AC0000000053",
       "count": 4,
-      "url": "https://driedsandwich.github.io/jp-law-ages/2027-01-01/law/322AC0000000059"
+      "url": "https://driedsandwich.github.io/jp-law-ages/2027-01-01/law/322AC0000000059",
+      "links": {
+        "wikidata": "Q11626662",
+        "ndl_law_index": "0000038839",
+        "ndl_authorities": [
+          "http://id.ndl.go.jp/auth/ndlsh/00569959"
+        ]
+      }
     },
     {
       "law_id": "322AC0000000061",
@@ -172,7 +263,14 @@
       "in_force_since": "20250601",
       "revision": "322AC0000000061_20250601_504AC0000000068",
       "count": 7,
-      "url": "https://driedsandwich.github.io/jp-law-ages/2027-01-01/law/322AC0000000061"
+      "url": "https://driedsandwich.github.io/jp-law-ages/2027-01-01/law/322AC0000000061",
+      "links": {
+        "wikidata": "Q11540930",
+        "ndl_law_index": "0000038838",
+        "ndl_authorities": [
+          "http://id.ndl.go.jp/auth/ndlna/00633441"
+        ]
+      }
     },
     {
       "law_id": "322AC0000000067",
@@ -181,7 +279,14 @@
       "in_force_since": "20270101",
       "revision": "322AC0000000067_20270101_507AC1000000002",
       "count": 4,
-      "url": "https://driedsandwich.github.io/jp-law-ages/2027-01-01/law/322AC0000000067"
+      "url": "https://driedsandwich.github.io/jp-law-ages/2027-01-01/law/322AC0000000067",
+      "links": {
+        "wikidata": "Q2480675",
+        "ndl_law_index": "0000038849",
+        "ndl_authorities": [
+          "http://id.ndl.go.jp/auth/ndlsh/00572987"
+        ]
+      }
     },
     {
       "law_id": "322AC0000000073",
@@ -190,7 +295,11 @@
       "in_force_since": "20250601",
       "revision": "322AC0000000073_20250601_504AC0000000068",
       "count": 1,
-      "url": "https://driedsandwich.github.io/jp-law-ages/2027-01-01/law/322AC0000000073"
+      "url": "https://driedsandwich.github.io/jp-law-ages/2027-01-01/law/322AC0000000073",
+      "links": {
+        "wikidata": "Q11381336",
+        "ndl_law_index": "0000038856"
+      }
     },
     {
       "law_id": "322AC0000000100",
@@ -199,7 +308,14 @@
       "in_force_since": "20260513",
       "revision": "322AC0000000100_20260513_507AC0000000032",
       "count": 10,
-      "url": "https://driedsandwich.github.io/jp-law-ages/2027-01-01/law/322AC0000000100"
+      "url": "https://driedsandwich.github.io/jp-law-ages/2027-01-01/law/322AC0000000100",
+      "links": {
+        "wikidata": "Q11613999",
+        "ndl_law_index": "0000039230",
+        "ndl_authorities": [
+          "http://id.ndl.go.jp/auth/ndlsh/00570669"
+        ]
+      }
     },
     {
       "law_id": "322AC0000000120",
@@ -208,7 +324,14 @@
       "in_force_since": "20261102",
       "revision": "322AC0000000120_20261102_508AC0000000062",
       "count": 10,
-      "url": "https://driedsandwich.github.io/jp-law-ages/2027-01-01/law/322AC0000000120"
+      "url": "https://driedsandwich.github.io/jp-law-ages/2027-01-01/law/322AC0000000120",
+      "links": {
+        "wikidata": "Q11420737",
+        "ndl_law_index": "0000039319",
+        "ndl_authorities": [
+          "http://id.ndl.go.jp/auth/ndlsh/00566282"
+        ]
+      }
     },
     {
       "law_id": "322AC0000000164",
@@ -217,7 +340,14 @@
       "in_force_since": "20261225",
       "revision": "322AC0000000164_20261225_506AC0000000069",
       "count": 52,
-      "url": "https://driedsandwich.github.io/jp-law-ages/2027-01-01/law/322AC0000000164"
+      "url": "https://driedsandwich.github.io/jp-law-ages/2027-01-01/law/322AC0000000164",
+      "links": {
+        "wikidata": "Q11388807",
+        "ndl_law_index": "0000039438",
+        "ndl_authorities": [
+          "http://id.ndl.go.jp/auth/ndlna/00636119"
+        ]
+      }
     },
     {
       "law_id": "322AC1000000085",
@@ -226,7 +356,11 @@
       "in_force_since": "20251001",
       "revision": "322AC1000000085_20251001_506AC1000000080",
       "count": 8,
-      "url": "https://driedsandwich.github.io/jp-law-ages/2027-01-01/law/322AC1000000085"
+      "url": "https://driedsandwich.github.io/jp-law-ages/2027-01-01/law/322AC1000000085",
+      "links": {
+        "wikidata": "Q11420446",
+        "ndl_law_index": "0000038904"
+      }
     },
     {
       "law_id": "322AC1000000136",
@@ -235,7 +369,11 @@
       "in_force_since": "20250601",
       "revision": "322AC1000000136_20250601_504AC0000000068",
       "count": 2,
-      "url": "https://driedsandwich.github.io/jp-law-ages/2027-01-01/law/322AC1000000136"
+      "url": "https://driedsandwich.github.io/jp-law-ages/2027-01-01/law/322AC1000000136",
+      "links": {
+        "wikidata": "Q11515704",
+        "ndl_law_index": "0000039371"
+      }
     },
     {
       "law_id": "323AC0000000068",
@@ -244,7 +382,14 @@
       "in_force_since": "20270101",
       "revision": "323AC0000000068_20270101_508AC0000000076",
       "count": 6,
-      "url": "https://driedsandwich.github.io/jp-law-ages/2027-01-01/law/323AC0000000068"
+      "url": "https://driedsandwich.github.io/jp-law-ages/2027-01-01/law/323AC0000000068",
+      "links": {
+        "wikidata": "Q11371115",
+        "ndl_law_index": "0000040125",
+        "ndl_authorities": [
+          "http://id.ndl.go.jp/auth/ndlna/001153107"
+        ]
+      }
     },
     {
       "law_id": "323AC0000000109",
@@ -253,7 +398,14 @@
       "in_force_since": "20260603",
       "revision": "323AC0000000109_20260603_508AC0000000027",
       "count": 1,
-      "url": "https://driedsandwich.github.io/jp-law-ages/2027-01-01/law/323AC0000000109"
+      "url": "https://driedsandwich.github.io/jp-law-ages/2027-01-01/law/323AC0000000109",
+      "links": {
+        "wikidata": "Q11424429",
+        "ndl_law_index": "0000040175",
+        "ndl_authorities": [
+          "http://id.ndl.go.jp/auth/ndlna/00572983"
+        ]
+      }
     },
     {
       "law_id": "323AC0000000122",
@@ -262,7 +414,11 @@
       "in_force_since": "20261218",
       "revision": "323AC0000000122_20261218_508AC0000000098",
       "count": 34,
-      "url": "https://driedsandwich.github.io/jp-law-ages/2027-01-01/law/323AC0000000122"
+      "url": "https://driedsandwich.github.io/jp-law-ages/2027-01-01/law/323AC0000000122",
+      "links": {
+        "wikidata": "Q5001968",
+        "ndl_law_index": "0000040208"
+      }
     },
     {
       "law_id": "323AC0000000131",
@@ -271,7 +427,14 @@
       "in_force_since": "20261020",
       "revision": "323AC0000000131_20261020_508AC0000000067",
       "count": 5,
-      "url": "https://driedsandwich.github.io/jp-law-ages/2027-01-01/law/323AC0000000131"
+      "url": "https://driedsandwich.github.io/jp-law-ages/2027-01-01/law/323AC0000000131",
+      "links": {
+        "wikidata": "Q97379434",
+        "ndl_law_index": "0000040192",
+        "ndl_authorities": [
+          "http://id.ndl.go.jp/auth/ndlsh/00565477"
+        ]
+      }
     },
     {
       "law_id": "323AC0000000147",
@@ -280,7 +443,11 @@
       "in_force_since": "20260624",
       "revision": "323AC0000000147_20260624_508AC0000000046",
       "count": 1,
-      "url": "https://driedsandwich.github.io/jp-law-ages/2027-01-01/law/323AC0000000147"
+      "url": "https://driedsandwich.github.io/jp-law-ages/2027-01-01/law/323AC0000000147",
+      "links": {
+        "wikidata": "Q11540925",
+        "ndl_law_index": "0000040217"
+      }
     },
     {
       "law_id": "323AC0000000158",
@@ -289,7 +456,14 @@
       "in_force_since": "20261218",
       "revision": "323AC0000000158_20261218_508AC0000000098",
       "count": 1,
-      "url": "https://driedsandwich.github.io/jp-law-ages/2027-01-01/law/323AC0000000158"
+      "url": "https://driedsandwich.github.io/jp-law-ages/2027-01-01/law/323AC0000000158",
+      "links": {
+        "wikidata": "Q17217017",
+        "ndl_law_index": "0000040235",
+        "ndl_authorities": [
+          "http://id.ndl.go.jp/auth/ndlsh/00565298"
+        ]
+      }
     },
     {
       "law_id": "323AC0000000168",
@@ -298,7 +472,14 @@
       "in_force_since": "20260624",
       "revision": "323AC0000000168_20260624_508AC0000000046",
       "count": 22,
-      "url": "https://driedsandwich.github.io/jp-law-ages/2027-01-01/law/323AC0000000168"
+      "url": "https://driedsandwich.github.io/jp-law-ages/2027-01-01/law/323AC0000000168",
+      "links": {
+        "wikidata": "Q11036352",
+        "ndl_law_index": "0000040252",
+        "ndl_authorities": [
+          "http://id.ndl.go.jp/auth/ndlsh/00572254"
+        ]
+      }
     },
     {
       "law_id": "323AC1000000005",
@@ -307,7 +488,11 @@
       "in_force_since": "20261001",
       "revision": "323AC1000000005_20261001_508AC1000000049",
       "count": 1,
-      "url": "https://driedsandwich.github.io/jp-law-ages/2027-01-01/law/323AC1000000005"
+      "url": "https://driedsandwich.github.io/jp-law-ages/2027-01-01/law/323AC1000000005",
+      "links": {
+        "wikidata": "Q11421242",
+        "ndl_law_index": "0000039895"
+      }
     },
     {
       "law_id": "323AC1000000209",
@@ -316,7 +501,14 @@
       "in_force_since": "20261218",
       "revision": "323AC1000000209_20261218_508AC0000000098",
       "count": 1,
-      "url": "https://driedsandwich.github.io/jp-law-ages/2027-01-01/law/323AC1000000209"
+      "url": "https://driedsandwich.github.io/jp-law-ages/2027-01-01/law/323AC1000000209",
+      "links": {
+        "wikidata": "Q11613144",
+        "ndl_law_index": "0000040358",
+        "ndl_authorities": [
+          "http://id.ndl.go.jp/auth/ndlna/00574884"
+        ]
+      }
     },
     {
       "law_id": "324AC0000000121",
@@ -325,7 +517,14 @@
       "in_force_since": "20250601",
       "revision": "324AC0000000121_20250601_504AC0000000068",
       "count": 2,
-      "url": "https://driedsandwich.github.io/jp-law-ages/2027-01-01/law/324AC0000000121"
+      "url": "https://driedsandwich.github.io/jp-law-ages/2027-01-01/law/324AC0000000121",
+      "links": {
+        "wikidata": "Q11548290",
+        "ndl_law_index": "0000041387",
+        "ndl_authorities": [
+          "http://id.ndl.go.jp/auth/ndlna/00567747"
+        ]
+      }
     },
     {
       "law_id": "324AC0000000147",
@@ -334,7 +533,14 @@
       "in_force_since": "20260401",
       "revision": "324AC0000000147_20260401_507AC0000000068",
       "count": 1,
-      "url": "https://driedsandwich.github.io/jp-law-ages/2027-01-01/law/324AC0000000147"
+      "url": "https://driedsandwich.github.io/jp-law-ages/2027-01-01/law/324AC0000000147",
+      "links": {
+        "wikidata": "Q11499449",
+        "ndl_law_index": "0000041408",
+        "ndl_authorities": [
+          "http://id.ndl.go.jp/auth/ndlna/00632620"
+        ]
+      }
     },
     {
       "law_id": "324AC0000000187",
@@ -343,7 +549,14 @@
       "in_force_since": "20261218",
       "revision": "324AC0000000187_20261218_508AC0000000098",
       "count": 2,
-      "url": "https://driedsandwich.github.io/jp-law-ages/2027-01-01/law/324AC0000000187"
+      "url": "https://driedsandwich.github.io/jp-law-ages/2027-01-01/law/324AC0000000187",
+      "links": {
+        "wikidata": "Q11558725",
+        "ndl_law_index": "0000041515",
+        "ndl_authorities": [
+          "http://id.ndl.go.jp/auth/ndlna/00564701"
+        ]
+      }
     },
     {
       "law_id": "324AC0000000267",
@@ -352,7 +565,14 @@
       "in_force_since": "20260401",
       "revision": "324AC0000000267_20260401_506AC0000000066",
       "count": 1,
-      "url": "https://driedsandwich.github.io/jp-law-ages/2027-01-01/law/324AC0000000267"
+      "url": "https://driedsandwich.github.io/jp-law-ages/2027-01-01/law/324AC0000000267",
+      "links": {
+        "wikidata": "Q11565352",
+        "ndl_law_index": "0000041895",
+        "ndl_authorities": [
+          "http://id.ndl.go.jp/auth/ndlsh/00562673"
+        ]
+      }
     },
     {
       "law_id": "324AC0000000270",
@@ -361,7 +581,14 @@
       "in_force_since": "20260521",
       "revision": "324AC0000000270_20260521_505AC0000000063",
       "count": 1,
-      "url": "https://driedsandwich.github.io/jp-law-ages/2027-01-01/law/324AC0000000270"
+      "url": "https://driedsandwich.github.io/jp-law-ages/2027-01-01/law/324AC0000000270",
+      "links": {
+        "wikidata": "Q11594734",
+        "ndl_law_index": "0000041899",
+        "ndl_authorities": [
+          "http://id.ndl.go.jp/auth/ndlna/00636064"
+        ]
+      }
     },
     {
       "law_id": "324AC1000000283",
@@ -370,7 +597,14 @@
       "in_force_since": "20260624",
       "revision": "324AC1000000283_20260624_508AC0000000046",
       "count": 9,
-      "url": "https://driedsandwich.github.io/jp-law-ages/2027-01-01/law/324AC1000000283"
+      "url": "https://driedsandwich.github.io/jp-law-ages/2027-01-01/law/324AC1000000283",
+      "links": {
+        "wikidata": "Q11637218",
+        "ndl_law_index": "0000041938",
+        "ndl_authorities": [
+          "http://id.ndl.go.jp/auth/ndlna/00638098"
+        ]
+      }
     },
     {
       "law_id": "325AC0000000073",
@@ -379,7 +613,14 @@
       "in_force_since": "20270101",
       "revision": "325AC0000000073_20270101_506AC0000000008",
       "count": 7,
-      "url": "https://driedsandwich.github.io/jp-law-ages/2027-01-01/law/325AC0000000073"
+      "url": "https://driedsandwich.github.io/jp-law-ages/2027-01-01/law/325AC0000000073",
+      "links": {
+        "wikidata": "Q11582329",
+        "ndl_law_index": "0000042356",
+        "ndl_authorities": [
+          "http://id.ndl.go.jp/auth/ndlna/00639844"
+        ]
+      }
     },
     {
       "law_id": "325AC0000000144",
@@ -388,7 +629,14 @@
       "in_force_since": "20261001",
       "revision": "325AC0000000144_20261001_507AC0000000087",
       "count": 1,
-      "url": "https://driedsandwich.github.io/jp-law-ages/2027-01-01/law/325AC0000000144"
+      "url": "https://driedsandwich.github.io/jp-law-ages/2027-01-01/law/325AC0000000144",
+      "links": {
+        "wikidata": "Q11574610",
+        "ndl_law_index": "0000042522",
+        "ndl_authorities": [
+          "http://id.ndl.go.jp/auth/ndlna/00638438"
+        ]
+      }
     },
     {
       "law_id": "325AC0000000147",
@@ -397,7 +645,14 @@
       "in_force_since": "20250601",
       "revision": "325AC0000000147_20250601_504AC0000000068",
       "count": 7,
-      "url": "https://driedsandwich.github.io/jp-law-ages/2027-01-01/law/325AC0000000147"
+      "url": "https://driedsandwich.github.io/jp-law-ages/2027-01-01/law/325AC0000000147",
+      "links": {
+        "wikidata": "Q3678382",
+        "ndl_law_index": "0000042516",
+        "ndl_authorities": [
+          "http://id.ndl.go.jp/auth/ndlsh/00566457"
+        ]
+      }
     },
     {
       "law_id": "325AC0000000149",
@@ -406,7 +661,14 @@
       "in_force_since": "20250601",
       "revision": "325AC0000000149_20250601_504AC0000000068",
       "count": 2,
-      "url": "https://driedsandwich.github.io/jp-law-ages/2027-01-01/law/325AC0000000149"
+      "url": "https://driedsandwich.github.io/jp-law-ages/2027-01-01/law/325AC0000000149",
+      "links": {
+        "wikidata": "Q11566969",
+        "ndl_law_index": "0000042512",
+        "ndl_authorities": [
+          "http://id.ndl.go.jp/auth/ndlna/00930947"
+        ]
+      }
     },
     {
       "law_id": "325AC0000000226",
@@ -415,7 +677,14 @@
       "in_force_since": "20270101",
       "revision": "325AC0000000226_20270101_508AC0000000002",
       "count": 53,
-      "url": "https://driedsandwich.github.io/jp-law-ages/2027-01-01/law/325AC0000000226"
+      "url": "https://driedsandwich.github.io/jp-law-ages/2027-01-01/law/325AC0000000226",
+      "links": {
+        "wikidata": "Q11424401",
+        "ndl_law_index": "0000042780",
+        "ndl_authorities": [
+          "http://id.ndl.go.jp/auth/ndlna/00572985"
+        ]
+      }
     },
     {
       "law_id": "325AC0000000303",
@@ -424,7 +693,14 @@
       "in_force_since": "20250601",
       "revision": "325AC0000000303_20250601_504AC0000000068",
       "count": 2,
-      "url": "https://driedsandwich.github.io/jp-law-ages/2027-01-01/law/325AC0000000303"
+      "url": "https://driedsandwich.github.io/jp-law-ages/2027-01-01/law/325AC0000000303",
+      "links": {
+        "wikidata": "Q11547346",
+        "ndl_law_index": "0000043050",
+        "ndl_authorities": [
+          "http://id.ndl.go.jp/auth/ndlna/00561655"
+        ]
+      }
     },
     {
       "law_id": "325AC1000000095",
@@ -433,7 +709,11 @@
       "in_force_since": "20261118",
       "revision": "325AC1000000095_20261118_508AC0000000079",
       "count": 8,
-      "url": "https://driedsandwich.github.io/jp-law-ages/2027-01-01/law/325AC1000000095"
+      "url": "https://driedsandwich.github.io/jp-law-ages/2027-01-01/law/325AC1000000095",
+      "links": {
+        "wikidata": "Q11353084",
+        "ndl_law_index": "0000042413"
+      }
     },
     {
       "law_id": "325AC1000000100",
@@ -442,7 +722,14 @@
       "in_force_since": "20260903",
       "revision": "325AC1000000100_20260903_508AC0000000027",
       "count": 18,
-      "url": "https://driedsandwich.github.io/jp-law-ages/2027-01-01/law/325AC1000000100"
+      "url": "https://driedsandwich.github.io/jp-law-ages/2027-01-01/law/325AC1000000100",
+      "links": {
+        "wikidata": "Q11392186",
+        "ndl_law_index": "0000042425",
+        "ndl_authorities": [
+          "http://id.ndl.go.jp/auth/ndlna/00633732"
+        ]
+      }
     },
     {
       "law_id": "325AC1000000208",
@@ -451,7 +738,11 @@
       "in_force_since": "20261218",
       "revision": "325AC1000000208_20261218_508AC0000000098",
       "count": 1,
-      "url": "https://driedsandwich.github.io/jp-law-ages/2027-01-01/law/325AC1000000208"
+      "url": "https://driedsandwich.github.io/jp-law-ages/2027-01-01/law/325AC1000000208",
+      "links": {
+        "wikidata": "Q11459465",
+        "ndl_law_index": "0000042644"
+      }
     },
     {
       "law_id": "326AC0000000045",
@@ -460,7 +751,14 @@
       "in_force_since": "20260625",
       "revision": "326AC0000000045_20260625_508AC0000000051",
       "count": 1,
-      "url": "https://driedsandwich.github.io/jp-law-ages/2027-01-01/law/326AC0000000045"
+      "url": "https://driedsandwich.github.io/jp-law-ages/2027-01-01/law/326AC0000000045",
+      "links": {
+        "wikidata": "Q11588317",
+        "ndl_law_index": "0000043387",
+        "ndl_authorities": [
+          "http://id.ndl.go.jp/auth/ndlsh/00571860"
+        ]
+      }
     },
     {
       "law_id": "326AC0000000149",
@@ -469,7 +767,14 @@
       "in_force_since": "20260214",
       "revision": "326AC0000000149_20260214_507AC0000000032",
       "count": 7,
-      "url": "https://driedsandwich.github.io/jp-law-ages/2027-01-01/law/326AC0000000149"
+      "url": "https://driedsandwich.github.io/jp-law-ages/2027-01-01/law/326AC0000000149",
+      "links": {
+        "wikidata": "Q11614319",
+        "ndl_law_index": "0000043555",
+        "ndl_authorities": [
+          "http://id.ndl.go.jp/auth/ndlna/00639525"
+        ]
+      }
     },
     {
       "law_id": "326AC0000000191",
@@ -478,7 +783,14 @@
       "in_force_since": "20261118",
       "revision": "326AC0000000191_20261118_508AC0000000082",
       "count": 12,
-      "url": "https://driedsandwich.github.io/jp-law-ages/2027-01-01/law/326AC0000000191"
+      "url": "https://driedsandwich.github.io/jp-law-ages/2027-01-01/law/326AC0000000191",
+      "links": {
+        "wikidata": "Q11420739",
+        "ndl_law_index": "0000043702",
+        "ndl_authorities": [
+          "http://id.ndl.go.jp/auth/ndlna/00634500"
+        ]
+      }
     },
     {
       "law_id": "326AC0000000267",
@@ -487,7 +799,11 @@
       "in_force_since": "20261102",
       "revision": "326AC0000000267_20261102_508AC0000000062",
       "count": 6,
-      "url": "https://driedsandwich.github.io/jp-law-ages/2027-01-01/law/326AC0000000267"
+      "url": "https://driedsandwich.github.io/jp-law-ages/2027-01-01/law/326AC0000000267",
+      "links": {
+        "wikidata": "Q11504490",
+        "ndl_law_index": "0000044032"
+      }
     },
     {
       "law_id": "326AC1000000242",
@@ -496,7 +812,14 @@
       "in_force_since": "20250601",
       "revision": "326AC1000000242_20250601_504AC0000000068",
       "count": 1,
-      "url": "https://driedsandwich.github.io/jp-law-ages/2027-01-01/law/326AC1000000242"
+      "url": "https://driedsandwich.github.io/jp-law-ages/2027-01-01/law/326AC1000000242",
+      "links": {
+        "wikidata": "Q11214453",
+        "ndl_law_index": "0000043791",
+        "ndl_authorities": [
+          "http://id.ndl.go.jp/auth/ndlna/00629333"
+        ]
+      }
     },
     {
       "law_id": "326CO0000000319",
@@ -505,7 +828,11 @@
       "in_force_since": "20261218",
       "revision": "326CO0000000319_20261218_508AC0000000098",
       "count": 15,
-      "url": "https://driedsandwich.github.io/jp-law-ages/2027-01-01/law/326CO0000000319"
+      "url": "https://driedsandwich.github.io/jp-law-ages/2027-01-01/law/326CO0000000319",
+      "links": {
+        "wikidata": "Q11395544",
+        "ndl_law_index": "0000043964"
+      }
     },
     {
       "law_id": "327AC0000000093",
@@ -514,7 +841,11 @@
       "in_force_since": "20260401",
       "revision": "327AC0000000093_20260401_508AC0000000001",
       "count": 13,
-      "url": "https://driedsandwich.github.io/jp-law-ages/2027-01-01/law/327AC0000000093"
+      "url": "https://driedsandwich.github.io/jp-law-ages/2027-01-01/law/327AC0000000093",
+      "links": {
+        "wikidata": "Q11423928",
+        "ndl_law_index": "0000044629"
+      }
     },
     {
       "law_id": "327AC0000000127",
@@ -523,7 +854,14 @@
       "in_force_since": "20250601",
       "revision": "327AC0000000127_20250601_504AC0000000068",
       "count": 9,
-      "url": "https://driedsandwich.github.io/jp-law-ages/2027-01-01/law/327AC0000000127"
+      "url": "https://driedsandwich.github.io/jp-law-ages/2027-01-01/law/327AC0000000127",
+      "links": {
+        "wikidata": "Q1342907",
+        "ndl_law_index": "0000044704",
+        "ndl_authorities": [
+          "http://id.ndl.go.jp/auth/ndlna/00987323"
+        ]
+      }
     },
     {
       "law_id": "327AC0000000231",
@@ -532,7 +870,14 @@
       "in_force_since": "20251201",
       "revision": "327AC0000000231_20251201_507AC0000000055",
       "count": 3,
-      "url": "https://driedsandwich.github.io/jp-law-ages/2027-01-01/law/327AC0000000231"
+      "url": "https://driedsandwich.github.io/jp-law-ages/2027-01-01/law/327AC0000000231",
+      "links": {
+        "wikidata": "Q11613896",
+        "ndl_law_index": "0000044973",
+        "ndl_authorities": [
+          "http://id.ndl.go.jp/auth/ndlsh/00566341"
+        ]
+      }
     },
     {
       "law_id": "327AC0000000266",
@@ -541,7 +886,8 @@
       "in_force_since": "20261120",
       "revision": "327AC0000000266_20261120_508AC0000000089",
       "count": 1,
-      "url": "https://driedsandwich.github.io/jp-law-ages/2027-01-01/law/327AC0000000266"
+      "url": "https://driedsandwich.github.io/jp-law-ages/2027-01-01/law/327AC0000000266",
+      "links": {}
     },
     {
       "law_id": "328AC0000000161",
@@ -550,7 +896,8 @@
       "in_force_since": "20010106",
       "revision": "328AC0000000161_20010106_411AC0000000160",
       "count": 4,
-      "url": "https://driedsandwich.github.io/jp-law-ages/2027-01-01/law/328AC0000000161"
+      "url": "https://driedsandwich.github.io/jp-law-ages/2027-01-01/law/328AC0000000161",
+      "links": {}
     },
     {
       "law_id": "328AC0000000245",
@@ -559,7 +906,11 @@
       "in_force_since": "20261001",
       "revision": "328AC0000000245_20261001_507AC0000000087",
       "count": 6,
-      "url": "https://driedsandwich.github.io/jp-law-ages/2027-01-01/law/328AC0000000245"
+      "url": "https://driedsandwich.github.io/jp-law-ages/2027-01-01/law/328AC0000000245",
+      "links": {
+        "wikidata": "Q11594735",
+        "ndl_law_index": "0000046202"
+      }
     },
     {
       "law_id": "328AC0000000265",
@@ -568,7 +919,8 @@
       "in_force_since": "20260521",
       "revision": "328AC0000000265_20260521_507AC0000000039",
       "count": 2,
-      "url": "https://driedsandwich.github.io/jp-law-ages/2027-01-01/law/328AC0000000265"
+      "url": "https://driedsandwich.github.io/jp-law-ages/2027-01-01/law/328AC0000000265",
+      "links": {}
     },
     {
       "law_id": "329AC0000000115",
@@ -577,7 +929,14 @@
       "in_force_since": "20261201",
       "revision": "329AC0000000115_20261201_507AC0000000074",
       "count": 45,
-      "url": "https://driedsandwich.github.io/jp-law-ages/2027-01-01/law/329AC0000000115"
+      "url": "https://driedsandwich.github.io/jp-law-ages/2027-01-01/law/329AC0000000115",
+      "links": {
+        "wikidata": "Q11409307",
+        "ndl_law_index": "0000046989",
+        "ndl_authorities": [
+          "http://id.ndl.go.jp/auth/ndlna/00633744"
+        ]
+      }
     },
     {
       "law_id": "329AC0000000149",
@@ -586,7 +945,8 @@
       "in_force_since": "20190107",
       "revision": "329AC0000000149_20190107_430AC0000000016",
       "count": 2,
-      "url": "https://driedsandwich.github.io/jp-law-ages/2027-01-01/law/329AC0000000149"
+      "url": "https://driedsandwich.github.io/jp-law-ages/2027-01-01/law/329AC0000000149",
+      "links": {}
     },
     {
       "law_id": "329AC0000000151",
@@ -595,7 +955,11 @@
       "in_force_since": "20260521",
       "revision": "329AC0000000151_20260521_507AC0000000039",
       "count": 2,
-      "url": "https://driedsandwich.github.io/jp-law-ages/2027-01-01/law/329AC0000000151"
+      "url": "https://driedsandwich.github.io/jp-law-ages/2027-01-01/law/329AC0000000151",
+      "links": {
+        "wikidata": "Q11507571",
+        "ndl_law_index": "0000047055"
+      }
     },
     {
       "law_id": "329AC0000000165",
@@ -604,7 +968,14 @@
       "in_force_since": "20270101",
       "revision": "329AC0000000165_20270101_508AC0000000053",
       "count": 15,
-      "url": "https://driedsandwich.github.io/jp-law-ages/2027-01-01/law/329AC0000000165"
+      "url": "https://driedsandwich.github.io/jp-law-ages/2027-01-01/law/329AC0000000165",
+      "links": {
+        "wikidata": "Q11163270",
+        "ndl_law_index": "0000047092",
+        "ndl_authorities": [
+          "http://id.ndl.go.jp/auth/ndlna/00636217"
+        ]
+      }
     },
     {
       "law_id": "329AC0000000188",
@@ -613,7 +984,8 @@
       "in_force_since": "20260401",
       "revision": "329AC0000000188_20260401_508AC0000000002",
       "count": 2,
-      "url": "https://driedsandwich.github.io/jp-law-ages/2027-01-01/law/329AC0000000188"
+      "url": "https://driedsandwich.github.io/jp-law-ages/2027-01-01/law/329AC0000000188",
+      "links": {}
     },
     {
       "law_id": "330AC0000000068",
@@ -622,7 +994,8 @@
       "in_force_since": "20031001",
       "revision": "330AC0000000068_20031001_414AC0000000157",
       "count": 1,
-      "url": "https://driedsandwich.github.io/jp-law-ages/2027-01-01/law/330AC0000000068"
+      "url": "https://driedsandwich.github.io/jp-law-ages/2027-01-01/law/330AC0000000068",
+      "links": {}
     },
     {
       "law_id": "332AC0000000026",
@@ -631,7 +1004,14 @@
       "in_force_since": "20270101",
       "revision": "332AC0000000026_20270101_508AC0000000012",
       "count": 77,
-      "url": "https://driedsandwich.github.io/jp-law-ages/2027-01-01/law/332AC0000000026"
+      "url": "https://driedsandwich.github.io/jp-law-ages/2027-01-01/law/332AC0000000026",
+      "links": {
+        "wikidata": "Q11596027",
+        "ndl_law_index": "0000049319",
+        "ndl_authorities": [
+          "http://id.ndl.go.jp/auth/ndlna/00639778"
+        ]
+      }
     },
     {
       "law_id": "332AC0000000109",
@@ -640,7 +1020,12 @@
       "in_force_since": "20200401",
       "revision": "332AC0000000109_20200401_429AC0000000045",
       "count": 15,
-      "url": "https://driedsandwich.github.io/jp-law-ages/2027-01-01/law/332AC0000000109"
+      "url": "https://driedsandwich.github.io/jp-law-ages/2027-01-01/law/332AC0000000109",
+      "links": {
+        "ndl_authorities": [
+          "http://id.ndl.go.jp/auth/ndlna/033970578"
+        ]
+      }
     },
     {
       "law_id": "332AC0000000167",
@@ -649,7 +1034,11 @@
       "in_force_since": "20250601",
       "revision": "332AC0000000167_20250601_504AC0000000068",
       "count": 1,
-      "url": "https://driedsandwich.github.io/jp-law-ages/2027-01-01/law/332AC0000000167"
+      "url": "https://driedsandwich.github.io/jp-law-ages/2027-01-01/law/332AC0000000167",
+      "links": {
+        "wikidata": "Q11498914",
+        "ndl_law_index": "0000049591"
+      }
     },
     {
       "law_id": "333AC0000000006",
@@ -658,7 +1047,11 @@
       "in_force_since": "20250901",
       "revision": "333AC0000000006_20250901_507AC0000000028",
       "count": 14,
-      "url": "https://driedsandwich.github.io/jp-law-ages/2027-01-01/law/333AC0000000006"
+      "url": "https://driedsandwich.github.io/jp-law-ages/2027-01-01/law/333AC0000000006",
+      "links": {
+        "wikidata": "Q11650171",
+        "ndl_law_index": "0000050122"
+      }
     },
     {
       "law_id": "333AC0000000126",
@@ -667,7 +1060,8 @@
       "in_force_since": "19821001",
       "revision": "333AC0000000126_19821001_357AC0000000066",
       "count": 4,
-      "url": "https://driedsandwich.github.io/jp-law-ages/2027-01-01/law/333AC0000000126"
+      "url": "https://driedsandwich.github.io/jp-law-ages/2027-01-01/law/333AC0000000126",
+      "links": {}
     },
     {
       "law_id": "333AC0000000128",
@@ -676,7 +1070,14 @@
       "in_force_since": "20261218",
       "revision": "333AC0000000128_20261218_508AC0000000098",
       "count": 43,
-      "url": "https://driedsandwich.github.io/jp-law-ages/2027-01-01/law/333AC0000000128"
+      "url": "https://driedsandwich.github.io/jp-law-ages/2027-01-01/law/333AC0000000128",
+      "links": {
+        "wikidata": "Q11420732",
+        "ndl_law_index": "0000050350",
+        "ndl_authorities": [
+          "http://id.ndl.go.jp/auth/ndlna/00634499"
+        ]
+      }
     },
     {
       "law_id": "333AC0000000129",
@@ -685,7 +1086,8 @@
       "in_force_since": "20220401",
       "revision": "333AC0000000129_20220401_502AC0000000040",
       "count": 12,
-      "url": "https://driedsandwich.github.io/jp-law-ages/2027-01-01/law/333AC0000000129"
+      "url": "https://driedsandwich.github.io/jp-law-ages/2027-01-01/law/333AC0000000129",
+      "links": {}
     },
     {
       "law_id": "333AC0000000192",
@@ -694,7 +1096,14 @@
       "in_force_since": "20261001",
       "revision": "333AC0000000192_20261001_507AC0000000087",
       "count": 9,
-      "url": "https://driedsandwich.github.io/jp-law-ages/2027-01-01/law/333AC0000000192"
+      "url": "https://driedsandwich.github.io/jp-law-ages/2027-01-01/law/333AC0000000192",
+      "links": {
+        "wikidata": "Q6973006",
+        "ndl_law_index": "0000050795",
+        "ndl_authorities": [
+          "http://id.ndl.go.jp/auth/ndlna/00634616"
+        ]
+      }
     },
     {
       "law_id": "334AC0000000141",
@@ -703,7 +1112,14 @@
       "in_force_since": "20261001",
       "revision": "334AC0000000141_20261001_507AC0000000074",
       "count": 62,
-      "url": "https://driedsandwich.github.io/jp-law-ages/2027-01-01/law/334AC0000000141"
+      "url": "https://driedsandwich.github.io/jp-law-ages/2027-01-01/law/334AC0000000141",
+      "links": {
+        "wikidata": "Q11421119",
+        "ndl_law_index": "0000051267",
+        "ndl_authorities": [
+          "http://id.ndl.go.jp/auth/ndlna/00634625"
+        ]
+      }
     },
     {
       "law_id": "334AC0000000160",
@@ -712,7 +1128,14 @@
       "in_force_since": "20261218",
       "revision": "334AC0000000160_20261218_508AC0000000098",
       "count": 1,
-      "url": "https://driedsandwich.github.io/jp-law-ages/2027-01-01/law/334AC0000000160"
+      "url": "https://driedsandwich.github.io/jp-law-ages/2027-01-01/law/334AC0000000160",
+      "links": {
+        "wikidata": "Q11363916",
+        "ndl_law_index": "0000051333",
+        "ndl_authorities": [
+          "http://id.ndl.go.jp/auth/ndlna/00641256"
+        ]
+      }
     },
     {
       "law_id": "335AC0000000037",
@@ -721,7 +1144,14 @@
       "in_force_since": "20260624",
       "revision": "335AC0000000037_20260624_508AC0000000046",
       "count": 9,
-      "url": "https://driedsandwich.github.io/jp-law-ages/2027-01-01/law/335AC0000000037"
+      "url": "https://driedsandwich.github.io/jp-law-ages/2027-01-01/law/335AC0000000037",
+      "links": {
+        "wikidata": "Q11584629",
+        "ndl_law_index": "0000051955",
+        "ndl_authorities": [
+          "http://id.ndl.go.jp/auth/ndlna/00638477"
+        ]
+      }
     },
     {
       "law_id": "335AC0000000105",
@@ -730,7 +1160,14 @@
       "in_force_since": "20261218",
       "revision": "335AC0000000105_20261218_508AC0000000098",
       "count": 64,
-      "url": "https://driedsandwich.github.io/jp-law-ages/2027-01-01/law/335AC0000000105"
+      "url": "https://driedsandwich.github.io/jp-law-ages/2027-01-01/law/335AC0000000105",
+      "links": {
+        "wikidata": "Q11641816",
+        "ndl_law_index": "0000052161",
+        "ndl_authorities": [
+          "http://id.ndl.go.jp/auth/ndlsh/00561702"
+        ]
+      }
     },
     {
       "law_id": "335AC0000000145",
@@ -739,7 +1176,11 @@
       "in_force_since": "20260521",
       "revision": "335AC0000000145_20260521_505AC0000000063",
       "count": 1,
-      "url": "https://driedsandwich.github.io/jp-law-ages/2027-01-01/law/335AC0000000145"
+      "url": "https://driedsandwich.github.io/jp-law-ages/2027-01-01/law/335AC0000000145",
+      "links": {
+        "wikidata": "Q7180723",
+        "ndl_law_index": "0000052269"
+      }
     },
     {
       "law_id": "336AC0000000238",
@@ -748,7 +1189,14 @@
       "in_force_since": "20250601",
       "revision": "336AC0000000238_20250601_504AC0000000068",
       "count": 4,
-      "url": "https://driedsandwich.github.io/jp-law-ages/2027-01-01/law/336AC0000000238"
+      "url": "https://driedsandwich.github.io/jp-law-ages/2027-01-01/law/336AC0000000238",
+      "links": {
+        "wikidata": "Q11388793",
+        "ndl_law_index": "0000053349",
+        "ndl_authorities": [
+          "http://id.ndl.go.jp/auth/ndlna/00636117"
+        ]
+      }
     },
     {
       "law_id": "337AC0000000152",
@@ -757,7 +1205,14 @@
       "in_force_since": "20261120",
       "revision": "337AC0000000152_20261120_508AC0000000086",
       "count": 43,
-      "url": "https://driedsandwich.github.io/jp-law-ages/2027-01-01/law/337AC0000000152"
+      "url": "https://driedsandwich.github.io/jp-law-ages/2027-01-01/law/337AC0000000152",
+      "links": {
+        "wikidata": "Q11424356",
+        "ndl_law_index": "0000054168",
+        "ndl_authorities": [
+          "http://id.ndl.go.jp/auth/ndlna/00641033"
+        ]
+      }
     },
     {
       "law_id": "337AC0000000153",
@@ -766,7 +1221,8 @@
       "in_force_since": "20170801",
       "revision": "337AC0000000153_20170801_424AC0000000062",
       "count": 23,
-      "url": "https://driedsandwich.github.io/jp-law-ages/2027-01-01/law/337AC0000000153"
+      "url": "https://driedsandwich.github.io/jp-law-ages/2027-01-01/law/337AC0000000153",
+      "links": {}
     },
     {
       "law_id": "338AC0000000133",
@@ -775,7 +1231,14 @@
       "in_force_since": "20261218",
       "revision": "338AC0000000133_20261218_508AC0000000098",
       "count": 20,
-      "url": "https://driedsandwich.github.io/jp-law-ages/2027-01-01/law/338AC0000000133"
+      "url": "https://driedsandwich.github.io/jp-law-ages/2027-01-01/law/338AC0000000133",
+      "links": {
+        "wikidata": "Q11610633",
+        "ndl_law_index": "0000054981",
+        "ndl_authorities": [
+          "http://id.ndl.go.jp/auth/ndlna/00648035"
+        ]
+      }
     },
     {
       "law_id": "339AC0000000129",
@@ -784,7 +1247,11 @@
       "in_force_since": "20260401",
       "revision": "339AC0000000129_20260401_507AC0000000029",
       "count": 10,
-      "url": "https://driedsandwich.github.io/jp-law-ages/2027-01-01/law/339AC0000000129"
+      "url": "https://driedsandwich.github.io/jp-law-ages/2027-01-01/law/339AC0000000129",
+      "links": {
+        "wikidata": "Q11547220",
+        "ndl_law_index": "0000055842"
+      }
     },
     {
       "law_id": "339AC0000000134",
@@ -793,7 +1260,11 @@
       "in_force_since": "20250601",
       "revision": "339AC0000000134_20250601_504AC0000000068",
       "count": 2,
-      "url": "https://driedsandwich.github.io/jp-law-ages/2027-01-01/law/339AC0000000134"
+      "url": "https://driedsandwich.github.io/jp-law-ages/2027-01-01/law/339AC0000000134",
+      "links": {
+        "wikidata": "Q11570741",
+        "ndl_law_index": "0000055859"
+      }
     },
     {
       "law_id": "340AC0000000033",
@@ -802,7 +1273,14 @@
       "in_force_since": "20270101",
       "revision": "340AC0000000033_20270101_508AC0000000012",
       "count": 20,
-      "url": "https://driedsandwich.github.io/jp-law-ages/2027-01-01/law/340AC0000000033"
+      "url": "https://driedsandwich.github.io/jp-law-ages/2027-01-01/law/340AC0000000033",
+      "links": {
+        "wikidata": "Q11496755",
+        "ndl_law_index": "0000056417",
+        "ndl_authorities": [
+          "http://id.ndl.go.jp/auth/ndlsh/00572314"
+        ]
+      }
     },
     {
       "law_id": "340AC0000000101",
@@ -811,7 +1289,8 @@
       "in_force_since": "19821001",
       "revision": "340AC0000000101_19821001_357AC0000000066",
       "count": 8,
-      "url": "https://driedsandwich.github.io/jp-law-ages/2027-01-01/law/340AC0000000101"
+      "url": "https://driedsandwich.github.io/jp-law-ages/2027-01-01/law/340AC0000000101",
+      "links": {}
     },
     {
       "law_id": "340AC0000000102",
@@ -820,7 +1299,14 @@
       "in_force_since": "20210617",
       "revision": "340AC0000000102_20210617_503AC0000000070",
       "count": 3,
-      "url": "https://driedsandwich.github.io/jp-law-ages/2027-01-01/law/340AC0000000102"
+      "url": "https://driedsandwich.github.io/jp-law-ages/2027-01-01/law/340AC0000000102",
+      "links": {
+        "wikidata": "Q11463665",
+        "ndl_law_index": "0000056644",
+        "ndl_authorities": [
+          "http://id.ndl.go.jp/auth/ndlna/00636925"
+        ]
+      }
     },
     {
       "law_id": "340AC0000000141",
@@ -829,7 +1315,14 @@
       "in_force_since": "20261001",
       "revision": "340AC0000000141_20261001_507AC0000000087",
       "count": 6,
-      "url": "https://driedsandwich.github.io/jp-law-ages/2027-01-01/law/340AC0000000141"
+      "url": "https://driedsandwich.github.io/jp-law-ages/2027-01-01/law/340AC0000000141",
+      "links": {
+        "wikidata": "Q11547219",
+        "ndl_law_index": "0000056847",
+        "ndl_authorities": [
+          "http://id.ndl.go.jp/auth/ndlna/00987453"
+        ]
+      }
     },
     {
       "law_id": "342AC0000000104",
@@ -838,7 +1331,8 @@
       "in_force_since": "19850607",
       "revision": "342AC0000000104_19850607_360AC0000000049",
       "count": 439,
-      "url": "https://driedsandwich.github.io/jp-law-ages/2027-01-01/law/342AC0000000104"
+      "url": "https://driedsandwich.github.io/jp-law-ages/2027-01-01/law/342AC0000000104",
+      "links": {}
     },
     {
       "law_id": "342AC0000000105",
@@ -847,7 +1341,8 @@
       "in_force_since": "20110601",
       "revision": "342AC0000000105_20110601_423AC0000000056",
       "count": 118,
-      "url": "https://driedsandwich.github.io/jp-law-ages/2027-01-01/law/342AC0000000105"
+      "url": "https://driedsandwich.github.io/jp-law-ages/2027-01-01/law/342AC0000000105",
+      "links": {}
     },
     {
       "law_id": "342AC0000000114",
@@ -856,7 +1351,8 @@
       "in_force_since": "20160401",
       "revision": "342AC0000000114_20160401_426AC0000000069",
       "count": 16,
-      "url": "https://driedsandwich.github.io/jp-law-ages/2027-01-01/law/342AC0000000114"
+      "url": "https://driedsandwich.github.io/jp-law-ages/2027-01-01/law/342AC0000000114",
+      "links": {}
     },
     {
       "law_id": "342AC0000000121",
@@ -865,7 +1361,14 @@
       "in_force_since": "20261120",
       "revision": "342AC0000000121_20261120_508AC0000000086",
       "count": 12,
-      "url": "https://driedsandwich.github.io/jp-law-ages/2027-01-01/law/342AC0000000121"
+      "url": "https://driedsandwich.github.io/jp-law-ages/2027-01-01/law/342AC0000000121",
+      "links": {
+        "wikidata": "Q11424355",
+        "ndl_law_index": "0000058508",
+        "ndl_authorities": [
+          "http://id.ndl.go.jp/auth/ndlna/00641034"
+        ]
+      }
     },
     {
       "law_id": "344AC0000000094",
@@ -874,7 +1377,8 @@
       "in_force_since": "20031001",
       "revision": "344AC0000000094_20031001_414AC0000000157",
       "count": 215,
-      "url": "https://driedsandwich.github.io/jp-law-ages/2027-01-01/law/344AC0000000094"
+      "url": "https://driedsandwich.github.io/jp-law-ages/2027-01-01/law/344AC0000000094",
+      "links": {}
     },
     {
       "law_id": "346AC0000000068",
@@ -883,7 +1387,11 @@
       "in_force_since": "20221001",
       "revision": "346AC0000000068_20221001_504AC0000000012",
       "count": 12,
-      "url": "https://driedsandwich.github.io/jp-law-ages/2027-01-01/law/346AC0000000068"
+      "url": "https://driedsandwich.github.io/jp-law-ages/2027-01-01/law/346AC0000000068",
+      "links": {
+        "wikidata": "Q11669887",
+        "ndl_law_index": "0000061607"
+      }
     },
     {
       "law_id": "346AC0000000073",
@@ -892,7 +1400,14 @@
       "in_force_since": "20250601",
       "revision": "346AC0000000073_20250601_504AC0000000068",
       "count": 19,
-      "url": "https://driedsandwich.github.io/jp-law-ages/2027-01-01/law/346AC0000000073"
+      "url": "https://driedsandwich.github.io/jp-law-ages/2027-01-01/law/346AC0000000073",
+      "links": {
+        "wikidata": "Q11388792",
+        "ndl_law_index": "0000061613",
+        "ndl_authorities": [
+          "http://id.ndl.go.jp/auth/ndlna/00574697"
+        ]
+      }
     },
     {
       "law_id": "346AC0000000092",
@@ -901,7 +1416,14 @@
       "in_force_since": "20220401",
       "revision": "346AC0000000092_20220401_504AC0000000007",
       "count": 4,
-      "url": "https://driedsandwich.github.io/jp-law-ages/2027-01-01/law/346AC0000000092"
+      "url": "https://driedsandwich.github.io/jp-law-ages/2027-01-01/law/346AC0000000092",
+      "links": {
+        "wikidata": "Q11400576",
+        "ndl_law_index": "0000061643",
+        "ndl_authorities": [
+          "http://id.ndl.go.jp/auth/ndlna/00632718"
+        ]
+      }
     },
     {
       "law_id": "347AC0000000117",
@@ -910,7 +1432,14 @@
       "in_force_since": "20261218",
       "revision": "347AC0000000117_20261218_508AC0000000098",
       "count": 1,
-      "url": "https://driedsandwich.github.io/jp-law-ages/2027-01-01/law/347AC0000000117"
+      "url": "https://driedsandwich.github.io/jp-law-ages/2027-01-01/law/347AC0000000117",
+      "links": {
+        "wikidata": "Q11632287",
+        "ndl_law_index": "0000062723",
+        "ndl_authorities": [
+          "http://id.ndl.go.jp/auth/ndlna/00633369"
+        ]
+      }
     },
     {
       "law_id": "348AC0000000111",
@@ -919,7 +1448,11 @@
       "in_force_since": "20250601",
       "revision": "348AC0000000111_20250601_504AC0000000068",
       "count": 4,
-      "url": "https://driedsandwich.github.io/jp-law-ages/2027-01-01/law/348AC0000000111"
+      "url": "https://driedsandwich.github.io/jp-law-ages/2027-01-01/law/348AC0000000111",
+      "links": {
+        "wikidata": "Q11392003",
+        "ndl_law_index": "0000063824"
+      }
     },
     {
       "law_id": "349AC0000000116",
@@ -928,7 +1461,14 @@
       "in_force_since": "20260513",
       "revision": "349AC0000000116_20260513_507AC0000000032",
       "count": 42,
-      "url": "https://driedsandwich.github.io/jp-law-ages/2027-01-01/law/349AC0000000116"
+      "url": "https://driedsandwich.github.io/jp-law-ages/2027-01-01/law/349AC0000000116",
+      "links": {
+        "wikidata": "Q11659351",
+        "ndl_law_index": "0000064796",
+        "ndl_authorities": [
+          "http://id.ndl.go.jp/auth/ndlna/00633592"
+        ]
+      }
     },
     {
       "law_id": "350AC0000000057",
@@ -937,7 +1477,11 @@
       "in_force_since": "20250601",
       "revision": "350AC0000000057_20250601_504AC0000000068",
       "count": 1,
-      "url": "https://driedsandwich.github.io/jp-law-ages/2027-01-01/law/350AC0000000057"
+      "url": "https://driedsandwich.github.io/jp-law-ages/2027-01-01/law/350AC0000000057",
+      "links": {
+        "wikidata": "Q11612672",
+        "ndl_law_index": "0000065228"
+      }
     },
     {
       "law_id": "355AC0000000069",
@@ -946,7 +1490,11 @@
       "in_force_since": "20260521",
       "revision": "355AC0000000069_20260521_507AC0000000039",
       "count": 1,
-      "url": "https://driedsandwich.github.io/jp-law-ages/2027-01-01/law/355AC0000000069"
+      "url": "https://driedsandwich.github.io/jp-law-ages/2027-01-01/law/355AC0000000069",
+      "links": {
+        "wikidata": "Q11422439",
+        "ndl_law_index": "0000068768"
+      }
     },
     {
       "law_id": "357AC0000000080",
@@ -955,7 +1503,11 @@
       "in_force_since": "20261001",
       "revision": "357AC0000000080_20261001_507AC0000000087",
       "count": 13,
-      "url": "https://driedsandwich.github.io/jp-law-ages/2027-01-01/law/357AC0000000080"
+      "url": "https://driedsandwich.github.io/jp-law-ages/2027-01-01/law/357AC0000000080",
+      "links": {
+        "wikidata": "Q17228457",
+        "ndl_law_index": "0000070478"
+      }
     },
     {
       "law_id": "359AC0000000068",
@@ -964,7 +1516,11 @@
       "in_force_since": "20250601",
       "revision": "359AC0000000068_20250601_504AC0000000068",
       "count": 1,
-      "url": "https://driedsandwich.github.io/jp-law-ages/2027-01-01/law/359AC0000000068"
+      "url": "https://driedsandwich.github.io/jp-law-ages/2027-01-01/law/359AC0000000068",
+      "links": {
+        "wikidata": "Q11271255",
+        "ndl_law_index": "0000071811"
+      }
     },
     {
       "law_id": "361AC0000000076",
@@ -973,7 +1529,8 @@
       "in_force_since": "20090401",
       "revision": "361AC0000000076_20090401_420AC0000000095",
       "count": 2,
-      "url": "https://driedsandwich.github.io/jp-law-ages/2027-01-01/law/361AC0000000076"
+      "url": "https://driedsandwich.github.io/jp-law-ages/2027-01-01/law/361AC0000000076",
+      "links": {}
     },
     {
       "law_id": "362AC0000000023",
@@ -982,7 +1539,11 @@
       "in_force_since": "20250601",
       "revision": "362AC0000000023_20250601_504AC0000000068",
       "count": 1,
-      "url": "https://driedsandwich.github.io/jp-law-ages/2027-01-01/law/362AC0000000023"
+      "url": "https://driedsandwich.github.io/jp-law-ages/2027-01-01/law/362AC0000000023",
+      "links": {
+        "wikidata": "Q111468308",
+        "ndl_law_index": "0000073843"
+      }
     },
     {
       "law_id": "401AC0000000083",
@@ -991,7 +1552,11 @@
       "in_force_since": "20261218",
       "revision": "401AC0000000083_20261218_508AC0000000098",
       "count": 1,
-      "url": "https://driedsandwich.github.io/jp-law-ages/2027-01-01/law/401AC0000000083"
+      "url": "https://driedsandwich.github.io/jp-law-ages/2027-01-01/law/401AC0000000083",
+      "links": {
+        "wikidata": "Q11634686",
+        "ndl_law_index": "0000076026"
+      }
     },
     {
       "law_id": "402AC1000000049",
@@ -1000,7 +1565,11 @@
       "in_force_since": "20261118",
       "revision": "402AC1000000049_20261118_508AC1000000081",
       "count": 10,
-      "url": "https://driedsandwich.github.io/jp-law-ages/2027-01-01/law/402AC1000000049"
+      "url": "https://driedsandwich.github.io/jp-law-ages/2027-01-01/law/402AC1000000049",
+      "links": {
+        "wikidata": "Q11420451",
+        "ndl_law_index": "0000076483"
+      }
     },
     {
       "law_id": "403AC0000000071",
@@ -1009,7 +1578,11 @@
       "in_force_since": "20260614",
       "revision": "403AC0000000071_20260614_507AC0000000039",
       "count": 7,
-      "url": "https://driedsandwich.github.io/jp-law-ages/2027-01-01/law/403AC0000000071"
+      "url": "https://driedsandwich.github.io/jp-law-ages/2027-01-01/law/403AC0000000071",
+      "links": {
+        "wikidata": "Q11507567",
+        "ndl_law_index": "0000077285"
+      }
     },
     {
       "law_id": "403AC0000000076",
@@ -1018,7 +1591,11 @@
       "in_force_since": "20261001",
       "revision": "403AC0000000076_20261001_507AC0000000063",
       "count": 49,
-      "url": "https://driedsandwich.github.io/jp-law-ages/2027-01-01/law/403AC0000000076"
+      "url": "https://driedsandwich.github.io/jp-law-ages/2027-01-01/law/403AC0000000076",
+      "links": {
+        "wikidata": "Q11611636",
+        "ndl_law_index": "0000077287"
+      }
     },
     {
       "law_id": "403AC0000000077",
@@ -1027,7 +1604,11 @@
       "in_force_since": "20261218",
       "revision": "403AC0000000077_20261218_508AC0000000098",
       "count": 1,
-      "url": "https://driedsandwich.github.io/jp-law-ages/2027-01-01/law/403AC0000000077"
+      "url": "https://driedsandwich.github.io/jp-law-ages/2027-01-01/law/403AC0000000077",
+      "links": {
+        "wikidata": "Q11515000",
+        "ndl_law_index": "0000077297"
+      }
     },
     {
       "law_id": "403AC0000000109",
@@ -1036,7 +1617,8 @@
       "in_force_since": "20261001",
       "revision": "403AC0000000109_20261001_507AC0000000044",
       "count": 5,
-      "url": "https://driedsandwich.github.io/jp-law-ages/2027-01-01/law/403AC0000000109"
+      "url": "https://driedsandwich.github.io/jp-law-ages/2027-01-01/law/403AC0000000109",
+      "links": {}
     },
     {
       "law_id": "403AC0000000110",
@@ -1045,7 +1627,8 @@
       "in_force_since": "20251001",
       "revision": "403AC0000000110_20251001_507AC0000000005",
       "count": 4,
-      "url": "https://driedsandwich.github.io/jp-law-ages/2027-01-01/law/403AC0000000110"
+      "url": "https://driedsandwich.github.io/jp-law-ages/2027-01-01/law/403AC0000000110",
+      "links": {}
     },
     {
       "law_id": "403AC0000000111",
@@ -1054,7 +1637,8 @@
       "in_force_since": "20221001",
       "revision": "403AC0000000111_20221001_504AC0000000031",
       "count": 3,
-      "url": "https://driedsandwich.github.io/jp-law-ages/2027-01-01/law/403AC0000000111"
+      "url": "https://driedsandwich.github.io/jp-law-ages/2027-01-01/law/403AC0000000111",
+      "links": {}
     },
     {
       "law_id": "403AC1000000108",
@@ -1063,7 +1647,8 @@
       "in_force_since": "20251001",
       "revision": "403AC1000000108_20251001_506AC1000000080",
       "count": 5,
-      "url": "https://driedsandwich.github.io/jp-law-ages/2027-01-01/law/403AC1000000108"
+      "url": "https://driedsandwich.github.io/jp-law-ages/2027-01-01/law/403AC1000000108",
+      "links": {}
     },
     {
       "law_id": "406AC0000000117",
@@ -1072,7 +1657,14 @@
       "in_force_since": "20261001",
       "revision": "406AC0000000117_20261001_507AC0000000087",
       "count": 1,
-      "url": "https://driedsandwich.github.io/jp-law-ages/2027-01-01/law/406AC0000000117"
+      "url": "https://driedsandwich.github.io/jp-law-ages/2027-01-01/law/406AC0000000117",
+      "links": {
+        "wikidata": "Q11409552",
+        "ndl_law_index": "0000080639",
+        "ndl_authorities": [
+          "http://id.ndl.go.jp/auth/ndlna/00633467"
+        ]
+      }
     },
     {
       "law_id": "406AC1000000030",
@@ -1081,7 +1673,8 @@
       "in_force_since": "20151001",
       "revision": "406AC1000000030_20151001_424AC0000000063",
       "count": 1,
-      "url": "https://driedsandwich.github.io/jp-law-ages/2027-01-01/law/406AC1000000030"
+      "url": "https://driedsandwich.github.io/jp-law-ages/2027-01-01/law/406AC1000000030",
+      "links": {}
     },
     {
       "law_id": "408AC0000000109",
@@ -1090,7 +1683,14 @@
       "in_force_since": "20260624",
       "revision": "408AC0000000109_20260624_508AC0000000046",
       "count": 1,
-      "url": "https://driedsandwich.github.io/jp-law-ages/2027-01-01/law/408AC0000000109"
+      "url": "https://driedsandwich.github.io/jp-law-ages/2027-01-01/law/408AC0000000109",
+      "links": {
+        "wikidata": "Q98650633",
+        "ndl_law_index": "0000082297",
+        "ndl_authorities": [
+          "http://id.ndl.go.jp/auth/ndlsh/00567693"
+        ]
+      }
     },
     {
       "law_id": "409AC0000000109",
@@ -1099,7 +1699,11 @@
       "in_force_since": "20210401",
       "revision": "409AC0000000109_20210401_502AC0000000063",
       "count": 1,
-      "url": "https://driedsandwich.github.io/jp-law-ages/2027-01-01/law/409AC0000000109"
+      "url": "https://driedsandwich.github.io/jp-law-ages/2027-01-01/law/409AC0000000109",
+      "links": {
+        "wikidata": "Q11634613",
+        "ndl_law_index": "0000083637"
+      }
     },
     {
       "law_id": "409AC0000000123",
@@ -1108,7 +1712,14 @@
       "in_force_since": "20261218",
       "revision": "409AC0000000123_20261218_508AC0000000098",
       "count": 24,
-      "url": "https://driedsandwich.github.io/jp-law-ages/2027-01-01/law/409AC0000000123"
+      "url": "https://driedsandwich.github.io/jp-law-ages/2027-01-01/law/409AC0000000123",
+      "links": {
+        "wikidata": "Q11377477",
+        "ndl_law_index": "0000083684",
+        "ndl_authorities": [
+          "http://id.ndl.go.jp/auth/ndlna/00863501"
+        ]
+      }
     },
     {
       "law_id": "409AC0000000124",
@@ -1117,7 +1728,8 @@
       "in_force_since": "20180401",
       "revision": "409AC0000000124_20180401_429AC0000000052",
       "count": 5,
-      "url": "https://driedsandwich.github.io/jp-law-ages/2027-01-01/law/409AC0000000124"
+      "url": "https://driedsandwich.github.io/jp-law-ages/2027-01-01/law/409AC0000000124",
+      "links": {}
     },
     {
       "law_id": "410AC0000000114",
@@ -1126,7 +1738,14 @@
       "in_force_since": "20261218",
       "revision": "410AC0000000114_20261218_508AC0000000098",
       "count": 1,
-      "url": "https://driedsandwich.github.io/jp-law-ages/2027-01-01/law/410AC0000000114"
+      "url": "https://driedsandwich.github.io/jp-law-ages/2027-01-01/law/410AC0000000114",
+      "links": {
+        "wikidata": "Q11143511",
+        "ndl_law_index": "0000084666",
+        "ndl_authorities": [
+          "http://id.ndl.go.jp/auth/ndlna/00979392"
+        ]
+      }
     },
     {
       "law_id": "410AC1000000063",
@@ -1135,7 +1754,11 @@
       "in_force_since": "20250601",
       "revision": "410AC1000000063_20250601_504AC0000000068",
       "count": 1,
-      "url": "https://driedsandwich.github.io/jp-law-ages/2027-01-01/law/410AC1000000063"
+      "url": "https://driedsandwich.github.io/jp-law-ages/2027-01-01/law/410AC1000000063",
+      "links": {
+        "wikidata": "Q11313188",
+        "ndl_law_index": "0000084179"
+      }
     },
     {
       "law_id": "411AC0000000100",
@@ -1144,7 +1767,11 @@
       "in_force_since": "20250626",
       "revision": "411AC0000000100_20250626_430AC0000000061",
       "count": 1,
-      "url": "https://driedsandwich.github.io/jp-law-ages/2027-01-01/law/411AC0000000100"
+      "url": "https://driedsandwich.github.io/jp-law-ages/2027-01-01/law/411AC0000000100",
+      "links": {
+        "wikidata": "Q11420655",
+        "ndl_law_index": "0000085736"
+      }
     },
     {
       "law_id": "411AC0000000167",
@@ -1153,7 +1780,8 @@
       "in_force_since": "20260401",
       "revision": "411AC0000000167_20260401_507AC0000000080",
       "count": 1,
-      "url": "https://driedsandwich.github.io/jp-law-ages/2027-01-01/law/411AC0000000167"
+      "url": "https://driedsandwich.github.io/jp-law-ages/2027-01-01/law/411AC0000000167",
+      "links": {}
     },
     {
       "law_id": "411AC0000000225",
@@ -1162,7 +1790,14 @@
       "in_force_since": "20260521",
       "revision": "411AC0000000225_20260521_505AC0000000053",
       "count": 1,
-      "url": "https://driedsandwich.github.io/jp-law-ages/2027-01-01/law/411AC0000000225"
+      "url": "https://driedsandwich.github.io/jp-law-ages/2027-01-01/law/411AC0000000225",
+      "links": {
+        "wikidata": "Q11547874",
+        "ndl_law_index": "0000086310",
+        "ndl_authorities": [
+          "http://id.ndl.go.jp/auth/ndlna/00797333"
+        ]
+      }
     },
     {
       "law_id": "411AC0100000052",
@@ -1171,7 +1806,11 @@
       "in_force_since": "20250601",
       "revision": "411AC0100000052_20250601_504AC0000000068",
       "count": 1,
-      "url": "https://driedsandwich.github.io/jp-law-ages/2027-01-01/law/411AC0100000052"
+      "url": "https://driedsandwich.github.io/jp-law-ages/2027-01-01/law/411AC0100000052",
+      "links": {
+        "wikidata": "Q4251291",
+        "ndl_law_index": "0000085553"
+      }
     },
     {
       "law_id": "412AC1000000082",
@@ -1180,7 +1819,11 @@
       "in_force_since": "20261001",
       "revision": "412AC1000000082_20261001_507AC0000000029",
       "count": 2,
-      "url": "https://driedsandwich.github.io/jp-law-ages/2027-01-01/law/412AC1000000082"
+      "url": "https://driedsandwich.github.io/jp-law-ages/2027-01-01/law/412AC1000000082",
+      "links": {
+        "wikidata": "Q11388811",
+        "ndl_law_index": "0000087025"
+      }
     },
     {
       "law_id": "413AC0000000026",
@@ -1189,7 +1832,11 @@
       "in_force_since": "20251001",
       "revision": "413AC0000000026_20251001_506AC0000000043",
       "count": 3,
-      "url": "https://driedsandwich.github.io/jp-law-ages/2027-01-01/law/413AC0000000026"
+      "url": "https://driedsandwich.github.io/jp-law-ages/2027-01-01/law/413AC0000000026",
+      "links": {
+        "wikidata": "Q11673328",
+        "ndl_law_index": "0000090029"
+      }
     },
     {
       "law_id": "413AC0000000050",
@@ -1198,7 +1845,11 @@
       "in_force_since": "20261201",
       "revision": "413AC0000000050_20261201_507AC0000000074",
       "count": 3,
-      "url": "https://driedsandwich.github.io/jp-law-ages/2027-01-01/law/413AC0000000050"
+      "url": "https://driedsandwich.github.io/jp-law-ages/2027-01-01/law/413AC0000000050",
+      "links": {
+        "wikidata": "Q111384484",
+        "ndl_law_index": "0000090338"
+      }
     },
     {
       "law_id": "413AC0000000088",
@@ -1207,7 +1858,14 @@
       "in_force_since": "20261201",
       "revision": "413AC0000000088_20261201_507AC0000000074",
       "count": 24,
-      "url": "https://driedsandwich.github.io/jp-law-ages/2027-01-01/law/413AC0000000088"
+      "url": "https://driedsandwich.github.io/jp-law-ages/2027-01-01/law/413AC0000000088",
+      "links": {
+        "wikidata": "Q11587803",
+        "ndl_law_index": "0000090431",
+        "ndl_authorities": [
+          "http://id.ndl.go.jp/auth/ndlna/00864424"
+        ]
+      }
     },
     {
       "law_id": "413AC0100000031",
@@ -1216,7 +1874,11 @@
       "in_force_since": "20260624",
       "revision": "413AC0100000031_20260624_508AC0000000046",
       "count": 3,
-      "url": "https://driedsandwich.github.io/jp-law-ages/2027-01-01/law/413AC0100000031"
+      "url": "https://driedsandwich.github.io/jp-law-ages/2027-01-01/law/413AC0100000031",
+      "links": {
+        "wikidata": "Q11643950",
+        "ndl_law_index": "0000090053"
+      }
     },
     {
       "law_id": "413AC1000000154",
@@ -1225,7 +1887,14 @@
       "in_force_since": "20011212",
       "revision": "413AC1000000154_20011212_000000000000000",
       "count": 1,
-      "url": "https://driedsandwich.github.io/jp-law-ages/2027-01-01/law/413AC1000000154"
+      "url": "https://driedsandwich.github.io/jp-law-ages/2027-01-01/law/413AC1000000154",
+      "links": {
+        "wikidata": "Q11447823",
+        "ndl_law_index": "0000091248",
+        "ndl_authorities": [
+          "http://id.ndl.go.jp/auth/ndlna/00922734"
+        ]
+      }
     },
     {
       "law_id": "414AC0000000066",
@@ -1234,7 +1903,11 @@
       "in_force_since": "20260521",
       "revision": "414AC0000000066_20260521_507AC0000000039",
       "count": 3,
-      "url": "https://driedsandwich.github.io/jp-law-ages/2027-01-01/law/414AC0000000066"
+      "url": "https://driedsandwich.github.io/jp-law-ages/2027-01-01/law/414AC0000000066",
+      "links": {
+        "wikidata": "Q11422400",
+        "ndl_law_index": "0000092665"
+      }
     },
     {
       "law_id": "414AC0000000088",
@@ -1243,7 +1916,11 @@
       "in_force_since": "20260701",
       "revision": "414AC0000000088_20260701_508AC0000000022",
       "count": 2,
-      "url": "https://driedsandwich.github.io/jp-law-ages/2027-01-01/law/414AC0000000088"
+      "url": "https://driedsandwich.github.io/jp-law-ages/2027-01-01/law/414AC0000000088",
+      "links": {
+        "wikidata": "Q11675048",
+        "ndl_law_index": "0000092935"
+      }
     },
     {
       "law_id": "414AC0000000103",
@@ -1252,7 +1929,14 @@
       "in_force_since": "20251212",
       "revision": "414AC0000000103_20251212_507AC0000000087",
       "count": 4,
-      "url": "https://driedsandwich.github.io/jp-law-ages/2027-01-01/law/414AC0000000103"
+      "url": "https://driedsandwich.github.io/jp-law-ages/2027-01-01/law/414AC0000000103",
+      "links": {
+        "wikidata": "Q11387200",
+        "ndl_law_index": "0000093056",
+        "ndl_authorities": [
+          "http://id.ndl.go.jp/auth/ndlna/00900341"
+        ]
+      }
     },
     {
       "law_id": "414AC0000000127",
@@ -1261,7 +1945,8 @@
       "in_force_since": "20260401",
       "revision": "414AC0000000127_20260401_507AC0000000074",
       "count": 12,
-      "url": "https://driedsandwich.github.io/jp-law-ages/2027-01-01/law/414AC0000000127"
+      "url": "https://driedsandwich.github.io/jp-law-ages/2027-01-01/law/414AC0000000127",
+      "links": {}
     },
     {
       "law_id": "414AC0000000192",
@@ -1270,7 +1955,8 @@
       "in_force_since": "20261218",
       "revision": "414AC0000000192_20261218_508AC0000000098",
       "count": 6,
-      "url": "https://driedsandwich.github.io/jp-law-ages/2027-01-01/law/414AC0000000192"
+      "url": "https://driedsandwich.github.io/jp-law-ages/2027-01-01/law/414AC0000000192",
+      "links": {}
     },
     {
       "law_id": "414AC1000000143",
@@ -1279,7 +1965,11 @@
       "in_force_since": "20150101",
       "revision": "414AC1000000143_20150101_426AC0000000123",
       "count": 9,
-      "url": "https://driedsandwich.github.io/jp-law-ages/2027-01-01/law/414AC1000000143"
+      "url": "https://driedsandwich.github.io/jp-law-ages/2027-01-01/law/414AC1000000143",
+      "links": {
+        "wikidata": "Q11401904",
+        "ndl_law_index": "0000093629"
+      }
     },
     {
       "law_id": "415AC0000000083",
@@ -1288,7 +1978,11 @@
       "in_force_since": "20260624",
       "revision": "415AC0000000083_20260624_508AC0000000046",
       "count": 1,
-      "url": "https://driedsandwich.github.io/jp-law-ages/2027-01-01/law/415AC0000000083"
+      "url": "https://driedsandwich.github.io/jp-law-ages/2027-01-01/law/415AC0000000083",
+      "links": {
+        "wikidata": "Q11287537",
+        "ndl_law_index": "0000095393"
+      }
     },
     {
       "law_id": "415AC0000000109",
@@ -1297,7 +1991,14 @@
       "in_force_since": "20260624",
       "revision": "415AC0000000109_20260624_508AC0000000046",
       "count": 1,
-      "url": "https://driedsandwich.github.io/jp-law-ages/2027-01-01/law/415AC0000000109"
+      "url": "https://driedsandwich.github.io/jp-law-ages/2027-01-01/law/415AC0000000109",
+      "links": {
+        "wikidata": "Q11375906",
+        "ndl_law_index": "0000095666",
+        "ndl_authorities": [
+          "http://id.ndl.go.jp/auth/ndlna/00949578"
+        ]
+      }
     },
     {
       "law_id": "415AC0100000111",
@@ -1306,7 +2007,11 @@
       "in_force_since": "20220401",
       "revision": "415AC0100000111_20220401_430AC0000000059",
       "count": 1,
-      "url": "https://driedsandwich.github.io/jp-law-ages/2027-01-01/law/415AC0100000111"
+      "url": "https://driedsandwich.github.io/jp-law-ages/2027-01-01/law/415AC0100000111",
+      "links": {
+        "wikidata": "Q11491598",
+        "ndl_law_index": "0000095667"
+      }
     },
     {
       "law_id": "416AC0000000063",
@@ -1315,7 +2020,11 @@
       "in_force_since": "20260724",
       "revision": "416AC0000000063_20260724_508AC0000000067",
       "count": 1,
-      "url": "https://driedsandwich.github.io/jp-law-ages/2027-01-01/law/416AC0000000063"
+      "url": "https://driedsandwich.github.io/jp-law-ages/2027-01-01/law/416AC0000000063",
+      "links": {
+        "wikidata": "Q11626652",
+        "ndl_law_index": "0000098254"
+      }
     },
     {
       "law_id": "416AC1000000166",
@@ -1324,7 +2033,11 @@
       "in_force_since": "20250601",
       "revision": "416AC1000000166_20250601_504AC0000000068",
       "count": 2,
-      "url": "https://driedsandwich.github.io/jp-law-ages/2027-01-01/law/416AC1000000166"
+      "url": "https://driedsandwich.github.io/jp-law-ages/2027-01-01/law/416AC1000000166",
+      "links": {
+        "wikidata": "Q11570927",
+        "ndl_law_index": "0000099720"
+      }
     },
     {
       "law_id": "416AC1000000167",
@@ -1333,7 +2046,14 @@
       "in_force_since": "20160801",
       "revision": "416AC1000000167_20160801_428AC1000000064",
       "count": 2,
-      "url": "https://driedsandwich.github.io/jp-law-ages/2027-01-01/law/416AC1000000167"
+      "url": "https://driedsandwich.github.io/jp-law-ages/2027-01-01/law/416AC1000000167",
+      "links": {
+        "wikidata": "Q11579093",
+        "ndl_law_index": "0000099723",
+        "ndl_authorities": [
+          "http://id.ndl.go.jp/auth/ndlna/00997303"
+        ]
+      }
     },
     {
       "law_id": "417AC0000000050",
@@ -1342,7 +2062,11 @@
       "in_force_since": "20260521",
       "revision": "417AC0000000050_20260521_505AC0000000063",
       "count": 3,
-      "url": "https://driedsandwich.github.io/jp-law-ages/2027-01-01/law/417AC0000000050"
+      "url": "https://driedsandwich.github.io/jp-law-ages/2027-01-01/law/417AC0000000050",
+      "links": {
+        "wikidata": "Q11396331",
+        "ndl_law_index": "0000102180"
+      }
     },
     {
       "law_id": "417AC0000000123",
@@ -1351,7 +2075,11 @@
       "in_force_since": "20261218",
       "revision": "417AC0000000123_20261218_508AC0000000098",
       "count": 7,
-      "url": "https://driedsandwich.github.io/jp-law-ages/2027-01-01/law/417AC0000000123"
+      "url": "https://driedsandwich.github.io/jp-law-ages/2027-01-01/law/417AC0000000123",
+      "links": {
+        "wikidata": "Q11658982",
+        "ndl_law_index": "0000103921"
+      }
     },
     {
       "law_id": "417AC1000000124",
@@ -1360,7 +2088,11 @@
       "in_force_since": "20250601",
       "revision": "417AC1000000124_20250601_504AC0000000068",
       "count": 2,
-      "url": "https://driedsandwich.github.io/jp-law-ages/2027-01-01/law/417AC1000000124"
+      "url": "https://driedsandwich.github.io/jp-law-ages/2027-01-01/law/417AC1000000124",
+      "links": {
+        "wikidata": "Q11673329",
+        "ndl_law_index": "0000103969"
+      }
     },
     {
       "law_id": "418AC0000000004",
@@ -1369,7 +2101,11 @@
       "in_force_since": "20261001",
       "revision": "418AC0000000004_20261001_507AC0000000087",
       "count": 9,
-      "url": "https://driedsandwich.github.io/jp-law-ages/2027-01-01/law/418AC0000000004"
+      "url": "https://driedsandwich.github.io/jp-law-ages/2027-01-01/law/418AC0000000004",
+      "links": {
+        "wikidata": "Q11587151",
+        "ndl_law_index": "0000104743"
+      }
     },
     {
       "law_id": "418AC0000000051",
@@ -1378,7 +2114,11 @@
       "in_force_since": "20261102",
       "revision": "418AC0000000051_20261102_508AC0000000062",
       "count": 3,
-      "url": "https://driedsandwich.github.io/jp-law-ages/2027-01-01/law/418AC0000000051"
+      "url": "https://driedsandwich.github.io/jp-law-ages/2027-01-01/law/418AC0000000051",
+      "links": {
+        "wikidata": "Q11598530",
+        "ndl_law_index": "0000106766"
+      }
     },
     {
       "law_id": "418AC0000000077",
@@ -1387,7 +2127,11 @@
       "in_force_since": "20261225",
       "revision": "418AC0000000077_20261225_506AC0000000069",
       "count": 12,
-      "url": "https://driedsandwich.github.io/jp-law-ages/2027-01-01/law/418AC0000000077"
+      "url": "https://driedsandwich.github.io/jp-law-ages/2027-01-01/law/418AC0000000077",
+      "links": {
+        "wikidata": "Q11464820",
+        "ndl_law_index": "0000106869"
+      }
     },
     {
       "law_id": "419AC0000000037",
@@ -1396,7 +2140,8 @@
       "in_force_since": "20260521",
       "revision": "419AC0000000037_20260521_507AC0000000039",
       "count": 1,
-      "url": "https://driedsandwich.github.io/jp-law-ages/2027-01-01/law/419AC0000000037"
+      "url": "https://driedsandwich.github.io/jp-law-ages/2027-01-01/law/419AC0000000037",
+      "links": {}
     },
     {
       "law_id": "419AC0000000088",
@@ -1405,7 +2150,14 @@
       "in_force_since": "20261201",
       "revision": "419AC0000000088_20261201_507AC0000000082",
       "count": 17,
-      "url": "https://driedsandwich.github.io/jp-law-ages/2027-01-01/law/419AC0000000088"
+      "url": "https://driedsandwich.github.io/jp-law-ages/2027-01-01/law/419AC0000000088",
+      "links": {
+        "wikidata": "Q11515139",
+        "ndl_law_index": "0000110381",
+        "ndl_authorities": [
+          "http://id.ndl.go.jp/auth/ndlna/00634055"
+        ]
+      }
     },
     {
       "law_id": "419AC0000000104",
@@ -1414,7 +2166,8 @@
       "in_force_since": "20261001",
       "revision": "419AC0000000104_20261001_507AC0000000074",
       "count": 22,
-      "url": "https://driedsandwich.github.io/jp-law-ages/2027-01-01/law/419AC0000000104"
+      "url": "https://driedsandwich.github.io/jp-law-ages/2027-01-01/law/419AC0000000104",
+      "links": {}
     },
     {
       "law_id": "419AC1000000051",
@@ -1423,7 +2176,11 @@
       "in_force_since": "20261031",
       "revision": "419AC1000000051_20261031_508AC1000000073",
       "count": 5,
-      "url": "https://driedsandwich.github.io/jp-law-ages/2027-01-01/law/419AC1000000051"
+      "url": "https://driedsandwich.github.io/jp-law-ages/2027-01-01/law/419AC1000000051",
+      "links": {
+        "wikidata": "Q11507586",
+        "ndl_law_index": "0000110146"
+      }
     },
     {
       "law_id": "419AC1000000112",
@@ -1432,7 +2189,11 @@
       "in_force_since": "20251001",
       "revision": "419AC1000000112_20251001_506AC0000000043",
       "count": 1,
-      "url": "https://driedsandwich.github.io/jp-law-ages/2027-01-01/law/419AC1000000112"
+      "url": "https://driedsandwich.github.io/jp-law-ages/2027-01-01/law/419AC1000000112",
+      "links": {
+        "wikidata": "Q118445160",
+        "ndl_law_index": "0000110592"
+      }
     },
     {
       "law_id": "420AC0000000068",
@@ -1441,7 +2202,11 @@
       "in_force_since": "20080711",
       "revision": "420AC0000000068_20080711_000000000000000",
       "count": 1,
-      "url": "https://driedsandwich.github.io/jp-law-ages/2027-01-01/law/420AC0000000068"
+      "url": "https://driedsandwich.github.io/jp-law-ages/2027-01-01/law/420AC0000000068",
+      "links": {
+        "wikidata": "Q11420735",
+        "ndl_law_index": "0000114029"
+      }
     },
     {
       "law_id": "420AC1000000079",
@@ -1450,7 +2215,11 @@
       "in_force_since": "20260624",
       "revision": "420AC1000000079_20260624_508AC0000000046",
       "count": 1,
-      "url": "https://driedsandwich.github.io/jp-law-ages/2027-01-01/law/420AC1000000079"
+      "url": "https://driedsandwich.github.io/jp-law-ages/2027-01-01/law/420AC1000000079",
+      "links": {
+        "wikidata": "Q11661140",
+        "ndl_law_index": "0000114078"
+      }
     },
     {
       "law_id": "421AC0000000098",
@@ -1459,7 +2228,8 @@
       "in_force_since": "20221209",
       "revision": "421AC0000000098_20221209_504AC0000000096",
       "count": 2,
-      "url": "https://driedsandwich.github.io/jp-law-ages/2027-01-01/law/421AC0000000098"
+      "url": "https://driedsandwich.github.io/jp-law-ages/2027-01-01/law/421AC0000000098",
+      "links": {}
     },
     {
       "law_id": "422AC0000000019",
@@ -1468,7 +2238,11 @@
       "in_force_since": "20250601",
       "revision": "422AC0000000019_20250601_504AC0000000068",
       "count": 10,
-      "url": "https://driedsandwich.github.io/jp-law-ages/2027-01-01/law/422AC0000000019"
+      "url": "https://driedsandwich.github.io/jp-law-ages/2027-01-01/law/422AC0000000019",
+      "links": {
+        "wikidata": "Q11482892",
+        "ndl_law_index": "0000119807"
+      }
     },
     {
       "law_id": "422AC1000000042",
@@ -1477,7 +2251,11 @@
       "in_force_since": "20200401",
       "revision": "422AC1000000042_20200401_429AC0000000045",
       "count": 1,
-      "url": "https://driedsandwich.github.io/jp-law-ages/2027-01-01/law/422AC1000000042"
+      "url": "https://driedsandwich.github.io/jp-law-ages/2027-01-01/law/422AC1000000042",
+      "links": {
+        "wikidata": "Q11239193",
+        "ndl_law_index": "0000120527"
+      }
     },
     {
       "law_id": "423AC0000000029",
@@ -1486,7 +2264,8 @@
       "in_force_since": "20260401",
       "revision": "423AC0000000029_20260401_508AC0000000012",
       "count": 4,
-      "url": "https://driedsandwich.github.io/jp-law-ages/2027-01-01/law/423AC0000000029"
+      "url": "https://driedsandwich.github.io/jp-law-ages/2027-01-01/law/423AC0000000029",
+      "links": {}
     },
     {
       "law_id": "423AC0000000040",
@@ -1495,7 +2274,11 @@
       "in_force_since": "20251001",
       "revision": "423AC0000000040_20251001_504AC0000000104",
       "count": 4,
-      "url": "https://driedsandwich.github.io/jp-law-ages/2027-01-01/law/423AC0000000040"
+      "url": "https://driedsandwich.github.io/jp-law-ages/2027-01-01/law/423AC0000000040",
+      "links": {
+        "wikidata": "Q11527153",
+        "ndl_law_index": "0000122882"
+      }
     },
     {
       "law_id": "423AC0000000052",
@@ -1504,7 +2287,14 @@
       "in_force_since": "20260624",
       "revision": "423AC0000000052_20260624_508AC0000000045",
       "count": 25,
-      "url": "https://driedsandwich.github.io/jp-law-ages/2027-01-01/law/423AC0000000052"
+      "url": "https://driedsandwich.github.io/jp-law-ages/2027-01-01/law/423AC0000000052",
+      "links": {
+        "wikidata": "Q11455374",
+        "ndl_law_index": "0000123032",
+        "ndl_authorities": [
+          "http://id.ndl.go.jp/auth/ndlna/001101910"
+        ]
+      }
     },
     {
       "law_id": "423AC0000000107",
@@ -1513,7 +2303,11 @@
       "in_force_since": "20250601",
       "revision": "423AC0000000107_20250601_504AC0000000068",
       "count": 46,
-      "url": "https://driedsandwich.github.io/jp-law-ages/2027-01-01/law/423AC0000000107"
+      "url": "https://driedsandwich.github.io/jp-law-ages/2027-01-01/law/423AC0000000107",
+      "links": {
+        "wikidata": "Q11482901",
+        "ndl_law_index": "0000123973"
+      }
     },
     {
       "law_id": "423AC0000000126",
@@ -1522,7 +2316,8 @@
       "in_force_since": "20261120",
       "revision": "423AC0000000126_20261120_508AC0000000088",
       "count": 3,
-      "url": "https://driedsandwich.github.io/jp-law-ages/2027-01-01/law/423AC0000000126"
+      "url": "https://driedsandwich.github.io/jp-law-ages/2027-01-01/law/423AC0000000126",
+      "links": {}
     },
     {
       "law_id": "423AC1000000079",
@@ -1531,7 +2326,11 @@
       "in_force_since": "20251001",
       "revision": "423AC1000000079_20251001_504AC0000000104",
       "count": 1,
-      "url": "https://driedsandwich.github.io/jp-law-ages/2027-01-01/law/423AC1000000079"
+      "url": "https://driedsandwich.github.io/jp-law-ages/2027-01-01/law/423AC1000000079",
+      "links": {
+        "wikidata": "Q11659000",
+        "ndl_law_index": "0000123244"
+      }
     },
     {
       "law_id": "424AC0000000065",
@@ -1540,7 +2339,11 @@
       "in_force_since": "20261218",
       "revision": "424AC0000000065_20261218_508AC0000000098",
       "count": 12,
-      "url": "https://driedsandwich.github.io/jp-law-ages/2027-01-01/law/424AC0000000065"
+      "url": "https://driedsandwich.github.io/jp-law-ages/2027-01-01/law/424AC0000000065",
+      "links": {
+        "wikidata": "Q22125035",
+        "ndl_law_index": "0000127378"
+      }
     },
     {
       "law_id": "425AC0000000048",
@@ -1549,7 +2352,8 @@
       "in_force_since": "20260624",
       "revision": "425AC0000000048_20260624_508AC0000000046",
       "count": 7,
-      "url": "https://driedsandwich.github.io/jp-law-ages/2027-01-01/law/425AC0000000048"
+      "url": "https://driedsandwich.github.io/jp-law-ages/2027-01-01/law/425AC0000000048",
+      "links": {}
     },
     {
       "law_id": "425AC0000000075",
@@ -1558,7 +2362,11 @@
       "in_force_since": "20250601",
       "revision": "425AC0000000075_20250601_504AC0000000068",
       "count": 1,
-      "url": "https://driedsandwich.github.io/jp-law-ages/2027-01-01/law/425AC0000000075"
+      "url": "https://driedsandwich.github.io/jp-law-ages/2027-01-01/law/425AC0000000075",
+      "links": {
+        "wikidata": "Q18700967",
+        "ndl_law_index": "0000130697"
+      }
     },
     {
       "law_id": "425AC0000000112",
@@ -1567,7 +2375,8 @@
       "in_force_since": "20210901",
       "revision": "425AC0000000112_20210901_503AC0000000036",
       "count": 2,
-      "url": "https://driedsandwich.github.io/jp-law-ages/2027-01-01/law/425AC0000000112"
+      "url": "https://driedsandwich.github.io/jp-law-ages/2027-01-01/law/425AC0000000112",
+      "links": {}
     },
     {
       "law_id": "425AC1000000066",
@@ -1576,7 +2385,8 @@
       "in_force_since": "20130924",
       "revision": "425AC1000000066_20130924_000000000000000",
       "count": 1,
-      "url": "https://driedsandwich.github.io/jp-law-ages/2027-01-01/law/425AC1000000066"
+      "url": "https://driedsandwich.github.io/jp-law-ages/2027-01-01/law/425AC1000000066",
+      "links": {}
     },
     {
       "law_id": "425AC1000000109",
@@ -1585,7 +2395,11 @@
       "in_force_since": "20220401",
       "revision": "425AC1000000109_20220401_430AC0000000059",
       "count": 1,
-      "url": "https://driedsandwich.github.io/jp-law-ages/2027-01-01/law/425AC1000000109"
+      "url": "https://driedsandwich.github.io/jp-law-ages/2027-01-01/law/425AC1000000109",
+      "links": {
+        "wikidata": "Q22127119",
+        "ndl_law_index": "0000130904"
+      }
     },
     {
       "law_id": "426AC0000000057",
@@ -1594,7 +2408,8 @@
       "in_force_since": "20220401",
       "revision": "426AC0000000057_20220401_503AC0000000047",
       "count": 2,
-      "url": "https://driedsandwich.github.io/jp-law-ages/2027-01-01/law/426AC0000000057"
+      "url": "https://driedsandwich.github.io/jp-law-ages/2027-01-01/law/426AC0000000057",
+      "links": {}
     },
     {
       "law_id": "426AC0000000058",
@@ -1603,7 +2418,14 @@
       "in_force_since": "20260624",
       "revision": "426AC0000000058_20260624_508AC0000000046",
       "count": 20,
-      "url": "https://driedsandwich.github.io/jp-law-ages/2027-01-01/law/426AC0000000058"
+      "url": "https://driedsandwich.github.io/jp-law-ages/2027-01-01/law/426AC0000000058",
+      "links": {
+        "wikidata": "Q11464724",
+        "ndl_law_index": "0000132824",
+        "ndl_authorities": [
+          "http://id.ndl.go.jp/auth/ndlna/001192438"
+        ]
+      }
     },
     {
       "law_id": "426AC0000000137",
@@ -1612,7 +2434,11 @@
       "in_force_since": "20150401",
       "revision": "426AC0000000137_20150401_000000000000000",
       "count": 1,
-      "url": "https://driedsandwich.github.io/jp-law-ages/2027-01-01/law/426AC0000000137"
+      "url": "https://driedsandwich.github.io/jp-law-ages/2027-01-01/law/426AC0000000137",
+      "links": {
+        "wikidata": "Q96278441",
+        "ndl_law_index": "0000134068"
+      }
     },
     {
       "law_id": "428AC0100000110",
@@ -1621,7 +2447,11 @@
       "in_force_since": "20251001",
       "revision": "428AC0100000110_20251001_507AC0000000029",
       "count": 7,
-      "url": "https://driedsandwich.github.io/jp-law-ages/2027-01-01/law/428AC0100000110"
+      "url": "https://driedsandwich.github.io/jp-law-ages/2027-01-01/law/428AC0100000110",
+      "links": {
+        "wikidata": "Q113992962",
+        "ndl_law_index": "0000140875"
+      }
     },
     {
       "law_id": "428AC1000000105",
@@ -1630,7 +2460,11 @@
       "in_force_since": "20230401",
       "revision": "428AC1000000105_20230401_504AC0000000076",
       "count": 2,
-      "url": "https://driedsandwich.github.io/jp-law-ages/2027-01-01/law/428AC1000000105"
+      "url": "https://driedsandwich.github.io/jp-law-ages/2027-01-01/law/428AC1000000105",
+      "links": {
+        "wikidata": "Q97173324",
+        "ndl_law_index": "0000140849"
+      }
     },
     {
       "law_id": "429AC0000000063",
@@ -1639,7 +2473,11 @@
       "in_force_since": "20190613",
       "revision": "429AC0000000063_20190613_501AC0000000010",
       "count": 1,
-      "url": "https://driedsandwich.github.io/jp-law-ages/2027-01-01/law/429AC0000000063"
+      "url": "https://driedsandwich.github.io/jp-law-ages/2027-01-01/law/429AC0000000063",
+      "links": {
+        "wikidata": "Q30935738",
+        "ndl_law_index": "0000142588"
+      }
     },
     {
       "law_id": "430AC0000000016",
@@ -1648,7 +2486,11 @@
       "in_force_since": "20260701",
       "revision": "430AC0000000016_20260701_508AC0000000012",
       "count": 1,
-      "url": "https://driedsandwich.github.io/jp-law-ages/2027-01-01/law/430AC0000000016"
+      "url": "https://driedsandwich.github.io/jp-law-ages/2027-01-01/law/430AC0000000016",
+      "links": {
+        "wikidata": "Q97961916",
+        "ndl_law_index": "0000145114"
+      }
     },
     {
       "law_id": "430AC0000000080",
@@ -1657,7 +2499,11 @@
       "in_force_since": "20260710",
       "revision": "430AC0000000080_20260710_508AC0000000034",
       "count": 6,
-      "url": "https://driedsandwich.github.io/jp-law-ages/2027-01-01/law/430AC0000000080"
+      "url": "https://driedsandwich.github.io/jp-law-ages/2027-01-01/law/430AC0000000080",
+      "links": {
+        "wikidata": "Q85882300",
+        "ndl_law_index": "0000145747"
+      }
     },
     {
       "law_id": "501AC1000000048",
@@ -1666,7 +2512,8 @@
       "in_force_since": "20231201",
       "revision": "501AC1000000048_20231201_505AC0000000056",
       "count": 2,
-      "url": "https://driedsandwich.github.io/jp-law-ages/2027-01-01/law/501AC1000000048"
+      "url": "https://driedsandwich.github.io/jp-law-ages/2027-01-01/law/501AC1000000048",
+      "links": {}
     },
     {
       "law_id": "503AC0000000081",
@@ -1675,7 +2522,8 @@
       "in_force_since": "20251001",
       "revision": "503AC0000000081_20251001_507AC0000000029",
       "count": 4,
-      "url": "https://driedsandwich.github.io/jp-law-ages/2027-01-01/law/503AC0000000081"
+      "url": "https://driedsandwich.github.io/jp-law-ages/2027-01-01/law/503AC0000000081",
+      "links": {}
     },
     {
       "law_id": "503AC1000000019",
@@ -1684,7 +2532,11 @@
       "in_force_since": "20230401",
       "revision": "503AC1000000019_20230401_504AC0000000076",
       "count": 12,
-      "url": "https://driedsandwich.github.io/jp-law-ages/2027-01-01/law/503AC1000000019"
+      "url": "https://driedsandwich.github.io/jp-law-ages/2027-01-01/law/503AC1000000019",
+      "links": {
+        "wikidata": "Q110491936",
+        "ndl_law_index": "0000153921"
+      }
     },
     {
       "law_id": "503AC1000000057",
@@ -1693,7 +2545,8 @@
       "in_force_since": "20230713",
       "revision": "503AC1000000057_20230713_505AC0000000067",
       "count": 1,
-      "url": "https://driedsandwich.github.io/jp-law-ages/2027-01-01/law/503AC1000000057"
+      "url": "https://driedsandwich.github.io/jp-law-ages/2027-01-01/law/503AC1000000057",
+      "links": {}
     },
     {
       "law_id": "505AC0000000067",
@@ -1702,7 +2555,11 @@
       "in_force_since": "20260521",
       "revision": "505AC0000000067_20260521_507AC0000000039",
       "count": 8,
-      "url": "https://driedsandwich.github.io/jp-law-ages/2027-01-01/law/505AC0000000067"
+      "url": "https://driedsandwich.github.io/jp-law-ages/2027-01-01/law/505AC0000000067",
+      "links": {
+        "wikidata": "Q120759222",
+        "ndl_law_index": "0000161545"
+      }
     },
     {
       "law_id": "505AC1000000065",
@@ -1711,7 +2568,11 @@
       "in_force_since": "20240101",
       "revision": "505AC1000000065_20240101_000000000000000",
       "count": 1,
-      "url": "https://driedsandwich.github.io/jp-law-ages/2027-01-01/law/505AC1000000065"
+      "url": "https://driedsandwich.github.io/jp-law-ages/2027-01-01/law/505AC1000000065",
+      "links": {
+        "wikidata": "Q122170799",
+        "ndl_law_index": "0000161542"
+      }
     },
     {
       "law_id": "507AC0000000070",
@@ -1720,7 +2581,11 @@
       "in_force_since": "20261001",
       "revision": "507AC0000000070_20261001_000000000000000",
       "count": 1,
-      "url": "https://driedsandwich.github.io/jp-law-ages/2027-01-01/law/507AC0000000070"
+      "url": "https://driedsandwich.github.io/jp-law-ages/2027-01-01/law/507AC0000000070",
+      "links": {
+        "wikidata": "Q140711468",
+        "ndl_law_index": "0000168066"
+      }
     },
     {
       "law_id": "507AC1000000096",
@@ -1729,7 +2594,10 @@
       "in_force_since": "20260401",
       "revision": "507AC1000000096_20260401_000000000000000",
       "count": 2,
-      "url": "https://driedsandwich.github.io/jp-law-ages/2027-01-01/law/507AC1000000096"
+      "url": "https://driedsandwich.github.io/jp-law-ages/2027-01-01/law/507AC1000000096",
+      "links": {
+        "wikidata": "Q140067561"
+      }
     }
   ]
 }
