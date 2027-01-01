@@ -26,7 +26,7 @@ ATTRIBUTION = (
 SCOPE = "見ているのは法律の本則だけです。附則、別表、政令、省令は入っていません。「成年」や「出生の日から三年」のように、年齢の数字を書かない条文も入っていません。"
 LINKS_NOTE = (
     "法律ごとの外のデータへのつながりは、Wikidata（CC0）と、国立国会図書館の Web NDL Authorities から取得した典拠データ、"
-    "日本法令索引の番号（Wikidata にある値）です。Wikidata とは e-Gov の法令 ID の一致で、典拠とは法律の題の一致でつなぎました。"
+    "日本法令索引の番号（Wikidata にある値）、DBpedia Japanese、学習指導要領LOD（CC BY 4.0）です。Wikidata とは e-Gov の法令 ID の一致で、典拠とは法律の題の一致でつなぎました。"
 )
 DATA_LICENSE = f"データは CC BY 4.0（{CC_BY}）。"
 PROGRAM = "プログラムは MIT。"
@@ -341,9 +341,12 @@ def law_links(law_id):
     links = []
     if "wikidata" in found:
         links.append(("wikidata", "Wikidata " + found["wikidata"], "http://www.wikidata.org/entity/" + found["wikidata"]))
+    if "dbpedia_ja" in found:
+        links.append(("dbpedia_ja", "DBpedia Japanese", found["dbpedia_ja"]))
     if "ndl_law_index" in found:
         links.append(("ndl_law_index", "日本法令索引（制定と改正の経過）", "https://hourei.ndl.go.jp/#/detail?lawId=" + found["ndl_law_index"]))
     links.extend(("ndl_authorities", "国立国会図書館の典拠", uri) for uri in found.get("ndl_authorities", ()))
+    links.extend(("course_of_study", "学習指導要領LOD「" + item["text"] + "」", item["uri"]) for item in found.get("course_of_study", ()))
     return links
 
 
@@ -360,8 +363,8 @@ def law_node(settings, law):
     ):
         if field in law:
             node[predicate] = convert(law[field])
-    see_also = [iri(uri) for kind, _, uri in law_links(law["law_id"]) if kind != "wikidata"]
-    same_as = [iri(uri) for kind, _, uri in law_links(law["law_id"]) if kind == "wikidata"]
+    see_also = [iri(uri) for kind, _, uri in law_links(law["law_id"]) if kind not in ("wikidata", "dbpedia_ja")]
+    same_as = [iri(uri) for kind, _, uri in law_links(law["law_id"]) if kind in ("wikidata", "dbpedia_ja")]
     if law["law_id"] in LAW_NOTES:
         note = LAW_NOTES[law["law_id"]]
         node["rdfs:comment"] = ja(note["note"])
@@ -643,7 +646,10 @@ def law_files(root, settings, law, rows, laws_rdf):
         note = LAW_NOTES[law["law_id"]]
         info.append(("注意", escape(note["note"]) + link(note["source"], "停止を決めた法律")))
     if law_links(law["law_id"]):
-        info.append(("この法律を指すほかのデータ", "　".join(link(uri, label) for _, label, uri in law_links(law["law_id"]))))
+        info.append(("この法律を指すほかのデータ", "　".join(link(uri, label) for kind, label, uri in law_links(law["law_id"]) if kind != "course_of_study")))
+    lessons = [link(uri, label) for kind, label, uri in law_links(law["law_id"]) if kind == "course_of_study"]
+    if lessons:
+        info.append(("学校の授業で", "<br>".join(lessons)))
     if "in_force_since" in law:
         value = iso_date(law["in_force_since"])
         info.append(("この版が効き始めた日", f'<time datetime="{escape(value)}">{escape(value)}</time>'))
