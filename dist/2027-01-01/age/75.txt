@@ -40,5 +40,5 @@
 - 高齢者の医療の確保に関する法律 第52条第1項第1号｜後期高齢者医療の被保険者の資格取得時期｜…に住所を有する者（第五十条第二号の認定を受けた者を除く。）が七十五歳に達したとき。｜https://driedsandwich.github.io/jp-law-ages/2027-01-01/law/357AC0000000080#a52-p1-i1-n1
 - 高齢者の医療の確保に関する法律 第55条の2第1項第1号｜従前住所地の広域連合が行う後期高齢者医療の資格取得日｜七十五歳に達したとき。｜https://driedsandwich.github.io/jp-law-ages/2027-01-01/law/357AC0000000080#a55_2-p1-i1-n1
 
-出典：e-Gov 法令検索（https://laws.e-gov.go.jp/）の法令データ、公共データ利用規約（第1.0版）。条文から年齢の条件を取り出して加工したのは、この作品の作者です。
-データは CC BY 4.0（https://creativecommons.org/licenses/by/4.0/）。
+出典：e-Gov 法令検索（https://laws.e-gov.go.jp/）の法令データ、公共データ利用規約（第1.0版）。条文から年齢の条件を取り出して加工したのは、この作品の作者（新宅えら）です。
+データは CC BY 4.0（https://creativecommons.org/licenses/by/4.0/）。作者は新宅えら。

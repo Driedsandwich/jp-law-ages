@@ -267,5 +267,5 @@
 ## 決められない（unclassified）1 件
 - 道路交通法 第95条の6第1項（表）｜免許証及び免許情報記録の有効期間の末日｜七十歳｜https://driedsandwich.github.io/jp-law-ages/2027-01-01/law/335AC0000000105#a95_6-p1-n2
 
-出典：e-Gov 法令検索（https://laws.e-gov.go.jp/）の法令データ、公共データ利用規約（第1.0版）。条文から年齢の条件を取り出して加工したのは、この作品の作者です。
-データは CC BY 4.0（https://creativecommons.org/licenses/by/4.0/）。
+出典：e-Gov 法令検索（https://laws.e-gov.go.jp/）の法令データ、公共データ利用規約（第1.0版）。条文から年齢の条件を取り出して加工したのは、この作品の作者（新宅えら）です。
+データは CC BY 4.0（https://creativecommons.org/licenses/by/4.0/）。作者は新宅えら。

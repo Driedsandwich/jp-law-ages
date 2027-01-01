@@ -23,14 +23,14 @@ CC_BY = "https://creativecommons.org/licenses/by/4.0/"
 MIT = "https://opensource.org/license/mit"
 ATTRIBUTION = (
     "出典：e-Gov 法令検索（https://laws.e-gov.go.jp/）の法令データ、"
-    "公共データ利用規約（第1.0版）。条文から年齢の条件を取り出して加工したのは、この作品の作者です。"
+    "公共データ利用規約（第1.0版）。条文から年齢の条件を取り出して加工したのは、この作品の作者（新宅えら）です。"
 )
 SCOPE = "見ているのは法律の本則だけです。附則、別表、政令、省令は入っていません。「成年」や「出生の日から三年」のように、年齢の数字を書かない条文も入っていません。"
 LINKS_NOTE = (
     "法律ごとの外のデータへのつながりは、Wikidata（CC0）と、国立国会図書館の Web NDL Authorities から取得した典拠データ、"
     "日本法令索引の番号（Wikidata にある値）、DBpedia Japanese、学習指導要領LOD（CC BY 4.0）です。Wikidata とは e-Gov の法令 ID の一致で、典拠とは法律の題の一致でつなぎました。"
 )
-DATA_LICENSE = f"データは CC BY 4.0（{CC_BY}）。"
+DATA_LICENSE = f"データは CC BY 4.0（{CC_BY}）。作者は新宅えら。"
 PROGRAM = "プログラムは MIT。"
 INTERPRETATION = (
     "比べ方は条文の文言の型による分類です。誕生日の前日に年齢に達するかなど、法的な当てはめはしていません。"
@@ -320,6 +320,7 @@ def distribution(settings, path, label, media_type):
 def dataset(settings, distributions, parts=()):
     data = resource(settings.url("#dataset"), "dcat:Dataset", **rdf_metadata(), **{
         "dcterms:title": ja(settings.title),
+        "dcterms:creator": ja("新宅えら"),
         "dcterms:date": typed(settings.reference_date, "xsd:date"),
         "dcat:landingPage": iri(settings.url()),
         "dcat:distribution": [iri(item["@id"]) for item in distributions],
