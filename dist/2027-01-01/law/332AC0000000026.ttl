@@ -2106,7 +2106,7 @@
   ns:relation <https://driedsandwich.github.io/jp-law-ages/ns#reached> ;
   ns:exceptionInSentence true ;
   ns:aiWho "受贈者" ;
-  ns:aiFor "教育資金管理契約の終了事由に該当するか" ;
+  ns:aiFor "教育資金管理契約の終了事由に該当するかどうか" ;
   ns:checked "agreed" ;
   ns:apiElement "MainProvision-Article_70_2_2-Paragraph_16-Item_1" ;
   ns:sourceAnchor "Mp-Ch_4-At_70_2_2-Pr_16-It_1" ;
@@ -2276,7 +2276,7 @@
   ns:relation <https://driedsandwich.github.io/jp-law-ages/ns#reached> ;
   ns:exceptionInSentence false ;
   ns:aiWho "受贈者" ;
-  ns:aiFor "教育資金管理契約の終了事由に該当するか" ;
+  ns:aiFor "教育資金管理契約の終了事由に該当するかどうか" ;
   ns:checked "agreed" ;
   ns:apiElement "MainProvision-Article_70_2_2-Paragraph_16-Item_3" ;
   ns:sourceAnchor "Mp-Ch_4-At_70_2_2-Pr_16-It_3" ;
@@ -2444,7 +2444,7 @@
   ns:relation <https://driedsandwich.github.io/jp-law-ages/ns#reached> ;
   ns:exceptionInSentence false ;
   ns:aiWho "受贈者" ;
-  ns:aiFor "結婚・子育て資金管理契約の終了事由に該当するか" ;
+  ns:aiFor "結婚・子育て資金管理契約の終了事由に該当するかどうか" ;
   ns:checked "agreed" ;
   ns:apiElement "MainProvision-Article_70_2_3-Paragraph_13-Item_1" ;
   ns:sourceAnchor "Mp-Ch_4-At_70_2_3-Pr_13-It_1" ;

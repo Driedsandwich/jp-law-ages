@@ -148,7 +148,7 @@
   ns:relation <https://driedsandwich.github.io/jp-law-ages/ns#lessThan> ;
   ns:exceptionInSentence false ;
   ns:aiWho "者" ;
-  ns:aiFor "普通免許状を授与しない者に当たるか" ;
+  ns:aiFor "普通免許状を授与しない者に当たるかどうか" ;
   ns:checked "agreed" ;
   ns:apiElement "MainProvision-Article_5-Paragraph_1-Item_1" ;
   ns:sourceAnchor "Mp-Ch_2-At_5-Pr_1-It_1" ;

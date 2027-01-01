@@ -46,7 +46,7 @@
       "role": "condition",
       "exception_in_sentence": false,
       "who": "国内受刑者",
-      "for": "受刑者証人移送の決定をしない場合に当たるか",
+      "for": "受刑者証人移送の決定をしない場合に当たるかどうか",
       "checked": "agreed",
       "source": "https://laws.e-gov.go.jp/law/355AC0000000069/20260521_507AC0000000039#Mp-Ch_3-At_19-Pr_1-It_2",
       "elm": "MainProvision-Article_19-Paragraph_1-Item_2",

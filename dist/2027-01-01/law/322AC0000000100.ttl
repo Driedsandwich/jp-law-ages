@@ -148,8 +148,8 @@
   ns:fullAge false ;
   ns:relation <https://driedsandwich.github.io/jp-law-ages/ns#atLeast> ;
   ns:exceptionInSentence false ;
-  ns:aiWho "生存講習を担当させる講師" ;
-  ns:aiFor "登録に必要な生存講習の講師の要件" ;
+  ns:aiWho "生存講習の講師" ;
+  ns:aiFor "講習の登録に要る、講師の要件" ;
   ns:checked "agreed" ;
   ns:apiElement "MainProvision-Article_83_3-Paragraph_1-Item_2" ;
   ns:sourceAnchor "Mp-Ch_8_2-Se_1-At_83_3-Pr_1-It_2" ;

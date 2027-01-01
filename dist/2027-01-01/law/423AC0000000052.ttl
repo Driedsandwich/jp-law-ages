@@ -312,7 +312,7 @@
   ns:relation <https://driedsandwich.github.io/jp-law-ages/ns#atLeast> ;
   ns:exceptionInSentence false ;
   ns:aiWho "養子となるべき者" ;
-  ns:aiFor "養子縁組の許可の審判で陳述を聴く対象となるか" ;
+  ns:aiFor "養子縁組の許可の審判で陳述を聴く対象となるかどうか" ;
   ns:checked "agreed" ;
   ns:apiElement "MainProvision-Article_161-Paragraph_3-Item_1" ;
   ns:sourceAnchor "Mp-Pa_2-Ch_2-Se_7-Ss_3-At_161-Pr_3-It_1" ;
@@ -396,7 +396,7 @@
   ns:relation <https://driedsandwich.github.io/jp-law-ages/ns#atLeast> ;
   ns:exceptionInSentence false ;
   ns:aiWho "養子となるべき者" ;
-  ns:aiFor "特別養子縁組の成立の審判で陳述を聴く対象となるか" ;
+  ns:aiFor "特別養子縁組の成立の審判で陳述を聴く対象となるかどうか" ;
   ns:checked "agreed" ;
   ns:apiElement "MainProvision-Article_164-Paragraph_6-Item_1" ;
   ns:sourceAnchor "Mp-Pa_2-Ch_2-Se_7-Ss_7-At_164-Pr_6-It_1" ;
@@ -603,7 +603,7 @@
   ns:relation <https://driedsandwich.github.io/jp-law-ages/ns#atLeast> ;
   ns:exceptionInSentence false ;
   ns:aiWho "養子となるべき者" ;
-  ns:aiFor "特別養子適格の確認の審判で陳述を聴く対象となるか" ;
+  ns:aiFor "特別養子適格の確認の審判で陳述を聴く対象となるかどうか" ;
   ns:checked "agreed" ;
   ns:apiElement "MainProvision-Article_164_2-Paragraph_6-Item_1" ;
   ns:sourceAnchor "Mp-Pa_2-Ch_2-Se_7-Ss_7-At_164_2-Pr_6-It_1" ;
@@ -646,7 +646,7 @@
   ns:relation <https://driedsandwich.github.io/jp-law-ages/ns#atLeast> ;
   ns:exceptionInSentence false ;
   ns:aiWho "養子" ;
-  ns:aiFor "特別養子縁組の離縁の審判で陳述を聴く対象となるか" ;
+  ns:aiFor "特別養子縁組の離縁の審判で陳述を聴く対象となるかどうか" ;
   ns:checked "agreed" ;
   ns:apiElement "MainProvision-Article_165-Paragraph_3-Item_1" ;
   ns:sourceAnchor "Mp-Pa_2-Ch_2-Se_7-Ss_7-At_165-Pr_3-It_1" ;
@@ -689,7 +689,7 @@
   ns:relation <https://driedsandwich.github.io/jp-law-ages/ns#atLeast> ;
   ns:exceptionInSentence false ;
   ns:aiWho "子" ;
-  ns:aiFor "審判で陳述を聴く対象となるか" ;
+  ns:aiFor "審判で陳述を聴く対象となるかどうか" ;
   ns:checked "agreed" ;
   ns:apiElement "MainProvision-Article_169-Paragraph_1-Item_1" ;
   ns:sourceAnchor "Mp-Pa_2-Ch_2-Se_8-At_169-Pr_1-It_1" ;
@@ -732,7 +732,7 @@
   ns:relation <https://driedsandwich.github.io/jp-law-ages/ns#atLeast> ;
   ns:exceptionInSentence false ;
   ns:aiWho "子" ;
-  ns:aiFor "審判で陳述を聴く対象となるか" ;
+  ns:aiFor "審判で陳述を聴く対象となるかどうか" ;
   ns:checked "agreed" ;
   ns:apiElement "MainProvision-Article_169-Paragraph_1-Item_2" ;
   ns:sourceAnchor "Mp-Pa_2-Ch_2-Se_8-At_169-Pr_1-It_2" ;
@@ -775,7 +775,7 @@
   ns:relation <https://driedsandwich.github.io/jp-law-ages/ns#atLeast> ;
   ns:exceptionInSentence false ;
   ns:aiWho "子" ;
-  ns:aiFor "審判で陳述を聴く対象となるか" ;
+  ns:aiFor "審判で陳述を聴く対象となるかどうか" ;
   ns:checked "agreed" ;
   ns:apiElement "MainProvision-Article_169-Paragraph_1-Item_3" ;
   ns:sourceAnchor "Mp-Pa_2-Ch_2-Se_8-At_169-Pr_1-It_3" ;
@@ -818,7 +818,7 @@
   ns:relation <https://driedsandwich.github.io/jp-law-ages/ns#atLeast> ;
   ns:exceptionInSentence false ;
   ns:aiWho "子" ;
-  ns:aiFor "審判で陳述を聴く対象となるか" ;
+  ns:aiFor "審判で陳述を聴く対象となるかどうか" ;
   ns:checked "agreed" ;
   ns:apiElement "MainProvision-Article_169-Paragraph_1-Item_4" ;
   ns:sourceAnchor "Mp-Pa_2-Ch_2-Se_8-At_169-Pr_1-It_4" ;
@@ -943,7 +943,7 @@
   ns:relation <https://driedsandwich.github.io/jp-law-ages/ns#atLeast> ;
   ns:exceptionInSentence false ;
   ns:aiWho "未成年被後見人" ;
-  ns:aiFor "審判で陳述を聴く対象となるか" ;
+  ns:aiFor "審判で陳述を聴く対象となるかどうか" ;
   ns:checked "agreed" ;
   ns:apiElement "MainProvision-Article_178-Paragraph_1-Item_1" ;
   ns:sourceAnchor "Mp-Pa_2-Ch_2-Se_9-At_178-Pr_1-It_1" ;

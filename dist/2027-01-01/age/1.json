@@ -1898,7 +1898,7 @@
           "role": "condition",
           "exception_in_sentence": false,
           "who": "育児休業申出に係る子",
-          "for": "育児休業終了予定日の前日までに達したか",
+          "for": "育児休業終了予定日の前日までに達したかどうか",
           "checked": "agreed",
           "source": "https://laws.e-gov.go.jp/law/403AC0000000076/20261001_507AC0000000063#Mp-Ch_2-At_9-Pr_2-It_2",
           "elm": "MainProvision-Article_9-Paragraph_2-Item_2",

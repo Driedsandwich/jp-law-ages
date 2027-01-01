@@ -46,7 +46,7 @@
       "role": "condition",
       "exception_in_sentence": false,
       "who": "公証人",
-      "for": "法務大臣が公証人を免ずることができるか",
+      "for": "法務大臣が公証人を免ずることができるかどうか",
       "checked": "agreed",
       "source": "https://laws.e-gov.go.jp/law/141AC0000000053/20261218_508AC0000000098#Mp-Ch_2-At_15-Pr_1-It_3",
       "elm": "MainProvision-Article_15-Paragraph_1-Item_3",

@@ -506,7 +506,7 @@
       },
       "ns:exceptionInSentence": false,
       "ns:aiWho": "被告人",
-      "ns:aiFor": "弁護人がいないとき裁判所が職権で附せるか",
+      "ns:aiFor": "弁護人がいないとき裁判所が職権で附せるかどうか",
       "ns:checked": "agreed",
       "ns:apiElement": "MainProvision-Article_37-Paragraph_1-Item_2",
       "ns:sourceAnchor": "Mp-Pa_1-Ch_4-At_37-Pr_1-It_2",

@@ -643,15 +643,15 @@ def law_files(root, settings, law, rows, laws_rdf):
         note = LAW_NOTES[law["law_id"]]
         info.append(("注意", escape(note["note"]) + link(note["source"], "停止を決めた法律")))
     if law_links(law["law_id"]):
-        info.append(("同じ法律のほかのデータ", "　".join(link(uri, label) for _, label, uri in law_links(law["law_id"]))))
+        info.append(("この法律を指すほかのデータ", "　".join(link(uri, label) for _, label, uri in law_links(law["law_id"]))))
     if "in_force_since" in law:
         value = iso_date(law["in_force_since"])
-        info.append(("この版の施行日", f'<time datetime="{escape(value)}">{escape(value)}</time>'))
+        info.append(("この版が効き始めた日", f'<time datetime="{escape(value)}">{escape(value)}</time>'))
     header = (
         f'<div id="legislation">{definition_list(info)}</div>\n'
-        f'<p>{len(rows):,} 件</p>\n<nav aria-label="法律別の配布物">\n'
+        f'<h2>データを受け取る</h2>\n<nav aria-label="法律別の配布物">\n'
         + links_list(link(node["@id"], node["dcterms:title"]["@value"]) for node in distributions)
-        + "\n</nav>"
+        + f"\n</nav>\n<h2>年齢の条件 {len(rows):,} 件</h2>\n"
     )
     main = header + "\n" + "\n".join(law_condition_html(settings, row) for row in rows)
     put(root, path + ".html", html_page(settings, path, title, main, nodes))
@@ -941,7 +941,7 @@ def catalog_pages(root, settings, totals, ages, laws, laws_rdf, distributions, f
     for row in first_rows:
         groups[row["relation"]].append(row)
     main = (
-        f'<div class="top"><h1>{escape(settings.title)}</h1><p>いまの法律に書かれた年齢の条件 {totals["conditions"]:,} 件を、年齢から引く。</p></div>'
+        f'<div class="top"><h1>何歳で何が変わるかを、法律の条文で見る。</h1><p>いまの日本の法律 {totals["laws"]:,} 本から、年齢の条件を 1 か所ずつ取り出しました。全部で {totals["conditions"]:,} 件です。</p></div>'
         + view.age_body(settings, first_rows[0]["age"], groups, [(r["age"], r["count"]) for r in ages], location_label, quote_html, "h2")
         + '<div id="dataset">' + view.about(settings, totals) + "</div>"
     )

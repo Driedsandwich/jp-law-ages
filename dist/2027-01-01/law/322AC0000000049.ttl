@@ -311,7 +311,7 @@
   ns:relation <https://driedsandwich.github.io/jp-law-ages/ns#lessThan> ;
   ns:exceptionInSentence false ;
   ns:aiWho "者" ;
-  ns:aiFor "年齢を証明する戸籍証明書の備付け義務" ;
+  ns:aiFor "使用者が、年齢を証明する戸籍証明書を事業場に備える義務" ;
   ns:checked "agreed" ;
   ns:apiElement "MainProvision-Article_57-Paragraph_1" ;
   ns:sourceAnchor "Mp-Ch_6-At_57-Pr_1" ;
@@ -843,8 +843,8 @@
   ns:fullAge true ;
   ns:relation <https://driedsandwich.github.io/jp-law-ages/ns#atLeast> ;
   ns:exceptionInSentence false ;
-  ns:aiWho "前号に掲げる女性以外の女性" ;
-  ns:aiFor "坑内業務の就業禁止の対象に当たるか" ;
+  ns:aiWho "妊産婦など前号の女性を除く女性" ;
+  ns:aiFor "人力による掘削など、坑内の有害な業務に就かせてはならない" ;
   ns:checked "agreed" ;
   ns:apiElement "MainProvision-Article_64_2-Paragraph_1-Item_2" ;
   ns:sourceAnchor "Mp-Ch_6_2-At_64_2-Pr_1-It_2" ;

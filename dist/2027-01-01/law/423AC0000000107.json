@@ -648,7 +648,7 @@
       "role": "condition",
       "exception_in_sentence": false,
       "who": "支給要件子ども",
-      "for": "該当する三月三十一日を経過した子どもがいるか",
+      "for": "該当する三月三十一日を経過した子どもがいるかどうか",
       "checked": "agreed",
       "source": "https://laws.e-gov.go.jp/law/423AC0000000107/20250601_504AC0000000068#Mp-Ch_2-At_5-Pr_1-It_1",
       "elm": "MainProvision-Article_5-Paragraph_1-Item_1",

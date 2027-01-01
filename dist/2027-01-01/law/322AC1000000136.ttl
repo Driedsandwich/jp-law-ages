@@ -147,7 +147,7 @@
   ns:relation <https://driedsandwich.github.io/jp-law-ages/ns#reached> ;
   ns:exceptionInSentence false ;
   ns:aiWho "通知裁判官" ;
-  ns:aiFor "審査に付される裁判官となるか" ;
+  ns:aiFor "審査に付される裁判官となるかどうか" ;
   ns:checked "agreed" ;
   ns:apiElement "MainProvision-Article_5-Paragraph_3" ;
   ns:sourceAnchor "Mp-Ch_1-At_5-Pr_3" ;
@@ -188,7 +188,7 @@
   ns:relation <https://driedsandwich.github.io/jp-law-ages/ns#reached> ;
   ns:exceptionInSentence false ;
   ns:aiWho "新通知裁判官" ;
-  ns:aiFor "審査に付される裁判官となるか" ;
+  ns:aiFor "審査に付される裁判官となるかどうか" ;
   ns:checked "agreed" ;
   ns:apiElement "MainProvision-Article_5-Paragraph_5" ;
   ns:sourceAnchor "Mp-Ch_1-At_5-Pr_5" ;

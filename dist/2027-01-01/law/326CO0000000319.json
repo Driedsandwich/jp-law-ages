@@ -151,7 +151,7 @@
       "role": "condition",
       "exception_in_sentence": false,
       "who": "者",
-      "for": "上陸の申請で個人識別情報の提供を要しないか",
+      "for": "上陸の申請で個人識別情報の提供を要しないかどうか",
       "checked": "agreed",
       "source": "https://laws.e-gov.go.jp/law/326CO0000000319/20261218_508AC0000000098#Mp-Ch_3-Se_1-At_6-Pr_3-It_2",
       "elm": "MainProvision-Article_6-Paragraph_3-Item_2",

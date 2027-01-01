@@ -632,7 +632,7 @@
       },
       "ns:exceptionInSentence": true,
       "ns:aiWho": "特別永住者",
-      "ns:aiFor": "申請又は受領の日が届出等の代行条件に該当するか",
+      "ns:aiFor": "申請又は受領の日が届出等の代行条件に該当するかどうか",
       "ns:checked": "agreed",
       "ns:apiElement": "MainProvision-Article_19-Paragraph_2",
       "ns:sourceAnchor": "Mp-At_19-Pr_2",

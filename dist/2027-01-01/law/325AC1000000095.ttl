@@ -316,7 +316,7 @@
   ns:relation <https://driedsandwich.github.io/jp-law-ages/ns#atLeast> ;
   ns:exceptionInSentence false ;
   ns:aiWho "父母及び祖父母" ;
-  ns:aiFor "扶養手当の支給上の扶養親族に当たるか" ;
+  ns:aiFor "扶養手当の支給上の扶養親族に当たるかどうか" ;
   ns:checked "agreed" ;
   ns:apiElement "MainProvision-Article_11-Paragraph_2-Item_3" ;
   ns:sourceAnchor "Mp-At_11-Pr_2-It_3" ;
@@ -358,7 +358,7 @@
   ns:relation <https://driedsandwich.github.io/jp-law-ages/ns#fiscalYearEndAfterReaching> ;
   ns:exceptionInSentence false ;
   ns:aiWho "弟妹" ;
-  ns:aiFor "扶養手当の支給上の扶養親族に当たるか" ;
+  ns:aiFor "扶養手当の支給上の扶養親族に当たるかどうか" ;
   ns:checked "agreed" ;
   ns:apiElement "MainProvision-Article_11-Paragraph_2-Item_4" ;
   ns:sourceAnchor "Mp-At_11-Pr_2-It_4" ;

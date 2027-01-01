@@ -146,7 +146,7 @@
   ns:relation <https://driedsandwich.github.io/jp-law-ages/ns#atLeast> ;
   ns:exceptionInSentence false ;
   ns:aiWho "申請に係る子" ;
-  ns:aiFor "外国返還援助申請の却下事由に該当するか" ;
+  ns:aiFor "外国返還援助申請の却下事由に該当するかどうか" ;
   ns:checked "agreed" ;
   ns:apiElement "MainProvision-Article_7-Paragraph_1-Item_1" ;
   ns:sourceAnchor "Mp-Ch_2-Se_2-Ss_1-At_7-Pr_1-It_1" ;
@@ -189,7 +189,7 @@
   ns:relation <https://driedsandwich.github.io/jp-law-ages/ns#atLeast> ;
   ns:exceptionInSentence false ;
   ns:aiWho "申請に係る子" ;
-  ns:aiFor "日本国返還援助申請の却下事由に該当するか" ;
+  ns:aiFor "日本国返還援助申請の却下事由に該当するかどうか" ;
   ns:checked "agreed" ;
   ns:apiElement "MainProvision-Article_13-Paragraph_1-Item_1" ;
   ns:sourceAnchor "Mp-Ch_2-Se_2-Ss_2-At_13-Pr_1-It_1" ;
@@ -232,7 +232,7 @@
   ns:relation <https://driedsandwich.github.io/jp-law-ages/ns#atLeast> ;
   ns:exceptionInSentence false ;
   ns:aiWho "申請に係る子" ;
-  ns:aiFor "日本国交流援助申請の却下事由に該当するか" ;
+  ns:aiFor "日本国交流援助申請の却下事由に該当するかどうか" ;
   ns:checked "agreed" ;
   ns:apiElement "MainProvision-Article_18-Paragraph_1-Item_1" ;
   ns:sourceAnchor "Mp-Ch_2-Se_3-Ss_1-At_18-Pr_1-It_1" ;
@@ -275,7 +275,7 @@
   ns:relation <https://driedsandwich.github.io/jp-law-ages/ns#atLeast> ;
   ns:exceptionInSentence false ;
   ns:aiWho "申請に係る子" ;
-  ns:aiFor "外国交流援助申請の却下事由に該当するか" ;
+  ns:aiFor "外国交流援助申請の却下事由に該当するかどうか" ;
   ns:checked "agreed" ;
   ns:apiElement "MainProvision-Article_23-Paragraph_1-Item_1" ;
   ns:sourceAnchor "Mp-Ch_2-Se_3-Ss_2-At_23-Pr_1-It_1" ;
@@ -318,7 +318,7 @@
   ns:relation <https://driedsandwich.github.io/jp-law-ages/ns#lessThan> ;
   ns:exceptionInSentence false ;
   ns:aiWho "子" ;
-  ns:aiFor "子の返還を命じる事由の一つを満たすか" ;
+  ns:aiFor "子の返還を命じる事由の一つを満たすかどうか" ;
   ns:checked "agreed" ;
   ns:apiElement "MainProvision-Article_27-Paragraph_1-Item_1" ;
   ns:sourceAnchor "Mp-Ch_3-Se_1-At_27-Pr_1-It_1" ;

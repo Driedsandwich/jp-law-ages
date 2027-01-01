@@ -126,7 +126,7 @@
           "role": "condition",
           "exception_in_sentence": false,
           "who": "弟妹",
-          "for": "扶養手当の支給上の扶養親族に当たるか",
+          "for": "扶養手当の支給上の扶養親族に当たるかどうか",
           "checked": "agreed",
           "source": "https://laws.e-gov.go.jp/law/325AC1000000095/20261118_508AC0000000079#Mp-At_11-Pr_2-It_4",
           "elm": "MainProvision-Article_11-Paragraph_2-Item_4",

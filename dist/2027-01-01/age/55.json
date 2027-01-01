@@ -979,7 +979,7 @@
           "role": "condition",
           "exception_in_sentence": false,
           "who": "者",
-          "for": "退職を希望する職員である旨の認定から除外されるか",
+          "for": "退職を希望する職員である旨の認定から除外されるかどうか",
           "checked": "agreed",
           "source": "https://laws.e-gov.go.jp/law/361AC0000000076/20090401_420AC0000000095#Mp-At_4-Pr_1-It_1",
           "elm": "MainProvision-Article_4-Paragraph_1-Item_1",

@@ -676,7 +676,7 @@
           "role": "condition",
           "exception_in_sentence": false,
           "who": "受贈者",
-          "for": "教育資金管理契約の終了事由に該当するか",
+          "for": "教育資金管理契約の終了事由に該当するかどうか",
           "checked": "agreed",
           "source": "https://laws.e-gov.go.jp/law/332AC0000000026/20270101_508AC0000000012#Mp-Ch_4-At_70_2_2-Pr_16-It_3",
           "elm": "MainProvision-Article_70_2_2-Paragraph_16-Item_3",

@@ -98,15 +98,15 @@ def age_body(settings, age, groups, ages, where, quote, heading="h1"):
     halves = "".join(block(MAIN[k].format(a=age), "", groups.get(k, []), draw, name=k) for k in MAIN)
     others = "".join(block(t.format(a=age), n.format(a=age), groups[k], draw, "h3", "other") for k, (t, n) in OTHERS.items() if groups.get(k))
     others = f'<section class="others"><h2>ほかの区切り方</h2>{others}</section>' if others else ""
-    counts = [("満たない人", len(groups.get("lessThan", []))), ("からの人", len(groups.get("atLeast", [])))]
+    counts = [(f"{age} 歳に満たない人", len(groups.get("lessThan", []))), (f"{age} 歳からの人", len(groups.get("atLeast", [])))]
     counts.append(("ほかの区切り方", len(rows) - sum(n for _, n in counts)))
-    split = "　".join(f"{label} <b>{n:,}</b>" for label, n in counts)
+    split = "　 ".join(f"<span>{label} <b>{n:,}</b> 件</span>" for label, n in counts)
     size = "long" if len(hero["sentence"]) > 46 else "mid" if len(hero["sentence"]) > 24 else "short"
     return f"""<section class="hero {size}">{hero_quote(hero)}
 <p class="from">{escape(hero["law"])} {escape(where(hero))}　<a href="{escape(hero["source"])}">e-Gov で条文を開く</a></p></section>
-<div class="turn">{before}<{heading} class="age"><b>{age}</b><span>歳で変わる条文 {len(rows):,} 件</span></{heading}>{after}</div>
+<div class="turn">{before}<{heading} class="age"><b>{age}</b><i>歳</i><span>年齢の条件 {len(rows):,} 件</span></{heading}>{after}</div>
 <p class="split">{split}</p>
-<p class="how">行を押すと条文が開きます。各行の短い説明は AI の要約なので、判断には条文を使ってください。</p>
+<p class="how">下の行を押すと、その場で条文が開きます。法律の名前の下の短い説明は AI の要約です。判断には条文を使ってください。</p>
 <div id="conditions"><div class="halves">{halves}</div>
 {others}</div>
 <nav class="pick" aria-labelledby="pick"><h2 id="pick">年齢を選ぶ</h2><p class="note">条文に出てくる {len(ages)} の年齢です。小さい数字は件数です。</p><ul>{chips}</ul></nav>"""

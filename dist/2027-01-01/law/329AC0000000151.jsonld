@@ -375,7 +375,7 @@
       },
       "ns:exceptionInSentence": false,
       "ns:aiWho": "子",
-      "ns:aiFor": "この法律の「家族」に該当するか",
+      "ns:aiFor": "この法律の「家族」に該当するかどうか",
       "ns:checked": "agreed",
       "ns:apiElement": "MainProvision-Article_1-Paragraph_6-Item_1",
       "ns:sourceAnchor": "Mp-Ch_1-At_1-Pr_6-It_1",

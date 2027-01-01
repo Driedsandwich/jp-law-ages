@@ -884,7 +884,7 @@
   ns:relation <https://driedsandwich.github.io/jp-law-ages/ns#fiscalYearEndAfterReaching> ;
   ns:exceptionInSentence false ;
   ns:aiWho "支給要件子ども" ;
-  ns:aiFor "該当する三月三十一日を経過した子どもがいるか" ;
+  ns:aiFor "該当する三月三十一日を経過した子どもがいるかどうか" ;
   ns:checked "agreed" ;
   ns:apiElement "MainProvision-Article_5-Paragraph_1-Item_1" ;
   ns:sourceAnchor "Mp-Ch_2-At_5-Pr_1-It_1" ;

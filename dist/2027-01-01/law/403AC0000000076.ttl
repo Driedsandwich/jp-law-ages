@@ -1030,7 +1030,7 @@
   ns:relation <https://driedsandwich.github.io/jp-law-ages/ns#reached> ;
   ns:exceptionInSentence false ;
   ns:aiWho "育児休業申出に係る子" ;
-  ns:aiFor "育児休業終了予定日の前日までに達したか" ;
+  ns:aiFor "育児休業終了予定日の前日までに達したかどうか" ;
   ns:checked "agreed" ;
   ns:apiElement "MainProvision-Article_9-Paragraph_2-Item_2" ;
   ns:sourceAnchor "Mp-Ch_2-At_9-Pr_2-It_2" ;

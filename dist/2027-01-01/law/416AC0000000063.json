@@ -46,7 +46,7 @@
       "role": "condition",
       "exception_in_sentence": false,
       "who": "者",
-      "for": "裁判員となることの辞退を申し立てられるか",
+      "for": "裁判員となることの辞退を申し立てられるかどうか",
       "checked": "agreed",
       "source": "https://laws.e-gov.go.jp/law/416AC0000000063/20260724_508AC0000000067#Mp-Ch_2-Se_2-At_16-Pr_1-It_1",
       "elm": "MainProvision-Article_16-Paragraph_1-Item_1",

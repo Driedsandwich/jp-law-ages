@@ -375,7 +375,7 @@
       },
       "ns:exceptionInSentence": false,
       "ns:aiWho": "者",
-      "ns:aiFor": "この法律にいう児童に当たるか",
+      "ns:aiFor": "この法律にいう児童に当たるかどうか",
       "ns:checked": "agreed",
       "ns:apiElement": "MainProvision-Article_2-Paragraph_1-Item_1",
       "ns:sourceAnchor": "Mp-Ch_1-At_2-Pr_1-It_1",

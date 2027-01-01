@@ -46,7 +46,7 @@
       "role": "condition",
       "exception_in_sentence": false,
       "who": "者",
-      "for": "放射性同位元素又は放射性汚染物を取り扱わせてよいか",
+      "for": "放射性同位元素又は放射性汚染物を取り扱わせてよいかどうか",
       "checked": "agreed",
       "source": "https://laws.e-gov.go.jp/law/332AC0000000167/20250601_504AC0000000068#Mp-Ch_4-At_31-Pr_1-It_1",
       "elm": "MainProvision-Article_31-Paragraph_1-Item_1",

@@ -46,7 +46,7 @@
       "role": "condition",
       "exception_in_sentence": false,
       "who": "者",
-      "for": "検察審査員の職務を辞することができるか",
+      "for": "検察審査員の職務を辞することができるかどうか",
       "checked": "agreed",
       "source": "https://laws.e-gov.go.jp/law/323AC0000000147/20260624_508AC0000000046#Mp-Ch_2-At_8-Pr_1-It_1",
       "elm": "MainProvision-Article_8-Paragraph_1-Item_1",

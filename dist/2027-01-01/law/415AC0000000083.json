@@ -46,7 +46,7 @@
       "role": "condition",
       "exception_in_sentence": false,
       "who": "者",
-      "for": "この法律にいう児童に当たるか",
+      "for": "この法律にいう児童に当たるかどうか",
       "checked": "agreed",
       "source": "https://laws.e-gov.go.jp/law/415AC0000000083/20260624_508AC0000000046#Mp-Ch_1-At_2-Pr_1-It_1",
       "elm": "MainProvision-Article_2-Paragraph_1-Item_1",

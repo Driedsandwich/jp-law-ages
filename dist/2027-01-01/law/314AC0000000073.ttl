@@ -189,7 +189,7 @@
   ns:relation <https://driedsandwich.github.io/jp-law-ages/ns#atLeast> ;
   ns:exceptionInSentence false ;
   ns:aiWho "夫、父母又は祖父母" ;
-  ns:aiFor "遺族年金を受けることができる遺族に該当するか" ;
+  ns:aiFor "遺族年金を受けることができる遺族に該当するかどうか" ;
   ns:checked "agreed" ;
   ns:apiElement "MainProvision-Article_35-Paragraph_1-Item_1" ;
   ns:sourceAnchor "Mp-Ch_4-Se_1-At_35-Pr_1-It_1" ;
@@ -232,7 +232,7 @@
   ns:relation <https://driedsandwich.github.io/jp-law-ages/ns#fiscalYearEndAfterReaching> ;
   ns:exceptionInSentence false ;
   ns:aiWho "子又は孫" ;
-  ns:aiFor "遺族年金を受けることができる遺族に該当するか" ;
+  ns:aiFor "遺族年金を受けることができる遺族に該当するかどうか" ;
   ns:checked "agreed" ;
   ns:apiElement "MainProvision-Article_35-Paragraph_1-Item_2" ;
   ns:sourceAnchor "Mp-Ch_4-Se_1-At_35-Pr_1-It_2" ;
@@ -275,7 +275,7 @@
   ns:relation <https://driedsandwich.github.io/jp-law-ages/ns#fiscalYearEndAfterReaching> ;
   ns:exceptionInSentence false ;
   ns:aiWho "兄弟姉妹" ;
-  ns:aiFor "遺族年金を受けることができる遺族に該当するか" ;
+  ns:aiFor "遺族年金を受けることができる遺族に該当するかどうか" ;
   ns:checked "agreed" ;
   ns:apiElement "MainProvision-Article_35-Paragraph_1-Item_3" ;
   ns:sourceAnchor "Mp-Ch_4-Se_1-At_35-Pr_1-It_3" ;

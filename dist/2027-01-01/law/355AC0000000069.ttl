@@ -148,7 +148,7 @@
   ns:relation <https://driedsandwich.github.io/jp-law-ages/ns#lessThan> ;
   ns:exceptionInSentence false ;
   ns:aiWho "国内受刑者" ;
-  ns:aiFor "受刑者証人移送の決定をしない場合に当たるか" ;
+  ns:aiFor "受刑者証人移送の決定をしない場合に当たるかどうか" ;
   ns:checked "agreed" ;
   ns:apiElement "MainProvision-Article_19-Paragraph_1-Item_2" ;
   ns:sourceAnchor "Mp-Ch_3-At_19-Pr_1-It_2" ;

@@ -187,7 +187,7 @@
   ns:relation <https://driedsandwich.github.io/jp-law-ages/ns#turning> ;
   ns:exceptionInSentence false ;
   ns:aiWho "者" ;
-  ns:aiFor "退職を希望する職員である旨の認定から除外されるか" ;
+  ns:aiFor "退職を希望する職員である旨の認定から除外されるかどうか" ;
   ns:checked "agreed" ;
   ns:apiElement "MainProvision-Article_4-Paragraph_1-Item_1" ;
   ns:sourceAnchor "Mp-At_4-Pr_1-It_1" ;

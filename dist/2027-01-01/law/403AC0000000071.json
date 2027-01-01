@@ -179,7 +179,7 @@
       "role": "condition",
       "exception_in_sentence": true,
       "who": "特別永住者",
-      "for": "申請又は受領の日が届出等の代行条件に該当するか",
+      "for": "申請又は受領の日が届出等の代行条件に該当するかどうか",
       "checked": "agreed",
       "source": "https://laws.e-gov.go.jp/law/403AC0000000071/20260614_507AC0000000039#Mp-At_19-Pr_2",
       "elm": "MainProvision-Article_19-Paragraph_2",

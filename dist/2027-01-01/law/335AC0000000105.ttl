@@ -315,7 +315,7 @@
   ns:relation <https://driedsandwich.github.io/jp-law-ages/ns#lessThan> ;
   ns:exceptionInSentence false ;
   ns:aiWho "者" ;
-  ns:aiFor "駐車監視員資格者証の交付対象から除かれるか" ;
+  ns:aiFor "駐車監視員資格者証の交付対象から除かれるかどうか" ;
   ns:checked "agreed" ;
   ns:apiElement "MainProvision-Article_51_13-Paragraph_1-Item_2" ;
   ns:sourceAnchor "Mp-Ch_3-Se_9_2-At_51_13-Pr_1-It_2" ;
@@ -767,7 +767,7 @@
   ns:relation <https://driedsandwich.github.io/jp-law-ages/ns#lessThan> ;
   ns:exceptionInSentence false ;
   ns:aiWho "者" ;
-  ns:aiFor "大型免許の欠格事由に該当するか" ;
+  ns:aiFor "大型免許の欠格事由に該当するかどうか" ;
   ns:checked "decided" ;
   ns:apiElement "MainProvision-Article_88-Paragraph_1-Item_1" ;
   ns:sourceAnchor "Mp-Ch_6-Se_2-At_88-Pr_1-It_1" ;
@@ -811,7 +811,7 @@
   ns:relation <https://driedsandwich.github.io/jp-law-ages/ns#lessThan> ;
   ns:exceptionInSentence false ;
   ns:aiWho "政令で定める者" ;
-  ns:aiFor "大型免許の欠格事由に該当するか" ;
+  ns:aiFor "大型免許の欠格事由に該当するかどうか" ;
   ns:checked "decided" ;
   ns:apiElement "MainProvision-Article_88-Paragraph_1-Item_1" ;
   ns:sourceAnchor "Mp-Ch_6-Se_2-At_88-Pr_1-It_1" ;
@@ -855,7 +855,7 @@
   ns:relation <https://driedsandwich.github.io/jp-law-ages/ns#lessThan> ;
   ns:exceptionInSentence false ;
   ns:aiWho "者" ;
-  ns:aiFor "中型免許の欠格事由に該当するか" ;
+  ns:aiFor "中型免許の欠格事由に該当するかどうか" ;
   ns:checked "decided" ;
   ns:apiElement "MainProvision-Article_88-Paragraph_1-Item_1" ;
   ns:sourceAnchor "Mp-Ch_6-Se_2-At_88-Pr_1-It_1" ;
@@ -899,7 +899,7 @@
   ns:relation <https://driedsandwich.github.io/jp-law-ages/ns#lessThan> ;
   ns:exceptionInSentence false ;
   ns:aiWho "政令で定める者" ;
-  ns:aiFor "中型免許の欠格事由に該当するか" ;
+  ns:aiFor "中型免許の欠格事由に該当するかどうか" ;
   ns:checked "decided" ;
   ns:apiElement "MainProvision-Article_88-Paragraph_1-Item_1" ;
   ns:sourceAnchor "Mp-Ch_6-Se_2-At_88-Pr_1-It_1" ;
@@ -1874,7 +1874,7 @@
   ns:relation <https://driedsandwich.github.io/jp-law-ages/ns#lessThan> ;
   ns:exceptionInSentence false ;
   ns:aiWho "者" ;
-  ns:aiFor "技能検定員資格者証の交付対象となるか" ;
+  ns:aiFor "技能検定員資格者証の交付対象となるかどうか" ;
   ns:checked "agreed" ;
   ns:apiElement "MainProvision-Article_99_2-Paragraph_4-Item_2" ;
   ns:sourceAnchor "Mp-Ch_6-Se_4_2-At_99_2-Pr_4-It_2" ;
@@ -1917,7 +1917,7 @@
   ns:relation <https://driedsandwich.github.io/jp-law-ages/ns#lessThan> ;
   ns:exceptionInSentence false ;
   ns:aiWho "者" ;
-  ns:aiFor "教習指導員資格者証の交付対象となるか" ;
+  ns:aiFor "教習指導員資格者証の交付対象となるかどうか" ;
   ns:checked "agreed" ;
   ns:apiElement "MainProvision-Article_99_3-Paragraph_4-Item_2" ;
   ns:sourceAnchor "Mp-Ch_6-Se_4_2-At_99_3-Pr_4-It_2" ;
@@ -2791,7 +2791,7 @@
   ns:relation <https://driedsandwich.github.io/jp-law-ages/ns#lessThan> ;
   ns:exceptionInSentence false ;
   ns:aiWho "者" ;
-  ns:aiFor "反則者に該当するか" ;
+  ns:aiFor "反則者に該当するかどうか" ;
   ns:checked "agreed" ;
   ns:apiElement "MainProvision-Article_125-Paragraph_2-Item_4" ;
   ns:sourceAnchor "Mp-Ch_9-Se_1-At_125-Pr_2-It_4" ;

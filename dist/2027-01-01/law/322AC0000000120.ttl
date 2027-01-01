@@ -356,7 +356,7 @@
   ns:relation <https://driedsandwich.github.io/jp-law-ages/ns#definedAge> ;
   ns:exceptionInSentence false ;
   ns:aiWho "管理監督職を占める職員" ;
-  ns:aiFor "管理監督職勤務上限年齢とすることが著しく不適当か" ;
+  ns:aiFor "管理監督職勤務上限年齢とすることが著しく不適当かどうか" ;
   ns:checked "decided" ;
   ns:apiElement "MainProvision-Article_81_2-Paragraph_2-Item_2" ;
   ns:sourceAnchor "Mp-Ch_3-Se_6-Ss_1-Di_2-At_81_2-Pr_2-It_2" ;
@@ -441,7 +441,7 @@
   ns:relation <https://driedsandwich.github.io/jp-law-ages/ns#definedAge> ;
   ns:exceptionInSentence false ;
   ns:aiWho "医師及び歯科医師その他の職員" ;
-  ns:aiFor "定年とすることが著しく不適当か" ;
+  ns:aiFor "定年とすることが著しく不適当かどうか" ;
   ns:checked "decided" ;
   ns:apiElement "MainProvision-Article_81_6-Paragraph_2" ;
   ns:sourceAnchor "Mp-Ch_3-Se_6-Ss_1-Di_3-At_81_6-Pr_2" ;

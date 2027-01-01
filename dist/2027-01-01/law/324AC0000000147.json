@@ -49,7 +49,7 @@
       "role": "condition",
       "exception_in_sentence": false,
       "who": "者",
-      "for": "普通免許状を授与しない者に当たるか",
+      "for": "普通免許状を授与しない者に当たるかどうか",
       "checked": "agreed",
       "source": "https://laws.e-gov.go.jp/law/324AC0000000147/20260401_507AC0000000068#Mp-Ch_2-At_5-Pr_1-It_1",
       "elm": "MainProvision-Article_5-Paragraph_1-Item_1",

@@ -43,7 +43,7 @@
       "role": "condition",
       "exception_in_sentence": false,
       "who": "子",
-      "for": "この法律にいう家族に当たるか",
+      "for": "この法律にいう家族に当たるかどうか",
       "checked": "agreed",
       "source": "https://laws.e-gov.go.jp/law/328AC0000000265/20260521_507AC0000000039#Mp-Ch_1-At_1-Pr_6-It_1",
       "elm": "MainProvision-Article_1-Paragraph_6-Item_1",

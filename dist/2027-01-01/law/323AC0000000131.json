@@ -115,7 +115,7 @@
       "role": "condition",
       "exception_in_sentence": false,
       "who": "被告人",
-      "for": "弁護人がいないとき裁判所が職権で附せるか",
+      "for": "弁護人がいないとき裁判所が職権で附せるかどうか",
       "checked": "agreed",
       "source": "https://laws.e-gov.go.jp/law/323AC0000000131/20261020_508AC0000000067#Mp-Pa_1-Ch_4-At_37-Pr_1-It_2",
       "elm": "MainProvision-Article_37-Paragraph_1-Item_2",
