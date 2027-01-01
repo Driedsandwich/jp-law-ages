@@ -16,7 +16,7 @@
   dcterms:source <https://laws.e-gov.go.jp/> ;
   dcterms:license <https://creativecommons.org/licenses/by/4.0/> ;
   dcterms:rights "出典：e-Gov 法令検索（https://laws.e-gov.go.jp/）の法令データ、公共データ利用規約（第1.0版）。条文から年齢の条件を取り出して加工したのは、この作品の作者です。"@ja, "データは CC BY 4.0（https://creativecommons.org/licenses/by/4.0/）。"@ja, "プログラムは MIT。"@ja ;
-  dcterms:description "法律の本則だけ。附則・別表・政令・省令・「成年」のように歳の字を使わない書き方は入っていない。"@ja ;
+  dcterms:description "法律の本則だけ。附則・別表・政令・省令・「成年」「出生の日から三年」のように年齢の数字を書かない所は入っていない。"@ja ;
   schema:name "船員法"@ja ;
   schema:mainEntity <https://driedsandwich.github.io/jp-law-ages/2027-01-01/law/322AC0000000100#legislation> .
 
@@ -34,7 +34,7 @@
   dcterms:source <https://laws.e-gov.go.jp/> ;
   dcterms:license <https://creativecommons.org/licenses/by/4.0/> ;
   dcterms:rights "出典：e-Gov 法令検索（https://laws.e-gov.go.jp/）の法令データ、公共データ利用規約（第1.0版）。条文から年齢の条件を取り出して加工したのは、この作品の作者です。"@ja, "データは CC BY 4.0（https://creativecommons.org/licenses/by/4.0/）。"@ja, "プログラムは MIT。"@ja ;
-  dcterms:description "法律の本則だけ。附則・別表・政令・省令・「成年」のように歳の字を使わない書き方は入っていない。"@ja ;
+  dcterms:description "法律の本則だけ。附則・別表・政令・省令・「成年」「出生の日から三年」のように年齢の数字を書かない所は入っていない。"@ja ;
   dcterms:title "JSON"@ja ;
   dcat:downloadURL <https://driedsandwich.github.io/jp-law-ages/2027-01-01/law/322AC0000000100.json> ;
   dcat:mediaType <https://www.iana.org/assignments/media-types/application/json> .
@@ -44,7 +44,7 @@
   dcterms:source <https://laws.e-gov.go.jp/> ;
   dcterms:license <https://creativecommons.org/licenses/by/4.0/> ;
   dcterms:rights "出典：e-Gov 法令検索（https://laws.e-gov.go.jp/）の法令データ、公共データ利用規約（第1.0版）。条文から年齢の条件を取り出して加工したのは、この作品の作者です。"@ja, "データは CC BY 4.0（https://creativecommons.org/licenses/by/4.0/）。"@ja, "プログラムは MIT。"@ja ;
-  dcterms:description "法律の本則だけ。附則・別表・政令・省令・「成年」のように歳の字を使わない書き方は入っていない。"@ja ;
+  dcterms:description "法律の本則だけ。附則・別表・政令・省令・「成年」「出生の日から三年」のように年齢の数字を書かない所は入っていない。"@ja ;
   dcterms:title "JSON-LD"@ja ;
   dcat:downloadURL <https://driedsandwich.github.io/jp-law-ages/2027-01-01/law/322AC0000000100.jsonld> ;
   dcat:mediaType <https://www.iana.org/assignments/media-types/application/ld+json> .
@@ -54,7 +54,7 @@
   dcterms:source <https://laws.e-gov.go.jp/> ;
   dcterms:license <https://creativecommons.org/licenses/by/4.0/> ;
   dcterms:rights "出典：e-Gov 法令検索（https://laws.e-gov.go.jp/）の法令データ、公共データ利用規約（第1.0版）。条文から年齢の条件を取り出して加工したのは、この作品の作者です。"@ja, "データは CC BY 4.0（https://creativecommons.org/licenses/by/4.0/）。"@ja, "プログラムは MIT。"@ja ;
-  dcterms:description "法律の本則だけ。附則・別表・政令・省令・「成年」のように歳の字を使わない書き方は入っていない。"@ja ;
+  dcterms:description "法律の本則だけ。附則・別表・政令・省令・「成年」「出生の日から三年」のように年齢の数字を書かない所は入っていない。"@ja ;
   dcterms:title "Turtle"@ja ;
   dcat:downloadURL <https://driedsandwich.github.io/jp-law-ages/2027-01-01/law/322AC0000000100.ttl> ;
   dcat:mediaType <https://www.iana.org/assignments/media-types/text/turtle> .
@@ -118,6 +118,12 @@
   skos:notation "upTo" ;
   skos:inScheme <https://driedsandwich.github.io/jp-law-ages/ns#relations> .
 
+<https://driedsandwich.github.io/jp-law-ages/ns#definedAge>
+  a skos:Concept ;
+  skos:prefLabel "定年や上限として決めた年齢"@ja ;
+  skos:notation "definedAge" ;
+  skos:inScheme <https://driedsandwich.github.io/jp-law-ages/ns#relations> .
+
 <https://driedsandwich.github.io/jp-law-ages/ns#unclassified>
   a skos:Concept ;
   skos:prefLabel "決められない"@ja ;
@@ -136,6 +142,7 @@
   ns:inTable false ;
   ns:years 18 ;
   ns:months 0 ;
+  ns:writtenWith "歳" ;
   ns:fullAge false ;
   ns:relation <https://driedsandwich.github.io/jp-law-ages/ns#atLeast> ;
   ns:exceptionInSentence false ;
@@ -178,6 +185,7 @@
   ns:inTable false ;
   ns:years 18 ;
   ns:months 0 ;
+  ns:writtenWith "歳" ;
   ns:fullAge false ;
   ns:relation <https://driedsandwich.github.io/jp-law-ages/ns#atLeast> ;
   ns:exceptionInSentence false ;
@@ -205,6 +213,337 @@
       a oa:TextPositionSelector ;
       oa:start 0 ;
       oa:end 3
+    ]
+  ] .
+
+<https://driedsandwich.github.io/jp-law-ages/2027-01-01/law/322AC0000000100#a85-p1-n1>
+  a ns:AgeCondition, oa:Annotation ;
+  schema:isPartOf <https://driedsandwich.github.io/jp-law-ages/2027-01-01/law/322AC0000000100#legislation> ;
+  schema:identifier 2673 ;
+  schema:position 1 ;
+  ns:article "85" ;
+  ns:paragraph "1" ;
+  ns:inTable false ;
+  ns:years 16 ;
+  ns:months 0 ;
+  ns:writtenWith "年" ;
+  ns:fullAge false ;
+  ns:relation <https://driedsandwich.github.io/jp-law-ages/ns#lessThan> ;
+  ns:exceptionInSentence true ;
+  ns:aiWho "者" ;
+  ns:aiFor "船員としての使用禁止" ;
+  ns:checked "agreed" ;
+  ns:apiElement "MainProvision-Article_85-Paragraph_1" ;
+  ns:sourceAnchor "Mp-Ch_9-At_85-Pr_1" ;
+  dcterms:source <https://laws.e-gov.go.jp/law/322AC0000000100/20260513_507AC0000000032#Mp-Ch_9-At_85-Pr_1> ;
+  prov:wasDerivedFrom <https://laws.e-gov.go.jp/api/2/law_data/322AC0000000100_20260513_507AC0000000032?elm=MainProvision-Article_85-Paragraph_1> ;
+  schema:duration "P16Y"^^xsd:duration ;
+  oa:hasTarget [
+    a oa:SpecificResource ;
+    oa:hasSource [
+      a schema:CreativeWork ;
+      schema:text "船舶所有者は、年齢十六年未満の者（漁船にあつては、年齢十五年に達した日以後の最初の三月三十一日が終了した者を除く。）を船員として使用してはならない。"@ja ;
+      dcterms:source <https://laws.e-gov.go.jp/law/322AC0000000100/20260513_507AC0000000032#Mp-Ch_9-At_85-Pr_1>
+    ] ;
+    oa:hasSelector [
+      a oa:TextQuoteSelector ;
+      oa:exact "十六年" ;
+      oa:prefix "船舶所有者は、年齢" ;
+      oa:suffix "未満の者（漁船にあつては、年齢十五年に達した日以"
+    ], [
+      a oa:TextPositionSelector ;
+      oa:start 9 ;
+      oa:end 12
+    ]
+  ] .
+
+<https://driedsandwich.github.io/jp-law-ages/2027-01-01/law/322AC0000000100#a85-p1-n2>
+  a ns:AgeCondition, oa:Annotation ;
+  schema:isPartOf <https://driedsandwich.github.io/jp-law-ages/2027-01-01/law/322AC0000000100#legislation> ;
+  schema:identifier 2674 ;
+  schema:position 2 ;
+  ns:article "85" ;
+  ns:paragraph "1" ;
+  ns:inTable false ;
+  ns:years 15 ;
+  ns:months 0 ;
+  ns:writtenWith "年" ;
+  ns:fullAge false ;
+  ns:relation <https://driedsandwich.github.io/jp-law-ages/ns#fiscalYearEndAfterReaching> ;
+  ns:exceptionInSentence true ;
+  ns:aiWho "者" ;
+  ns:aiFor "漁船での船員としての使用禁止の例外" ;
+  ns:checked "agreed" ;
+  ns:apiElement "MainProvision-Article_85-Paragraph_1" ;
+  ns:sourceAnchor "Mp-Ch_9-At_85-Pr_1" ;
+  dcterms:source <https://laws.e-gov.go.jp/law/322AC0000000100/20260513_507AC0000000032#Mp-Ch_9-At_85-Pr_1> ;
+  prov:wasDerivedFrom <https://laws.e-gov.go.jp/api/2/law_data/322AC0000000100_20260513_507AC0000000032?elm=MainProvision-Article_85-Paragraph_1> ;
+  schema:duration "P15Y"^^xsd:duration ;
+  oa:hasTarget [
+    a oa:SpecificResource ;
+    oa:hasSource [
+      a schema:CreativeWork ;
+      schema:text "船舶所有者は、年齢十六年未満の者（漁船にあつては、年齢十五年に達した日以後の最初の三月三十一日が終了した者を除く。）を船員として使用してはならない。"@ja ;
+      dcterms:source <https://laws.e-gov.go.jp/law/322AC0000000100/20260513_507AC0000000032#Mp-Ch_9-At_85-Pr_1>
+    ] ;
+    oa:hasSelector [
+      a oa:TextQuoteSelector ;
+      oa:exact "十五年" ;
+      oa:prefix "有者は、年齢十六年未満の者（漁船にあつては、年齢" ;
+      oa:suffix "に達した日以後の最初の三月三十一日が終了した者を"
+    ], [
+      a oa:TextPositionSelector ;
+      oa:start 27 ;
+      oa:end 30
+    ]
+  ] .
+
+<https://driedsandwich.github.io/jp-law-ages/2027-01-01/law/322AC0000000100#a85-p2-n1>
+  a ns:AgeCondition, oa:Annotation ;
+  schema:isPartOf <https://driedsandwich.github.io/jp-law-ages/2027-01-01/law/322AC0000000100#legislation> ;
+  schema:identifier 2675 ;
+  schema:position 1 ;
+  ns:article "85" ;
+  ns:paragraph "2" ;
+  ns:inTable false ;
+  ns:years 18 ;
+  ns:months 0 ;
+  ns:writtenWith "年" ;
+  ns:fullAge false ;
+  ns:relation <https://driedsandwich.github.io/jp-law-ages/ns#lessThan> ;
+  ns:exceptionInSentence false ;
+  ns:aiWho "船員" ;
+  ns:aiFor "危険な船内作業又は安全衛生上有害な作業への従事禁止" ;
+  ns:checked "agreed" ;
+  ns:apiElement "MainProvision-Article_85-Paragraph_2" ;
+  ns:sourceAnchor "Mp-Ch_9-At_85-Pr_2" ;
+  dcterms:source <https://laws.e-gov.go.jp/law/322AC0000000100/20260513_507AC0000000032#Mp-Ch_9-At_85-Pr_2> ;
+  prov:wasDerivedFrom <https://laws.e-gov.go.jp/api/2/law_data/322AC0000000100_20260513_507AC0000000032?elm=MainProvision-Article_85-Paragraph_2> ;
+  schema:duration "P18Y"^^xsd:duration ;
+  oa:hasTarget [
+    a oa:SpecificResource ;
+    oa:hasSource [
+      a schema:CreativeWork ;
+      schema:text "船舶所有者は、年齢十八年未満の船員を第八十一条第二項の国土交通省令で定める危険な船内作業又は国土交通省令で定める当該船員の安全及び衛生上有害な作業に従事させてはならない。"@ja ;
+      dcterms:source <https://laws.e-gov.go.jp/law/322AC0000000100/20260513_507AC0000000032#Mp-Ch_9-At_85-Pr_2>
+    ] ;
+    oa:hasSelector [
+      a oa:TextQuoteSelector ;
+      oa:exact "十八年" ;
+      oa:prefix "船舶所有者は、年齢" ;
+      oa:suffix "未満の船員を第八十一条第二項の国土交通省令で定め"
+    ], [
+      a oa:TextPositionSelector ;
+      oa:start 9 ;
+      oa:end 12
+    ]
+  ] .
+
+<https://driedsandwich.github.io/jp-law-ages/2027-01-01/law/322AC0000000100#a85-p3-n1>
+  a ns:AgeCondition, oa:Annotation ;
+  schema:isPartOf <https://driedsandwich.github.io/jp-law-ages/2027-01-01/law/322AC0000000100#legislation> ;
+  schema:identifier 2676 ;
+  schema:position 1 ;
+  ns:article "85" ;
+  ns:paragraph "3" ;
+  ns:inTable false ;
+  ns:years 18 ;
+  ns:months 0 ;
+  ns:writtenWith "年" ;
+  ns:fullAge false ;
+  ns:relation <https://driedsandwich.github.io/jp-law-ages/ns#lessThan> ;
+  ns:exceptionInSentence false ;
+  ns:aiWho "者" ;
+  ns:aiFor "船員として使用するには国土交通大臣の認証が必要" ;
+  ns:checked "agreed" ;
+  ns:apiElement "MainProvision-Article_85-Paragraph_3" ;
+  ns:sourceAnchor "Mp-Ch_9-At_85-Pr_3" ;
+  dcterms:source <https://laws.e-gov.go.jp/law/322AC0000000100/20260513_507AC0000000032#Mp-Ch_9-At_85-Pr_3> ;
+  prov:wasDerivedFrom <https://laws.e-gov.go.jp/api/2/law_data/322AC0000000100_20260513_507AC0000000032?elm=MainProvision-Article_85-Paragraph_3> ;
+  schema:duration "P18Y"^^xsd:duration ;
+  oa:hasTarget [
+    a oa:SpecificResource ;
+    oa:hasSource [
+      a schema:CreativeWork ;
+      schema:text "船舶所有者は、年齢十八年未満の者を船員として使用しようとするときは、国土交通大臣の認証を受けなければならない。"@ja ;
+      dcterms:source <https://laws.e-gov.go.jp/law/322AC0000000100/20260513_507AC0000000032#Mp-Ch_9-At_85-Pr_3>
+    ] ;
+    oa:hasSelector [
+      a oa:TextQuoteSelector ;
+      oa:exact "十八年" ;
+      oa:prefix "船舶所有者は、年齢" ;
+      oa:suffix "未満の者を船員として使用しようとするときは、国土"
+    ], [
+      a oa:TextPositionSelector ;
+      oa:start 9 ;
+      oa:end 12
+    ]
+  ] .
+
+<https://driedsandwich.github.io/jp-law-ages/2027-01-01/law/322AC0000000100#a86-p1-n1>
+  a ns:AgeCondition, oa:Annotation ;
+  schema:isPartOf <https://driedsandwich.github.io/jp-law-ages/2027-01-01/law/322AC0000000100#legislation> ;
+  schema:identifier 2677 ;
+  schema:position 1 ;
+  ns:article "86" ;
+  ns:paragraph "1" ;
+  ns:inTable false ;
+  ns:years 18 ;
+  ns:months 0 ;
+  ns:writtenWith "年" ;
+  ns:fullAge false ;
+  ns:relation <https://driedsandwich.github.io/jp-law-ages/ns#lessThan> ;
+  ns:exceptionInSentence false ;
+  ns:aiWho "船員" ;
+  ns:aiFor "午後八時から翌日午前五時までの作業への従事禁止" ;
+  ns:checked "agreed" ;
+  ns:apiElement "MainProvision-Article_86-Paragraph_1" ;
+  ns:sourceAnchor "Mp-Ch_9-At_86-Pr_1" ;
+  dcterms:source <https://laws.e-gov.go.jp/law/322AC0000000100/20260513_507AC0000000032#Mp-Ch_9-At_86-Pr_1> ;
+  prov:wasDerivedFrom <https://laws.e-gov.go.jp/api/2/law_data/322AC0000000100_20260513_507AC0000000032?elm=MainProvision-Article_86-Paragraph_1> ;
+  schema:duration "P18Y"^^xsd:duration ;
+  oa:hasTarget [
+    a oa:SpecificResource ;
+    oa:hasSource [
+      a schema:CreativeWork ;
+      schema:text "船舶所有者は、年齢十八年未満の船員を午後八時から翌日の午前五時までの間において作業に従事させてはならない。"@ja ;
+      dcterms:source <https://laws.e-gov.go.jp/law/322AC0000000100/20260513_507AC0000000032#Mp-Ch_9-At_86-Pr_1>
+    ] ;
+    oa:hasSelector [
+      a oa:TextQuoteSelector ;
+      oa:exact "十八年" ;
+      oa:prefix "船舶所有者は、年齢" ;
+      oa:suffix "未満の船員を午後八時から翌日の午前五時までの間に"
+    ], [
+      a oa:TextPositionSelector ;
+      oa:start 9 ;
+      oa:end 12
+    ]
+  ] .
+
+<https://driedsandwich.github.io/jp-law-ages/2027-01-01/law/322AC0000000100#a100_3-p1-i23-n1>
+  a ns:AgeCondition, oa:Annotation ;
+  schema:isPartOf <https://driedsandwich.github.io/jp-law-ages/2027-01-01/law/322AC0000000100#legislation> ;
+  schema:identifier 2678 ;
+  schema:position 1 ;
+  ns:article "100_3" ;
+  ns:paragraph "1" ;
+  ns:item "23" ;
+  ns:inTable false ;
+  ns:years 16 ;
+  ns:months 0 ;
+  ns:writtenWith "年" ;
+  ns:fullAge false ;
+  ns:relation <https://driedsandwich.github.io/jp-law-ages/ns#lessThan> ;
+  ns:exceptionInSentence false ;
+  ns:aiWho "者" ;
+  ns:aiFor "船員として使用されていないこと" ;
+  ns:checked "agreed" ;
+  ns:apiElement "MainProvision-Article_100_3-Paragraph_1-Item_23" ;
+  ns:sourceAnchor "Mp-Ch_11_2-At_100_3-Pr_1-It_23" ;
+  dcterms:source <https://laws.e-gov.go.jp/law/322AC0000000100/20260513_507AC0000000032#Mp-Ch_11_2-At_100_3-Pr_1-It_23> ;
+  prov:wasDerivedFrom <https://laws.e-gov.go.jp/api/2/law_data/322AC0000000100_20260513_507AC0000000032?elm=MainProvision-Article_100_3-Paragraph_1-Item_23> ;
+  schema:duration "P16Y"^^xsd:duration ;
+  oa:hasTarget [
+    a oa:SpecificResource ;
+    oa:hasSource [
+      a schema:CreativeWork ;
+      schema:text "年齢十六年未満の者が船員として使用されていないこと。"@ja ;
+      dcterms:source <https://laws.e-gov.go.jp/law/322AC0000000100/20260513_507AC0000000032#Mp-Ch_11_2-At_100_3-Pr_1-It_23>
+    ] ;
+    oa:hasSelector [
+      a oa:TextQuoteSelector ;
+      oa:exact "十六年" ;
+      oa:prefix "年齢" ;
+      oa:suffix "未満の者が船員として使用されていないこと。"
+    ], [
+      a oa:TextPositionSelector ;
+      oa:start 2 ;
+      oa:end 5
+    ]
+  ] .
+
+<https://driedsandwich.github.io/jp-law-ages/2027-01-01/law/322AC0000000100#a100_3-p1-i24-n1>
+  a ns:AgeCondition, oa:Annotation ;
+  schema:isPartOf <https://driedsandwich.github.io/jp-law-ages/2027-01-01/law/322AC0000000100#legislation> ;
+  schema:identifier 2679 ;
+  schema:position 1 ;
+  ns:article "100_3" ;
+  ns:paragraph "1" ;
+  ns:item "24" ;
+  ns:inTable false ;
+  ns:years 18 ;
+  ns:months 0 ;
+  ns:writtenWith "年" ;
+  ns:fullAge false ;
+  ns:relation <https://driedsandwich.github.io/jp-law-ages/ns#lessThan> ;
+  ns:exceptionInSentence false ;
+  ns:aiWho "船員" ;
+  ns:aiFor "危険な船内作業又は安全衛生上有害な作業に従事していないこと" ;
+  ns:checked "agreed" ;
+  ns:apiElement "MainProvision-Article_100_3-Paragraph_1-Item_24" ;
+  ns:sourceAnchor "Mp-Ch_11_2-At_100_3-Pr_1-It_24" ;
+  dcterms:source <https://laws.e-gov.go.jp/law/322AC0000000100/20260513_507AC0000000032#Mp-Ch_11_2-At_100_3-Pr_1-It_24> ;
+  prov:wasDerivedFrom <https://laws.e-gov.go.jp/api/2/law_data/322AC0000000100_20260513_507AC0000000032?elm=MainProvision-Article_100_3-Paragraph_1-Item_24> ;
+  schema:duration "P18Y"^^xsd:duration ;
+  oa:hasTarget [
+    a oa:SpecificResource ;
+    oa:hasSource [
+      a schema:CreativeWork ;
+      schema:text "年齢十八年未満の船員が第八十一条第二項の国土交通省令で定める危険な船内作業又は第八十五条第二項の国土交通省令で定める当該船員の安全及び衛生上有害な作業に従事していないこと。"@ja ;
+      dcterms:source <https://laws.e-gov.go.jp/law/322AC0000000100/20260513_507AC0000000032#Mp-Ch_11_2-At_100_3-Pr_1-It_24>
+    ] ;
+    oa:hasSelector [
+      a oa:TextQuoteSelector ;
+      oa:exact "十八年" ;
+      oa:prefix "年齢" ;
+      oa:suffix "未満の船員が第八十一条第二項の国土交通省令で定め"
+    ], [
+      a oa:TextPositionSelector ;
+      oa:start 2 ;
+      oa:end 5
+    ]
+  ] .
+
+<https://driedsandwich.github.io/jp-law-ages/2027-01-01/law/322AC0000000100#a100_3-p1-i25-n1>
+  a ns:AgeCondition, oa:Annotation ;
+  schema:isPartOf <https://driedsandwich.github.io/jp-law-ages/2027-01-01/law/322AC0000000100#legislation> ;
+  schema:identifier 2680 ;
+  schema:position 1 ;
+  ns:article "100_3" ;
+  ns:paragraph "1" ;
+  ns:item "25" ;
+  ns:inTable false ;
+  ns:years 18 ;
+  ns:months 0 ;
+  ns:writtenWith "年" ;
+  ns:fullAge false ;
+  ns:relation <https://driedsandwich.github.io/jp-law-ages/ns#lessThan> ;
+  ns:exceptionInSentence false ;
+  ns:aiWho "船員" ;
+  ns:aiFor "第八十六条で禁止される時刻に作業に従事していないこと" ;
+  ns:checked "agreed" ;
+  ns:apiElement "MainProvision-Article_100_3-Paragraph_1-Item_25" ;
+  ns:sourceAnchor "Mp-Ch_11_2-At_100_3-Pr_1-It_25" ;
+  dcterms:source <https://laws.e-gov.go.jp/law/322AC0000000100/20260513_507AC0000000032#Mp-Ch_11_2-At_100_3-Pr_1-It_25> ;
+  prov:wasDerivedFrom <https://laws.e-gov.go.jp/api/2/law_data/322AC0000000100_20260513_507AC0000000032?elm=MainProvision-Article_100_3-Paragraph_1-Item_25> ;
+  schema:duration "P18Y"^^xsd:duration ;
+  oa:hasTarget [
+    a oa:SpecificResource ;
+    oa:hasSource [
+      a schema:CreativeWork ;
+      schema:text "年齢十八年未満の船員が第八十六条の規定により作業に従事させてはならない時刻の間において作業に従事していないこと。"@ja ;
+      dcterms:source <https://laws.e-gov.go.jp/law/322AC0000000100/20260513_507AC0000000032#Mp-Ch_11_2-At_100_3-Pr_1-It_25>
+    ] ;
+    oa:hasSelector [
+      a oa:TextQuoteSelector ;
+      oa:exact "十八年" ;
+      oa:prefix "年齢" ;
+      oa:suffix "未満の船員が第八十六条の規定により作業に従事させ"
+    ], [
+      a oa:TextPositionSelector ;
+      oa:start 2 ;
+      oa:end 5
     ]
   ] .
 

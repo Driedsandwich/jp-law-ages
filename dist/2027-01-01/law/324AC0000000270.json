@@ -1,0 +1,60 @@
+{
+  "metadata": {
+    "reference_date": "2027-01-01",
+    "attribution": "出典：e-Gov 法令検索（https://laws.e-gov.go.jp/）の法令データ、公共データ利用規約（第1.0版）。条文から年齢の条件を取り出して加工したのは、この作品の作者です。",
+    "source_site": "https://laws.e-gov.go.jp/",
+    "data_license": "https://creativecommons.org/licenses/by/4.0/",
+    "data_notice": "データは CC BY 4.0（https://creativecommons.org/licenses/by/4.0/）。",
+    "scope": "法律の本則だけ。附則・別表・政令・省令・「成年」「出生の日から三年」のように年齢の数字を書かない所は入っていない。",
+    "program_license": "https://opensource.org/license/mit",
+    "program_notice": "プログラムは MIT。"
+  },
+  "law": {
+    "law_id": "324AC0000000270",
+    "law": "私立学校法",
+    "law_num": "昭和二十四年法律第二百七十号",
+    "in_force_since": "20260521",
+    "revision": "324AC0000000270_20260521_505AC0000000063",
+    "count": 1,
+    "url": "https://driedsandwich.github.io/jp-law-ages/2027-01-01/law/324AC0000000270"
+  },
+  "conditions": [
+    {
+      "no": 2722,
+      "law_id": "324AC0000000270",
+      "law": "私立学校法",
+      "law_num": "昭和二十四年法律第二百七十号",
+      "in_force_since": "20260521",
+      "article": "62",
+      "paragraph": "3",
+      "item": "2",
+      "in_table": false,
+      "age": 25,
+      "months": 0,
+      "age_text": "二十五年",
+      "written_with": "年",
+      "full_age": false,
+      "relation": "atLeast",
+      "start": 24,
+      "end": 28,
+      "sentence": "当該学校法人の設置する私立学校を卒業した者で年齢二十五年以上のもの（前号に掲げる者を除く。）",
+      "role": "condition",
+      "exception_in_sentence": true,
+      "who": "私立学校を卒業した者",
+      "for": "評議員に含めなければならない卒業者の要件",
+      "checked": "agreed",
+      "source": "https://laws.e-gov.go.jp/law/324AC0000000270/20260521_505AC0000000063#Mp-Ch_3-Se_3-Ss_3-Di_1-At_62-Pr_3-It_2",
+      "elm": "MainProvision-Article_62-Paragraph_3-Item_2",
+      "revision": "324AC0000000270_20260521_505AC0000000063",
+      "anchor": "Mp-Ch_3-Se_3-Ss_3-Di_1-At_62-Pr_3-It_2",
+      "read_with_parent": [
+        "for"
+      ],
+      "place_order": 1,
+      "fragment": "a62-p3-i2-n1",
+      "uri": "https://driedsandwich.github.io/jp-law-ages/2027-01-01/law/324AC0000000270#a62-p3-i2-n1",
+      "duration": "P25Y",
+      "api_url": "https://laws.e-gov.go.jp/api/2/law_data/324AC0000000270_20260521_505AC0000000063?elm=MainProvision-Article_62-Paragraph_3-Item_2"
+    }
+  ]
+}

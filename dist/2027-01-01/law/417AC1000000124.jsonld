@@ -38,7 +38,7 @@
         }
       ],
       "dcterms:description": {
-        "@value": "法律の本則だけ。附則・別表・政令・省令・「成年」のように歳の字を使わない書き方は入っていない。",
+        "@value": "法律の本則だけ。附則・別表・政令・省令・「成年」「出生の日から三年」のように年齢の数字を書かない所は入っていない。",
         "@language": "ja"
       },
       "schema:name": {
@@ -91,7 +91,7 @@
         }
       ],
       "dcterms:description": {
-        "@value": "法律の本則だけ。附則・別表・政令・省令・「成年」のように歳の字を使わない書き方は入っていない。",
+        "@value": "法律の本則だけ。附則・別表・政令・省令・「成年」「出生の日から三年」のように年齢の数字を書かない所は入っていない。",
         "@language": "ja"
       },
       "dcterms:title": {
@@ -129,7 +129,7 @@
         }
       ],
       "dcterms:description": {
-        "@value": "法律の本則だけ。附則・別表・政令・省令・「成年」のように歳の字を使わない書き方は入っていない。",
+        "@value": "法律の本則だけ。附則・別表・政令・省令・「成年」「出生の日から三年」のように年齢の数字を書かない所は入っていない。",
         "@language": "ja"
       },
       "dcterms:title": {
@@ -167,7 +167,7 @@
         }
       ],
       "dcterms:description": {
-        "@value": "法律の本則だけ。附則・別表・政令・省令・「成年」のように歳の字を使わない書き方は入っていない。",
+        "@value": "法律の本則だけ。附則・別表・政令・省令・「成年」「出生の日から三年」のように年齢の数字を書かない所は入っていない。",
         "@language": "ja"
       },
       "dcterms:title": {
@@ -302,6 +302,18 @@
       }
     },
     {
+      "@id": "https://driedsandwich.github.io/jp-law-ages/ns#definedAge",
+      "@type": "skos:Concept",
+      "skos:prefLabel": {
+        "@value": "定年や上限として決めた年齢",
+        "@language": "ja"
+      },
+      "skos:notation": "definedAge",
+      "skos:inScheme": {
+        "@id": "https://driedsandwich.github.io/jp-law-ages/ns#relations"
+      }
+    },
+    {
       "@id": "https://driedsandwich.github.io/jp-law-ages/ns#unclassified",
       "@type": "skos:Concept",
       "skos:prefLabel": {
@@ -329,6 +341,7 @@
       "ns:inTable": false,
       "ns:years": 65,
       "ns:months": 0,
+      "ns:writtenWith": "歳",
       "ns:fullAge": false,
       "ns:relation": {
         "@id": "https://driedsandwich.github.io/jp-law-ages/ns#atLeast"
@@ -392,6 +405,7 @@
       "ns:inTable": false,
       "ns:years": 65,
       "ns:months": 0,
+      "ns:writtenWith": "歳",
       "ns:fullAge": false,
       "ns:relation": {
         "@id": "https://driedsandwich.github.io/jp-law-ages/ns#lessThan"

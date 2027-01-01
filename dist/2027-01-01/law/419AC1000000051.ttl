@@ -1,0 +1,337 @@
+@prefix schema: <https://schema.org/> .
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix dcat: <http://www.w3.org/ns/dcat#> .
+@prefix prov: <http://www.w3.org/ns/prov#> .
+@prefix oa: <http://www.w3.org/ns/oa#> .
+@prefix skos: <http://www.w3.org/2004/02/skos/core#> .
+@prefix eli: <http://data.europa.eu/eli/ontology#> .
+@prefix rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+@prefix sh: <http://www.w3.org/ns/shacl#> .
+@prefix ns: <https://driedsandwich.github.io/jp-law-ages/ns#> .
+
+<https://driedsandwich.github.io/jp-law-ages/2027-01-01/law/419AC1000000051>
+  a schema:WebPage ;
+  dcterms:source <https://laws.e-gov.go.jp/> ;
+  dcterms:license <https://creativecommons.org/licenses/by/4.0/> ;
+  dcterms:rights "出典：e-Gov 法令検索（https://laws.e-gov.go.jp/）の法令データ、公共データ利用規約（第1.0版）。条文から年齢の条件を取り出して加工したのは、この作品の作者です。"@ja, "データは CC BY 4.0（https://creativecommons.org/licenses/by/4.0/）。"@ja, "プログラムは MIT。"@ja ;
+  dcterms:description "法律の本則だけ。附則・別表・政令・省令・「成年」「出生の日から三年」のように年齢の数字を書かない所は入っていない。"@ja ;
+  schema:name "日本国憲法の改正手続に関する法律"@ja ;
+  schema:mainEntity <https://driedsandwich.github.io/jp-law-ages/2027-01-01/law/419AC1000000051#legislation> .
+
+<https://driedsandwich.github.io/jp-law-ages/2027-01-01/law/419AC1000000051#legislation>
+  a schema:Legislation ;
+  schema:legislationIdentifier "419AC1000000051" ;
+  schema:url <https://driedsandwich.github.io/jp-law-ages/2027-01-01/law/419AC1000000051> ;
+  schema:name "日本国憲法の改正手続に関する法律"@ja ;
+  schema:identifier "平成十九年法律第五十一号" ;
+  schema:version "419AC1000000051_20261031_508AC1000000073" ;
+  eli:first_date_entry_in_force "2026-10-31"^^xsd:date .
+
+<https://driedsandwich.github.io/jp-law-ages/2027-01-01/law/419AC1000000051.json>
+  a dcat:Distribution ;
+  dcterms:source <https://laws.e-gov.go.jp/> ;
+  dcterms:license <https://creativecommons.org/licenses/by/4.0/> ;
+  dcterms:rights "出典：e-Gov 法令検索（https://laws.e-gov.go.jp/）の法令データ、公共データ利用規約（第1.0版）。条文から年齢の条件を取り出して加工したのは、この作品の作者です。"@ja, "データは CC BY 4.0（https://creativecommons.org/licenses/by/4.0/）。"@ja, "プログラムは MIT。"@ja ;
+  dcterms:description "法律の本則だけ。附則・別表・政令・省令・「成年」「出生の日から三年」のように年齢の数字を書かない所は入っていない。"@ja ;
+  dcterms:title "JSON"@ja ;
+  dcat:downloadURL <https://driedsandwich.github.io/jp-law-ages/2027-01-01/law/419AC1000000051.json> ;
+  dcat:mediaType <https://www.iana.org/assignments/media-types/application/json> .
+
+<https://driedsandwich.github.io/jp-law-ages/2027-01-01/law/419AC1000000051.jsonld>
+  a dcat:Distribution ;
+  dcterms:source <https://laws.e-gov.go.jp/> ;
+  dcterms:license <https://creativecommons.org/licenses/by/4.0/> ;
+  dcterms:rights "出典：e-Gov 法令検索（https://laws.e-gov.go.jp/）の法令データ、公共データ利用規約（第1.0版）。条文から年齢の条件を取り出して加工したのは、この作品の作者です。"@ja, "データは CC BY 4.0（https://creativecommons.org/licenses/by/4.0/）。"@ja, "プログラムは MIT。"@ja ;
+  dcterms:description "法律の本則だけ。附則・別表・政令・省令・「成年」「出生の日から三年」のように年齢の数字を書かない所は入っていない。"@ja ;
+  dcterms:title "JSON-LD"@ja ;
+  dcat:downloadURL <https://driedsandwich.github.io/jp-law-ages/2027-01-01/law/419AC1000000051.jsonld> ;
+  dcat:mediaType <https://www.iana.org/assignments/media-types/application/ld+json> .
+
+<https://driedsandwich.github.io/jp-law-ages/2027-01-01/law/419AC1000000051.ttl>
+  a dcat:Distribution ;
+  dcterms:source <https://laws.e-gov.go.jp/> ;
+  dcterms:license <https://creativecommons.org/licenses/by/4.0/> ;
+  dcterms:rights "出典：e-Gov 法令検索（https://laws.e-gov.go.jp/）の法令データ、公共データ利用規約（第1.0版）。条文から年齢の条件を取り出して加工したのは、この作品の作者です。"@ja, "データは CC BY 4.0（https://creativecommons.org/licenses/by/4.0/）。"@ja, "プログラムは MIT。"@ja ;
+  dcterms:description "法律の本則だけ。附則・別表・政令・省令・「成年」「出生の日から三年」のように年齢の数字を書かない所は入っていない。"@ja ;
+  dcterms:title "Turtle"@ja ;
+  dcat:downloadURL <https://driedsandwich.github.io/jp-law-ages/2027-01-01/law/419AC1000000051.ttl> ;
+  dcat:mediaType <https://www.iana.org/assignments/media-types/text/turtle> .
+
+<https://driedsandwich.github.io/jp-law-ages/ns#relations>
+  a skos:ConceptScheme ;
+  skos:prefLabel "比べ方"@ja ;
+  skos:definition "比べ方は条文の文言の型による分類です。誕生日の前日に年齢に達するかなど、法的な当てはめはしていません。"@ja .
+
+<https://driedsandwich.github.io/jp-law-ages/ns#lessThan>
+  a skos:Concept ;
+  skos:prefLabel "未満・満たない"@ja ;
+  skos:notation "lessThan" ;
+  skos:inScheme <https://driedsandwich.github.io/jp-law-ages/ns#relations> .
+
+<https://driedsandwich.github.io/jp-law-ages/ns#atLeast>
+  a skos:Concept ;
+  skos:prefLabel "以上"@ja ;
+  skos:notation "atLeast" ;
+  skos:inScheme <https://driedsandwich.github.io/jp-law-ages/ns#relations> .
+
+<https://driedsandwich.github.io/jp-law-ages/ns#reached>
+  a skos:Concept ;
+  skos:prefLabel "達した・達するまで"@ja ;
+  skos:notation "reached" ;
+  skos:inScheme <https://driedsandwich.github.io/jp-law-ages/ns#relations> .
+
+<https://driedsandwich.github.io/jp-law-ages/ns#fiscalYearEndAfterReaching>
+  a skos:Concept ;
+  skos:prefLabel "達した日より後の最初の三月三十一日まで"@ja ;
+  skos:notation "fiscalYearEndAfterReaching" ;
+  skos:inScheme <https://driedsandwich.github.io/jp-law-ages/ns#relations> .
+
+<https://driedsandwich.github.io/jp-law-ages/ns#turning>
+  a skos:Concept ;
+  skos:prefLabel "その年のうちに達する"@ja ;
+  skos:notation "turning" ;
+  skos:inScheme <https://driedsandwich.github.io/jp-law-ages/ns#relations> .
+
+<https://driedsandwich.github.io/jp-law-ages/ns#atMost>
+  a skos:Concept ;
+  skos:prefLabel "以下"@ja ;
+  skos:notation "atMost" ;
+  skos:inScheme <https://driedsandwich.github.io/jp-law-ages/ns#relations> .
+
+<https://driedsandwich.github.io/jp-law-ages/ns#exact>
+  a skos:Concept ;
+  skos:prefLabel "ちょうど"@ja ;
+  skos:notation "exact" ;
+  skos:inScheme <https://driedsandwich.github.io/jp-law-ages/ns#relations> .
+
+<https://driedsandwich.github.io/jp-law-ages/ns#moreThan>
+  a skos:Concept ;
+  skos:prefLabel "超える"@ja ;
+  skos:notation "moreThan" ;
+  skos:inScheme <https://driedsandwich.github.io/jp-law-ages/ns#relations> .
+
+<https://driedsandwich.github.io/jp-law-ages/ns#upTo>
+  a skos:Concept ;
+  skos:prefLabel "まで"@ja ;
+  skos:notation "upTo" ;
+  skos:inScheme <https://driedsandwich.github.io/jp-law-ages/ns#relations> .
+
+<https://driedsandwich.github.io/jp-law-ages/ns#definedAge>
+  a skos:Concept ;
+  skos:prefLabel "定年や上限として決めた年齢"@ja ;
+  skos:notation "definedAge" ;
+  skos:inScheme <https://driedsandwich.github.io/jp-law-ages/ns#relations> .
+
+<https://driedsandwich.github.io/jp-law-ages/ns#unclassified>
+  a skos:Concept ;
+  skos:prefLabel "決められない"@ja ;
+  skos:notation "unclassified" ;
+  skos:inScheme <https://driedsandwich.github.io/jp-law-ages/ns#relations> .
+
+<https://driedsandwich.github.io/jp-law-ages/2027-01-01/law/419AC1000000051#a3-p1-n1>
+  a ns:AgeCondition, oa:Annotation ;
+  schema:isPartOf <https://driedsandwich.github.io/jp-law-ages/2027-01-01/law/419AC1000000051#legislation> ;
+  schema:identifier 2767 ;
+  schema:position 1 ;
+  ns:article "3" ;
+  ns:paragraph "1" ;
+  ns:inTable false ;
+  ns:years 18 ;
+  ns:months 0 ;
+  ns:writtenWith "年" ;
+  ns:fullAge true ;
+  ns:relation <https://driedsandwich.github.io/jp-law-ages/ns#atLeast> ;
+  ns:exceptionInSentence false ;
+  ns:aiWho "日本国民" ;
+  ns:aiFor "国民投票の投票権の有無" ;
+  ns:checked "agreed" ;
+  ns:apiElement "MainProvision-Article_3-Paragraph_1" ;
+  ns:sourceAnchor "Mp-Ch_2-Se_1-At_3-Pr_1" ;
+  dcterms:source <https://laws.e-gov.go.jp/law/419AC1000000051/20261031_508AC1000000073#Mp-Ch_2-Se_1-At_3-Pr_1> ;
+  prov:wasDerivedFrom <https://laws.e-gov.go.jp/api/2/law_data/419AC1000000051_20261031_508AC1000000073?elm=MainProvision-Article_3-Paragraph_1> ;
+  schema:duration "P18Y"^^xsd:duration ;
+  oa:hasTarget [
+    a oa:SpecificResource ;
+    oa:hasSource [
+      a schema:CreativeWork ;
+      schema:text "日本国民で年齢満十八年以上の者は、国民投票の投票権を有する。"@ja ;
+      dcterms:source <https://laws.e-gov.go.jp/law/419AC1000000051/20261031_508AC1000000073#Mp-Ch_2-Se_1-At_3-Pr_1>
+    ] ;
+    oa:hasSelector [
+      a oa:TextQuoteSelector ;
+      oa:exact "満十八年" ;
+      oa:prefix "日本国民で年齢" ;
+      oa:suffix "以上の者は、国民投票の投票権を有する。"
+    ], [
+      a oa:TextPositionSelector ;
+      oa:start 7 ;
+      oa:end 11
+    ]
+  ] .
+
+<https://driedsandwich.github.io/jp-law-ages/2027-01-01/law/419AC1000000051#a22-p1-n1>
+  a ns:AgeCondition, oa:Annotation ;
+  schema:isPartOf <https://driedsandwich.github.io/jp-law-ages/2027-01-01/law/419AC1000000051#legislation> ;
+  schema:identifier 2768 ;
+  schema:position 1 ;
+  ns:article "22" ;
+  ns:paragraph "1" ;
+  ns:inTable false ;
+  ns:years 18 ;
+  ns:months 0 ;
+  ns:writtenWith "年" ;
+  ns:fullAge true ;
+  ns:relation <https://driedsandwich.github.io/jp-law-ages/ns#atLeast> ;
+  ns:exceptionInSentence false ;
+  ns:aiWho "日本国民" ;
+  ns:aiFor "投票人名簿の登録の要件" ;
+  ns:checked "agreed" ;
+  ns:apiElement "MainProvision-Article_22-Paragraph_1" ;
+  ns:sourceAnchor "Mp-Ch_2-Se_3-At_22-Pr_1" ;
+  dcterms:source <https://laws.e-gov.go.jp/law/419AC1000000051/20261031_508AC1000000073#Mp-Ch_2-Se_3-At_22-Pr_1> ;
+  prov:wasDerivedFrom <https://laws.e-gov.go.jp/api/2/law_data/419AC1000000051_20261031_508AC1000000073?elm=MainProvision-Article_22-Paragraph_1> ;
+  schema:duration "P18Y"^^xsd:duration ;
+  oa:hasTarget [
+    a oa:SpecificResource ;
+    oa:hasSource [
+      a schema:CreativeWork ;
+      schema:text "投票人名簿の登録は、国民投票の期日現在で年齢満十八年以上の日本国民で、次の各号のいずれかに該当するものについて行う。"@ja ;
+      dcterms:source <https://laws.e-gov.go.jp/law/419AC1000000051/20261031_508AC1000000073#Mp-Ch_2-Se_3-At_22-Pr_1>
+    ] ;
+    oa:hasSelector [
+      a oa:TextQuoteSelector ;
+      oa:exact "満十八年" ;
+      oa:prefix "投票人名簿の登録は、国民投票の期日現在で年齢" ;
+      oa:suffix "以上の日本国民で、次の各号のいずれかに該当するも"
+    ], [
+      a oa:TextPositionSelector ;
+      oa:start 22 ;
+      oa:end 26
+    ]
+  ] .
+
+<https://driedsandwich.github.io/jp-law-ages/2027-01-01/law/419AC1000000051#a35-p1-n1>
+  a ns:AgeCondition, oa:Annotation ;
+  schema:isPartOf <https://driedsandwich.github.io/jp-law-ages/2027-01-01/law/419AC1000000051#legislation> ;
+  schema:identifier 2769 ;
+  schema:position 1 ;
+  ns:article "35" ;
+  ns:paragraph "1" ;
+  ns:inTable false ;
+  ns:years 18 ;
+  ns:months 0 ;
+  ns:writtenWith "年" ;
+  ns:fullAge true ;
+  ns:relation <https://driedsandwich.github.io/jp-law-ages/ns#atLeast> ;
+  ns:exceptionInSentence false ;
+  ns:aiWho "日本国民" ;
+  ns:aiFor "在外投票人名簿の登録の要件" ;
+  ns:checked "agreed" ;
+  ns:apiElement "MainProvision-Article_35-Paragraph_1" ;
+  ns:sourceAnchor "Mp-Ch_2-Se_4-At_35-Pr_1" ;
+  dcterms:source <https://laws.e-gov.go.jp/law/419AC1000000051/20261031_508AC1000000073#Mp-Ch_2-Se_4-At_35-Pr_1> ;
+  prov:wasDerivedFrom <https://laws.e-gov.go.jp/api/2/law_data/419AC1000000051_20261031_508AC1000000073?elm=MainProvision-Article_35-Paragraph_1> ;
+  schema:duration "P18Y"^^xsd:duration ;
+  oa:hasTarget [
+    a oa:SpecificResource ;
+    oa:hasSource [
+      a schema:CreativeWork ;
+      schema:text "在外投票人名簿の登録は、国民投票の期日現在で年齢満十八年以上の日本国民で、次のいずれかに該当するものについて行う。"@ja ;
+      dcterms:source <https://laws.e-gov.go.jp/law/419AC1000000051/20261031_508AC1000000073#Mp-Ch_2-Se_4-At_35-Pr_1>
+    ] ;
+    oa:hasSelector [
+      a oa:TextQuoteSelector ;
+      oa:exact "満十八年" ;
+      oa:prefix "在外投票人名簿の登録は、国民投票の期日現在で年齢" ;
+      oa:suffix "以上の日本国民で、次のいずれかに該当するものにつ"
+    ], [
+      a oa:TextPositionSelector ;
+      oa:start 24 ;
+      oa:end 28
+    ]
+  ] .
+
+<https://driedsandwich.github.io/jp-law-ages/2027-01-01/law/419AC1000000051#a36-p1-n1>
+  a ns:AgeCondition, oa:Annotation ;
+  schema:isPartOf <https://driedsandwich.github.io/jp-law-ages/2027-01-01/law/419AC1000000051#legislation> ;
+  schema:identifier 2770 ;
+  schema:position 1 ;
+  ns:article "36" ;
+  ns:paragraph "1" ;
+  ns:inTable false ;
+  ns:years 18 ;
+  ns:months 0 ;
+  ns:writtenWith "年" ;
+  ns:fullAge true ;
+  ns:relation <https://driedsandwich.github.io/jp-law-ages/ns#atLeast> ;
+  ns:exceptionInSentence true ;
+  ns:aiWho "日本国民" ;
+  ns:aiFor "在外投票人名簿の登録を申請できる要件" ;
+  ns:checked "agreed" ;
+  ns:apiElement "MainProvision-Article_36-Paragraph_1" ;
+  ns:sourceAnchor "Mp-Ch_2-Se_4-At_36-Pr_1" ;
+  dcterms:source <https://laws.e-gov.go.jp/law/419AC1000000051/20261031_508AC1000000073#Mp-Ch_2-Se_4-At_36-Pr_1> ;
+  prov:wasDerivedFrom <https://laws.e-gov.go.jp/api/2/law_data/419AC1000000051_20261031_508AC1000000073?elm=MainProvision-Article_36-Paragraph_1> ;
+  schema:duration "P18Y"^^xsd:duration ;
+  oa:hasTarget [
+    a oa:SpecificResource ;
+    oa:hasSource [
+      a schema:CreativeWork ;
+      schema:text "国民投票の期日現在で年齢満十八年以上の日本国民で、国外に住所を有するもの（婚姻内親王等を除く。）は、政令で定めるところにより、文書で、最終住所の所在地の市町村の選挙管理委員会（その者が、いずれの市町村の住民基本台帳にも記録されたことがない者である場合には、申請の時におけるその者の本籍地の市町村の選挙管理委員会）に在外投票人名簿の登録の申請をすることができる。"@ja ;
+      dcterms:source <https://laws.e-gov.go.jp/law/419AC1000000051/20261031_508AC1000000073#Mp-Ch_2-Se_4-At_36-Pr_1>
+    ] ;
+    oa:hasSelector [
+      a oa:TextQuoteSelector ;
+      oa:exact "満十八年" ;
+      oa:prefix "国民投票の期日現在で年齢" ;
+      oa:suffix "以上の日本国民で、国外に住所を有するもの（婚姻内"
+    ], [
+      a oa:TextPositionSelector ;
+      oa:start 12 ;
+      oa:end 16
+    ]
+  ] .
+
+<https://driedsandwich.github.io/jp-law-ages/2027-01-01/law/419AC1000000051#a72-p2-n1>
+  a ns:AgeCondition, oa:Annotation ;
+  schema:isPartOf <https://driedsandwich.github.io/jp-law-ages/2027-01-01/law/419AC1000000051#legislation> ;
+  schema:identifier 2771 ;
+  schema:position 1 ;
+  ns:article "72" ;
+  ns:paragraph "2" ;
+  ns:inTable false ;
+  ns:years 18 ;
+  ns:months 0 ;
+  ns:writtenWith "年" ;
+  ns:fullAge true ;
+  ns:relation <https://driedsandwich.github.io/jp-law-ages/ns#lessThan> ;
+  ns:exceptionInSentence false ;
+  ns:aiWho "子供" ;
+  ns:aiFor "投票人に同伴して投票所に入れる子供の範囲" ;
+  ns:checked "agreed" ;
+  ns:apiElement "MainProvision-Article_72-Paragraph_2" ;
+  ns:sourceAnchor "Mp-Ch_2-Se_5-At_72-Pr_2" ;
+  dcterms:source <https://laws.e-gov.go.jp/law/419AC1000000051/20261031_508AC1000000073#Mp-Ch_2-Se_5-At_72-Pr_2> ;
+  prov:wasDerivedFrom <https://laws.e-gov.go.jp/api/2/law_data/419AC1000000051_20261031_508AC1000000073?elm=MainProvision-Article_72-Paragraph_2> ;
+  schema:duration "P18Y"^^xsd:duration ;
+  oa:hasTarget [
+    a oa:SpecificResource ;
+    oa:hasSource [
+      a schema:CreativeWork ;
+      schema:text "前項の規定にかかわらず、投票人の同伴する子供（幼児、児童、生徒その他の年齢満十八年未満の者をいう。以下この項において同じ。）は、投票所に入ることができる。"@ja ;
+      dcterms:source <https://laws.e-gov.go.jp/law/419AC1000000051/20261031_508AC1000000073#Mp-Ch_2-Se_5-At_72-Pr_2>
+    ] ;
+    oa:hasSelector [
+      a oa:TextQuoteSelector ;
+      oa:exact "満十八年" ;
+      oa:prefix "票人の同伴する子供（幼児、児童、生徒その他の年齢" ;
+      oa:suffix "未満の者をいう。以下この項において同じ。）は、投"
+    ], [
+      a oa:TextPositionSelector ;
+      oa:start 37 ;
+      oa:end 41
+    ]
+  ] .
+

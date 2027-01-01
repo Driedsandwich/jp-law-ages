@@ -16,7 +16,7 @@
   dcterms:source <https://laws.e-gov.go.jp/> ;
   dcterms:license <https://creativecommons.org/licenses/by/4.0/> ;
   dcterms:rights "出典：e-Gov 法令検索（https://laws.e-gov.go.jp/）の法令データ、公共データ利用規約（第1.0版）。条文から年齢の条件を取り出して加工したのは、この作品の作者です。"@ja, "データは CC BY 4.0（https://creativecommons.org/licenses/by/4.0/）。"@ja, "プログラムは MIT。"@ja ;
-  dcterms:description "法律の本則だけ。附則・別表・政令・省令・「成年」のように歳の字を使わない書き方は入っていない。"@ja ;
+  dcterms:description "法律の本則だけ。附則・別表・政令・省令・「成年」「出生の日から三年」のように年齢の数字を書かない所は入っていない。"@ja ;
   schema:name "労働基準法"@ja ;
   schema:mainEntity <https://driedsandwich.github.io/jp-law-ages/2027-01-01/law/322AC0000000049#legislation> .
 
@@ -34,7 +34,7 @@
   dcterms:source <https://laws.e-gov.go.jp/> ;
   dcterms:license <https://creativecommons.org/licenses/by/4.0/> ;
   dcterms:rights "出典：e-Gov 法令検索（https://laws.e-gov.go.jp/）の法令データ、公共データ利用規約（第1.0版）。条文から年齢の条件を取り出して加工したのは、この作品の作者です。"@ja, "データは CC BY 4.0（https://creativecommons.org/licenses/by/4.0/）。"@ja, "プログラムは MIT。"@ja ;
-  dcterms:description "法律の本則だけ。附則・別表・政令・省令・「成年」のように歳の字を使わない書き方は入っていない。"@ja ;
+  dcterms:description "法律の本則だけ。附則・別表・政令・省令・「成年」「出生の日から三年」のように年齢の数字を書かない所は入っていない。"@ja ;
   dcterms:title "JSON"@ja ;
   dcat:downloadURL <https://driedsandwich.github.io/jp-law-ages/2027-01-01/law/322AC0000000049.json> ;
   dcat:mediaType <https://www.iana.org/assignments/media-types/application/json> .
@@ -44,7 +44,7 @@
   dcterms:source <https://laws.e-gov.go.jp/> ;
   dcterms:license <https://creativecommons.org/licenses/by/4.0/> ;
   dcterms:rights "出典：e-Gov 法令検索（https://laws.e-gov.go.jp/）の法令データ、公共データ利用規約（第1.0版）。条文から年齢の条件を取り出して加工したのは、この作品の作者です。"@ja, "データは CC BY 4.0（https://creativecommons.org/licenses/by/4.0/）。"@ja, "プログラムは MIT。"@ja ;
-  dcterms:description "法律の本則だけ。附則・別表・政令・省令・「成年」のように歳の字を使わない書き方は入っていない。"@ja ;
+  dcterms:description "法律の本則だけ。附則・別表・政令・省令・「成年」「出生の日から三年」のように年齢の数字を書かない所は入っていない。"@ja ;
   dcterms:title "JSON-LD"@ja ;
   dcat:downloadURL <https://driedsandwich.github.io/jp-law-ages/2027-01-01/law/322AC0000000049.jsonld> ;
   dcat:mediaType <https://www.iana.org/assignments/media-types/application/ld+json> .
@@ -54,7 +54,7 @@
   dcterms:source <https://laws.e-gov.go.jp/> ;
   dcterms:license <https://creativecommons.org/licenses/by/4.0/> ;
   dcterms:rights "出典：e-Gov 法令検索（https://laws.e-gov.go.jp/）の法令データ、公共データ利用規約（第1.0版）。条文から年齢の条件を取り出して加工したのは、この作品の作者です。"@ja, "データは CC BY 4.0（https://creativecommons.org/licenses/by/4.0/）。"@ja, "プログラムは MIT。"@ja ;
-  dcterms:description "法律の本則だけ。附則・別表・政令・省令・「成年」のように歳の字を使わない書き方は入っていない。"@ja ;
+  dcterms:description "法律の本則だけ。附則・別表・政令・省令・「成年」「出生の日から三年」のように年齢の数字を書かない所は入っていない。"@ja ;
   dcterms:title "Turtle"@ja ;
   dcat:downloadURL <https://driedsandwich.github.io/jp-law-ages/2027-01-01/law/322AC0000000049.ttl> ;
   dcat:mediaType <https://www.iana.org/assignments/media-types/text/turtle> .
@@ -118,6 +118,12 @@
   skos:notation "upTo" ;
   skos:inScheme <https://driedsandwich.github.io/jp-law-ages/ns#relations> .
 
+<https://driedsandwich.github.io/jp-law-ages/ns#definedAge>
+  a skos:Concept ;
+  skos:prefLabel "定年や上限として決めた年齢"@ja ;
+  skos:notation "definedAge" ;
+  skos:inScheme <https://driedsandwich.github.io/jp-law-ages/ns#relations> .
+
 <https://driedsandwich.github.io/jp-law-ages/ns#unclassified>
   a skos:Concept ;
   skos:prefLabel "決められない"@ja ;
@@ -135,6 +141,7 @@
   ns:inTable false ;
   ns:years 60 ;
   ns:months 0 ;
+  ns:writtenWith "歳" ;
   ns:fullAge true ;
   ns:relation <https://driedsandwich.github.io/jp-law-ages/ns#atLeast> ;
   ns:exceptionInSentence true ;
@@ -174,6 +181,7 @@
   ns:inTable false ;
   ns:years 15 ;
   ns:months 0 ;
+  ns:writtenWith "歳" ;
   ns:fullAge true ;
   ns:relation <https://driedsandwich.github.io/jp-law-ages/ns#fiscalYearEndAfterReaching> ;
   ns:exceptionInSentence false ;
@@ -214,6 +222,7 @@
   ns:inTable false ;
   ns:years 13 ;
   ns:months 0 ;
+  ns:writtenWith "歳" ;
   ns:fullAge true ;
   ns:relation <https://driedsandwich.github.io/jp-law-ages/ns#atLeast> ;
   ns:exceptionInSentence false ;
@@ -254,6 +263,7 @@
   ns:inTable false ;
   ns:years 13 ;
   ns:months 0 ;
+  ns:writtenWith "歳" ;
   ns:fullAge true ;
   ns:relation <https://driedsandwich.github.io/jp-law-ages/ns#lessThan> ;
   ns:exceptionInSentence false ;
@@ -294,6 +304,7 @@
   ns:inTable false ;
   ns:years 18 ;
   ns:months 0 ;
+  ns:writtenWith "歳" ;
   ns:fullAge true ;
   ns:relation <https://driedsandwich.github.io/jp-law-ages/ns#lessThan> ;
   ns:exceptionInSentence false ;
@@ -334,6 +345,7 @@
   ns:inTable false ;
   ns:years 18 ;
   ns:months 0 ;
+  ns:writtenWith "歳" ;
   ns:fullAge true ;
   ns:relation <https://driedsandwich.github.io/jp-law-ages/ns#lessThan> ;
   ns:exceptionInSentence false ;
@@ -374,6 +386,7 @@
   ns:inTable false ;
   ns:years 15 ;
   ns:months 0 ;
+  ns:writtenWith "歳" ;
   ns:fullAge true ;
   ns:relation <https://driedsandwich.github.io/jp-law-ages/ns#atLeast> ;
   ns:exceptionInSentence true ;
@@ -414,6 +427,7 @@
   ns:inTable false ;
   ns:years 18 ;
   ns:months 0 ;
+  ns:writtenWith "歳" ;
   ns:fullAge true ;
   ns:relation <https://driedsandwich.github.io/jp-law-ages/ns#lessThan> ;
   ns:exceptionInSentence true ;
@@ -454,6 +468,7 @@
   ns:inTable false ;
   ns:years 18 ;
   ns:months 0 ;
+  ns:writtenWith "歳" ;
   ns:fullAge true ;
   ns:relation <https://driedsandwich.github.io/jp-law-ages/ns#lessThan> ;
   ns:exceptionInSentence true ;
@@ -494,6 +509,7 @@
   ns:inTable false ;
   ns:years 15 ;
   ns:months 0 ;
+  ns:writtenWith "歳" ;
   ns:fullAge true ;
   ns:relation <https://driedsandwich.github.io/jp-law-ages/ns#fiscalYearEndAfterReaching> ;
   ns:exceptionInSentence true ;
@@ -534,6 +550,7 @@
   ns:inTable false ;
   ns:years 18 ;
   ns:months 0 ;
+  ns:writtenWith "歳" ;
   ns:fullAge true ;
   ns:relation <https://driedsandwich.github.io/jp-law-ages/ns#lessThan> ;
   ns:exceptionInSentence false ;
@@ -574,6 +591,7 @@
   ns:inTable false ;
   ns:years 16 ;
   ns:months 0 ;
+  ns:writtenWith "歳" ;
   ns:fullAge true ;
   ns:relation <https://driedsandwich.github.io/jp-law-ages/ns#atLeast> ;
   ns:exceptionInSentence true ;
@@ -614,6 +632,7 @@
   ns:inTable false ;
   ns:years 18 ;
   ns:months 0 ;
+  ns:writtenWith "歳" ;
   ns:fullAge true ;
   ns:relation <https://driedsandwich.github.io/jp-law-ages/ns#lessThan> ;
   ns:exceptionInSentence false ;
@@ -654,6 +673,7 @@
   ns:inTable false ;
   ns:years 18 ;
   ns:months 0 ;
+  ns:writtenWith "歳" ;
   ns:fullAge true ;
   ns:relation <https://driedsandwich.github.io/jp-law-ages/ns#lessThan> ;
   ns:exceptionInSentence false ;
@@ -694,6 +714,7 @@
   ns:inTable false ;
   ns:years 18 ;
   ns:months 0 ;
+  ns:writtenWith "歳" ;
   ns:fullAge true ;
   ns:relation <https://driedsandwich.github.io/jp-law-ages/ns#lessThan> ;
   ns:exceptionInSentence false ;
@@ -734,6 +755,7 @@
   ns:inTable false ;
   ns:years 18 ;
   ns:months 0 ;
+  ns:writtenWith "歳" ;
   ns:fullAge true ;
   ns:relation <https://driedsandwich.github.io/jp-law-ages/ns#lessThan> ;
   ns:exceptionInSentence false ;
@@ -773,6 +795,7 @@
   ns:inTable false ;
   ns:years 18 ;
   ns:months 0 ;
+  ns:writtenWith "歳" ;
   ns:fullAge true ;
   ns:relation <https://driedsandwich.github.io/jp-law-ages/ns#lessThan> ;
   ns:exceptionInSentence true ;
@@ -814,6 +837,7 @@
   ns:inTable false ;
   ns:years 18 ;
   ns:months 0 ;
+  ns:writtenWith "歳" ;
   ns:fullAge true ;
   ns:relation <https://driedsandwich.github.io/jp-law-ages/ns#atLeast> ;
   ns:exceptionInSentence false ;
@@ -855,6 +879,7 @@
   ns:inTable false ;
   ns:years 16 ;
   ns:months 0 ;
+  ns:writtenWith "歳" ;
   ns:fullAge true ;
   ns:relation <https://driedsandwich.github.io/jp-law-ages/ns#lessThan> ;
   ns:exceptionInSentence true ;
@@ -882,6 +907,47 @@
       a oa:TextPositionSelector ;
       oa:start 33 ;
       oa:end 37
+    ]
+  ] .
+
+<https://driedsandwich.github.io/jp-law-ages/2027-01-01/law/322AC0000000049#a67-p1-n1>
+  a ns:AgeCondition, oa:Annotation ;
+  schema:isPartOf <https://driedsandwich.github.io/jp-law-ages/2027-01-01/law/322AC0000000049#legislation> ;
+  schema:identifier 2655 ;
+  schema:position 1 ;
+  ns:article "67" ;
+  ns:paragraph "1" ;
+  ns:inTable false ;
+  ns:years 1 ;
+  ns:months 0 ;
+  ns:writtenWith "年" ;
+  ns:fullAge true ;
+  ns:relation <https://driedsandwich.github.io/jp-law-ages/ns#lessThan> ;
+  ns:exceptionInSentence false ;
+  ns:aiWho "生児" ;
+  ns:aiFor "生児を育てる女性が育児のための時間を請求できる" ;
+  ns:checked "agreed" ;
+  ns:apiElement "MainProvision-Article_67-Paragraph_1" ;
+  ns:sourceAnchor "Mp-Ch_6_2-At_67-Pr_1" ;
+  dcterms:source <https://laws.e-gov.go.jp/law/322AC0000000049/20260717_508AC0000000060#Mp-Ch_6_2-At_67-Pr_1> ;
+  prov:wasDerivedFrom <https://laws.e-gov.go.jp/api/2/law_data/322AC0000000049_20260717_508AC0000000060?elm=MainProvision-Article_67-Paragraph_1> ;
+  schema:duration "P1Y"^^xsd:duration ;
+  oa:hasTarget [
+    a oa:SpecificResource ;
+    oa:hasSource [
+      a schema:CreativeWork ;
+      schema:text "生後満一年に達しない生児を育てる女性は、第三十四条の休憩時間のほか、一日二回各々少なくとも三十分、その生児を育てるための時間を請求することができる。"@ja ;
+      dcterms:source <https://laws.e-gov.go.jp/law/322AC0000000049/20260717_508AC0000000060#Mp-Ch_6_2-At_67-Pr_1>
+    ] ;
+    oa:hasSelector [
+      a oa:TextQuoteSelector ;
+      oa:exact "満一年" ;
+      oa:prefix "生後" ;
+      oa:suffix "に達しない生児を育てる女性は、第三十四条の休憩時"
+    ], [
+      a oa:TextPositionSelector ;
+      oa:start 2 ;
+      oa:end 5
     ]
   ] .
 

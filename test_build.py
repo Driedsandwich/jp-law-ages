@@ -195,10 +195,10 @@ class BuildTests(unittest.TestCase):
         }
 
     def test_input_counts_and_preservation(self):
-        self.assertEqual(len(self.source), 2650)
-        self.assertEqual(len(self.conditions), 2294)
-        self.assertEqual(len(self.exclusions), 356)
-        self.assertEqual(len(self.decisions), 74)
+        self.assertEqual(len(self.source), 2771)
+        self.assertEqual(len(self.conditions), 2391)
+        self.assertEqual(len(self.exclusions), 380)
+        self.assertEqual(len(self.decisions), 98)
         original = {row["no"]: row for row in self.source}
         rows = {row["no"]: row for row in self.conditions + self.exclusions}
         self.assertEqual(len(rows), len(self.source))
@@ -265,7 +265,7 @@ class BuildTests(unittest.TestCase):
         grouped = defaultdict(list)
         for row in self.conditions:
             grouped[row["law_id"]].append(row)
-        self.assertEqual(len(grouped), 172)
+        self.assertEqual(len(grouped), 190)
         for extension in (".html", ".json", ".jsonld", ".ttl"):
             self.assertEqual(
                 {path.stem for path in self.law_dir.glob("*" + extension)} - {"index"}, set(grouped),
@@ -362,8 +362,8 @@ class BuildTests(unittest.TestCase):
                 html_path = self.age_dir / f"{age}.html"
                 page = self.pages[html_path.relative_to(self.dist).as_posix()]
                 graph = page.linked_data()["@graph"]
-                self.assertEqual({node["@id"] for node in graph if "ns:AgeCondition" in node["@type"]},
-                                 {row["uri"] for row in rows})
+                items = next(node for node in graph if "schema:ItemList" in node["@type"])
+                self.assertEqual(sorted(item["@id"] for item in items["schema:itemListElement"]), sorted(row["uri"] for row in rows))
                 self.assertEqual(document["by_relation"], year["by_relation"])
                 self.assertEqual([group["relation"] for group in document["groups"]],
                                  [key for key in build.RELATIONS if counts[key]])
@@ -374,7 +374,7 @@ class BuildTests(unittest.TestCase):
                     for row in listed:
                         self.assertIn(row["uri"], page.links)
                         if row["months"]:
-                            self.assertIn(f'{age}歳{row["months"]}か月', html_path.read_text(encoding="utf-8"))
+                            self.assertIn(f'（{age} 歳 {row["months"]} か月）', html_path.read_text(encoding="utf-8"))
 
     def test_catalog_and_attribution(self):
         dataset = URIRef(self.settings.url("#dataset"))
@@ -396,7 +396,7 @@ class BuildTests(unittest.TestCase):
             self.assertIn(build.ATTRIBUTION, content.split("<footer>")[-1])
             self.assertIn(build.SCOPE, content.split("<footer>")[-1])
             self.assertIn(self.settings.url("style.css"), page.links)
-        self.assertEqual((self.dist / "style.css").read_bytes(), b"")
+        self.assertEqual((self.dist / "style.css").read_bytes(), (build.ROOT / "style.css").read_bytes())
         ns_html = self.pages["ns.html"].linked_data()
         self.assertEqual(set(Graph().parse(data=json.dumps(ns_html), format="json-ld")),
                          set(Graph().parse(self.dist / "ns.ttl")))

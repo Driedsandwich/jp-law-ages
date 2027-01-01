@@ -5,7 +5,7 @@
     "source_site": "https://laws.e-gov.go.jp/",
     "data_license": "https://creativecommons.org/licenses/by/4.0/",
     "data_notice": "データは CC BY 4.0（https://creativecommons.org/licenses/by/4.0/）。",
-    "scope": "法律の本則だけ。附則・別表・政令・省令・「成年」のように歳の字を使わない書き方は入っていない。",
+    "scope": "法律の本則だけ。附則・別表・政令・省令・「成年」「出生の日から三年」のように年齢の数字を書かない所は入っていない。",
     "program_license": "https://opensource.org/license/mit",
     "program_notice": "プログラムは MIT。"
   },
@@ -21,6 +21,7 @@
     "exact": 1,
     "moreThan": 0,
     "upTo": 0,
+    "definedAge": 0,
     "unclassified": 0
   },
   "url": "https://driedsandwich.github.io/jp-law-ages/2027-01-01/age/5.html",
@@ -40,6 +41,7 @@
           "age": 5,
           "months": 0,
           "age_text": "五歳",
+          "written_with": "歳",
           "full_age": false,
           "relation": "atLeast",
           "start": 95,
@@ -78,6 +80,7 @@
           "age": 5,
           "months": 0,
           "age_text": "五歳",
+          "written_with": "歳",
           "full_age": false,
           "relation": "exact",
           "start": 184,

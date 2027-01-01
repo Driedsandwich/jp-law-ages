@@ -5,25 +5,25 @@
     "source_site": "https://laws.e-gov.go.jp/",
     "data_license": "https://creativecommons.org/licenses/by/4.0/",
     "data_notice": "データは CC BY 4.0（https://creativecommons.org/licenses/by/4.0/）。",
-    "scope": "法律の本則だけ。附則・別表・政令・省令・「成年」のように歳の字を使わない書き方は入っていない。",
+    "scope": "法律の本則だけ。附則・別表・政令・省令・「成年」「出生の日から三年」のように年齢の数字を書かない所は入っていない。",
     "program_license": "https://opensource.org/license/mit",
     "program_notice": "プログラムは MIT。"
   },
   "counts": {
-    "input": 2650,
-    "input_laws": 178,
-    "conditions": 2294,
-    "excluded": 356,
-    "decisions": 74,
-    "laws": 172,
+    "input": 2771,
+    "input_laws": 197,
+    "conditions": 2391,
+    "excluded": 380,
+    "decisions": 98,
+    "laws": 190,
     "ages": 46
   },
   "ages": [
     {
       "age": 1,
-      "count": 67,
+      "count": 68,
       "by_relation": {
-        "lessThan": 14,
+        "lessThan": 15,
         "atLeast": 8,
         "reached": 30,
         "fiscalYearEndAfterReaching": 0,
@@ -32,6 +32,7 @@
         "exact": 0,
         "moreThan": 1,
         "upTo": 0,
+        "definedAge": 0,
         "unclassified": 14
       },
       "url": "https://driedsandwich.github.io/jp-law-ages/2027-01-01/age/1.html"
@@ -49,6 +50,7 @@
         "exact": 0,
         "moreThan": 0,
         "upTo": 0,
+        "definedAge": 0,
         "unclassified": 0
       },
       "url": "https://driedsandwich.github.io/jp-law-ages/2027-01-01/age/2.html"
@@ -66,6 +68,7 @@
         "exact": 0,
         "moreThan": 1,
         "upTo": 0,
+        "definedAge": 0,
         "unclassified": 0
       },
       "url": "https://driedsandwich.github.io/jp-law-ages/2027-01-01/age/3.html"
@@ -83,6 +86,7 @@
         "exact": 0,
         "moreThan": 0,
         "upTo": 0,
+        "definedAge": 0,
         "unclassified": 0
       },
       "url": "https://driedsandwich.github.io/jp-law-ages/2027-01-01/age/4.html"
@@ -100,6 +104,7 @@
         "exact": 1,
         "moreThan": 0,
         "upTo": 0,
+        "definedAge": 0,
         "unclassified": 0
       },
       "url": "https://driedsandwich.github.io/jp-law-ages/2027-01-01/age/5.html"
@@ -117,6 +122,7 @@
         "exact": 0,
         "moreThan": 0,
         "upTo": 0,
+        "definedAge": 0,
         "unclassified": 0
       },
       "url": "https://driedsandwich.github.io/jp-law-ages/2027-01-01/age/6.html"
@@ -134,6 +140,7 @@
         "exact": 0,
         "moreThan": 0,
         "upTo": 0,
+        "definedAge": 0,
         "unclassified": 0
       },
       "url": "https://driedsandwich.github.io/jp-law-ages/2027-01-01/age/7.html"
@@ -151,6 +158,7 @@
         "exact": 0,
         "moreThan": 0,
         "upTo": 0,
+        "definedAge": 0,
         "unclassified": 0
       },
       "url": "https://driedsandwich.github.io/jp-law-ages/2027-01-01/age/9.html"
@@ -168,6 +176,7 @@
         "exact": 0,
         "moreThan": 0,
         "upTo": 0,
+        "definedAge": 0,
         "unclassified": 0
       },
       "url": "https://driedsandwich.github.io/jp-law-ages/2027-01-01/age/10.html"
@@ -185,6 +194,7 @@
         "exact": 1,
         "moreThan": 0,
         "upTo": 0,
+        "definedAge": 0,
         "unclassified": 0
       },
       "url": "https://driedsandwich.github.io/jp-law-ages/2027-01-01/age/12.html"
@@ -202,6 +212,7 @@
         "exact": 0,
         "moreThan": 0,
         "upTo": 0,
+        "definedAge": 0,
         "unclassified": 0
       },
       "url": "https://driedsandwich.github.io/jp-law-ages/2027-01-01/age/13.html"
@@ -219,32 +230,34 @@
         "exact": 0,
         "moreThan": 0,
         "upTo": 0,
+        "definedAge": 0,
         "unclassified": 0
       },
       "url": "https://driedsandwich.github.io/jp-law-ages/2027-01-01/age/14.html"
     },
     {
       "age": 15,
-      "count": 88,
+      "count": 91,
       "by_relation": {
         "lessThan": 33,
-        "atLeast": 35,
+        "atLeast": 37,
         "reached": 3,
-        "fiscalYearEndAfterReaching": 17,
+        "fiscalYearEndAfterReaching": 18,
         "turning": 0,
         "atMost": 0,
         "exact": 0,
         "moreThan": 0,
         "upTo": 0,
+        "definedAge": 0,
         "unclassified": 0
       },
       "url": "https://driedsandwich.github.io/jp-law-ages/2027-01-01/age/15.html"
     },
     {
       "age": 16,
-      "count": 64,
+      "count": 66,
       "by_relation": {
-        "lessThan": 43,
+        "lessThan": 45,
         "atLeast": 14,
         "reached": 4,
         "fiscalYearEndAfterReaching": 0,
@@ -253,6 +266,7 @@
         "exact": 0,
         "moreThan": 0,
         "upTo": 0,
+        "definedAge": 0,
         "unclassified": 3
       },
       "url": "https://driedsandwich.github.io/jp-law-ages/2027-01-01/age/16.html"
@@ -270,16 +284,17 @@
         "exact": 2,
         "moreThan": 0,
         "upTo": 0,
+        "definedAge": 0,
         "unclassified": 0
       },
       "url": "https://driedsandwich.github.io/jp-law-ages/2027-01-01/age/17.html"
     },
     {
       "age": 18,
-      "count": 282,
+      "count": 308,
       "by_relation": {
-        "lessThan": 122,
-        "atLeast": 60,
+        "lessThan": 132,
+        "atLeast": 76,
         "reached": 11,
         "fiscalYearEndAfterReaching": 62,
         "turning": 10,
@@ -287,6 +302,7 @@
         "exact": 8,
         "moreThan": 0,
         "upTo": 0,
+        "definedAge": 0,
         "unclassified": 5
       },
       "url": "https://driedsandwich.github.io/jp-law-ages/2027-01-01/age/18.html"
@@ -304,6 +320,7 @@
         "exact": 0,
         "moreThan": 0,
         "upTo": 0,
+        "definedAge": 0,
         "unclassified": 0
       },
       "url": "https://driedsandwich.github.io/jp-law-ages/2027-01-01/age/19.html"
@@ -321,6 +338,7 @@
         "exact": 0,
         "moreThan": 1,
         "upTo": 0,
+        "definedAge": 0,
         "unclassified": 0
       },
       "url": "https://driedsandwich.github.io/jp-law-ages/2027-01-01/age/20.html"
@@ -338,6 +356,7 @@
         "exact": 0,
         "moreThan": 0,
         "upTo": 0,
+        "definedAge": 0,
         "unclassified": 0
       },
       "url": "https://driedsandwich.github.io/jp-law-ages/2027-01-01/age/21.html"
@@ -355,6 +374,7 @@
         "exact": 0,
         "moreThan": 0,
         "upTo": 0,
+        "definedAge": 0,
         "unclassified": 0
       },
       "url": "https://driedsandwich.github.io/jp-law-ages/2027-01-01/age/22.html"
@@ -372,6 +392,7 @@
         "exact": 0,
         "moreThan": 2,
         "upTo": 0,
+        "definedAge": 0,
         "unclassified": 0
       },
       "url": "https://driedsandwich.github.io/jp-law-ages/2027-01-01/age/23.html"
@@ -389,16 +410,17 @@
         "exact": 0,
         "moreThan": 0,
         "upTo": 0,
+        "definedAge": 0,
         "unclassified": 0
       },
       "url": "https://driedsandwich.github.io/jp-law-ages/2027-01-01/age/24.html"
     },
     {
       "age": 25,
-      "count": 7,
+      "count": 14,
       "by_relation": {
         "lessThan": 5,
-        "atLeast": 2,
+        "atLeast": 9,
         "reached": 0,
         "fiscalYearEndAfterReaching": 0,
         "turning": 0,
@@ -406,6 +428,7 @@
         "exact": 0,
         "moreThan": 0,
         "upTo": 0,
+        "definedAge": 0,
         "unclassified": 0
       },
       "url": "https://driedsandwich.github.io/jp-law-ages/2027-01-01/age/25.html"
@@ -423,49 +446,16 @@
         "exact": 0,
         "moreThan": 0,
         "upTo": 0,
+        "definedAge": 0,
         "unclassified": 0
       },
       "url": "https://driedsandwich.github.io/jp-law-ages/2027-01-01/age/26.html"
     },
     {
       "age": 30,
-      "count": 36,
+      "count": 39,
       "by_relation": {
         "lessThan": 21,
-        "atLeast": 10,
-        "reached": 5,
-        "fiscalYearEndAfterReaching": 0,
-        "turning": 0,
-        "atMost": 0,
-        "exact": 0,
-        "moreThan": 0,
-        "upTo": 0,
-        "unclassified": 0
-      },
-      "url": "https://driedsandwich.github.io/jp-law-ages/2027-01-01/age/30.html"
-    },
-    {
-      "age": 35,
-      "count": 6,
-      "by_relation": {
-        "lessThan": 3,
-        "atLeast": 3,
-        "reached": 0,
-        "fiscalYearEndAfterReaching": 0,
-        "turning": 0,
-        "atMost": 0,
-        "exact": 0,
-        "moreThan": 0,
-        "upTo": 0,
-        "unclassified": 0
-      },
-      "url": "https://driedsandwich.github.io/jp-law-ages/2027-01-01/age/35.html"
-    },
-    {
-      "age": 40,
-      "count": 21,
-      "by_relation": {
-        "lessThan": 3,
         "atLeast": 13,
         "reached": 5,
         "fiscalYearEndAfterReaching": 0,
@@ -474,6 +464,43 @@
         "exact": 0,
         "moreThan": 0,
         "upTo": 0,
+        "definedAge": 0,
+        "unclassified": 0
+      },
+      "url": "https://driedsandwich.github.io/jp-law-ages/2027-01-01/age/30.html"
+    },
+    {
+      "age": 35,
+      "count": 9,
+      "by_relation": {
+        "lessThan": 3,
+        "atLeast": 6,
+        "reached": 0,
+        "fiscalYearEndAfterReaching": 0,
+        "turning": 0,
+        "atMost": 0,
+        "exact": 0,
+        "moreThan": 0,
+        "upTo": 0,
+        "definedAge": 0,
+        "unclassified": 0
+      },
+      "url": "https://driedsandwich.github.io/jp-law-ages/2027-01-01/age/35.html"
+    },
+    {
+      "age": 40,
+      "count": 22,
+      "by_relation": {
+        "lessThan": 3,
+        "atLeast": 14,
+        "reached": 5,
+        "fiscalYearEndAfterReaching": 0,
+        "turning": 0,
+        "atMost": 0,
+        "exact": 0,
+        "moreThan": 0,
+        "upTo": 0,
+        "definedAge": 0,
         "unclassified": 0
       },
       "url": "https://driedsandwich.github.io/jp-law-ages/2027-01-01/age/40.html"
@@ -491,6 +518,7 @@
         "exact": 0,
         "moreThan": 0,
         "upTo": 0,
+        "definedAge": 0,
         "unclassified": 0
       },
       "url": "https://driedsandwich.github.io/jp-law-ages/2027-01-01/age/45.html"
@@ -508,6 +536,7 @@
         "exact": 0,
         "moreThan": 0,
         "upTo": 0,
+        "definedAge": 0,
         "unclassified": 0
       },
       "url": "https://driedsandwich.github.io/jp-law-ages/2027-01-01/age/50.html"
@@ -525,6 +554,7 @@
         "exact": 0,
         "moreThan": 1,
         "upTo": 0,
+        "definedAge": 0,
         "unclassified": 0
       },
       "url": "https://driedsandwich.github.io/jp-law-ages/2027-01-01/age/55.html"
@@ -542,6 +572,7 @@
         "exact": 0,
         "moreThan": 0,
         "upTo": 0,
+        "definedAge": 0,
         "unclassified": 0
       },
       "url": "https://driedsandwich.github.io/jp-law-ages/2027-01-01/age/56.html"
@@ -559,6 +590,7 @@
         "exact": 0,
         "moreThan": 0,
         "upTo": 0,
+        "definedAge": 0,
         "unclassified": 0
       },
       "url": "https://driedsandwich.github.io/jp-law-ages/2027-01-01/age/57.html"
@@ -576,23 +608,25 @@
         "exact": 0,
         "moreThan": 0,
         "upTo": 0,
+        "definedAge": 0,
         "unclassified": 0
       },
       "url": "https://driedsandwich.github.io/jp-law-ages/2027-01-01/age/58.html"
     },
     {
       "age": 60,
-      "count": 307,
+      "count": 320,
       "by_relation": {
-        "lessThan": 120,
+        "lessThan": 121,
         "atLeast": 115,
-        "reached": 71,
+        "reached": 77,
         "fiscalYearEndAfterReaching": 0,
         "turning": 0,
         "atMost": 0,
         "exact": 1,
         "moreThan": 0,
         "upTo": 0,
+        "definedAge": 6,
         "unclassified": 0
       },
       "url": "https://driedsandwich.github.io/jp-law-ages/2027-01-01/age/60.html"
@@ -610,16 +644,17 @@
         "exact": 0,
         "moreThan": 0,
         "upTo": 0,
+        "definedAge": 0,
         "unclassified": 0
       },
       "url": "https://driedsandwich.github.io/jp-law-ages/2027-01-01/age/61.html"
     },
     {
       "age": 62,
-      "count": 2,
+      "count": 6,
       "by_relation": {
         "lessThan": 1,
-        "atLeast": 1,
+        "atLeast": 2,
         "reached": 0,
         "fiscalYearEndAfterReaching": 0,
         "turning": 0,
@@ -627,23 +662,25 @@
         "exact": 0,
         "moreThan": 0,
         "upTo": 0,
+        "definedAge": 3,
         "unclassified": 0
       },
       "url": "https://driedsandwich.github.io/jp-law-ages/2027-01-01/age/62.html"
     },
     {
       "age": 63,
-      "count": 2,
+      "count": 8,
       "by_relation": {
         "lessThan": 1,
-        "atLeast": 1,
-        "reached": 0,
+        "atLeast": 3,
+        "reached": 4,
         "fiscalYearEndAfterReaching": 0,
         "turning": 0,
         "atMost": 0,
         "exact": 0,
         "moreThan": 0,
         "upTo": 0,
+        "definedAge": 0,
         "unclassified": 0
       },
       "url": "https://driedsandwich.github.io/jp-law-ages/2027-01-01/age/63.html"
@@ -661,23 +698,25 @@
         "exact": 0,
         "moreThan": 0,
         "upTo": 0,
+        "definedAge": 0,
         "unclassified": 4
       },
       "url": "https://driedsandwich.github.io/jp-law-ages/2027-01-01/age/64.html"
     },
     {
       "age": 65,
-      "count": 574,
+      "count": 589,
       "by_relation": {
-        "lessThan": 186,
+        "lessThan": 189,
         "atLeast": 273,
-        "reached": 106,
+        "reached": 109,
         "fiscalYearEndAfterReaching": 0,
         "turning": 4,
         "atMost": 1,
         "exact": 1,
-        "moreThan": 2,
+        "moreThan": 5,
         "upTo": 1,
+        "definedAge": 6,
         "unclassified": 0
       },
       "url": "https://driedsandwich.github.io/jp-law-ages/2027-01-01/age/65.html"
@@ -695,23 +734,25 @@
         "exact": 0,
         "moreThan": 0,
         "upTo": 0,
+        "definedAge": 0,
         "unclassified": 0
       },
       "url": "https://driedsandwich.github.io/jp-law-ages/2027-01-01/age/66.html"
     },
     {
       "age": 70,
-      "count": 238,
+      "count": 251,
       "by_relation": {
         "lessThan": 55,
-        "atLeast": 75,
-        "reached": 102,
+        "atLeast": 80,
+        "reached": 107,
         "fiscalYearEndAfterReaching": 0,
         "turning": 0,
-        "atMost": 2,
+        "atMost": 5,
         "exact": 0,
         "moreThan": 0,
         "upTo": 3,
+        "definedAge": 0,
         "unclassified": 1
       },
       "url": "https://driedsandwich.github.io/jp-law-ages/2027-01-01/age/70.html"
@@ -729,6 +770,7 @@
         "exact": 0,
         "moreThan": 0,
         "upTo": 0,
+        "definedAge": 0,
         "unclassified": 0
       },
       "url": "https://driedsandwich.github.io/jp-law-ages/2027-01-01/age/71.html"
@@ -746,6 +788,7 @@
         "exact": 0,
         "moreThan": 0,
         "upTo": 1,
+        "definedAge": 0,
         "unclassified": 0
       },
       "url": "https://driedsandwich.github.io/jp-law-ages/2027-01-01/age/74.html"
@@ -763,6 +806,7 @@
         "exact": 0,
         "moreThan": 0,
         "upTo": 0,
+        "definedAge": 0,
         "unclassified": 0
       },
       "url": "https://driedsandwich.github.io/jp-law-ages/2027-01-01/age/75.html"
@@ -780,6 +824,7 @@
         "exact": 0,
         "moreThan": 0,
         "upTo": 0,
+        "definedAge": 0,
         "unclassified": 0
       },
       "url": "https://driedsandwich.github.io/jp-law-ages/2027-01-01/age/80.html"
@@ -797,6 +842,7 @@
         "exact": 0,
         "moreThan": 0,
         "upTo": 0,
+        "definedAge": 0,
         "unclassified": 0
       },
       "url": "https://driedsandwich.github.io/jp-law-ages/2027-01-01/age/85.html"

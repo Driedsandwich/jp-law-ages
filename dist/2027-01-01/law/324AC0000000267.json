@@ -1,0 +1,60 @@
+{
+  "metadata": {
+    "reference_date": "2027-01-01",
+    "attribution": "出典：e-Gov 法令検索（https://laws.e-gov.go.jp/）の法令データ、公共データ利用規約（第1.0版）。条文から年齢の条件を取り出して加工したのは、この作品の作者です。",
+    "source_site": "https://laws.e-gov.go.jp/",
+    "data_license": "https://creativecommons.org/licenses/by/4.0/",
+    "data_notice": "データは CC BY 4.0（https://creativecommons.org/licenses/by/4.0/）。",
+    "scope": "法律の本則だけ。附則・別表・政令・省令・「成年」「出生の日から三年」のように年齢の数字を書かない所は入っていない。",
+    "program_license": "https://opensource.org/license/mit",
+    "program_notice": "プログラムは MIT。"
+  },
+  "law": {
+    "law_id": "324AC0000000267",
+    "law": "漁業法",
+    "law_num": "昭和二十四年法律第二百六十七号",
+    "in_force_since": "20260401",
+    "revision": "324AC0000000267_20260401_506AC0000000066",
+    "count": 1,
+    "url": "https://driedsandwich.github.io/jp-law-ages/2027-01-01/law/324AC0000000267"
+  },
+  "conditions": [
+    {
+      "no": 2721,
+      "law_id": "324AC0000000267",
+      "law": "漁業法",
+      "law_num": "昭和二十四年法律第二百六十七号",
+      "in_force_since": "20260401",
+      "article": "138",
+      "paragraph": "4",
+      "item": "1",
+      "in_table": false,
+      "age": 18,
+      "months": 0,
+      "age_text": "満十八年",
+      "written_with": "年",
+      "full_age": true,
+      "relation": "lessThan",
+      "start": 2,
+      "end": 6,
+      "sentence": "年齢満十八年未満の者",
+      "role": "condition",
+      "exception_in_sentence": false,
+      "who": "者",
+      "for": "委員となることができない年齢の条件",
+      "checked": "agreed",
+      "source": "https://laws.e-gov.go.jp/law/324AC0000000267/20260401_506AC0000000066#Mp-Ch_6-Se_2-At_138-Pr_4-It_1",
+      "elm": "MainProvision-Article_138-Paragraph_4-Item_1",
+      "revision": "324AC0000000267_20260401_506AC0000000066",
+      "anchor": "Mp-Ch_6-Se_2-At_138-Pr_4-It_1",
+      "read_with_parent": [
+        "for"
+      ],
+      "place_order": 1,
+      "fragment": "a138-p4-i1-n1",
+      "uri": "https://driedsandwich.github.io/jp-law-ages/2027-01-01/law/324AC0000000267#a138-p4-i1-n1",
+      "duration": "P18Y",
+      "api_url": "https://laws.e-gov.go.jp/api/2/law_data/324AC0000000267_20260401_506AC0000000066?elm=MainProvision-Article_138-Paragraph_4-Item_1"
+    }
+  ]
+}

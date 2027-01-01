@@ -1,0 +1,56 @@
+{
+  "metadata": {
+    "reference_date": "2027-01-01",
+    "attribution": "出典：e-Gov 法令検索（https://laws.e-gov.go.jp/）の法令データ、公共データ利用規約（第1.0版）。条文から年齢の条件を取り出して加工したのは、この作品の作者です。",
+    "source_site": "https://laws.e-gov.go.jp/",
+    "data_license": "https://creativecommons.org/licenses/by/4.0/",
+    "data_notice": "データは CC BY 4.0（https://creativecommons.org/licenses/by/4.0/）。",
+    "scope": "法律の本則だけ。附則・別表・政令・省令・「成年」「出生の日から三年」のように年齢の数字を書かない所は入っていない。",
+    "program_license": "https://opensource.org/license/mit",
+    "program_notice": "プログラムは MIT。"
+  },
+  "law": {
+    "law_id": "411AC0000000100",
+    "law": "国土交通省設置法",
+    "law_num": "平成十一年法律第百号",
+    "in_force_since": "20250626",
+    "revision": "411AC0000000100_20250626_430AC0000000061",
+    "count": 1,
+    "url": "https://driedsandwich.github.io/jp-law-ages/2027-01-01/law/411AC0000000100"
+  },
+  "conditions": [
+    {
+      "no": 2765,
+      "law_id": "411AC0000000100",
+      "law": "国土交通省設置法",
+      "law_num": "平成十一年法律第百号",
+      "in_force_since": "20250626",
+      "article": "18",
+      "paragraph": "1",
+      "in_table": false,
+      "age": 35,
+      "months": 0,
+      "age_text": "三十五年",
+      "written_with": "年",
+      "full_age": false,
+      "relation": "atLeast",
+      "start": 6,
+      "end": 10,
+      "sentence": "委員は、年齢三十五年以上の者で広い経験と高い識見を有する者のうちから、両議院の同意を得て、国土交通大臣が任命する。",
+      "role": "condition",
+      "exception_in_sentence": false,
+      "who": "者",
+      "for": "委員の任命の要件",
+      "checked": "agreed",
+      "source": "https://laws.e-gov.go.jp/law/411AC0000000100/20250626_430AC0000000061#Mp-Ch_3-Se_2-Ss_5-At_18-Pr_1",
+      "elm": "MainProvision-Article_18-Paragraph_1",
+      "revision": "411AC0000000100_20250626_430AC0000000061",
+      "anchor": "Mp-Ch_3-Se_2-Ss_5-At_18-Pr_1",
+      "place_order": 1,
+      "fragment": "a18-p1-n1",
+      "uri": "https://driedsandwich.github.io/jp-law-ages/2027-01-01/law/411AC0000000100#a18-p1-n1",
+      "duration": "P35Y",
+      "api_url": "https://laws.e-gov.go.jp/api/2/law_data/411AC0000000100_20250626_430AC0000000061?elm=MainProvision-Article_18-Paragraph_1"
+    }
+  ]
+}

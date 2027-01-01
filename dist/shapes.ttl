@@ -17,7 +17,7 @@
   dcterms:source <https://laws.e-gov.go.jp/> ;
   dcterms:license <https://creativecommons.org/licenses/by/4.0/> ;
   dcterms:rights "出典：e-Gov 法令検索（https://laws.e-gov.go.jp/）の法令データ、公共データ利用規約（第1.0版）。条文から年齢の条件を取り出して加工したのは、この作品の作者です。"@ja, "データは CC BY 4.0（https://creativecommons.org/licenses/by/4.0/）。"@ja, "プログラムは MIT。"@ja ;
-  dcterms:description "法律の本則だけ。附則・別表・政令・省令・「成年」のように歳の字を使わない書き方は入っていない。"@ja ;
+  dcterms:description "法律の本則だけ。附則・別表・政令・省令・「成年」「出生の日から三年」のように年齢の数字を書かない所は入っていない。"@ja ;
   dcterms:title "年齢の条件の SHACL"@ja .
 
 <#Condition> a sh:NodeShape ;
@@ -27,11 +27,11 @@
   sh:property [ sh:path schema:isPartOf ; sh:minCount 1 ; sh:maxCount 1 ; sh:class schema:Legislation ] ;
   sh:property [ sh:path schema:identifier ; sh:minCount 1 ; sh:maxCount 1 ; sh:datatype xsd:integer ] ;
   sh:property [ sh:path schema:position ; sh:minCount 1 ; sh:maxCount 1 ; sh:datatype xsd:integer ; sh:minInclusive 1 ] ;
-  sh:property [ sh:path ns:article ; sh:minCount 1 ; sh:maxCount 1 ; sh:datatype xsd:string ] ;
+  sh:property [ sh:path ns:article ; sh:maxCount 1 ; sh:datatype xsd:string ] ;
   sh:property [ sh:path ns:paragraph ; sh:minCount 1 ; sh:maxCount 1 ; sh:datatype xsd:string ] ;
   sh:property [ sh:path ns:years ; sh:minCount 1 ; sh:maxCount 1 ; sh:datatype xsd:integer ; sh:minInclusive 0 ] ;
   sh:property [ sh:path ns:months ; sh:maxCount 1 ; sh:datatype xsd:integer ; sh:minInclusive 0 ; sh:maxInclusive 11 ] ;
-  sh:property [ sh:path ns:relation ; sh:maxCount 1 ; sh:in ( ns:lessThan ns:atLeast ns:reached ns:fiscalYearEndAfterReaching ns:turning ns:atMost ns:exact ns:moreThan ns:upTo ns:unclassified ) ; sh:class skos:Concept ] ;
+  sh:property [ sh:path ns:relation ; sh:maxCount 1 ; sh:in ( ns:lessThan ns:atLeast ns:reached ns:fiscalYearEndAfterReaching ns:turning ns:atMost ns:exact ns:moreThan ns:upTo ns:definedAge ns:unclassified ) ; sh:class skos:Concept ] ;
   sh:property [ sh:path schema:duration ; sh:maxCount 1 ; sh:datatype xsd:duration ; sh:pattern "^P([0-9]+Y([0-9]+M)?|[0-9]+M)$" ] ;
   sh:property [ sh:path dcterms:source ; sh:maxCount 1 ; sh:nodeKind sh:IRI ] ;
   sh:property [ sh:path prov:wasDerivedFrom ; sh:maxCount 1 ; sh:nodeKind sh:IRI ] ;

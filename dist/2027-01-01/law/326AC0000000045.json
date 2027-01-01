@@ -1,0 +1,56 @@
+{
+  "metadata": {
+    "reference_date": "2027-01-01",
+    "attribution": "出典：e-Gov 法令検索（https://laws.e-gov.go.jp/）の法令データ、公共データ利用規約（第1.0版）。条文から年齢の条件を取り出して加工したのは、この作品の作者です。",
+    "source_site": "https://laws.e-gov.go.jp/",
+    "data_license": "https://creativecommons.org/licenses/by/4.0/",
+    "data_notice": "データは CC BY 4.0（https://creativecommons.org/licenses/by/4.0/）。",
+    "scope": "法律の本則だけ。附則・別表・政令・省令・「成年」「出生の日から三年」のように年齢の数字を書かない所は入っていない。",
+    "program_license": "https://opensource.org/license/mit",
+    "program_notice": "プログラムは MIT。"
+  },
+  "law": {
+    "law_id": "326AC0000000045",
+    "law": "社会福祉法",
+    "law_num": "昭和二十六年法律第四十五号",
+    "in_force_since": "20260625",
+    "revision": "326AC0000000045_20260625_508AC0000000051",
+    "count": 1,
+    "url": "https://driedsandwich.github.io/jp-law-ages/2027-01-01/law/326AC0000000045"
+  },
+  "conditions": [
+    {
+      "no": 2741,
+      "law_id": "326AC0000000045",
+      "law": "社会福祉法",
+      "law_num": "昭和二十六年法律第四十五号",
+      "in_force_since": "20260625",
+      "article": "19",
+      "paragraph": "1",
+      "in_table": false,
+      "age": 18,
+      "months": 0,
+      "age_text": "十八年",
+      "written_with": "年",
+      "full_age": false,
+      "relation": "atLeast",
+      "start": 35,
+      "end": 38,
+      "sentence": "社会福祉主事は、都道府県知事又は市町村長の補助機関である職員とし、年齢十八年以上の者であつて、人格が高潔で、思慮が円熟し、社会福祉の増進に熱意があり、かつ、次の各号のいずれかに該当するもののうちから任用しなければならない。",
+      "role": "condition",
+      "exception_in_sentence": false,
+      "who": "者",
+      "for": "社会福祉主事の任用",
+      "checked": "agreed",
+      "source": "https://laws.e-gov.go.jp/law/326AC0000000045/20260625_508AC0000000051#Mp-Ch_4-At_19-Pr_1",
+      "elm": "MainProvision-Article_19-Paragraph_1",
+      "revision": "326AC0000000045_20260625_508AC0000000051",
+      "anchor": "Mp-Ch_4-At_19-Pr_1",
+      "place_order": 1,
+      "fragment": "a19-p1-n1",
+      "uri": "https://driedsandwich.github.io/jp-law-ages/2027-01-01/law/326AC0000000045#a19-p1-n1",
+      "duration": "P18Y",
+      "api_url": "https://laws.e-gov.go.jp/api/2/law_data/326AC0000000045_20260625_508AC0000000051?elm=MainProvision-Article_19-Paragraph_1"
+    }
+  ]
+}

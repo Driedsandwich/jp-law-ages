@@ -1,6 +1,6 @@
 <?xml version='1.0' encoding='utf-8'?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
-  <!-- 出典：e-Gov 法令検索（https://laws.e-gov.go.jp/）の法令データ、公共データ利用規約（第1.0版）。条文から年齢の条件を取り出して加工したのは、この作品の作者です。データは CC BY 4.0（https://creativecommons.org/licenses/by/4.0/）。法律の本則だけ。附則・別表・政令・省令・「成年」のように歳の字を使わない書き方は入っていない。プログラムは MIT。 -->
+  <!-- 出典：e-Gov 法令検索（https://laws.e-gov.go.jp/）の法令データ、公共データ利用規約（第1.0版）。条文から年齢の条件を取り出して加工したのは、この作品の作者です。データは CC BY 4.0（https://creativecommons.org/licenses/by/4.0/）。法律の本則だけ。附則・別表・政令・省令・「成年」「出生の日から三年」のように年齢の数字を書かない所は入っていない。プログラムは MIT。 -->
   <url>
     <loc>https://driedsandwich.github.io/jp-law-ages/</loc>
   </url>
@@ -161,6 +161,9 @@
     <loc>https://driedsandwich.github.io/jp-law-ages/2027-01-01/law/141AC0000000053</loc>
   </url>
   <url>
+    <loc>https://driedsandwich.github.io/jp-law-ages/2027-01-01/law/210AC0000000102</loc>
+  </url>
+  <url>
     <loc>https://driedsandwich.github.io/jp-law-ages/2027-01-01/law/211AC0000000070</loc>
   </url>
   <url>
@@ -176,6 +179,9 @@
     <loc>https://driedsandwich.github.io/jp-law-ages/2027-01-01/law/314AC0000000073</loc>
   </url>
   <url>
+    <loc>https://driedsandwich.github.io/jp-law-ages/2027-01-01/law/322AC0000000003</loc>
+  </url>
+  <url>
     <loc>https://driedsandwich.github.io/jp-law-ages/2027-01-01/law/322AC0000000026</loc>
   </url>
   <url>
@@ -185,13 +191,34 @@
     <loc>https://driedsandwich.github.io/jp-law-ages/2027-01-01/law/322AC0000000050</loc>
   </url>
   <url>
+    <loc>https://driedsandwich.github.io/jp-law-ages/2027-01-01/law/322AC0000000054</loc>
+  </url>
+  <url>
+    <loc>https://driedsandwich.github.io/jp-law-ages/2027-01-01/law/322AC0000000059</loc>
+  </url>
+  <url>
+    <loc>https://driedsandwich.github.io/jp-law-ages/2027-01-01/law/322AC0000000061</loc>
+  </url>
+  <url>
+    <loc>https://driedsandwich.github.io/jp-law-ages/2027-01-01/law/322AC0000000067</loc>
+  </url>
+  <url>
     <loc>https://driedsandwich.github.io/jp-law-ages/2027-01-01/law/322AC0000000073</loc>
   </url>
   <url>
     <loc>https://driedsandwich.github.io/jp-law-ages/2027-01-01/law/322AC0000000100</loc>
   </url>
   <url>
+    <loc>https://driedsandwich.github.io/jp-law-ages/2027-01-01/law/322AC0000000120</loc>
+  </url>
+  <url>
     <loc>https://driedsandwich.github.io/jp-law-ages/2027-01-01/law/322AC0000000164</loc>
+  </url>
+  <url>
+    <loc>https://driedsandwich.github.io/jp-law-ages/2027-01-01/law/322AC1000000085</loc>
+  </url>
+  <url>
+    <loc>https://driedsandwich.github.io/jp-law-ages/2027-01-01/law/322AC1000000136</loc>
   </url>
   <url>
     <loc>https://driedsandwich.github.io/jp-law-ages/2027-01-01/law/323AC0000000068</loc>
@@ -204,6 +231,9 @@
   </url>
   <url>
     <loc>https://driedsandwich.github.io/jp-law-ages/2027-01-01/law/323AC0000000131</loc>
+  </url>
+  <url>
+    <loc>https://driedsandwich.github.io/jp-law-ages/2027-01-01/law/323AC0000000147</loc>
   </url>
   <url>
     <loc>https://driedsandwich.github.io/jp-law-ages/2027-01-01/law/323AC0000000158</loc>
@@ -225,6 +255,12 @@
   </url>
   <url>
     <loc>https://driedsandwich.github.io/jp-law-ages/2027-01-01/law/324AC0000000187</loc>
+  </url>
+  <url>
+    <loc>https://driedsandwich.github.io/jp-law-ages/2027-01-01/law/324AC0000000267</loc>
+  </url>
+  <url>
+    <loc>https://driedsandwich.github.io/jp-law-ages/2027-01-01/law/324AC0000000270</loc>
   </url>
   <url>
     <loc>https://driedsandwich.github.io/jp-law-ages/2027-01-01/law/324AC1000000283</loc>
@@ -251,7 +287,13 @@
     <loc>https://driedsandwich.github.io/jp-law-ages/2027-01-01/law/325AC1000000095</loc>
   </url>
   <url>
+    <loc>https://driedsandwich.github.io/jp-law-ages/2027-01-01/law/325AC1000000100</loc>
+  </url>
+  <url>
     <loc>https://driedsandwich.github.io/jp-law-ages/2027-01-01/law/325AC1000000208</loc>
+  </url>
+  <url>
+    <loc>https://driedsandwich.github.io/jp-law-ages/2027-01-01/law/326AC0000000045</loc>
   </url>
   <url>
     <loc>https://driedsandwich.github.io/jp-law-ages/2027-01-01/law/326AC0000000149</loc>
@@ -297,6 +339,9 @@
   </url>
   <url>
     <loc>https://driedsandwich.github.io/jp-law-ages/2027-01-01/law/329AC0000000151</loc>
+  </url>
+  <url>
+    <loc>https://driedsandwich.github.io/jp-law-ages/2027-01-01/law/329AC0000000165</loc>
   </url>
   <url>
     <loc>https://driedsandwich.github.io/jp-law-ages/2027-01-01/law/329AC0000000188</loc>
@@ -476,6 +521,9 @@
     <loc>https://driedsandwich.github.io/jp-law-ages/2027-01-01/law/410AC1000000063</loc>
   </url>
   <url>
+    <loc>https://driedsandwich.github.io/jp-law-ages/2027-01-01/law/411AC0000000100</loc>
+  </url>
+  <url>
     <loc>https://driedsandwich.github.io/jp-law-ages/2027-01-01/law/411AC0000000167</loc>
   </url>
   <url>
@@ -530,6 +578,9 @@
     <loc>https://driedsandwich.github.io/jp-law-ages/2027-01-01/law/415AC0100000111</loc>
   </url>
   <url>
+    <loc>https://driedsandwich.github.io/jp-law-ages/2027-01-01/law/416AC0000000063</loc>
+  </url>
+  <url>
     <loc>https://driedsandwich.github.io/jp-law-ages/2027-01-01/law/416AC1000000166</loc>
   </url>
   <url>
@@ -561,6 +612,9 @@
   </url>
   <url>
     <loc>https://driedsandwich.github.io/jp-law-ages/2027-01-01/law/419AC0000000104</loc>
+  </url>
+  <url>
+    <loc>https://driedsandwich.github.io/jp-law-ages/2027-01-01/law/419AC1000000051</loc>
   </url>
   <url>
     <loc>https://driedsandwich.github.io/jp-law-ages/2027-01-01/law/419AC1000000112</loc>
@@ -666,6 +720,9 @@
   </url>
   <url>
     <loc>https://driedsandwich.github.io/jp-law-ages/2027-01-01/law/index.html</loc>
+  </url>
+  <url>
+    <loc>https://driedsandwich.github.io/jp-law-ages/ai.html</loc>
   </url>
   <url>
     <loc>https://driedsandwich.github.io/jp-law-ages/ns</loc>

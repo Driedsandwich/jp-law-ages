@@ -16,7 +16,7 @@
   dcterms:source <https://laws.e-gov.go.jp/> ;
   dcterms:license <https://creativecommons.org/licenses/by/4.0/> ;
   dcterms:rights "出典：e-Gov 法令検索（https://laws.e-gov.go.jp/）の法令データ、公共データ利用規約（第1.0版）。条文から年齢の条件を取り出して加工したのは、この作品の作者です。"@ja, "データは CC BY 4.0（https://creativecommons.org/licenses/by/4.0/）。"@ja, "プログラムは MIT。"@ja ;
-  dcterms:description "法律の本則だけ。附則・別表・政令・省令・「成年」のように歳の字を使わない書き方は入っていない。"@ja ;
+  dcterms:description "法律の本則だけ。附則・別表・政令・省令・「成年」「出生の日から三年」のように年齢の数字を書かない所は入っていない。"@ja ;
   schema:name "刑事訴訟法"@ja ;
   schema:mainEntity <https://driedsandwich.github.io/jp-law-ages/2027-01-01/law/323AC0000000131#legislation> .
 
@@ -34,7 +34,7 @@
   dcterms:source <https://laws.e-gov.go.jp/> ;
   dcterms:license <https://creativecommons.org/licenses/by/4.0/> ;
   dcterms:rights "出典：e-Gov 法令検索（https://laws.e-gov.go.jp/）の法令データ、公共データ利用規約（第1.0版）。条文から年齢の条件を取り出して加工したのは、この作品の作者です。"@ja, "データは CC BY 4.0（https://creativecommons.org/licenses/by/4.0/）。"@ja, "プログラムは MIT。"@ja ;
-  dcterms:description "法律の本則だけ。附則・別表・政令・省令・「成年」のように歳の字を使わない書き方は入っていない。"@ja ;
+  dcterms:description "法律の本則だけ。附則・別表・政令・省令・「成年」「出生の日から三年」のように年齢の数字を書かない所は入っていない。"@ja ;
   dcterms:title "JSON"@ja ;
   dcat:downloadURL <https://driedsandwich.github.io/jp-law-ages/2027-01-01/law/323AC0000000131.json> ;
   dcat:mediaType <https://www.iana.org/assignments/media-types/application/json> .
@@ -44,7 +44,7 @@
   dcterms:source <https://laws.e-gov.go.jp/> ;
   dcterms:license <https://creativecommons.org/licenses/by/4.0/> ;
   dcterms:rights "出典：e-Gov 法令検索（https://laws.e-gov.go.jp/）の法令データ、公共データ利用規約（第1.0版）。条文から年齢の条件を取り出して加工したのは、この作品の作者です。"@ja, "データは CC BY 4.0（https://creativecommons.org/licenses/by/4.0/）。"@ja, "プログラムは MIT。"@ja ;
-  dcterms:description "法律の本則だけ。附則・別表・政令・省令・「成年」のように歳の字を使わない書き方は入っていない。"@ja ;
+  dcterms:description "法律の本則だけ。附則・別表・政令・省令・「成年」「出生の日から三年」のように年齢の数字を書かない所は入っていない。"@ja ;
   dcterms:title "JSON-LD"@ja ;
   dcat:downloadURL <https://driedsandwich.github.io/jp-law-ages/2027-01-01/law/323AC0000000131.jsonld> ;
   dcat:mediaType <https://www.iana.org/assignments/media-types/application/ld+json> .
@@ -54,7 +54,7 @@
   dcterms:source <https://laws.e-gov.go.jp/> ;
   dcterms:license <https://creativecommons.org/licenses/by/4.0/> ;
   dcterms:rights "出典：e-Gov 法令検索（https://laws.e-gov.go.jp/）の法令データ、公共データ利用規約（第1.0版）。条文から年齢の条件を取り出して加工したのは、この作品の作者です。"@ja, "データは CC BY 4.0（https://creativecommons.org/licenses/by/4.0/）。"@ja, "プログラムは MIT。"@ja ;
-  dcterms:description "法律の本則だけ。附則・別表・政令・省令・「成年」のように歳の字を使わない書き方は入っていない。"@ja ;
+  dcterms:description "法律の本則だけ。附則・別表・政令・省令・「成年」「出生の日から三年」のように年齢の数字を書かない所は入っていない。"@ja ;
   dcterms:title "Turtle"@ja ;
   dcat:downloadURL <https://driedsandwich.github.io/jp-law-ages/2027-01-01/law/323AC0000000131.ttl> ;
   dcat:mediaType <https://www.iana.org/assignments/media-types/text/turtle> .
@@ -118,6 +118,12 @@
   skos:notation "upTo" ;
   skos:inScheme <https://driedsandwich.github.io/jp-law-ages/ns#relations> .
 
+<https://driedsandwich.github.io/jp-law-ages/ns#definedAge>
+  a skos:Concept ;
+  skos:prefLabel "定年や上限として決めた年齢"@ja ;
+  skos:notation "definedAge" ;
+  skos:inScheme <https://driedsandwich.github.io/jp-law-ages/ns#relations> .
+
 <https://driedsandwich.github.io/jp-law-ages/ns#unclassified>
   a skos:Concept ;
   skos:prefLabel "決められない"@ja ;
@@ -134,6 +140,7 @@
   ns:inTable false ;
   ns:years 18 ;
   ns:months 0 ;
+  ns:writtenWith "歳" ;
   ns:fullAge false ;
   ns:relation <https://driedsandwich.github.io/jp-law-ages/ns#lessThan> ;
   ns:exceptionInSentence false ;
@@ -174,6 +181,7 @@
   ns:inTable false ;
   ns:years 18 ;
   ns:months 0 ;
+  ns:writtenWith "歳" ;
   ns:fullAge false ;
   ns:relation <https://driedsandwich.github.io/jp-law-ages/ns#reached> ;
   ns:exceptionInSentence false ;
@@ -201,6 +209,135 @@
       a oa:TextPositionSelector ;
       oa:start 93 ;
       oa:end 96
+    ]
+  ] .
+
+<https://driedsandwich.github.io/jp-law-ages/2027-01-01/law/323AC0000000131#a37-p1-i2-n1>
+  a ns:AgeCondition, oa:Annotation ;
+  schema:isPartOf <https://driedsandwich.github.io/jp-law-ages/2027-01-01/law/323AC0000000131#legislation> ;
+  schema:identifier 2712 ;
+  schema:position 1 ;
+  ns:article "37" ;
+  ns:paragraph "1" ;
+  ns:item "2" ;
+  ns:inTable false ;
+  ns:years 70 ;
+  ns:months 0 ;
+  ns:writtenWith "年" ;
+  ns:fullAge false ;
+  ns:relation <https://driedsandwich.github.io/jp-law-ages/ns#atLeast> ;
+  ns:exceptionInSentence false ;
+  ns:aiWho "被告人" ;
+  ns:aiFor "弁護人がいないとき裁判所が職権で附せるか" ;
+  ns:checked "agreed" ;
+  ns:apiElement "MainProvision-Article_37-Paragraph_1-Item_2" ;
+  ns:sourceAnchor "Mp-Pa_1-Ch_4-At_37-Pr_1-It_2" ;
+  ns:readWithParent ("for") ;
+  dcterms:source <https://laws.e-gov.go.jp/law/323AC0000000131/20261020_508AC0000000067#Mp-Pa_1-Ch_4-At_37-Pr_1-It_2> ;
+  prov:wasDerivedFrom <https://laws.e-gov.go.jp/api/2/law_data/323AC0000000131_20261020_508AC0000000067?elm=MainProvision-Article_37-Paragraph_1-Item_2> ;
+  schema:duration "P70Y"^^xsd:duration ;
+  oa:hasTarget [
+    a oa:SpecificResource ;
+    oa:hasSource [
+      a schema:CreativeWork ;
+      schema:text "被告人が年齢七十年以上の者であるとき。"@ja ;
+      dcterms:source <https://laws.e-gov.go.jp/law/323AC0000000131/20261020_508AC0000000067#Mp-Pa_1-Ch_4-At_37-Pr_1-It_2>
+    ] ;
+    oa:hasSelector [
+      a oa:TextQuoteSelector ;
+      oa:exact "七十年" ;
+      oa:prefix "被告人が年齢" ;
+      oa:suffix "以上の者であるとき。"
+    ], [
+      a oa:TextPositionSelector ;
+      oa:start 6 ;
+      oa:end 9
+    ]
+  ] .
+
+<https://driedsandwich.github.io/jp-law-ages/2027-01-01/law/323AC0000000131#a482-p1-i2-n1>
+  a ns:AgeCondition, oa:Annotation ;
+  schema:isPartOf <https://driedsandwich.github.io/jp-law-ages/2027-01-01/law/323AC0000000131#legislation> ;
+  schema:identifier 2713 ;
+  schema:position 1 ;
+  ns:article "482" ;
+  ns:paragraph "1" ;
+  ns:item "2" ;
+  ns:inTable false ;
+  ns:years 70 ;
+  ns:months 0 ;
+  ns:writtenWith "年" ;
+  ns:fullAge false ;
+  ns:relation <https://driedsandwich.github.io/jp-law-ages/ns#atLeast> ;
+  ns:exceptionInSentence false ;
+  ns:aiWho "拘禁刑又は拘留の言渡しを受けた者" ;
+  ns:aiFor "検察官の指揮で刑の執行を停止できる事由" ;
+  ns:checked "agreed" ;
+  ns:apiElement "MainProvision-Article_482-Paragraph_1-Item_2" ;
+  ns:sourceAnchor "Mp-Pa_7-Ch_1-At_482-Pr_1-It_2" ;
+  ns:readWithParent ("who" "for") ;
+  dcterms:source <https://laws.e-gov.go.jp/law/323AC0000000131/20261020_508AC0000000067#Mp-Pa_7-Ch_1-At_482-Pr_1-It_2> ;
+  prov:wasDerivedFrom <https://laws.e-gov.go.jp/api/2/law_data/323AC0000000131_20261020_508AC0000000067?elm=MainProvision-Article_482-Paragraph_1-Item_2> ;
+  schema:duration "P70Y"^^xsd:duration ;
+  oa:hasTarget [
+    a oa:SpecificResource ;
+    oa:hasSource [
+      a schema:CreativeWork ;
+      schema:text "年齢七十年以上であるとき。"@ja ;
+      dcterms:source <https://laws.e-gov.go.jp/law/323AC0000000131/20261020_508AC0000000067#Mp-Pa_7-Ch_1-At_482-Pr_1-It_2>
+    ] ;
+    oa:hasSelector [
+      a oa:TextQuoteSelector ;
+      oa:exact "七十年" ;
+      oa:prefix "年齢" ;
+      oa:suffix "以上であるとき。"
+    ], [
+      a oa:TextPositionSelector ;
+      oa:start 2 ;
+      oa:end 5
+    ]
+  ] .
+
+<https://driedsandwich.github.io/jp-law-ages/2027-01-01/law/323AC0000000131#a482-p1-i6-n1>
+  a ns:AgeCondition, oa:Annotation ;
+  schema:isPartOf <https://driedsandwich.github.io/jp-law-ages/2027-01-01/law/323AC0000000131#legislation> ;
+  schema:identifier 2714 ;
+  schema:position 1 ;
+  ns:article "482" ;
+  ns:paragraph "1" ;
+  ns:item "6" ;
+  ns:inTable false ;
+  ns:years 70 ;
+  ns:months 0 ;
+  ns:writtenWith "年" ;
+  ns:fullAge false ;
+  ns:relation <https://driedsandwich.github.io/jp-law-ages/ns#atLeast> ;
+  ns:exceptionInSentence false ;
+  ns:aiWho "祖父母又は父母" ;
+  ns:aiFor "他に保護する親族がいない場合の刑の執行停止事由" ;
+  ns:checked "agreed" ;
+  ns:apiElement "MainProvision-Article_482-Paragraph_1-Item_6" ;
+  ns:sourceAnchor "Mp-Pa_7-Ch_1-At_482-Pr_1-It_6" ;
+  ns:readWithParent ("for") ;
+  dcterms:source <https://laws.e-gov.go.jp/law/323AC0000000131/20261020_508AC0000000067#Mp-Pa_7-Ch_1-At_482-Pr_1-It_6> ;
+  prov:wasDerivedFrom <https://laws.e-gov.go.jp/api/2/law_data/323AC0000000131_20261020_508AC0000000067?elm=MainProvision-Article_482-Paragraph_1-Item_6> ;
+  schema:duration "P70Y"^^xsd:duration ;
+  oa:hasTarget [
+    a oa:SpecificResource ;
+    oa:hasSource [
+      a schema:CreativeWork ;
+      schema:text "祖父母又は父母が年齢七十年以上又は重病若しくは不具で、他にこれを保護する親族がないとき。"@ja ;
+      dcterms:source <https://laws.e-gov.go.jp/law/323AC0000000131/20261020_508AC0000000067#Mp-Pa_7-Ch_1-At_482-Pr_1-It_6>
+    ] ;
+    oa:hasSelector [
+      a oa:TextQuoteSelector ;
+      oa:exact "七十年" ;
+      oa:prefix "祖父母又は父母が年齢" ;
+      oa:suffix "以上又は重病若しくは不具で、他にこれを保護する親"
+    ], [
+      a oa:TextPositionSelector ;
+      oa:start 10 ;
+      oa:end 13
     ]
   ] .
 

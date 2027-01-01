@@ -5,17 +5,17 @@
     "source_site": "https://laws.e-gov.go.jp/",
     "data_license": "https://creativecommons.org/licenses/by/4.0/",
     "data_notice": "データは CC BY 4.0（https://creativecommons.org/licenses/by/4.0/）。",
-    "scope": "法律の本則だけ。附則・別表・政令・省令・「成年」のように歳の字を使わない書き方は入っていない。",
+    "scope": "法律の本則だけ。附則・別表・政令・省令・「成年」「出生の日から三年」のように年齢の数字を書かない所は入っていない。",
     "program_license": "https://opensource.org/license/mit",
     "program_notice": "プログラムは MIT。"
   },
   "counts": {
-    "input": 2650,
-    "input_laws": 178,
-    "conditions": 2294,
-    "excluded": 356,
-    "decisions": 74,
-    "laws": 172,
+    "input": 2771,
+    "input_laws": 197,
+    "conditions": 2391,
+    "excluded": 380,
+    "decisions": 98,
+    "laws": 190,
     "ages": 46
   },
   "laws": [
@@ -54,6 +54,15 @@
       "revision": "141AC0000000053_20261218_508AC0000000098",
       "count": 1,
       "url": "https://driedsandwich.github.io/jp-law-ages/2027-01-01/law/141AC0000000053"
+    },
+    {
+      "law_id": "210AC0000000102",
+      "law": "大正十年法律第百二号（定年ニ因ル退職判事検察官ノ恩給ニ関スル法律）",
+      "law_num": "大正十年法律第百二号",
+      "in_force_since": "20230401",
+      "revision": "210AC0000000102_20230401_503AC0000000061",
+      "count": 1,
+      "url": "https://driedsandwich.github.io/jp-law-ages/2027-01-01/law/210AC0000000102"
     },
     {
       "law_id": "211AC0000000070",
@@ -101,6 +110,15 @@
       "url": "https://driedsandwich.github.io/jp-law-ages/2027-01-01/law/314AC0000000073"
     },
     {
+      "law_id": "322AC0000000003",
+      "law": "皇室典範",
+      "law_num": "昭和二十二年法律第三号",
+      "in_force_since": "20261024",
+      "revision": "322AC0000000003_20261024_508AC0000000066",
+      "count": 3,
+      "url": "https://driedsandwich.github.io/jp-law-ages/2027-01-01/law/322AC0000000003"
+    },
+    {
       "law_id": "322AC0000000026",
       "law": "学校教育法",
       "law_num": "昭和二十二年法律第二十六号",
@@ -115,7 +133,7 @@
       "law_num": "昭和二十二年法律第四十九号",
       "in_force_since": "20260717",
       "revision": "322AC0000000049_20260717_508AC0000000060",
-      "count": 19,
+      "count": 20,
       "url": "https://driedsandwich.github.io/jp-law-ages/2027-01-01/law/322AC0000000049"
     },
     {
@@ -126,6 +144,42 @@
       "revision": "322AC0000000050_20260717_508AC0000000060",
       "count": 11,
       "url": "https://driedsandwich.github.io/jp-law-ages/2027-01-01/law/322AC0000000050"
+    },
+    {
+      "law_id": "322AC0000000054",
+      "law": "昭和二十二年法律第五十四号（私的独占の禁止及び公正取引の確保に関する法律）",
+      "law_num": "昭和二十二年法律第五十四号",
+      "in_force_since": "20260521",
+      "revision": "322AC0000000054_20260521_505AC0000000063",
+      "count": 2,
+      "url": "https://driedsandwich.github.io/jp-law-ages/2027-01-01/law/322AC0000000054"
+    },
+    {
+      "law_id": "322AC0000000059",
+      "law": "裁判所法",
+      "law_num": "昭和二十二年法律第五十九号",
+      "in_force_since": "20260521",
+      "revision": "322AC0000000059_20260521_505AC0000000053",
+      "count": 4,
+      "url": "https://driedsandwich.github.io/jp-law-ages/2027-01-01/law/322AC0000000059"
+    },
+    {
+      "law_id": "322AC0000000061",
+      "law": "検察庁法",
+      "law_num": "昭和二十二年法律第六十一号",
+      "in_force_since": "20250601",
+      "revision": "322AC0000000061_20250601_504AC0000000068",
+      "count": 7,
+      "url": "https://driedsandwich.github.io/jp-law-ages/2027-01-01/law/322AC0000000061"
+    },
+    {
+      "law_id": "322AC0000000067",
+      "law": "地方自治法",
+      "law_num": "昭和二十二年法律第六十七号",
+      "in_force_since": "20270101",
+      "revision": "322AC0000000067_20270101_507AC1000000002",
+      "count": 4,
+      "url": "https://driedsandwich.github.io/jp-law-ages/2027-01-01/law/322AC0000000067"
     },
     {
       "law_id": "322AC0000000073",
@@ -142,8 +196,17 @@
       "law_num": "昭和二十二年法律第百号",
       "in_force_since": "20260513",
       "revision": "322AC0000000100_20260513_507AC0000000032",
-      "count": 2,
+      "count": 10,
       "url": "https://driedsandwich.github.io/jp-law-ages/2027-01-01/law/322AC0000000100"
+    },
+    {
+      "law_id": "322AC0000000120",
+      "law": "国家公務員法",
+      "law_num": "昭和二十二年法律第百二十号",
+      "in_force_since": "20261102",
+      "revision": "322AC0000000120_20261102_508AC0000000062",
+      "count": 10,
+      "url": "https://driedsandwich.github.io/jp-law-ages/2027-01-01/law/322AC0000000120"
     },
     {
       "law_id": "322AC0000000164",
@@ -153,6 +216,24 @@
       "revision": "322AC0000000164_20261225_506AC0000000069",
       "count": 52,
       "url": "https://driedsandwich.github.io/jp-law-ages/2027-01-01/law/322AC0000000164"
+    },
+    {
+      "law_id": "322AC1000000085",
+      "law": "国会職員法",
+      "law_num": "昭和二十二年法律第八十五号",
+      "in_force_since": "20251001",
+      "revision": "322AC1000000085_20251001_506AC1000000080",
+      "count": 8,
+      "url": "https://driedsandwich.github.io/jp-law-ages/2027-01-01/law/322AC1000000085"
+    },
+    {
+      "law_id": "322AC1000000136",
+      "law": "最高裁判所裁判官国民審査法",
+      "law_num": "昭和二十二年法律第百三十六号",
+      "in_force_since": "20250601",
+      "revision": "322AC1000000136_20250601_504AC0000000068",
+      "count": 2,
+      "url": "https://driedsandwich.github.io/jp-law-ages/2027-01-01/law/322AC1000000136"
     },
     {
       "law_id": "323AC0000000068",
@@ -187,8 +268,17 @@
       "law_num": "昭和二十三年法律第百三十一号",
       "in_force_since": "20261020",
       "revision": "323AC0000000131_20261020_508AC0000000067",
-      "count": 2,
+      "count": 5,
       "url": "https://driedsandwich.github.io/jp-law-ages/2027-01-01/law/323AC0000000131"
+    },
+    {
+      "law_id": "323AC0000000147",
+      "law": "検察審査会法",
+      "law_num": "昭和二十三年法律第百四十七号",
+      "in_force_since": "20260624",
+      "revision": "323AC0000000147_20260624_508AC0000000046",
+      "count": 1,
+      "url": "https://driedsandwich.github.io/jp-law-ages/2027-01-01/law/323AC0000000147"
     },
     {
       "law_id": "323AC0000000158",
@@ -252,6 +342,24 @@
       "revision": "324AC0000000187_20261218_508AC0000000098",
       "count": 2,
       "url": "https://driedsandwich.github.io/jp-law-ages/2027-01-01/law/324AC0000000187"
+    },
+    {
+      "law_id": "324AC0000000267",
+      "law": "漁業法",
+      "law_num": "昭和二十四年法律第二百六十七号",
+      "in_force_since": "20260401",
+      "revision": "324AC0000000267_20260401_506AC0000000066",
+      "count": 1,
+      "url": "https://driedsandwich.github.io/jp-law-ages/2027-01-01/law/324AC0000000267"
+    },
+    {
+      "law_id": "324AC0000000270",
+      "law": "私立学校法",
+      "law_num": "昭和二十四年法律第二百七十号",
+      "in_force_since": "20260521",
+      "revision": "324AC0000000270_20260521_505AC0000000063",
+      "count": 1,
+      "url": "https://driedsandwich.github.io/jp-law-ages/2027-01-01/law/324AC0000000270"
     },
     {
       "law_id": "324AC1000000283",
@@ -326,6 +434,15 @@
       "url": "https://driedsandwich.github.io/jp-law-ages/2027-01-01/law/325AC1000000095"
     },
     {
+      "law_id": "325AC1000000100",
+      "law": "公職選挙法",
+      "law_num": "昭和二十五年法律第百号",
+      "in_force_since": "20260903",
+      "revision": "325AC1000000100_20260903_508AC0000000027",
+      "count": 18,
+      "url": "https://driedsandwich.github.io/jp-law-ages/2027-01-01/law/325AC1000000100"
+    },
+    {
       "law_id": "325AC1000000208",
       "law": "小型自動車競走法",
       "law_num": "昭和二十五年法律第二百八号",
@@ -333,6 +450,15 @@
       "revision": "325AC1000000208_20261218_508AC0000000098",
       "count": 1,
       "url": "https://driedsandwich.github.io/jp-law-ages/2027-01-01/law/325AC1000000208"
+    },
+    {
+      "law_id": "326AC0000000045",
+      "law": "社会福祉法",
+      "law_num": "昭和二十六年法律第四十五号",
+      "in_force_since": "20260625",
+      "revision": "326AC0000000045_20260625_508AC0000000051",
+      "count": 1,
+      "url": "https://driedsandwich.github.io/jp-law-ages/2027-01-01/law/326AC0000000045"
     },
     {
       "law_id": "326AC0000000149",
@@ -468,6 +594,15 @@
       "revision": "329AC0000000151_20260521_507AC0000000039",
       "count": 2,
       "url": "https://driedsandwich.github.io/jp-law-ages/2027-01-01/law/329AC0000000151"
+    },
+    {
+      "law_id": "329AC0000000165",
+      "law": "自衛隊法",
+      "law_num": "昭和二十九年法律第百六十五号",
+      "in_force_since": "20270101",
+      "revision": "329AC0000000165_20270101_508AC0000000053",
+      "count": 15,
+      "url": "https://driedsandwich.github.io/jp-law-ages/2027-01-01/law/329AC0000000165"
     },
     {
       "law_id": "329AC0000000188",
@@ -1001,6 +1136,15 @@
       "url": "https://driedsandwich.github.io/jp-law-ages/2027-01-01/law/410AC1000000063"
     },
     {
+      "law_id": "411AC0000000100",
+      "law": "国土交通省設置法",
+      "law_num": "平成十一年法律第百号",
+      "in_force_since": "20250626",
+      "revision": "411AC0000000100_20250626_430AC0000000061",
+      "count": 1,
+      "url": "https://driedsandwich.github.io/jp-law-ages/2027-01-01/law/411AC0000000100"
+    },
+    {
       "law_id": "411AC0000000167",
       "law": "独立行政法人国立青少年教育振興機構法",
       "law_num": "平成十一年法律第百六十七号",
@@ -1163,6 +1307,15 @@
       "url": "https://driedsandwich.github.io/jp-law-ages/2027-01-01/law/415AC0100000111"
     },
     {
+      "law_id": "416AC0000000063",
+      "law": "裁判員の参加する刑事裁判に関する法律",
+      "law_num": "平成十六年法律第六十三号",
+      "in_force_since": "20260724",
+      "revision": "416AC0000000063_20260724_508AC0000000067",
+      "count": 1,
+      "url": "https://driedsandwich.github.io/jp-law-ages/2027-01-01/law/416AC0000000063"
+    },
+    {
       "law_id": "416AC1000000166",
       "law": "特定障害者に対する特別障害給付金の支給に関する法律",
       "law_num": "平成十六年法律第百六十六号",
@@ -1260,6 +1413,15 @@
       "revision": "419AC0000000104_20261001_507AC0000000074",
       "count": 22,
       "url": "https://driedsandwich.github.io/jp-law-ages/2027-01-01/law/419AC0000000104"
+    },
+    {
+      "law_id": "419AC1000000051",
+      "law": "日本国憲法の改正手続に関する法律",
+      "law_num": "平成十九年法律第五十一号",
+      "in_force_since": "20261031",
+      "revision": "419AC1000000051_20261031_508AC1000000073",
+      "count": 5,
+      "url": "https://driedsandwich.github.io/jp-law-ages/2027-01-01/law/419AC1000000051"
     },
     {
       "law_id": "419AC1000000112",

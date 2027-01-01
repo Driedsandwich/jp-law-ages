@@ -1,0 +1,80 @@
+<!doctype html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>AI から使う｜何歳何条</title>
+<link rel="canonical" href="https://driedsandwich.github.io/jp-law-ages/ai.html">
+<link rel="stylesheet" href="https://driedsandwich.github.io/jp-law-ages/style.css">
+<script type="application/ld+json">
+{
+  "@context": {
+    "schema": "https://schema.org/",
+    "dcterms": "http://purl.org/dc/terms/",
+    "dcat": "http://www.w3.org/ns/dcat#",
+    "prov": "http://www.w3.org/ns/prov#",
+    "oa": "http://www.w3.org/ns/oa#",
+    "skos": "http://www.w3.org/2004/02/skos/core#",
+    "eli": "http://data.europa.eu/eli/ontology#",
+    "rdf": "http://www.w3.org/1999/02/22-rdf-syntax-ns#",
+    "rdfs": "http://www.w3.org/2000/01/rdf-schema#",
+    "xsd": "http://www.w3.org/2001/XMLSchema#",
+    "sh": "http://www.w3.org/ns/shacl#",
+    "ns": "https://driedsandwich.github.io/jp-law-ages/ns#"
+  },
+  "@graph": [
+    {
+      "@id": "https://driedsandwich.github.io/jp-law-ages/ai.html",
+      "@type": "schema:WebPage",
+      "dcterms:source": {
+        "@id": "https://laws.e-gov.go.jp/"
+      },
+      "dcterms:license": {
+        "@id": "https://creativecommons.org/licenses/by/4.0/"
+      },
+      "dcterms:rights": [
+        {
+          "@value": "出典：e-Gov 法令検索（https://laws.e-gov.go.jp/）の法令データ、公共データ利用規約（第1.0版）。条文から年齢の条件を取り出して加工したのは、この作品の作者です。",
+          "@language": "ja"
+        },
+        {
+          "@value": "データは CC BY 4.0（https://creativecommons.org/licenses/by/4.0/）。",
+          "@language": "ja"
+        },
+        {
+          "@value": "プログラムは MIT。",
+          "@language": "ja"
+        }
+      ],
+      "dcterms:description": {
+        "@value": "法律の本則だけ。附則・別表・政令・省令・「成年」「出生の日から三年」のように年齢の数字を書かない所は入っていない。",
+        "@language": "ja"
+      },
+      "schema:name": {
+        "@value": "AI から使う",
+        "@language": "ja"
+      }
+    }
+  ]
+}
+</script>
+</head>
+<body>
+<header class="site"><p class="brand"><a href="https://driedsandwich.github.io/jp-law-ages/">何歳何条</a></p><nav aria-label="全体"><a href="https://driedsandwich.github.io/jp-law-ages/2027-01-01/law/index.html">法律の名前で引く</a><a href="https://driedsandwich.github.io/jp-law-ages/2027-01-01/data/index.html">データを受け取る</a><a href="https://driedsandwich.github.io/jp-law-ages/ai.html">AI から使う</a></nav></header>
+<main class="plain">
+<h1>AI から使う</h1>
+<p class="lead">ChatGPT や Claude などの AI に、下の文をそのまま貼ると、このデータをもとに答えます。頁を読む機能のある AI で使えます。</p>
+<pre class="ask">https://driedsandwich.github.io/jp-law-ages/llms.txt を読んで、18 歳になると法律で変わることを 5 つ、条番号と条文のリンクつきで教えて。</pre>
+<h2>プログラムから使う</h2>
+<dl><dt>年齢で引く</dt><dd><a href="https://driedsandwich.github.io/jp-law-ages/2027-01-01/age/18.json">https://driedsandwich.github.io/jp-law-ages/2027-01-01/age/18.json</a><br>18 を別の年齢に替えると、その年齢の条件が JSON で返ります。登録も鍵も要りません。</dd>
+<dt>AI 向けの案内</dt><dd><a href="https://driedsandwich.github.io/jp-law-ages/llms.txt">llms.txt</a>（何のデータか・住所の形・入っていない物）</dd>
+<dt>つながるデータ</dt><dd>法律ごとに JSON-LD と Turtle があります。条件 1 件ごとに住所（URI）が付いています。</dd>
+<dt>言葉の意味</dt><dd><a href="https://driedsandwich.github.io/jp-law-ages/ns.html">語彙と比べ方の説明</a></dd></dl>
+</main>
+<footer>
+<p>出典：e-Gov 法令検索（https://laws.e-gov.go.jp/）の法令データ、公共データ利用規約（第1.0版）。条文から年齢の条件を取り出して加工したのは、この作品の作者です。</p>
+<p>データは <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a>。プログラムは <a href="https://opensource.org/license/mit">MIT</a>。</p>
+<p>法律の本則だけ。附則・別表・政令・省令・「成年」「出生の日から三年」のように年齢の数字を書かない所は入っていない。</p>
+</footer>
+</body>
+</html>

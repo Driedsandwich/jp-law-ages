@@ -3,7 +3,7 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>用語集</title>
+<title>用語集｜何歳何条</title>
 <link rel="canonical" href="https://driedsandwich.github.io/jp-law-ages/ns">
 <link rel="stylesheet" href="https://driedsandwich.github.io/jp-law-ages/style.css">
 <script type="application/ld+json">
@@ -47,7 +47,7 @@
         }
       ],
       "dcterms:description": {
-        "@value": "法律の本則だけ。附則・別表・政令・省令・「成年」のように歳の字を使わない書き方は入っていない。",
+        "@value": "法律の本則だけ。附則・別表・政令・省令・「成年」「出生の日から三年」のように年齢の数字を書かない所は入っていない。",
         "@language": "ja"
       },
       "schema:name": {
@@ -189,6 +189,18 @@
         "@language": "ja"
       },
       "skos:notation": "upTo",
+      "skos:inScheme": {
+        "@id": "https://driedsandwich.github.io/jp-law-ages/ns#relations"
+      }
+    },
+    {
+      "@id": "https://driedsandwich.github.io/jp-law-ages/ns#definedAge",
+      "@type": "skos:Concept",
+      "skos:prefLabel": {
+        "@value": "定年や上限として決めた年齢",
+        "@language": "ja"
+      },
+      "skos:notation": "definedAge",
       "skos:inScheme": {
         "@id": "https://driedsandwich.github.io/jp-law-ages/ns#relations"
       }
@@ -368,6 +380,27 @@
       },
       "rdfs:range": {
         "@id": "xsd:integer"
+      },
+      "rdfs:isDefinedBy": {
+        "@id": "https://driedsandwich.github.io/jp-law-ages/ns"
+      }
+    },
+    {
+      "@id": "ns:writtenWith",
+      "@type": "rdf:Property",
+      "rdfs:label": {
+        "@value": "年齢の書き方",
+        "@language": "ja"
+      },
+      "rdfs:comment": {
+        "@value": "「十八歳」のように書く条文は「歳」、「年齢満十八年」のように書く条文は「年」。",
+        "@language": "ja"
+      },
+      "rdfs:domain": {
+        "@id": "ns:AgeCondition"
+      },
+      "rdfs:range": {
+        "@id": "xsd:string"
       },
       "rdfs:isDefinedBy": {
         "@id": "https://driedsandwich.github.io/jp-law-ages/ns"
@@ -567,7 +600,8 @@
 </script>
 </head>
 <body>
-<main>
+<header class="site"><p class="brand"><a href="https://driedsandwich.github.io/jp-law-ages/">何歳何条</a></p><nav aria-label="全体"><a href="https://driedsandwich.github.io/jp-law-ages/2027-01-01/law/index.html">法律の名前で引く</a><a href="https://driedsandwich.github.io/jp-law-ages/2027-01-01/data/index.html">データを受け取る</a><a href="https://driedsandwich.github.io/jp-law-ages/ai.html">AI から使う</a></nav></header>
+<main class="plain">
 <h1>用語集</h1>
 <nav><a href="https://driedsandwich.github.io/jp-law-ages/">表紙</a></nav>
 <section aria-labelledby="relations">
@@ -582,6 +616,7 @@
 <dt id="exact"><code>exact</code></dt><dd>ちょうど</dd>
 <dt id="moreThan"><code>moreThan</code></dt><dd>超える</dd>
 <dt id="upTo"><code>upTo</code></dt><dd>まで</dd>
+<dt id="definedAge"><code>definedAge</code></dt><dd>定年や上限として決めた年齢</dd>
 <dt id="unclassified"><code>unclassified</code></dt><dd>決められない</dd></dl>
 </section>
 <section>
@@ -596,6 +631,7 @@
 <dt id="inTable"><code>inTable</code> 本則中の表</dt><dd>本則の条文の中にある表の記載か。</dd>
 <dt id="years"><code>years</code> 年</dt><dd>条件に現れる年齢の年の部分。</dd>
 <dt id="months"><code>months</code> 月</dt><dd>条件に現れる年齢の月の部分。</dd>
+<dt id="writtenWith"><code>writtenWith</code> 年齢の書き方</dt><dd>「十八歳」のように書く条文は「歳」、「年齢満十八年」のように書く条文は「年」。</dd>
 <dt id="fullAge"><code>fullAge</code> 満の有無</dt><dd>年齢の原文に「満」が付くか。</dd>
 <dt id="relation"><code>relation</code> 比べ方</dt><dd>比べ方は条文の文言の型による分類です。誕生日の前日に年齢に達するかなど、法的な当てはめはしていません。</dd>
 <dt id="exceptionInSentence"><code>exceptionInSentence</code> 一文中の例外</dt><dd>入力で付けられた例外の印。</dd>
@@ -626,7 +662,7 @@
 <footer>
 <p>出典：e-Gov 法令検索（https://laws.e-gov.go.jp/）の法令データ、公共データ利用規約（第1.0版）。条文から年齢の条件を取り出して加工したのは、この作品の作者です。</p>
 <p>データは <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a>。プログラムは <a href="https://opensource.org/license/mit">MIT</a>。</p>
-<p>法律の本則だけ。附則・別表・政令・省令・「成年」のように歳の字を使わない書き方は入っていない。</p>
+<p>法律の本則だけ。附則・別表・政令・省令・「成年」「出生の日から三年」のように年齢の数字を書かない所は入っていない。</p>
 </footer>
 </body>
 </html>

@@ -12,6 +12,8 @@ from tempfile import TemporaryDirectory
 from urllib.parse import quote, urlencode, urlsplit
 from xml.etree import ElementTree as ET
 
+import view
+
 ROOT = Path(__file__).resolve().parent
 EGOV = "https://laws.e-gov.go.jp/"
 CC_BY = "https://creativecommons.org/licenses/by/4.0/"
@@ -20,7 +22,7 @@ ATTRIBUTION = (
     "出典：e-Gov 法令検索（https://laws.e-gov.go.jp/）の法令データ、"
     "公共データ利用規約（第1.0版）。条文から年齢の条件を取り出して加工したのは、この作品の作者です。"
 )
-SCOPE = "法律の本則だけ。附則・別表・政令・省令・「成年」のように歳の字を使わない書き方は入っていない。"
+SCOPE = "法律の本則だけ。附則・別表・政令・省令・「成年」「出生の日から三年」のように年齢の数字を書かない所は入っていない。"
 DATA_LICENSE = f"データは CC BY 4.0（{CC_BY}）。"
 PROGRAM = "プログラムは MIT。"
 INTERPRETATION = (
@@ -36,6 +38,7 @@ RELATIONS = {
     "exact": "ちょうど",
     "moreThan": "超える",
     "upTo": "まで",
+    "definedAge": "定年や上限として決めた年齢",
     "unclassified": "決められない",
 }
 ROLES = {
@@ -52,7 +55,7 @@ CHECKS = {
 }
 INPUT_FIELDS = (
     "no", "law_id", "law", "law_num", "in_force_since", "article", "paragraph", "item",
-    "subitem1", "subitem2", "in_table", "age", "months", "age_text", "full_age",
+    "subitem1", "subitem2", "in_table", "age", "months", "age_text", "written_with", "full_age",
     "relation", "start", "end", "sentence", "role", "exception_in_sentence", "who",
     "for", "checked", "note", "source", "elm", "revision", "anchor", "read_with_parent",
 )
@@ -99,6 +102,7 @@ LOCAL_FIELDS = {
     "in_table": ("inTable", "本則中の表", "本則の条文の中にある表の記載か。", "xsd:boolean"),
     "age": ("years", "年", "条件に現れる年齢の年の部分。", "xsd:integer"),
     "months": ("months", "月", "条件に現れる年齢の月の部分。", "xsd:integer"),
+    "written_with": ("writtenWith", "年齢の書き方", "「十八歳」のように書く条文は「歳」、「年齢満十八年」のように書く条文は「年」。", "xsd:string"),
     "full_age": ("fullAge", "満の有無", "年齢の原文に「満」が付くか。", "xsd:boolean"),
     "relation": ("relation", "比べ方", INTERPRETATION, "skos:Concept"),
     "exception_in_sentence": ("exceptionInSentence", "一文中の例外", "入力で付けられた例外の印。", "xsd:boolean"),
@@ -197,11 +201,12 @@ def numbered_rows(path, settings):
                 if row["role"] not in ROLES or ("relation" in row and row["relation"] not in RELATIONS):
                     raise ValueError("未知の role または relation があります。")
                 place = tuple(row.get(key) for key in ("article", "paragraph", "item", "subitem1", "subitem2"))
-                if place[0] is None or place[1] is None or any(
+                # 条の無い法律（大正十年法律第百二号など）は、項から始まる。
+                if place[1] is None or any(
                     part is None and any(following is not None for following in place[index + 1:])
-                    for index, part in enumerate(place)
+                    for index, part in enumerate(place) if index
                 ):
-                    raise ValueError("条・項、または号以下の上位の場所がありません。")
+                    raise ValueError("項、または号以下の上位の場所がありません。")
                 location = (law_id, *place)
                 places[location] += 1
                 order = places[location]
@@ -462,7 +467,7 @@ def turtle(settings, nodes):
     )
 
 
-def html_page(settings, path, title, main, nodes):
+def html_page(settings, path, title, main, nodes, full=False):
     url = settings.url(path)
     script = json_text(graph(settings, nodes)).replace("<", r"\u003c").rstrip()
     canonical = "" if path == "404.html" else f'\n<link rel="canonical" href="{escape(url)}">'
@@ -476,15 +481,16 @@ def html_page(settings, path, title, main, nodes):
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>{escape(title)}</title>{canonical}
+<title>{escape(title if title == settings.title else title + "｜" + settings.title)}</title>{canonical}
 <link rel="stylesheet" href="{escape(settings.url("style.css"))}">
 <script type="application/ld+json">
 {script}
 </script>
 </head>
 <body>
-<main>
-<h1>{escape(title)}</h1>
+{view.site_header(settings)}
+<main{' class="plain"' if not full else ''}>
+{'' if full else f'<h1>{escape(title)}</h1>'}
 {main}
 </main>
 {footer}
@@ -598,7 +604,7 @@ def law_files(root, settings, law, rows, laws_rdf):
         value = iso_date(law["in_force_since"])
         info.append(("この版の施行日", f'<time datetime="{escape(value)}">{escape(value)}</time>'))
     header = (
-        f'{home(settings)}\n<div id="legislation">{definition_list(info)}</div>\n'
+        f'<div id="legislation">{definition_list(info)}</div>\n'
         f'<p>{len(rows):,} 件</p>\n<nav aria-label="法律別の配布物">\n'
         + links_list(link(node["@id"], node["dcterms:title"]["@value"]) for node in distributions)
         + "\n</nav>"
@@ -617,15 +623,14 @@ def list_node(url, slug, title, uris):
     })
 
 
-def age_files(root, settings, age, rows, law_info, laws_rdf, summary):
+def age_files(root, settings, age, rows, law_info, laws_rdf, summary, ages):
     path = settings.age_path(age)
     page = path + ".html"
     uri = settings.url(page)
-    title = f"{age}歳の条件"
+    title = f"{age} 歳で変わる条文"
     groups = defaultdict(list)
     for row in rows:
         groups[row.get("relation")].append(row)
-    sections = []
     grouped_data = []
     ordered_rows = []
     for relation in (*RELATIONS, None):
@@ -634,29 +639,19 @@ def age_files(root, settings, age, rows, law_info, laws_rdf, summary):
         listed = groups[relation]
         ordered_rows.extend(listed)
         group = {"count": len(listed), "conditions": listed}
-        if relation is None:
-            label = "比べ方の記載なし"
-        else:
+        if relation is not None:
             group["relation"] = relation
-            label = link(settings.ns + relation, RELATIONS[relation])
         grouped_data.append(group)
-        entries = (
-            link(row["uri"], f'{age_label(row)}　{law_label(law_info[row["law_id"]])}　{location_label(row)}')
-            for row in listed
-        )
-        sections.append(f'<section><h3>{label}（{len(listed):,} 件）</h3>\n{links_list(entries)}\n</section>')
     data = distribution(settings, path + ".json", title + "（JSON）", "application/json")
     main = (
-        home(settings) + f'\n<p>{len(rows):,} 件。{link(data["@id"], "JSON")}</p>\n'
-        '<section id="conditions">\n<h2>比べ方ごとの条件</h2>\n' + "\n".join(sections) + "\n</section>"
+        view.age_body(settings, age, groups, ages, location_label, quote_html)
+        + f'<p class="files">{link(data["@id"], f"{age} 歳の条件を JSON で受け取る")}</p>'
     )
     items = list_node(uri, "conditions", title, [row["uri"] for row in ordered_rows])
     nodes = [
         page_node(uri, title, items["@id"]), items, data,
-        *relation_nodes(settings), *(laws_rdf[key] for key in sorted({row["law_id"] for row in rows})),
-        *(condition_node(settings, row) for row in ordered_rows),
     ]
-    put(root, page, html_page(settings, page, title, main, nodes))
+    put(root, page, html_page(settings, page, title, main, nodes, full=True))
     save_json(root, path + ".json", {"metadata": settings.metadata(), **summary, "groups": grouped_data})
 
 
@@ -726,7 +721,7 @@ def shape_file(root, settings):
   sh:property [ sh:path schema:isPartOf ; sh:minCount 1 ; sh:maxCount 1 ; sh:class schema:Legislation ] ;
   sh:property [ sh:path schema:identifier ; sh:minCount 1 ; sh:maxCount 1 ; sh:datatype xsd:integer ] ;
   sh:property [ sh:path schema:position ; sh:minCount 1 ; sh:maxCount 1 ; sh:datatype xsd:integer ; sh:minInclusive 1 ] ;
-  sh:property [ sh:path ns:article ; sh:minCount 1 ; sh:maxCount 1 ; sh:datatype xsd:string ] ;
+  sh:property [ sh:path ns:article ; sh:maxCount 1 ; sh:datatype xsd:string ] ;
   sh:property [ sh:path ns:paragraph ; sh:minCount 1 ; sh:maxCount 1 ; sh:datatype xsd:string ] ;
   sh:property [ sh:path ns:years ; sh:minCount 1 ; sh:maxCount 1 ; sh:datatype xsd:integer ; sh:minInclusive 0 ] ;
   sh:property [ sh:path ns:months ; sh:maxCount 1 ; sh:datatype xsd:integer ; sh:minInclusive 0 ; sh:maxInclusive 11 ] ;
@@ -828,21 +823,24 @@ who と for は AI の要約。出典の source は e-Gov の版を固定した�
     put(root, "sitemap.xml", ET.tostring(sitemap, encoding="utf-8", xml_declaration=True).decode("utf-8") + "\n")
 
 
-def catalog_pages(root, settings, totals, ages, laws, laws_rdf, distributions):
+def catalog_pages(root, settings, totals, ages, laws, laws_rdf, distributions, first_rows):
     age_path = settings.snapshot + "age/index.html"
     law_path = settings.snapshot + "law/index.html"
     data_path = settings.data_path()
-    index_links = links_list(link(settings.url(path), title) for path, title in (
-        (age_path, "年齢の一覧"), (law_path, "法律の一覧"), (data_path, "配布物"),
-    ))
+    groups = defaultdict(list)
+    for row in first_rows:
+        groups[row["relation"]].append(row)
     main = (
-        f'<p id="dataset">基準日 <time datetime="{escape(settings.reference_date)}">{escape(settings.reference_date)}</time>。'
-        f'条件 {totals["conditions"]:,} 件、法律 {totals["laws"]:,} 本、年齢（年）{totals["ages"]:,} 種。'
-        f'入力 {totals["input"]:,} 行。</p>\n<nav>{index_links}</nav>'
+        f'<div class="top"><h1>{escape(settings.title)}</h1><p>いまの法律に書かれた年齢の条件 {totals["conditions"]:,} 件を、年齢から引く。</p></div>'
+        + view.age_body(settings, first_rows[0]["age"], groups, [(r["age"], r["count"]) for r in ages], location_label, quote_html, "h2")
+        + '<div id="dataset">' + view.about(settings, totals) + "</div>"
     )
     data = dataset(settings, distributions)
     page = page_node(settings.url(), settings.title, data["@id"])
-    put(root, "index.html", html_page(settings, "", settings.title, main, [page, data, *distributions]))
+    put(root, "index.html", html_page(settings, "", settings.title, main, [page, data, *distributions], full=True))
+    put(root, "ai.html", html_page(settings, "ai.html", "AI から使う", view.ai_body(settings), [
+        page_node(settings.url("ai.html"), "AI から使う"),
+    ]))
 
     lists = (
         (age_path, "年齢の一覧", "ages", ages, lambda record: f'{record["age"]}歳',
@@ -857,13 +855,13 @@ def catalog_pages(root, settings, totals, ages, laws, laws_rdf, distributions):
         entries_html = links_list(
             link(entry["url"], label(entry)) + escape(detail(entry)) for entry in entries
         )
-        main = f'{home(settings)}\n<div id="{slug}">{entries_html}</div>'
+        main = f'<div id="{slug}">{entries_html}</div>'
         put(root, path, html_page(settings, path, title, main, [
             page_node(uri, title, items["@id"]), items, *extra,
         ]))
 
     main = (
-        f'{home(settings)}\n<p>条件 {totals["conditions"]:,} 件。'
+        f'<p>条件 {totals["conditions"]:,} 件。'
         f'条件に数えなかった行 {totals["excluded"]:,} 件。'
         f'読み直して決めた行 {totals["decisions"]:,} 件（入力行の内数）。</p>\n'
         '<h2>データ</h2>\n' + links_list(
@@ -908,13 +906,13 @@ def render(root, settings, rows):
     for law_id, law in laws.items():
         law_files(root, settings, law, by_law[law_id], laws_rdf)
     for age, summary in ages.items():
-        age_files(root, settings, age, by_age[age], laws, laws_rdf, summary)
+        age_files(root, settings, age, by_age[age], laws, laws_rdf, summary, [(r["age"], r["count"]) for r in ages.values()])
 
     distributions = [
         distribution(settings, settings.data_path(name), label, media)
         for name, (label, media) in DATA_FILES.items()
     ]
-    catalog_pages(root, settings, totals, list(ages.values()), list(laws.values()), laws_rdf, distributions)
+    catalog_pages(root, settings, totals, list(ages.values()), list(laws.values()), laws_rdf, distributions, by_age[18])
     for name, records in (
         ("conditions.csv", conditions), ("not-conditions.csv", exclusions), ("decisions.csv", decisions),
     ):
@@ -933,7 +931,7 @@ def render(root, settings, rows):
     vocabulary_files(root, settings)
     shape_file(root, settings)
     urls = [
-        settings.url(), settings.url("ns"), settings.url(settings.data_path()),
+        settings.url(), settings.url("ai.html"), settings.url("ns"), settings.url(settings.data_path()),
         settings.url(settings.snapshot + "age/index.html"), settings.url(settings.snapshot + "law/index.html"),
         *(entry["url"] for entry in ages.values()), *(entry["url"] for entry in laws.values()),
     ]
@@ -942,7 +940,7 @@ def render(root, settings, rows):
         page_node(settings.url("404.html"), "頁が見つかりません"),
     ]))
     put(root, ".nojekyll", "")
-    put(root, "style.css", "")
+    put(root, "style.css", (Path(__file__).with_name("style.css")).read_text(encoding="utf-8"))
 
 
 def published_paths(output, settings):
@@ -973,8 +971,6 @@ def build(input_path, config_path, output):
         obsolete = published_paths(output, settings) - {path.as_posix() for path in files}
         for path in files:
             destination = output / path
-            if path == Path("style.css") and destination.exists():
-                continue
             destination.parent.mkdir(parents=True, exist_ok=True)
             (stage / path).replace(destination)
         for path in sorted(obsolete):
