@@ -655,6 +655,8 @@ def law_files(root, settings, law, rows, laws_rdf):
         info.append(("この版が効き始めた日", f'<time datetime="{escape(value)}">{escape(value)}</time>'))
     header = (
         f'<div id="legislation">{definition_list(info)}</div>\n'
+        f'<p id="version" data-law="{escape(law_id)}" data-revision="{escape(law["revision"])}"><button type="button">いまの e-Gov の版と照らす</button> <span role="status"></span></p>\n'
+        f'<script type="module" src="{escape(settings.url("version.js"))}"></script>\n'
         f'<h2>データを受け取る</h2>\n<nav aria-label="法律別の配布物">\n'
         + links_list(link(node["@id"], node["dcterms:title"]["@value"]) for node in distributions)
         + f"\n</nav>\n<h2>年齢の条件 {len(rows):,} 件</h2>\n"
@@ -1059,6 +1061,7 @@ def render(root, settings, rows):
         "手元の道具で使う時は " + link(settings.url(settings.data_path("conditions.ttl")), "Turtle") + " を受け取ってください。",
     ), [page_node(settings.url("sparql.html"), "SPARQL を試す")]))
     sparql_page.assets(root)
+    put(root, "version.js", Path(__file__).with_name("version.js").read_text(encoding="utf-8"))
     text_files(root, settings, totals, ages, urls)
     put(root, "404.html", html_page(settings, "404.html", "頁が見つかりません", home(settings), [
         page_node(settings.url("404.html"), "頁が見つかりません"),

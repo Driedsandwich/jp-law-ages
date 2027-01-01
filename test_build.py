@@ -281,7 +281,7 @@ class BuildTests(unittest.TestCase):
                 self.assertEqual(document["conditions"], records)
                 self.assertEqual(document["metadata"], self.metadata)
                 page = self.pages[path.with_suffix(".html").relative_to(self.dist).as_posix()]
-                self.assertEqual(set(page.ids), {"legislation", *(row["fragment"] for row in records)})
+                self.assertEqual(set(page.ids), {"legislation", "version", *(row["fragment"] for row in records)})
                 jsonld = read_json(path.with_suffix(".jsonld"))
                 self.assertEqual(page.linked_data(), jsonld)
                 local_ttl = Graph().parse(path.with_suffix(".ttl"), format="turtle")
