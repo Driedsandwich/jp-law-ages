@@ -2,6 +2,8 @@
 
 いまの日本の法律に書かれた年齢の条件を、1 か所ずつ取り出したオープンデータです。「18 歳で何が変わるか」を、条文の一文と条番号つきで引けます。
 
+![「年齢十八歳をもって、成年とする」の一文の下で、18 歳に満たない人と 18 歳からの人の条文が左右に並ぶ画面](screen.png)
+
 - 画面: https://driedsandwich.github.io/jp-law-ages/
 - AI とプログラム向けの案内: https://driedsandwich.github.io/jp-law-ages/llms.txt
 - 18 歳の条件（JSON）: https://driedsandwich.github.io/jp-law-ages/2027-01-01/age/18.json

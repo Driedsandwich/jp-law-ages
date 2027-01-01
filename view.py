@@ -135,6 +135,7 @@ def ai_body(settings):
 <pre class="ask">{u("llms.txt")} を読んで、18 歳になると法律で変わることを 5 つ、条番号と条文のリンクつきで教えて。</pre>
 <h2>プログラムから使う</h2>
 <dl><dt>年齢で引く</dt><dd><a href="{escape(one)}">{escape(one)}</a><br>18 を別の年齢に替えると、その年齢の条件が JSON で返ります。登録も API キーも要りません。</dd>
+<dt>軽い一覧</dt><dd><a href="{escape(one[:-5] + ".txt")}">{escape(one[:-5] + ".txt")}</a><br>同じ条件を 1 件 1 行の文字で並べた物です。AI に読ませる時はこちらが軽く済みます。</dd>
 <dt>AI 向けの案内</dt><dd><a href="{u("llms.txt")}">llms.txt</a>（何のデータか、頁の URL の決まり、入っていない物を書いた短い文書です）</dd>
 <dt>つながるデータ</dt><dd>法律ごとに JSON-LD と Turtle があります。条件 1 件ごとに、変わらない URI が付いています。</dd>
 <dt>言葉の意味</dt><dd><a href="{u("ns.html")}">語彙と比べ方の説明</a></dd></dl>"""

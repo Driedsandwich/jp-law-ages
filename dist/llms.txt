@@ -18,7 +18,7 @@
 条件の URI は https://driedsandwich.github.io/jp-law-ages/2027-01-01/law/<law_id>#a<article>-p<paragraph>[-i<item>[-s<subitem1>[-t<subitem2>]]]-n<場所内の順> 。
 条件に数えなかった行も場所内の順に含む。ASCII の英数字とアンダースコアだけから成る場所の値はそのまま、それ以外は ~ の後に UTF-8 バイトの小文字の十六進表記をつなぐ。
 
-例 18歳を引くには https://driedsandwich.github.io/jp-law-ages/2027-01-01/age/18.json を読む。頁は https://driedsandwich.github.io/jp-law-ages/2027-01-01/age/18.html 。groups の relation ごとに並ぶ conditions から、uri で法律の頁の該当箇所へ戻れる。months が 0 でない行も age の年の頁に載る。
+例 18歳を引くには https://driedsandwich.github.io/jp-law-ages/2027-01-01/age/18.txt を読む（1 件 1 行の軽い一覧）。数字を替えると別の年齢になる。全部の欄が要る時は https://driedsandwich.github.io/jp-law-ages/2027-01-01/age/18.json を読む。頁は https://driedsandwich.github.io/jp-law-ages/2027-01-01/age/18.html 。groups の relation ごとに並ぶ conditions から、uri で法律の頁の該当箇所へ戻れる。months が 0 でない行も age の年の頁に載る。
 
 ## 見た範囲
 

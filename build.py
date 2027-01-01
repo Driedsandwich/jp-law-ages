@@ -490,6 +490,7 @@ def html_page(settings, path, title, main, nodes, full=False):
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>{escape(title if title == settings.title else title + "｜" + settings.title)}</title>{canonical}
 <meta name="description" content="{escape(about)}">
+<meta property="og:url" content="{escape(url)}">
 <meta property="og:type" content="website">
 <meta property="og:title" content="{escape(title if title == settings.title else title + "｜" + settings.title)}">
 <meta property="og:description" content="{escape(about)}">
@@ -639,6 +640,28 @@ def list_node(url, slug, title, uris):
     })
 
 
+def age_text(settings, age, groups):
+    """AI や端末で読むための軽い一覧。1 件 1 行で、条文は年齢の前後だけを載せる。"""
+    total = sum(len(rows) for rows in groups.values())
+    lines = [
+        f"# {age} 歳で変わる条文 {total:,} 件（{settings.title}・{settings.reference_date} に効いている法律の本則）", "",
+        SCOPE, "「何が決まる」は AI の要約。正しくは条文の頁で確かめる。全部の欄は同じ名の .json にある。",
+        "1 行の並び: 法律と場所｜何が決まる｜条文の年齢の前後｜条文の頁", "",
+    ]
+    for relation in (*RELATIONS, None):
+        if relation not in groups:
+            continue
+        lines.append(f"## {RELATIONS.get(relation, '比べ方なし')}（{relation}）{len(groups[relation]):,} 件")
+        for row in view.in_law_order(groups[relation]):
+            text, start, end = row["sentence"], row.get("start", 0), row.get("end", 0)
+            left, right = max(0, start - 30), min(len(text), end + 30)
+            near = ("…" if left else "") + text[left:right] + ("…" if right < len(text) else "")
+            stopped = "（施行停止中）" if row["law_id"] in LAW_NOTES else ""
+            lines.append("- " + "｜".join((f'{row["law"]}{stopped} {location_label(row)}', row.get("for") or "-", near, row["uri"])))
+        lines.append("")
+    return "\n".join([*lines, ATTRIBUTION, DATA_LICENSE, ""])
+
+
 def age_files(root, settings, age, rows, law_info, laws_rdf, summary, ages):
     path = settings.age_path(age)
     page = path + ".html"
@@ -661,7 +684,7 @@ def age_files(root, settings, age, rows, law_info, laws_rdf, summary, ages):
     data = distribution(settings, path + ".json", title + "（JSON）", "application/json")
     main = (
         view.age_body(settings, age, groups, ages, location_label, quote_html)
-        + f'<p class="files">{link(data["@id"], f"{age} 歳の条件を JSON で受け取る")}</p>'
+        + f'<p class="files">{link(data["@id"], f"{age} 歳の条件を JSON で受け取る")}　{link(settings.url(path + ".txt"), "軽い一覧（文字だけ）")}</p>'
     )
     items = list_node(uri, "conditions", title, [row["uri"] for row in ordered_rows])
     nodes = [
@@ -669,6 +692,7 @@ def age_files(root, settings, age, rows, law_info, laws_rdf, summary, ages):
     ]
     put(root, page, html_page(settings, page, title, main, nodes, full=True))
     save_json(root, path + ".json", {"metadata": settings.metadata(), **summary, "groups": grouped_data})
+    put(root, path + ".txt", age_text(settings, age, groups))
 
 
 def vocabulary(settings):
@@ -790,7 +814,8 @@ def text_files(root, settings, counts, age_stats, urls):
     if number is not None:
         path = settings.age_path(number)
         example = (
-            f"{number}歳を引くには {settings.url(path + '.json')} を読む。"
+            f"{number}歳を引くには {settings.url(path + '.txt')} を読む（1 件 1 行の軽い一覧）。数字を替えると別の年齢になる。"
+            f"全部の欄が要る時は {settings.url(path + '.json')} を読む。"
             f"頁は {settings.url(path + '.html')} 。"
             "groups の relation ごとに並ぶ conditions から、uri で法律の頁の該当箇所へ戻れる。"
             "months が 0 でない行も age の年の頁に載る。"
@@ -967,7 +992,7 @@ def published_paths(output, settings):
     """Recover only previously generated age and law files from the snapshot indexes."""
     paths = set()
     for name, field, pattern, get_path, extensions in (
-        ("ages", "age", r"[0-9]+", settings.age_path, (".html", ".json")),
+        ("ages", "age", r"[0-9]+", settings.age_path, (".html", ".json", ".txt")),
         ("laws", "law_id", r"[A-Za-z0-9]+", settings.law_path, (".html", ".json", ".jsonld", ".ttl")),
     ):
         index = output / settings.data_path(name + ".json")

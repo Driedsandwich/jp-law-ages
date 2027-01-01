@@ -348,7 +348,7 @@ class BuildTests(unittest.TestCase):
         ages = read_json(self.data / "ages.json")["ages"]
         self.assertEqual(len(ages), 46)
         self.assertEqual([year["age"] for year in ages], sorted(expected))
-        for extension in (".html", ".json"):
+        for extension in (".html", ".json", ".txt"):
             self.assertEqual({path.stem for path in self.age_dir.glob("*" + extension)} - {"index"},
                              {str(age) for age in expected})
         for year in ages:
