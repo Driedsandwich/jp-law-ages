@@ -13,6 +13,7 @@ from urllib.parse import quote, urlencode, urlsplit
 from xml.etree import ElementTree as ET
 
 import sparql_page
+import changes_page
 import view
 
 ROOT = Path(__file__).resolve().parent
@@ -896,6 +897,7 @@ def text_files(root, settings, counts, age_stats, urls):
             "groups の relation ごとに並ぶ conditions から、uri で法律の頁の該当箇所へ戻れる。"
             "months が 0 でない行も age の年の頁に載る。"
         )
+    changes = "".join(f"- {settings.url('changes/' + c['date'] + '.json')} {changes_page.title(c)}（条文の前と後・頁は同じ名の .html）\n" for c in changes_page.load())
     llms = f"""# {settings.title}
 
 > {settings.reference_date} を基準日とした、法律の本則に書かれた年齢条件のデータ。
@@ -910,7 +912,7 @@ def text_files(root, settings, counts, age_stats, urls):
 - {settings.url(settings.data_path("conditions.jsonld"))} 条件の JSON-LD
 - {settings.url(settings.data_path("conditions.ttl"))} 条件の Turtle
 - {settings.url("ns.html")} 語彙と比べ方
-- {settings.url("shapes.ttl")} SHACL
+{changes}- {settings.url("shapes.ttl")} SHACL
 
 法律の頁は {settings.url(settings.snapshot + "law/<law_id>.html")} 。
 条件の URI は {settings.url(settings.snapshot + "law/<law_id>#a<article>-p<paragraph>[-i<item>[-s<subitem1>[-t<subitem2>]]]-n<場所内の順>")} 。
@@ -948,8 +950,9 @@ def catalog_pages(root, settings, totals, ages, laws, laws_rdf, distributions, f
     groups = defaultdict(list)
     for row in first_rows:
         groups[row["relation"]].append(row)
+    soon = "".join(f'<p class="soon">{link(settings.url("changes/" + c["date"] + ".html"), changes_page.title(c) + "を見る")}</p>' for c in changes_page.load())
     main = (
-        f'<div class="top"><h1>何歳で何が変わるかを、法律の条文で見る。</h1><p>いまの日本の法律 {totals["laws"]:,} 本から、年齢の条件を 1 か所ずつ取り出しました。全部で {totals["conditions"]:,} 件です。</p></div>'
+        f'<div class="top"><h1>何歳で何が変わるかを、法律の条文で見る。</h1><p>いまの日本の法律 {totals["laws"]:,} 本から、年齢の条件を 1 か所ずつ取り出しました。全部で {totals["conditions"]:,} 件です。</p>{soon}</div>'
         + view.age_body(settings, first_rows[0]["age"], groups, [(r["age"], r["count"]) for r in ages], location_label, quote_html, "h2")
         + '<div id="dataset">' + view.about(settings, totals) + "</div>"
     )
@@ -1062,6 +1065,14 @@ def render(root, settings, rows):
     ), [page_node(settings.url("sparql.html"), "SPARQL を試す")]))
     sparql_page.assets(root)
     put(root, "version.js", Path(__file__).with_name("version.js").read_text(encoding="utf-8"))
+    for change in changes_page.load():
+        path = f"changes/{change['date']}"
+        name = changes_page.title(change)
+        urls.append(settings.url(path + ".html"))
+        save_json(root, path + ".json", {"metadata": {**settings.metadata(), "compared_with": settings.reference_date}, **change})
+        put(root, path + ".html", html_page(settings, path + ".html", name, changes_page.content(change, settings.reference_date), [
+            page_node(settings.url(path + ".html"), name),
+        ]))
     text_files(root, settings, totals, ages, urls)
     put(root, "404.html", html_page(settings, "404.html", "頁が見つかりません", home(settings), [
         page_node(settings.url("404.html"), "頁が見つかりません"),

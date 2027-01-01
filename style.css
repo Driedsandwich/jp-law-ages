@@ -130,3 +130,15 @@ main,.site,footer{padding-inline:16px}
 @media(max-width:760px){.site{margin-inline:16px;padding-inline:0}}
 #version{margin:18px 0 0}
 #version span span{display:block}
+.top .soon{margin-top:10px;font-weight:700}
+.change{margin-top:44px;padding-top:4px;border-top:6px solid var(--divide)}
+.plain .change h2{margin-top:16px;font-size:24px}
+.plain .change dl{display:grid;grid-template-columns:1fr 1fr;gap:12px;margin:0 0 14px}
+.change dl div{padding:12px 16px;background:var(--panel)}
+.change dl div+div{background:var(--over);color:var(--on)}
+.change dt{font-size:14px}
+.change dl div+div dt{color:var(--on)}
+.change dd{font-size:20px;font-weight:700;line-height:1.5;word-break:auto-phrase}
+.change .rows{border-top:1px solid var(--line)}
+.when{margin:8px 14px 4px;font-size:14px;color:var(--sub)}
+@media (max-width:640px){.plain .change dl{grid-template-columns:1fr}.change dd{font-size:18px}}

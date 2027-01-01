@@ -20,7 +20,15 @@
 
 ## 版が古くなった時
 
-法律ごとの頁の「いまの e-Gov の版と照らす」は、押した時に e-Gov の法令 API へ 1 回聞き、この日の版のままか、これから効く改正があるかを出します。データそのものは、config.json の基準日と input/rows.jsonl を替えて作り直すと、新しい基準日の URI で並んで出ます。
+法律ごとの頁の「いまの e-Gov の版と照らす」は、押した時に e-Gov の法令 API へ 1 回聞き、この日の版のままか、これから効く改正があるかを出します。新しい日付の版は、次の順で作ります。前の版の頁と URI は消えずに残り、新しい基準日の URI で並んで出ます。
+
+1. e-Gov 法令検索の「XML 一括ダウンロード」から、全法令の zip を取ります。
+2. `python3 -I extract/extract.py <zip> <基準日 YYYYMMDD> extracted.jsonl` で、年齢の書かれた一文を規則で取り出します。
+3. `python3 -I extract/carry_over.py <zip> <基準日> extracted.jsonl input/rows.jsonl new.jsonl todo.jsonl` で、一文が 1 字も変わらない行に、前の版で読んだ結果を引き継ぎます。
+4. todo.jsonl に出た行だけ条文を読み、new.jsonl の誰の（who）・何が決まる（for）・比べ方（relation）を埋めます。
+5. new.jsonl を input/rows.jsonl に置き、config.json の基準日を替えて build.py を実行します。
+
+2027-01-01 の版をこの順で作り直すと、公開中の 2,771 行と同じ物が出ます。2027-04-01 の版では、2,765 行のうち 2,712 行を引き継ぎ、読み直すのは 53 行でした（どちらも 2027-01-01 に試した値）。この比べから作ったのが「2027 年 4 月 1 日に変わる年齢」の頁で、データは input/changes/ にあります。
 
 ## 出典と利用の条件
 

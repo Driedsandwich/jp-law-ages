@@ -12,6 +12,7 @@
 - https://driedsandwich.github.io/jp-law-ages/2027-01-01/data/conditions.jsonld 条件の JSON-LD
 - https://driedsandwich.github.io/jp-law-ages/2027-01-01/data/conditions.ttl 条件の Turtle
 - https://driedsandwich.github.io/jp-law-ages/ns.html 語彙と比べ方
+- https://driedsandwich.github.io/jp-law-ages/changes/2027-04-01.json 2027 年 4 月 1 日に変わる年齢（条文の前と後・頁は同じ名の .html）
 - https://driedsandwich.github.io/jp-law-ages/shapes.ttl SHACL
 
 法律の頁は https://driedsandwich.github.io/jp-law-ages/2027-01-01/law/<law_id>.html 。

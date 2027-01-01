@@ -2,6 +2,7 @@ import csv
 import hashlib
 import json
 import re
+import sys
 import unittest
 from collections import Counter, defaultdict
 from html.parser import HTMLParser
@@ -15,6 +16,10 @@ from rdflib import BNode, Graph, Literal, Namespace, RDF, URIRef
 from rdflib.collection import Collection
 
 import build
+import changes_page
+
+sys.path.insert(0, str(Path(__file__).resolve().parent / "extract"))
+import carry_over  # noqa: E402
 
 ROOT = build.ROOT
 SCHEMA = Namespace("https://schema.org/")
@@ -262,6 +267,33 @@ class BuildTests(unittest.TestCase):
         self.assertEqual(before[-1]["uri"], after[-1]["uri"])
         self.assertEqual(before[0]["duration"], "P11M")
         self.assertEqual(build.location_label(before[0]), "第31条の23第1項第1号・イ・ロ")
+
+    def test_changes_quote_the_current_data(self):
+        for change in changes_page.load():
+            path = self.dist / "changes" / (change["date"] + ".html")
+            text = path.read_text(encoding="utf-8")
+            self.assertEqual(read_json(path.with_suffix(".json"))["topics"], change["topics"])
+            for topic in change["topics"]:
+                self.assertIn(topic["title"], text)
+                for row in topic["laws"]:
+                    with self.subTest(law=row["law"], article=row["article"]):
+                        now = {"".join(r["sentence"].split()) for r in read_json(self.law_dir / (row["law_id"] + ".json"))["conditions"]}
+                        self.assertTrue(set(row["before"]) & now)
+                        self.assertFalse(set(row["after"]) & now)
+                        self.assertNotEqual(row["source_before"], row["source_after"])
+
+    def test_marks_only_the_changed_words(self):
+        self.assertEqual(changes_page.marked("六歳以上の者", "十八歳以上の者"), "<mark>六歳以上</mark>の者")
+        self.assertEqual(changes_page.marked("同じ文", "同じ文"), "同じ文")
+
+    def test_carry_over_keeps_reading_only_when_the_sentence_is_the_same(self):
+        def row(article, **more):
+            return {"law_id": "L", "sentence": "十八歳以上", "start": 0, "in_table": False, "article": article, **more}
+        read = [row("1", who="甲"), row("2", who="乙")]
+        self.assertEqual(carry_over.choose(row("1"), read, 0, 1)["who"], "甲")
+        self.assertIsNone(carry_over.choose(row("3"), read, 0, 1))
+        self.assertEqual(carry_over.choose(row("3"), read[:1], 0, 1)["who"], "甲")
+        self.assertIsNone(carry_over.choose(row("1"), [], 0, 1))
 
     def test_json_and_law_graphs_match(self):
         grouped = defaultdict(list)
