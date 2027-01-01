@@ -32,40 +32,42 @@ def place(row):
     return label
 
 
-def marked(text, other):
-    """もう片方に無い語だけに印を付ける。"""
+def marked(text, other, gone):
+    """もう片方に無い語に印を付ける。置き替わる語は黄色の印、ただ消える語は取り消し線。"""
     mine, theirs = WORD.findall(text), WORD.findall(other)
     parts = []
-    for kind, start, end, _, _ in SequenceMatcher(None, mine, theirs, autojunk=False).get_opcodes():
+    for kind, start, end, first, last in SequenceMatcher(None, mine, theirs, autojunk=False).get_opcodes():
         if start < end:
             words = escape("".join(mine[start:end]))
-            parts.append(words if kind == "equal" else f"<mark>{words}</mark>")
+            tag = "del" if gone and first == last else "mark"
+            parts.append(words if kind == "equal" else f"<{tag}>{words}</{tag}>")
     return "".join(parts)
 
 
-def quotes(sentences, others, source, label):
+def quotes(sentences, others, source, label, gone):
     if not sentences:
-        return f'<p class="when">{escape(label)}</p><p class="none">この文は無くなります。</p>'
-    body = "".join(f"<p>{marked(text, others[i] if i < len(others) else '')}</p>" for i, text in enumerate(sentences))
-    return (f'<p class="when">{escape(label)}</p><blockquote cite="{escape(source)}">{body}</blockquote>'
-            f'<p class="go"><a href="{escape(source)}">e-Gov で条文を開く</a></p>')
+        return f'<div><p class="when">{escape(label)}</p><p class="none">この文は無くなります。</p></div>'
+    body = "".join(f"<p>{marked(text, others[i] if i < len(others) else '', gone)}</p>" for i, text in enumerate(sentences))
+    return (f'<div><p class="when">{escape(label)}</p><blockquote cite="{escape(source)}">{body}</blockquote>'
+            f'<p class="go"><a href="{escape(source)}">e-Gov で条文を開く</a></p></div>')
 
 
 def content(change, reference_date):
     day = date_label(change["date"])
-    parts = [f'<p>{escape(date_label(reference_date))}の条文と、{escape(day)}に効き始める条文を比べました。法律の本則で、年齢の条件が変わる所です。</p>']
-    for topic in change["topics"]:
+    parts = [f'<p>{escape(date_label(reference_date))}の条文と、{escape(day)}に効き始める条文を比べました。法律の本則で、年齢の条件が変わる所です。</p>',
+             '<ol class="topics">' + "".join(f'<li><a href="#t{n}">{escape(t["title"])}</a></li>' for n, t in enumerate(change["topics"], 1)) + "</ol>"]
+    for n, topic in enumerate(change["topics"], 1):
         rows = "".join(
             f'<li><details><summary><span class="law">{escape(row["law"])}</span> <span class="place">{escape(place(row))}</span></summary>'
-            + quotes(row["before"], row["after"], row["source_before"], "いま")
-            + quotes(row["after"], row["before"], row["source_after"], f"{day}から") + "</details></li>"
+            + '<div class="sides">' + quotes(row["before"], row["after"], row["source_before"], "いま", True)
+            + quotes(row["after"], row["before"], row["source_after"], f"{day}から", False) + "</div></details></li>"
             for row in topic["laws"])
         parts.append(
-            f'<section class="change"><h2>{escape(topic["title"])}</h2>'
+            f'<section class="change" id="t{n}"><h2>{escape(topic["title"])}</h2>'
             f'<dl><div><dt>いま</dt><dd>{escape(topic["before"])}</dd></div><div><dt>{escape(day)}から</dt><dd>{escape(topic["after"])}</dd></div></dl>'
-            f'<p>{escape(topic["note"])}</p><ul class="rows">{rows}</ul></section>')
+            f'<p>{escape(topic["note"])}</p><p><b>いつから当たるか</b>　{escape(topic["since"])}</p><ul class="rows">{rows}</ul></section>')
     parts.append(
-        '<section><h2>この頁の見方</h2><p>題と短い説明は、条文を読んで付けた物です。判断には条文を使ってください。'
+        '<section><h2>この頁の見方</h2><p>題と短い説明は、条文を読んで付けた物です。判断には条文を使ってください。条文の中の黄色の印は替わる語、取り消し線は無くなる語です。'
         'この日までに法律がまた改められると、中身が変わることがあります。</p>'
         f'<p>{escape(change["note"])}</p>'
         '<p>年齢は同じで文のほかの所だけが変わる条文、条の番号だけが動く条文、新しくできる条文は入れていません。</p>'

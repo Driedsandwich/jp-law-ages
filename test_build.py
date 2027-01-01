@@ -283,8 +283,9 @@ class BuildTests(unittest.TestCase):
                         self.assertNotEqual(row["source_before"], row["source_after"])
 
     def test_marks_only_the_changed_words(self):
-        self.assertEqual(changes_page.marked("六歳以上の者", "十八歳以上の者"), "<mark>六歳以上</mark>の者")
-        self.assertEqual(changes_page.marked("同じ文", "同じ文"), "同じ文")
+        self.assertEqual(changes_page.marked("六歳以上の者", "十八歳以上の者", True), "<mark>六歳以上</mark>の者")
+        self.assertEqual(changes_page.marked("夫、父母", "父母", True), "<del>夫、</del>父母")
+        self.assertEqual(changes_page.marked("同じ文", "同じ文", False), "同じ文")
 
     def test_carry_over_keeps_reading_only_when_the_sentence_is_the_same(self):
         def row(article, **more):
