@@ -22,7 +22,7 @@ ATTRIBUTION = (
     "出典：e-Gov 法令検索（https://laws.e-gov.go.jp/）の法令データ、"
     "公共データ利用規約（第1.0版）。条文から年齢の条件を取り出して加工したのは、この作品の作者です。"
 )
-SCOPE = "法律の本則だけ。附則・別表・政令・省令・「成年」「出生の日から三年」のように年齢の数字を書かない所は入っていない。"
+SCOPE = "見ているのは法律の本則だけです。附則、別表、政令、省令は入っていません。「成年」や「出生の日から三年」のように、年齢の数字を書かない条文も入っていません。"
 DATA_LICENSE = f"データは CC BY 4.0（{CC_BY}）。"
 PROGRAM = "プログラムは MIT。"
 INTERPRETATION = (
@@ -59,6 +59,7 @@ INPUT_FIELDS = (
     "relation", "start", "end", "sentence", "role", "exception_in_sentence", "who",
     "for", "checked", "note", "source", "elm", "revision", "anchor", "read_with_parent",
 )
+LAW_NOTES = json.loads(Path(__file__).with_name("law_notes.json").read_text(encoding="utf-8"))
 LAW_FIELDS = ("law_id", "law", "law_num", "in_force_since", "revision")
 RECORD_FIELDS = INPUT_FIELDS + ("place_order", "fragment", "uri", "duration", "api_url")
 METADATA = {
@@ -339,6 +340,10 @@ def law_node(settings, law):
     ):
         if field in law:
             node[predicate] = convert(law[field])
+    if law["law_id"] in LAW_NOTES:
+        note = LAW_NOTES[law["law_id"]]
+        node["rdfs:comment"] = ja(note["note"])
+        node["rdfs:seeAlso"] = iri(note["source"])
     return node
 
 
@@ -600,6 +605,9 @@ def law_files(root, settings, law, rows, laws_rdf):
     info = [("法令 ID", escape(law_id))]
     if "law_num" in law:
         info.append(("法律の番号", escape(law["law_num"])))
+    if law["law_id"] in LAW_NOTES:
+        note = LAW_NOTES[law["law_id"]]
+        info.append(("注意", escape(note["note"]) + link(note["source"], "停止を決めた法律")))
     if "in_force_since" in law:
         value = iso_date(law["in_force_since"])
         info.append(("この版の施行日", f'<time datetime="{escape(value)}">{escape(value)}</time>'))
@@ -861,21 +869,22 @@ def catalog_pages(root, settings, totals, ages, laws, laws_rdf, distributions, f
         ]))
 
     main = (
-        f'<p>条件 {totals["conditions"]:,} 件。'
-        f'条件に数えなかった行 {totals["excluded"]:,} 件。'
-        f'読み直して決めた行 {totals["decisions"]:,} 件（入力行の内数）。</p>\n'
+        f'<p class="lead">{escape(settings.reference_date)} に効いている法律の本則から、年齢の条件 {totals["conditions"]:,} 件を取り出したデータです。'
+        f'もとは e-Gov 法令検索の条文で、法律 {totals["laws"]:,} 本に当たります。表計算で開くなら CSV、プログラムで使うなら JSON、ほかのデータとつなぐなら JSON-LD か Turtle を選んでください。</p>\n'
+        f'<p>年齢の書き方は {totals["conditions"] + totals["excluded"]:,} か所ありました。このうち {totals["excluded"]:,} か所は、ほかの条文の読み替えや制度の名前の一部なので、条件に数えていません。'
+        f'2 つの方法の読みが割れるなどした {totals["decisions"]:,} か所は、条文を読み直して決めました。</p>\n'
         '<h2>データ</h2>\n' + links_list(
             link(node["@id"], node["dcterms:title"]["@value"]) for node in distributions
         ) + '\n<h2>語彙と案内</h2>\n' + links_list(
             link(settings.url(path), title) for path, title in (
-                ("ns.html", "用語集"), ("ns.ttl", "語彙（Turtle）"),
-                ("shapes.ttl", "SHACL"), ("llms.txt", "データを読むための案内（llms.txt）"),
+                ("ns.html", "言葉と比べ方の説明"), ("ns.ttl", "語彙（Turtle）"),
+                ("shapes.ttl", "データの形の検査（SHACL）"), ("llms.txt", "データを読むための案内（llms.txt）"),
                 ("sitemap.xml", "サイトマップ（XML）"),
             )
         )
     )
-    page = page_node(settings.url(data_path), "配布物", data["@id"])
-    put(root, data_path, html_page(settings, data_path, "配布物", main, [page, data, *distributions]))
+    page = page_node(settings.url(data_path), "データを受け取る", data["@id"])
+    put(root, data_path, html_page(settings, data_path, "データを受け取る", main, [page, data, *distributions]))
 
 
 def render(root, settings, rows):
@@ -898,7 +907,9 @@ def render(root, settings, rows):
             "age": age, "count": len(by_age[age]), "by_relation": {key: relations[key] for key in RELATIONS},
             "url": settings.url(settings.age_path(age) + ".html"),
         }
+    pension = Counter(row["law_id"] for row in conditions if "年金の額の改定" in row["law"])
     totals = {
+        "pension_laws": len(pension), "pension_rows": sum(pension.values()),
         "input": len(rows), "input_laws": len({row["law_id"] for row in rows}),
         "conditions": len(conditions), "excluded": len(exclusions), "decisions": len(decisions),
         "laws": len(laws), "ages": len(ages),

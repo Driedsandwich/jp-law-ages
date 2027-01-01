@@ -1,5 +1,5 @@
-/* 色は役割の名で使う。地＝bg・面＝panel・罫＝line・弱い字＝sub・本文＝ink・満たない側＝under・からの側＝over・年齢の印＝mark */
-:root{--bg:#fff;--panel:#f1f3f5;--line:#c9ced4;--sub:#535b64;--ink:#15181c;--under:#3a4047;--over:#15181c;--on:#fff;--mark:#d9dde1;--link:#15181c;
+/* 色は役割の名で使う。地＝bg・面＝panel・罫＝line・弱い字＝sub・本文＝ink・真ん中の線＝divide・印の下線＝edge・満たない側＝under・からの側＝over・年齢の印＝mark */
+:root{--bg:#fff;--panel:#f1f3f5;--line:#c9ced4;--sub:#535b64;--ink:#16181d;--under:#5b636e;--over:#16181d;--on:#fff;--mark:#ffe14a;--link:#15181c;--divide:#16181d;--edge:transparent;
 --mincho:"Hiragino Mincho ProN","Yu Mincho","YuMincho","Noto Serif JP",serif;--gothic:"Hiragino Sans","Hiragino Kaku Gothic ProN","Yu Gothic UI","Yu Gothic","Noto Sans JP",Meiryo,sans-serif}
 *{box-sizing:border-box}
 html{-webkit-text-size-adjust:100%}
@@ -24,7 +24,7 @@ main,.site,footer{max-width:1120px;margin-inline:auto;padding-inline:24px}
 .short blockquote{font-size:clamp(28px,5.2vw,58px)}
 .mid blockquote{font-size:clamp(25px,3.9vw,44px)}
 .long blockquote{font-size:clamp(21px,2.7vw,31px);max-width:30em;margin-inline:auto}
-mark{background:var(--mark);color:inherit;padding:.04em .12em;border-radius:3px}
+mark{background:var(--mark);box-shadow:inset 0 -.07em var(--edge);color:inherit;padding:.04em .12em;border-radius:3px}
 .hero .from{margin-top:16px;color:var(--sub);font-size:15px}
 .turn{display:grid;grid-template-columns:1fr auto 1fr;align-items:center;gap:12px;border-top:1px solid var(--line);padding-top:22px}
 .turn a{justify-self:end;padding:10px 16px;font-size:22px;color:var(--sub);text-decoration:none;white-space:nowrap}
@@ -36,7 +36,7 @@ mark{background:var(--mark);color:inherit;padding:.04em .12em;border-radius:3px}
 .age span{display:block;margin-top:8px;font-size:16px}
 .how{margin:16px auto 22px;max-width:44em;text-align:center;text-wrap:balance;color:var(--sub);font-size:14px}
 .halves{position:relative;display:grid;grid-template-columns:1fr 1fr;gap:56px}
-.halves::before{content:"";position:absolute;inset:0 auto 0 calc(50% - 3px);width:6px;background:var(--over)}
+.halves::before{content:"";position:absolute;inset:0 auto 0 calc(50% - 3px);width:6px;background:var(--divide)}
 .block h2,.block h3{display:flex;justify-content:space-between;align-items:baseline;gap:12px;margin:0;padding:10px 14px;font-size:20px;line-height:1.4}
 .lessThan h2{background:var(--under);color:var(--on)}
 .atLeast h2{background:var(--over);color:var(--on)}
@@ -108,3 +108,5 @@ main,.site,footer{padding-inline:16px}
 #laws ul,#ages ul{columns:1}
 }
 @media print{.pick,.site nav,.more>summary{display:none}}
+.split{text-align:center;margin:10px 0 0;color:var(--sub)}.split b{color:var(--ink)}
+.stopped{margin-left:8px;padding:1px 7px;border:1px solid currentColor;border-radius:4px;font-size:12px;color:var(--sub)}

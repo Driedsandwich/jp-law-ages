@@ -5,7 +5,7 @@
     "source_site": "https://laws.e-gov.go.jp/",
     "data_license": "https://creativecommons.org/licenses/by/4.0/",
     "data_notice": "データは CC BY 4.0（https://creativecommons.org/licenses/by/4.0/）。",
-    "scope": "法律の本則だけ。附則・別表・政令・省令・「成年」「出生の日から三年」のように年齢の数字を書かない所は入っていない。",
+    "scope": "見ているのは法律の本則だけです。附則、別表、政令、省令は入っていません。「成年」や「出生の日から三年」のように、年齢の数字を書かない条文も入っていません。",
     "program_license": "https://opensource.org/license/mit",
     "program_notice": "プログラムは MIT。"
   },
