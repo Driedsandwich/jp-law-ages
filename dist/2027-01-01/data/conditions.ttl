@@ -124,7 +124,7 @@
 
 <https://driedsandwich.github.io/jp-law-ages/ns#turning>
   a skos:Concept ;
-  skos:prefLabel "その年のうちに達する"@ja ;
+  skos:prefLabel "その年齢になる日・なる人"@ja ;
   skos:notation "turning" ;
   skos:inScheme <https://driedsandwich.github.io/jp-law-ages/ns#relations> .
 
@@ -136,7 +136,7 @@
 
 <https://driedsandwich.github.io/jp-law-ages/ns#exact>
   a skos:Concept ;
-  skos:prefLabel "ちょうど"@ja ;
+  skos:prefLabel "その年齢である"@ja ;
   skos:notation "exact" ;
   skos:inScheme <https://driedsandwich.github.io/jp-law-ages/ns#relations> .
 
@@ -78726,15 +78726,16 @@
   ns:months 0 ;
   ns:writtenWith "歳" ;
   ns:fullAge false ;
-  ns:relation <https://driedsandwich.github.io/jp-law-ages/ns#unclassified> ;
+  ns:relation <https://driedsandwich.github.io/jp-law-ages/ns#reached> ;
   ns:exceptionInSentence true ;
   ns:aiWho "その養育する子" ;
   ns:aiFor "一歳到達日の定義" ;
-  ns:checked "agreed" ;
+  ns:checked "decided" ;
   ns:apiElement "MainProvision-Article_5-Paragraph_2" ;
   ns:sourceAnchor "Mp-Ch_2-At_5-Pr_2" ;
   dcterms:source <https://laws.e-gov.go.jp/law/403AC0000000076/20261001_507AC0000000063#Mp-Ch_2-At_5-Pr_2> ;
   prov:wasDerivedFrom <https://laws.e-gov.go.jp/api/2/law_data/403AC0000000076_20261001_507AC0000000063?elm=MainProvision-Article_5-Paragraph_2> ;
+  skos:editorialNote "「到達日」＝その年齢に達する日"@ja ;
   schema:duration "P1Y"^^xsd:duration ;
   oa:hasTarget [
     a oa:SpecificResource ;
@@ -78849,15 +78850,16 @@
   ns:months 0 ;
   ns:writtenWith "歳" ;
   ns:fullAge false ;
-  ns:relation <https://driedsandwich.github.io/jp-law-ages/ns#unclassified> ;
+  ns:relation <https://driedsandwich.github.io/jp-law-ages/ns#reached> ;
   ns:exceptionInSentence true ;
   ns:aiWho "当該子" ;
   ns:aiFor "契約満了に関する申出制限の例外を判定する日" ;
-  ns:checked "agreed" ;
+  ns:checked "decided" ;
   ns:apiElement "MainProvision-Article_5-Paragraph_3" ;
   ns:sourceAnchor "Mp-Ch_2-At_5-Pr_3" ;
   dcterms:source <https://laws.e-gov.go.jp/law/403AC0000000076/20261001_507AC0000000063#Mp-Ch_2-At_5-Pr_3> ;
   prov:wasDerivedFrom <https://laws.e-gov.go.jp/api/2/law_data/403AC0000000076_20261001_507AC0000000063?elm=MainProvision-Article_5-Paragraph_3> ;
+  skos:editorialNote "「到達日」＝その年齢に達する日"@ja ;
   schema:duration "P1Y"^^xsd:duration ;
   oa:hasTarget [
     a oa:SpecificResource ;
@@ -78932,15 +78934,16 @@
   ns:months 0 ;
   ns:writtenWith "歳" ;
   ns:fullAge false ;
-  ns:relation <https://driedsandwich.github.io/jp-law-ages/ns#unclassified> ;
+  ns:relation <https://driedsandwich.github.io/jp-law-ages/ns#reached> ;
   ns:exceptionInSentence false ;
   ns:aiWho "当該子" ;
   ns:aiFor "労働者又は配偶者が育児休業をしているかを判定する日" ;
-  ns:checked "agreed" ;
+  ns:checked "decided" ;
   ns:apiElement "MainProvision-Article_5-Paragraph_3-Item_1" ;
   ns:sourceAnchor "Mp-Ch_2-At_5-Pr_3-It_1" ;
   dcterms:source <https://laws.e-gov.go.jp/law/403AC0000000076/20261001_507AC0000000063#Mp-Ch_2-At_5-Pr_3-It_1> ;
   prov:wasDerivedFrom <https://laws.e-gov.go.jp/api/2/law_data/403AC0000000076_20261001_507AC0000000063?elm=MainProvision-Article_5-Paragraph_3-Item_1> ;
+  skos:editorialNote "「到達日」＝その年齢に達する日"@ja ;
   schema:duration "P1Y"^^xsd:duration ;
   oa:hasTarget [
     a oa:SpecificResource ;
@@ -78974,15 +78977,16 @@
   ns:months 0 ;
   ns:writtenWith "歳" ;
   ns:fullAge false ;
-  ns:relation <https://driedsandwich.github.io/jp-law-ages/ns#unclassified> ;
+  ns:relation <https://driedsandwich.github.io/jp-law-ages/ns#reached> ;
   ns:exceptionInSentence false ;
   ns:aiWho "当該子" ;
   ns:aiFor "雇用継続に休業が特に必要と認められる期間の基準" ;
-  ns:checked "agreed" ;
+  ns:checked "decided" ;
   ns:apiElement "MainProvision-Article_5-Paragraph_3-Item_2" ;
   ns:sourceAnchor "Mp-Ch_2-At_5-Pr_3-It_2" ;
   dcterms:source <https://laws.e-gov.go.jp/law/403AC0000000076/20261001_507AC0000000063#Mp-Ch_2-At_5-Pr_3-It_2> ;
   prov:wasDerivedFrom <https://laws.e-gov.go.jp/api/2/law_data/403AC0000000076_20261001_507AC0000000063?elm=MainProvision-Article_5-Paragraph_3-Item_2> ;
+  skos:editorialNote "「到達日」＝その年齢に達する日"@ja ;
   schema:duration "P1Y"^^xsd:duration ;
   oa:hasTarget [
     a oa:SpecificResource ;
@@ -79016,15 +79020,16 @@
   ns:months 0 ;
   ns:writtenWith "歳" ;
   ns:fullAge false ;
-  ns:relation <https://driedsandwich.github.io/jp-law-ages/ns#unclassified> ;
+  ns:relation <https://driedsandwich.github.io/jp-law-ages/ns#reached> ;
   ns:exceptionInSentence false ;
   ns:aiWho "当該子" ;
   ns:aiFor "この項の申出による育児休業の有無を調べる期間の基準" ;
-  ns:checked "agreed" ;
+  ns:checked "decided" ;
   ns:apiElement "MainProvision-Article_5-Paragraph_3-Item_3" ;
   ns:sourceAnchor "Mp-Ch_2-At_5-Pr_3-It_3" ;
   dcterms:source <https://laws.e-gov.go.jp/law/403AC0000000076/20261001_507AC0000000063#Mp-Ch_2-At_5-Pr_3-It_3> ;
   prov:wasDerivedFrom <https://laws.e-gov.go.jp/api/2/law_data/403AC0000000076_20261001_507AC0000000063?elm=MainProvision-Article_5-Paragraph_3-Item_3> ;
+  skos:editorialNote "「到達日」＝その年齢に達する日"@ja ;
   schema:duration "P1Y"^^xsd:duration ;
   oa:hasTarget [
     a oa:SpecificResource ;
@@ -79182,15 +79187,16 @@
   ns:months 6 ;
   ns:writtenWith "歳" ;
   ns:fullAge false ;
-  ns:relation <https://driedsandwich.github.io/jp-law-ages/ns#unclassified> ;
+  ns:relation <https://driedsandwich.github.io/jp-law-ages/ns#reached> ;
   ns:exceptionInSentence false ;
   ns:aiWho "当該子" ;
   ns:aiFor "一歳六か月到達日の定義" ;
-  ns:checked "agreed" ;
+  ns:checked "decided" ;
   ns:apiElement "MainProvision-Article_5-Paragraph_4-Item_1" ;
   ns:sourceAnchor "Mp-Ch_2-At_5-Pr_4-It_1" ;
   dcterms:source <https://laws.e-gov.go.jp/law/403AC0000000076/20261001_507AC0000000063#Mp-Ch_2-At_5-Pr_4-It_1> ;
   prov:wasDerivedFrom <https://laws.e-gov.go.jp/api/2/law_data/403AC0000000076_20261001_507AC0000000063?elm=MainProvision-Article_5-Paragraph_4-Item_1> ;
+  skos:editorialNote "「到達日」＝その年齢に達する日"@ja ;
   schema:duration "P1Y6M"^^xsd:duration ;
   oa:hasTarget [
     a oa:SpecificResource ;
@@ -79224,15 +79230,16 @@
   ns:months 6 ;
   ns:writtenWith "歳" ;
   ns:fullAge false ;
-  ns:relation <https://driedsandwich.github.io/jp-law-ages/ns#unclassified> ;
+  ns:relation <https://driedsandwich.github.io/jp-law-ages/ns#reached> ;
   ns:exceptionInSentence false ;
   ns:aiWho "当該子" ;
   ns:aiFor "雇用継続に休業が特に必要と認められる期間の基準" ;
-  ns:checked "agreed" ;
+  ns:checked "decided" ;
   ns:apiElement "MainProvision-Article_5-Paragraph_4-Item_2" ;
   ns:sourceAnchor "Mp-Ch_2-At_5-Pr_4-It_2" ;
   dcterms:source <https://laws.e-gov.go.jp/law/403AC0000000076/20261001_507AC0000000063#Mp-Ch_2-At_5-Pr_4-It_2> ;
   prov:wasDerivedFrom <https://laws.e-gov.go.jp/api/2/law_data/403AC0000000076_20261001_507AC0000000063?elm=MainProvision-Article_5-Paragraph_4-Item_2> ;
+  skos:editorialNote "「到達日」＝その年齢に達する日"@ja ;
   schema:duration "P1Y6M"^^xsd:duration ;
   oa:hasTarget [
     a oa:SpecificResource ;
@@ -79266,15 +79273,16 @@
   ns:months 6 ;
   ns:writtenWith "歳" ;
   ns:fullAge false ;
-  ns:relation <https://driedsandwich.github.io/jp-law-ages/ns#unclassified> ;
+  ns:relation <https://driedsandwich.github.io/jp-law-ages/ns#reached> ;
   ns:exceptionInSentence false ;
   ns:aiWho "当該子" ;
   ns:aiFor "この項の申出による育児休業の有無を調べる期間の基準" ;
-  ns:checked "agreed" ;
+  ns:checked "decided" ;
   ns:apiElement "MainProvision-Article_5-Paragraph_4-Item_3" ;
   ns:sourceAnchor "Mp-Ch_2-At_5-Pr_4-It_3" ;
   dcterms:source <https://laws.e-gov.go.jp/law/403AC0000000076/20261001_507AC0000000063#Mp-Ch_2-At_5-Pr_4-It_3> ;
   prov:wasDerivedFrom <https://laws.e-gov.go.jp/api/2/law_data/403AC0000000076_20261001_507AC0000000063?elm=MainProvision-Article_5-Paragraph_4-Item_3> ;
+  skos:editorialNote "「到達日」＝その年齢に達する日"@ja ;
   schema:duration "P1Y6M"^^xsd:duration ;
   oa:hasTarget [
     a oa:SpecificResource ;
@@ -79308,15 +79316,16 @@
   ns:months 0 ;
   ns:writtenWith "歳" ;
   ns:fullAge false ;
-  ns:relation <https://driedsandwich.github.io/jp-law-ages/ns#unclassified> ;
+  ns:relation <https://driedsandwich.github.io/jp-law-ages/ns#reached> ;
   ns:exceptionInSentence false ;
   ns:aiWho "当該申出に係る子" ;
   ns:aiFor "翌日を定める基準日" ;
-  ns:checked "agreed" ;
+  ns:checked "decided" ;
   ns:apiElement "MainProvision-Article_5-Paragraph_6-Item_1" ;
   ns:sourceAnchor "Mp-Ch_2-At_5-Pr_6-It_1" ;
   dcterms:source <https://laws.e-gov.go.jp/law/403AC0000000076/20261001_507AC0000000063#Mp-Ch_2-At_5-Pr_6-It_1> ;
   prov:wasDerivedFrom <https://laws.e-gov.go.jp/api/2/law_data/403AC0000000076_20261001_507AC0000000063?elm=MainProvision-Article_5-Paragraph_6-Item_1> ;
+  skos:editorialNote "「到達日」＝その年齢に達する日"@ja ;
   schema:duration "P1Y"^^xsd:duration ;
   oa:hasTarget [
     a oa:SpecificResource ;
@@ -79350,15 +79359,16 @@
   ns:months 6 ;
   ns:writtenWith "歳" ;
   ns:fullAge false ;
-  ns:relation <https://driedsandwich.github.io/jp-law-ages/ns#unclassified> ;
+  ns:relation <https://driedsandwich.github.io/jp-law-ages/ns#reached> ;
   ns:exceptionInSentence false ;
   ns:aiWho "当該申出に係る子" ;
   ns:aiFor "翌日を定める基準日" ;
-  ns:checked "agreed" ;
+  ns:checked "decided" ;
   ns:apiElement "MainProvision-Article_5-Paragraph_6-Item_2" ;
   ns:sourceAnchor "Mp-Ch_2-At_5-Pr_6-It_2" ;
   dcterms:source <https://laws.e-gov.go.jp/law/403AC0000000076/20261001_507AC0000000063#Mp-Ch_2-At_5-Pr_6-It_2> ;
   prov:wasDerivedFrom <https://laws.e-gov.go.jp/api/2/law_data/403AC0000000076_20261001_507AC0000000063?elm=MainProvision-Article_5-Paragraph_6-Item_2> ;
+  skos:editorialNote "「到達日」＝その年齢に達する日"@ja ;
   schema:duration "P1Y6M"^^xsd:duration ;
   oa:hasTarget [
     a oa:SpecificResource ;
@@ -79391,15 +79401,16 @@
   ns:months 0 ;
   ns:writtenWith "歳" ;
   ns:fullAge false ;
-  ns:relation <https://driedsandwich.github.io/jp-law-ages/ns#unclassified> ;
+  ns:relation <https://driedsandwich.github.io/jp-law-ages/ns#reached> ;
   ns:exceptionInSentence false ;
   ns:aiWho "当該申出に係る子" ;
   ns:aiFor "第三項の申出に二週間を適用する期限" ;
-  ns:checked "agreed" ;
+  ns:checked "decided" ;
   ns:apiElement "MainProvision-Article_6-Paragraph_3" ;
   ns:sourceAnchor "Mp-Ch_2-At_6-Pr_3" ;
   dcterms:source <https://laws.e-gov.go.jp/law/403AC0000000076/20261001_507AC0000000063#Mp-Ch_2-At_6-Pr_3> ;
   prov:wasDerivedFrom <https://laws.e-gov.go.jp/api/2/law_data/403AC0000000076_20261001_507AC0000000063?elm=MainProvision-Article_6-Paragraph_3> ;
+  skos:editorialNote "「到達日」＝その年齢に達する日"@ja ;
   schema:duration "P1Y"^^xsd:duration ;
   oa:hasTarget [
     a oa:SpecificResource ;
@@ -79432,15 +79443,16 @@
   ns:months 6 ;
   ns:writtenWith "歳" ;
   ns:fullAge false ;
-  ns:relation <https://driedsandwich.github.io/jp-law-ages/ns#unclassified> ;
+  ns:relation <https://driedsandwich.github.io/jp-law-ages/ns#reached> ;
   ns:exceptionInSentence false ;
   ns:aiWho "当該申出に係る子" ;
   ns:aiFor "第四項の申出に二週間を適用する期限" ;
-  ns:checked "agreed" ;
+  ns:checked "decided" ;
   ns:apiElement "MainProvision-Article_6-Paragraph_3" ;
   ns:sourceAnchor "Mp-Ch_2-At_6-Pr_3" ;
   dcterms:source <https://laws.e-gov.go.jp/law/403AC0000000076/20261001_507AC0000000063#Mp-Ch_2-At_6-Pr_3> ;
   prov:wasDerivedFrom <https://laws.e-gov.go.jp/api/2/law_data/403AC0000000076_20261001_507AC0000000063?elm=MainProvision-Article_6-Paragraph_3> ;
+  skos:editorialNote "「到達日」＝その年齢に達する日"@ja ;
   schema:duration "P1Y6M"^^xsd:duration ;
   oa:hasTarget [
     a oa:SpecificResource ;
@@ -79600,15 +79612,16 @@
   ns:months 0 ;
   ns:writtenWith "歳" ;
   ns:fullAge false ;
-  ns:relation <https://driedsandwich.github.io/jp-law-ages/ns#unclassified> ;
+  ns:relation <https://driedsandwich.github.io/jp-law-ages/ns#reached> ;
   ns:exceptionInSentence false ;
   ns:aiWho "当該子" ;
   ns:aiFor "配偶者の育児休業を読替えの条件とする期間の末日" ;
-  ns:checked "agreed" ;
+  ns:checked "decided" ;
   ns:apiElement "MainProvision-Article_9_6-Paragraph_1" ;
   ns:sourceAnchor "Mp-Ch_2-At_9_6-Pr_1" ;
   dcterms:source <https://laws.e-gov.go.jp/law/403AC0000000076/20261001_507AC0000000063#Mp-Ch_2-At_9_6-Pr_1> ;
   prov:wasDerivedFrom <https://laws.e-gov.go.jp/api/2/law_data/403AC0000000076_20261001_507AC0000000063?elm=MainProvision-Article_9_6-Paragraph_1> ;
+  skos:editorialNote "「到達日」＝その年齢に達する日"@ja ;
   schema:duration "P1Y"^^xsd:duration ;
   oa:hasTarget [
     a oa:SpecificResource ;
@@ -79641,15 +79654,16 @@
   ns:months 0 ;
   ns:writtenWith "歳" ;
   ns:fullAge false ;
-  ns:relation <https://driedsandwich.github.io/jp-law-ages/ns#unclassified> ;
+  ns:relation <https://driedsandwich.github.io/jp-law-ages/ns#reached> ;
   ns:exceptionInSentence false ;
   ns:aiWho "当該育児休業に係る子" ;
   ns:aiFor "翌日より後に休業開始予定日があれば前項を適用しない" ;
-  ns:checked "agreed" ;
+  ns:checked "decided" ;
   ns:apiElement "MainProvision-Article_9_6-Paragraph_2" ;
   ns:sourceAnchor "Mp-Ch_2-At_9_6-Pr_2" ;
   dcterms:source <https://laws.e-gov.go.jp/law/403AC0000000076/20261001_507AC0000000063#Mp-Ch_2-At_9_6-Pr_2> ;
   prov:wasDerivedFrom <https://laws.e-gov.go.jp/api/2/law_data/403AC0000000076_20261001_507AC0000000063?elm=MainProvision-Article_9_6-Paragraph_2> ;
+  skos:editorialNote "「到達日」＝その年齢に達する日"@ja ;
   schema:duration "P1Y"^^xsd:duration ;
   oa:hasTarget [
     a oa:SpecificResource ;
@@ -89509,7 +89523,7 @@
   ns:months 0 ;
   ns:writtenWith "歳" ;
   ns:fullAge false ;
-  ns:relation <https://driedsandwich.github.io/jp-law-ages/ns#exact> ;
+  ns:relation <https://driedsandwich.github.io/jp-law-ages/ns#definedAge> ;
   ns:exceptionInSentence false ;
   ns:aiWho "職員" ;
   ns:aiFor "段階的な定年引上げの検討目標" ;
@@ -89519,7 +89533,7 @@
   ns:readWithParent ("who") ;
   dcterms:source <https://laws.e-gov.go.jp/law/420AC0000000068/20080711_000000000000000#Mp-Ch_2-At_10-Pr_1-It_3> ;
   prov:wasDerivedFrom <https://laws.e-gov.go.jp/api/2/law_data/420AC0000000068_20080711_000000000000000?elm=MainProvision-Article_10-Paragraph_1-Item_3> ;
-  skos:editorialNote "その年齢そのもの"@ja ;
+  skos:editorialNote "定年として決める年齢そのもの"@ja ;
   schema:duration "P65Y"^^xsd:duration ;
   oa:hasTarget [
     a oa:SpecificResource ;

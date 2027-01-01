@@ -90,7 +90,7 @@
 
 <https://driedsandwich.github.io/jp-law-ages/ns#turning>
   a skos:Concept ;
-  skos:prefLabel "その年のうちに達する"@ja ;
+  skos:prefLabel "その年齢になる日・なる人"@ja ;
   skos:notation "turning" ;
   skos:inScheme <https://driedsandwich.github.io/jp-law-ages/ns#relations> .
 
@@ -102,7 +102,7 @@
 
 <https://driedsandwich.github.io/jp-law-ages/ns#exact>
   a skos:Concept ;
-  skos:prefLabel "ちょうど"@ja ;
+  skos:prefLabel "その年齢である"@ja ;
   skos:notation "exact" ;
   skos:inScheme <https://driedsandwich.github.io/jp-law-ages/ns#relations> .
 
@@ -144,7 +144,7 @@
   ns:months 0 ;
   ns:writtenWith "歳" ;
   ns:fullAge false ;
-  ns:relation <https://driedsandwich.github.io/jp-law-ages/ns#exact> ;
+  ns:relation <https://driedsandwich.github.io/jp-law-ages/ns#definedAge> ;
   ns:exceptionInSentence false ;
   ns:aiWho "職員" ;
   ns:aiFor "段階的な定年引上げの検討目標" ;
@@ -154,7 +154,7 @@
   ns:readWithParent ("who") ;
   dcterms:source <https://laws.e-gov.go.jp/law/420AC0000000068/20080711_000000000000000#Mp-Ch_2-At_10-Pr_1-It_3> ;
   prov:wasDerivedFrom <https://laws.e-gov.go.jp/api/2/law_data/420AC0000000068_20080711_000000000000000?elm=MainProvision-Article_10-Paragraph_1-Item_3> ;
-  skos:editorialNote "その年齢そのもの"@ja ;
+  skos:editorialNote "定年として決める年齢そのもの"@ja ;
   schema:duration "P65Y"^^xsd:duration ;
   oa:hasTarget [
     a oa:SpecificResource ;

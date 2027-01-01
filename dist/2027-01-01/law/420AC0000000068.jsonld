@@ -245,7 +245,7 @@
       "@id": "https://driedsandwich.github.io/jp-law-ages/ns#turning",
       "@type": "skos:Concept",
       "skos:prefLabel": {
-        "@value": "その年のうちに達する",
+        "@value": "その年齢になる日・なる人",
         "@language": "ja"
       },
       "skos:notation": "turning",
@@ -269,7 +269,7 @@
       "@id": "https://driedsandwich.github.io/jp-law-ages/ns#exact",
       "@type": "skos:Concept",
       "skos:prefLabel": {
-        "@value": "ちょうど",
+        "@value": "その年齢である",
         "@language": "ja"
       },
       "skos:notation": "exact",
@@ -346,7 +346,7 @@
       "ns:writtenWith": "歳",
       "ns:fullAge": false,
       "ns:relation": {
-        "@id": "https://driedsandwich.github.io/jp-law-ages/ns#exact"
+        "@id": "https://driedsandwich.github.io/jp-law-ages/ns#definedAge"
       },
       "ns:exceptionInSentence": false,
       "ns:aiWho": "職員",
@@ -366,7 +366,7 @@
         "@id": "https://laws.e-gov.go.jp/api/2/law_data/420AC0000000068_20080711_000000000000000?elm=MainProvision-Article_10-Paragraph_1-Item_3"
       },
       "skos:editorialNote": {
-        "@value": "その年齢そのもの",
+        "@value": "定年として決める年齢そのもの",
         "@language": "ja"
       },
       "schema:duration": {

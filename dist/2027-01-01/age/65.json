@@ -18,10 +18,10 @@
     "fiscalYearEndAfterReaching": 0,
     "turning": 4,
     "atMost": 1,
-    "exact": 1,
+    "exact": 0,
     "moreThan": 5,
     "upTo": 1,
-    "definedAge": 6,
+    "definedAge": 7,
     "unclassified": 0
   },
   "url": "https://driedsandwich.github.io/jp-law-ages/2027-01-01/age/65.html",
@@ -19864,51 +19864,6 @@
       "relation": "atMost"
     },
     {
-      "count": 1,
-      "conditions": [
-        {
-          "no": 2366,
-          "law_id": "420AC0000000068",
-          "law": "国家公務員制度改革基本法",
-          "law_num": "平成二十年法律第六十八号",
-          "in_force_since": "20080711",
-          "article": "10",
-          "paragraph": "1",
-          "item": "3",
-          "subitem1": "2",
-          "in_table": false,
-          "age": 65,
-          "months": 0,
-          "age_text": "六十五歳",
-          "written_with": "歳",
-          "full_age": false,
-          "relation": "exact",
-          "start": 7,
-          "end": 11,
-          "sentence": "定年を段階的に六十五歳に引き上げることについて検討すること。",
-          "role": "condition",
-          "exception_in_sentence": false,
-          "who": "職員",
-          "for": "段階的な定年引上げの検討目標",
-          "checked": "decided",
-          "note": "その年齢そのもの",
-          "source": "https://laws.e-gov.go.jp/law/420AC0000000068/20080711_000000000000000#Mp-Ch_2-At_10-Pr_1-It_3",
-          "elm": "MainProvision-Article_10-Paragraph_1-Item_3",
-          "revision": "420AC0000000068_20080711_000000000000000",
-          "anchor": "Mp-Ch_2-At_10-Pr_1-It_3",
-          "read_with_parent": [
-            "who"
-          ],
-          "place_order": 1,
-          "fragment": "a10-p1-i3-s2-n1",
-          "uri": "https://driedsandwich.github.io/jp-law-ages/2027-01-01/law/420AC0000000068#a10-p1-i3-s2-n1",
-          "duration": "P65Y",
-          "api_url": "https://laws.e-gov.go.jp/api/2/law_data/420AC0000000068_20080711_000000000000000?elm=MainProvision-Article_10-Paragraph_1-Item_3"
-        }
-      ],
-      "relation": "exact"
-    },
-    {
       "count": 5,
       "conditions": [
         {
@@ -20123,8 +20078,47 @@
       "relation": "upTo"
     },
     {
-      "count": 6,
+      "count": 7,
       "conditions": [
+        {
+          "no": 2366,
+          "law_id": "420AC0000000068",
+          "law": "国家公務員制度改革基本法",
+          "law_num": "平成二十年法律第六十八号",
+          "in_force_since": "20080711",
+          "article": "10",
+          "paragraph": "1",
+          "item": "3",
+          "subitem1": "2",
+          "in_table": false,
+          "age": 65,
+          "months": 0,
+          "age_text": "六十五歳",
+          "written_with": "歳",
+          "full_age": false,
+          "relation": "definedAge",
+          "start": 7,
+          "end": 11,
+          "sentence": "定年を段階的に六十五歳に引き上げることについて検討すること。",
+          "role": "condition",
+          "exception_in_sentence": false,
+          "who": "職員",
+          "for": "段階的な定年引上げの検討目標",
+          "checked": "decided",
+          "note": "定年として決める年齢そのもの",
+          "source": "https://laws.e-gov.go.jp/law/420AC0000000068/20080711_000000000000000#Mp-Ch_2-At_10-Pr_1-It_3",
+          "elm": "MainProvision-Article_10-Paragraph_1-Item_3",
+          "revision": "420AC0000000068_20080711_000000000000000",
+          "anchor": "Mp-Ch_2-At_10-Pr_1-It_3",
+          "read_with_parent": [
+            "who"
+          ],
+          "place_order": 1,
+          "fragment": "a10-p1-i3-s2-n1",
+          "uri": "https://driedsandwich.github.io/jp-law-ages/2027-01-01/law/420AC0000000068#a10-p1-i3-s2-n1",
+          "duration": "P65Y",
+          "api_url": "https://laws.e-gov.go.jp/api/2/law_data/420AC0000000068_20080711_000000000000000?elm=MainProvision-Article_10-Paragraph_1-Item_3"
+        },
         {
           "no": 2693,
           "law_id": "322AC0000000120",

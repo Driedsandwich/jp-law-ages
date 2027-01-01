@@ -14,7 +14,7 @@
     "input_laws": 197,
     "conditions": 2391,
     "excluded": 380,
-    "decisions": 98,
+    "decisions": 112,
     "laws": 190,
     "ages": 46
   },
@@ -25,7 +25,7 @@
       "by_relation": {
         "lessThan": 15,
         "atLeast": 8,
-        "reached": 30,
+        "reached": 44,
         "fiscalYearEndAfterReaching": 0,
         "turning": 0,
         "atMost": 0,
@@ -33,7 +33,7 @@
         "moreThan": 1,
         "upTo": 0,
         "definedAge": 0,
-        "unclassified": 14
+        "unclassified": 0
       },
       "url": "https://driedsandwich.github.io/jp-law-ages/2027-01-01/age/1.html"
     },
@@ -713,10 +713,10 @@
         "fiscalYearEndAfterReaching": 0,
         "turning": 4,
         "atMost": 1,
-        "exact": 1,
+        "exact": 0,
         "moreThan": 5,
         "upTo": 1,
-        "definedAge": 6,
+        "definedAge": 7,
         "unclassified": 0
       },
       "url": "https://driedsandwich.github.io/jp-law-ages/2027-01-01/age/65.html"

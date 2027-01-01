@@ -57,7 +57,7 @@ ns:AgeCondition
 
 <https://driedsandwich.github.io/jp-law-ages/ns#turning>
   a skos:Concept ;
-  skos:prefLabel "その年のうちに達する"@ja ;
+  skos:prefLabel "その年齢になる日・なる人"@ja ;
   skos:notation "turning" ;
   skos:inScheme <https://driedsandwich.github.io/jp-law-ages/ns#relations> .
 
@@ -69,7 +69,7 @@ ns:AgeCondition
 
 <https://driedsandwich.github.io/jp-law-ages/ns#exact>
   a skos:Concept ;
-  skos:prefLabel "ちょうど"@ja ;
+  skos:prefLabel "その年齢である"@ja ;
   skos:notation "exact" ;
   skos:inScheme <https://driedsandwich.github.io/jp-law-ages/ns#relations> .
 

@@ -198,7 +198,7 @@ class BuildTests(unittest.TestCase):
         self.assertEqual(len(self.source), 2771)
         self.assertEqual(len(self.conditions), 2391)
         self.assertEqual(len(self.exclusions), 380)
-        self.assertEqual(len(self.decisions), 98)
+        self.assertEqual(len(self.decisions), 112)
         original = {row["no"]: row for row in self.source}
         rows = {row["no"]: row for row in self.conditions + self.exclusions}
         self.assertEqual(len(rows), len(self.source))

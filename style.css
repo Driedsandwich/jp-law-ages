@@ -34,7 +34,7 @@ mark{background:var(--mark);color:inherit;padding:.04em .12em;border-radius:3px}
 .age{margin:0;text-align:center;font-weight:400}
 .age b{display:block;font:700 104px/1 var(--gothic);font-variant-numeric:tabular-nums;letter-spacing:-.03em}
 .age span{display:block;margin-top:8px;font-size:16px}
-.how{margin:16px auto 22px;max-width:44em;text-align:center;color:var(--sub);font-size:14px}
+.how{margin:16px auto 22px;max-width:44em;text-align:center;text-wrap:balance;color:var(--sub);font-size:14px}
 .halves{position:relative;display:grid;grid-template-columns:1fr 1fr;gap:56px}
 .halves::before{content:"";position:absolute;inset:0 auto 0 calc(50% - 3px);width:6px;background:var(--over)}
 .block h2,.block h3{display:flex;justify-content:space-between;align-items:baseline;gap:12px;margin:0;padding:10px 14px;font-size:20px;line-height:1.4}
