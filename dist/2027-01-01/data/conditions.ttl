@@ -1244,7 +1244,9 @@
   schema:name "財政構造改革の推進に関する特別措置法"@ja ;
   schema:identifier "平成九年法律第百九号" ;
   schema:version "409AC0000000109_20210401_502AC0000000063" ;
-  eli:first_date_entry_in_force "2021-04-01"^^xsd:date .
+  eli:first_date_entry_in_force "2021-04-01"^^xsd:date ;
+  rdfs:comment "この法律は平成 10 年から、附則の一部を除いて施行が停止されています。"@ja ;
+  rdfs:seeAlso <https://laws.e-gov.go.jp/law/410AC0000000150> .
 
 <https://driedsandwich.github.io/jp-law-ages/2027-01-01/law/409AC0000000123#legislation>
   a schema:Legislation ;

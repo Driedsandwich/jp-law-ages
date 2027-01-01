@@ -9826,6 +9826,13 @@
       "eli:first_date_entry_in_force": {
         "@value": "2021-04-01",
         "@type": "xsd:date"
+      },
+      "rdfs:comment": {
+        "@value": "この法律は平成 10 年から、附則の一部を除いて施行が停止されています。",
+        "@language": "ja"
+      },
+      "rdfs:seeAlso": {
+        "@id": "https://laws.e-gov.go.jp/law/410AC0000000150"
       }
     },
     {

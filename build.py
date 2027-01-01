@@ -59,6 +59,7 @@ INPUT_FIELDS = (
     "relation", "start", "end", "sentence", "role", "exception_in_sentence", "who",
     "for", "checked", "note", "source", "elm", "revision", "anchor", "read_with_parent",
 )
+ABOUT = "「18 歳で何が変わる？」に条文で答えるオープンデータ。いまの日本の法律に書かれた年齢の条件を、年齢と法律の名前から引けます。"
 LAW_NOTES = json.loads(Path(__file__).with_name("law_notes.json").read_text(encoding="utf-8"))
 LAW_FIELDS = ("law_id", "law", "law_num", "in_force_since", "revision")
 RECORD_FIELDS = INPUT_FIELDS + ("place_order", "fragment", "uri", "duration", "api_url")
@@ -475,6 +476,7 @@ def turtle(settings, nodes):
 def html_page(settings, path, title, main, nodes, full=False):
     url = settings.url(path)
     script = json_text(graph(settings, nodes)).replace("<", r"\u003c").rstrip()
+    about = f"{title}。{ABOUT}" if title != settings.title else ABOUT
     canonical = "" if path == "404.html" else f'\n<link rel="canonical" href="{escape(url)}">'
     footer = (
         f'<footer>\n<p>{escape(ATTRIBUTION)}</p>\n'
@@ -487,6 +489,12 @@ def html_page(settings, path, title, main, nodes, full=False):
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>{escape(title if title == settings.title else title + "｜" + settings.title)}</title>{canonical}
+<meta name="description" content="{escape(about)}">
+<meta property="og:type" content="website">
+<meta property="og:title" content="{escape(title if title == settings.title else title + "｜" + settings.title)}">
+<meta property="og:description" content="{escape(about)}">
+<meta property="og:image" content="{escape(settings.url("og.png"))}">
+<meta name="twitter:card" content="summary_large_image">
 <link rel="stylesheet" href="{escape(settings.url("style.css"))}">
 <script type="application/ld+json">
 {script}
@@ -951,6 +959,7 @@ def render(root, settings, rows):
         page_node(settings.url("404.html"), "頁が見つかりません"),
     ]))
     put(root, ".nojekyll", "")
+    (root / "og.png").write_bytes(Path(__file__).with_name("og.png").read_bytes())
     put(root, "style.css", (Path(__file__).with_name("style.css")).read_text(encoding="utf-8"))
 
 
