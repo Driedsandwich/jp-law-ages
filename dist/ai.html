@@ -74,8 +74,9 @@
 <header class="site"><p class="brand"><a href="https://driedsandwich.github.io/jp-law-ages/">何歳何条</a></p><nav aria-label="全体"><a href="https://driedsandwich.github.io/jp-law-ages/2027-01-01/law/index.html">法律の名前で引く</a><a href="https://driedsandwich.github.io/jp-law-ages/2027-01-01/data/index.html">データを受け取る</a><a href="https://driedsandwich.github.io/jp-law-ages/ai.html">AI から使う</a></nav></header>
 <main class="plain">
 <h1>AI から使う</h1>
-<p class="lead">ChatGPT や Claude などの AI に、下の文をそのまま貼って使います。Web の頁を読める AI なら、このデータを引いて答えます。答えは、付いてきたリンクから条文で確かめてください。</p>
+<p class="lead">ChatGPT や Claude などの AI に、下の文をそのまま貼って使います。Web の頁を読める AI で使います。答えは、付いてきたリンクから条文で確かめてください。</p>
 <pre class="ask">https://driedsandwich.github.io/jp-law-ages/llms.txt を読んで、18 歳になると法律で変わることを 5 つ、条番号と条文のリンクつきで教えて。</pre>
+<p>試したのは Claude Sonnet で 1 回だけで、llms.txt からデータまで辿り、5 つとも条番号と条文のリンクを付けて答えました（2027-01-01）。ほかの AI では試していません。</p>
 <h2>プログラムから使う</h2>
 <dl><dt>年齢で引く</dt><dd><a href="https://driedsandwich.github.io/jp-law-ages/2027-01-01/age/18.json">https://driedsandwich.github.io/jp-law-ages/2027-01-01/age/18.json</a><br>18 を別の年齢に替えると、その年齢の条件が JSON で返ります。登録も API キーも要りません。</dd>
 <dt>軽い一覧</dt><dd><a href="https://driedsandwich.github.io/jp-law-ages/2027-01-01/age/18.txt">https://driedsandwich.github.io/jp-law-ages/2027-01-01/age/18.txt</a><br>同じ条件を 1 件 1 行の文字で並べた物です。AI に読ませる時はこちらが軽く済みます。</dd>

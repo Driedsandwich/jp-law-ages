@@ -1,0 +1,607 @@
+{
+ "drawn_on": "2027-01-01",
+ "population": 2303,
+ "read_by": "AI（人ではない）",
+ "rows": [
+  {
+   "no": 2452,
+   "relation": "fiscalYearEndAfterReaching",
+   "relation_fits_text": true,
+   "is_condition": true
+  },
+  {
+   "no": 1857,
+   "relation": "atLeast",
+   "relation_fits_text": true,
+   "is_condition": true
+  },
+  {
+   "no": 1796,
+   "relation": "lessThan",
+   "relation_fits_text": true,
+   "is_condition": true
+  },
+  {
+   "no": 41,
+   "relation": "lessThan",
+   "relation_fits_text": true,
+   "is_condition": true
+  },
+  {
+   "no": 136,
+   "relation": "atLeast",
+   "relation_fits_text": true,
+   "is_condition": true
+  },
+  {
+   "no": 2619,
+   "relation": "lessThan",
+   "relation_fits_text": true,
+   "is_condition": true
+  },
+  {
+   "no": 2172,
+   "relation": "reached",
+   "relation_fits_text": true,
+   "is_condition": true
+  },
+  {
+   "no": 751,
+   "relation": "fiscalYearEndAfterReaching",
+   "relation_fits_text": true,
+   "is_condition": true
+  },
+  {
+   "no": 1882,
+   "relation": "atLeast",
+   "relation_fits_text": true,
+   "is_condition": true
+  },
+  {
+   "no": 68,
+   "relation": "fiscalYearEndAfterReaching",
+   "relation_fits_text": true,
+   "is_condition": true
+  },
+  {
+   "no": 104,
+   "relation": "lessThan",
+   "relation_fits_text": true,
+   "is_condition": true
+  },
+  {
+   "no": 1440,
+   "relation": "reached",
+   "relation_fits_text": true,
+   "is_condition": true
+  },
+  {
+   "no": 239,
+   "relation": "atLeast",
+   "relation_fits_text": true,
+   "is_condition": true
+  },
+  {
+   "no": 123,
+   "relation": "atLeast",
+   "relation_fits_text": true,
+   "is_condition": true
+  },
+  {
+   "no": 2021,
+   "relation": "lessThan",
+   "relation_fits_text": true,
+   "is_condition": true
+  },
+  {
+   "no": 1357,
+   "relation": "atLeast",
+   "relation_fits_text": true,
+   "is_condition": true
+  },
+  {
+   "no": 2125,
+   "relation": "lessThan",
+   "relation_fits_text": true,
+   "is_condition": true
+  },
+  {
+   "no": 1386,
+   "relation": "lessThan",
+   "relation_fits_text": true,
+   "is_condition": true
+  },
+  {
+   "no": 886,
+   "relation": "lessThan",
+   "relation_fits_text": true,
+   "is_condition": true
+  },
+  {
+   "no": 1250,
+   "relation": "lessThan",
+   "relation_fits_text": true,
+   "is_condition": true
+  },
+  {
+   "no": 2630,
+   "relation": "atLeast",
+   "relation_fits_text": true,
+   "is_condition": true
+  },
+  {
+   "no": 1735,
+   "relation": "lessThan",
+   "relation_fits_text": true,
+   "is_condition": true
+  },
+  {
+   "no": 1507,
+   "relation": "atLeast",
+   "relation_fits_text": true,
+   "is_condition": true
+  },
+  {
+   "no": 1779,
+   "relation": "lessThan",
+   "relation_fits_text": true,
+   "is_condition": true
+  },
+  {
+   "no": 1070,
+   "relation": "atLeast",
+   "relation_fits_text": true,
+   "is_condition": true
+  },
+  {
+   "no": 1086,
+   "relation": "lessThan",
+   "relation_fits_text": true,
+   "is_condition": true
+  },
+  {
+   "no": 1711,
+   "relation": "reached",
+   "relation_fits_text": true,
+   "is_condition": true
+  },
+  {
+   "no": 634,
+   "relation": "fiscalYearEndAfterReaching",
+   "relation_fits_text": true,
+   "is_condition": true
+  },
+  {
+   "no": 2171,
+   "relation": "lessThan",
+   "relation_fits_text": true,
+   "is_condition": true
+  },
+  {
+   "no": 691,
+   "relation": "atLeast",
+   "relation_fits_text": true,
+   "is_condition": true
+  },
+  {
+   "no": 2174,
+   "relation": "atLeast",
+   "relation_fits_text": true,
+   "is_condition": true
+  },
+  {
+   "no": 1511,
+   "relation": "atLeast",
+   "relation_fits_text": true,
+   "is_condition": true
+  },
+  {
+   "no": 2272,
+   "relation": "lessThan",
+   "relation_fits_text": true,
+   "is_condition": true
+  },
+  {
+   "no": 1589,
+   "relation": "fiscalYearEndAfterReaching",
+   "relation_fits_text": true,
+   "is_condition": true
+  },
+  {
+   "no": 1752,
+   "relation": "lessThan",
+   "relation_fits_text": true,
+   "is_condition": true
+  },
+  {
+   "no": 1963,
+   "relation": "atLeast",
+   "relation_fits_text": true,
+   "is_condition": false
+  },
+  {
+   "no": 1973,
+   "relation": "fiscalYearEndAfterReaching",
+   "relation_fits_text": true,
+   "is_condition": true
+  },
+  {
+   "no": 1937,
+   "relation": "atLeast",
+   "relation_fits_text": true,
+   "is_condition": false
+  },
+  {
+   "no": 446,
+   "relation": "reached",
+   "relation_fits_text": true,
+   "is_condition": true
+  },
+  {
+   "no": 1272,
+   "relation": "atLeast",
+   "relation_fits_text": true,
+   "is_condition": true
+  },
+  {
+   "no": 1404,
+   "relation": "lessThan",
+   "relation_fits_text": true,
+   "is_condition": true
+  },
+  {
+   "no": 2416,
+   "relation": "atLeast",
+   "relation_fits_text": true,
+   "is_condition": true
+  },
+  {
+   "no": 66,
+   "relation": "lessThan",
+   "relation_fits_text": true,
+   "is_condition": true
+  },
+  {
+   "no": 313,
+   "relation": "lessThan",
+   "relation_fits_text": true,
+   "is_condition": true
+  },
+  {
+   "no": 843,
+   "relation": "reached",
+   "relation_fits_text": true,
+   "is_condition": true
+  },
+  {
+   "no": 1797,
+   "relation": "atLeast",
+   "relation_fits_text": true,
+   "is_condition": true
+  },
+  {
+   "no": 1497,
+   "relation": "lessThan",
+   "relation_fits_text": true,
+   "is_condition": true
+  },
+  {
+   "no": 619,
+   "relation": "lessThan",
+   "relation_fits_text": true,
+   "is_condition": true
+  },
+  {
+   "no": 706,
+   "relation": "lessThan",
+   "relation_fits_text": true,
+   "is_condition": true
+  },
+  {
+   "no": 2339,
+   "relation": "reached",
+   "relation_fits_text": true,
+   "is_condition": true
+  },
+  {
+   "no": 952,
+   "relation": "atLeast",
+   "relation_fits_text": true,
+   "is_condition": true
+  },
+  {
+   "no": 102,
+   "relation": "lessThan",
+   "relation_fits_text": true,
+   "is_condition": true
+  },
+  {
+   "no": 645,
+   "relation": "reached",
+   "relation_fits_text": true,
+   "is_condition": true
+  },
+  {
+   "no": 1260,
+   "relation": "atLeast",
+   "relation_fits_text": true,
+   "is_condition": true
+  },
+  {
+   "no": 54,
+   "relation": "lessThan",
+   "relation_fits_text": true,
+   "is_condition": true
+  },
+  {
+   "no": 315,
+   "relation": "atLeast",
+   "relation_fits_text": true,
+   "is_condition": true
+  },
+  {
+   "no": 1085,
+   "relation": "atLeast",
+   "relation_fits_text": true,
+   "is_condition": true
+  },
+  {
+   "no": 1574,
+   "relation": "atLeast",
+   "relation_fits_text": true,
+   "is_condition": true
+  },
+  {
+   "no": 1090,
+   "relation": "lessThan",
+   "relation_fits_text": true,
+   "is_condition": true
+  },
+  {
+   "no": 1380,
+   "relation": "lessThan",
+   "relation_fits_text": true,
+   "is_condition": true
+  },
+  {
+   "no": 605,
+   "relation": "atLeast",
+   "relation_fits_text": true,
+   "is_condition": true
+  },
+  {
+   "no": 1533,
+   "relation": "lessThan",
+   "relation_fits_text": true,
+   "is_condition": true
+  },
+  {
+   "no": 2375,
+   "relation": "atLeast",
+   "relation_fits_text": true,
+   "is_condition": true
+  },
+  {
+   "no": 144,
+   "relation": "atLeast",
+   "relation_fits_text": true,
+   "is_condition": true
+  },
+  {
+   "no": 1076,
+   "relation": "reached",
+   "relation_fits_text": true,
+   "is_condition": true
+  },
+  {
+   "no": 1237,
+   "relation": "lessThan",
+   "relation_fits_text": true,
+   "is_condition": true
+  },
+  {
+   "no": 2274,
+   "relation": "lessThan",
+   "relation_fits_text": true,
+   "is_condition": true
+  },
+  {
+   "no": 73,
+   "relation": "reached",
+   "relation_fits_text": true,
+   "is_condition": true
+  },
+  {
+   "no": 1577,
+   "relation": "atLeast",
+   "relation_fits_text": true,
+   "is_condition": true
+  },
+  {
+   "no": 1641,
+   "relation": "reached",
+   "relation_fits_text": true,
+   "is_condition": true
+  },
+  {
+   "no": 2726,
+   "relation": "atLeast",
+   "relation_fits_text": true,
+   "is_condition": true
+  },
+  {
+   "no": 1300,
+   "relation": "atLeast",
+   "relation_fits_text": true,
+   "is_condition": true
+  },
+  {
+   "no": 707,
+   "relation": "lessThan",
+   "relation_fits_text": true,
+   "is_condition": true
+  },
+  {
+   "no": 1859,
+   "relation": "atLeast",
+   "relation_fits_text": true,
+   "is_condition": true
+  },
+  {
+   "no": 1753,
+   "relation": "lessThan",
+   "relation_fits_text": true,
+   "is_condition": true
+  },
+  {
+   "no": 1600,
+   "relation": "atLeast",
+   "relation_fits_text": true,
+   "is_condition": true
+  },
+  {
+   "no": 32,
+   "relation": "lessThan",
+   "relation_fits_text": true,
+   "is_condition": true
+  },
+  {
+   "no": 2485,
+   "relation": "fiscalYearEndAfterReaching",
+   "relation_fits_text": true,
+   "is_condition": true
+  },
+  {
+   "no": 1869,
+   "relation": "atLeast",
+   "relation_fits_text": true,
+   "is_condition": true
+  },
+  {
+   "no": 1709,
+   "relation": "reached",
+   "relation_fits_text": true,
+   "is_condition": true
+  },
+  {
+   "no": 492,
+   "relation": "atLeast",
+   "relation_fits_text": true,
+   "is_condition": true
+  },
+  {
+   "no": 736,
+   "relation": "lessThan",
+   "relation_fits_text": true,
+   "is_condition": true
+  },
+  {
+   "no": 1065,
+   "relation": "atLeast",
+   "relation_fits_text": true,
+   "is_condition": true
+  },
+  {
+   "no": 1067,
+   "relation": "lessThan",
+   "relation_fits_text": true,
+   "is_condition": true
+  },
+  {
+   "no": 1444,
+   "relation": "atLeast",
+   "relation_fits_text": true,
+   "is_condition": true
+  },
+  {
+   "no": 1314,
+   "relation": "atLeast",
+   "relation_fits_text": true,
+   "is_condition": true
+  },
+  {
+   "no": 1970,
+   "relation": "atLeast",
+   "relation_fits_text": true,
+   "is_condition": true
+  },
+  {
+   "no": 2736,
+   "relation": "atLeast",
+   "relation_fits_text": true,
+   "is_condition": true
+  },
+  {
+   "no": 1578,
+   "relation": "lessThan",
+   "relation_fits_text": true,
+   "is_condition": true
+  },
+  {
+   "no": 1828,
+   "relation": "lessThan",
+   "relation_fits_text": true,
+   "is_condition": true
+  },
+  {
+   "no": 1148,
+   "relation": "lessThan",
+   "relation_fits_text": true,
+   "is_condition": true
+  },
+  {
+   "no": 789,
+   "relation": "lessThan",
+   "relation_fits_text": true,
+   "is_condition": true
+  },
+  {
+   "no": 1551,
+   "relation": "lessThan",
+   "relation_fits_text": true,
+   "is_condition": true
+  },
+  {
+   "no": 43,
+   "relation": "reached",
+   "relation_fits_text": true,
+   "is_condition": true
+  },
+  {
+   "no": 1573,
+   "relation": "lessThan",
+   "relation_fits_text": true,
+   "is_condition": true
+  },
+  {
+   "no": 592,
+   "relation": "lessThan",
+   "relation_fits_text": true,
+   "is_condition": true
+  },
+  {
+   "no": 11,
+   "relation": "lessThan",
+   "relation_fits_text": true,
+   "is_condition": true
+  },
+  {
+   "no": 402,
+   "relation": "fiscalYearEndAfterReaching",
+   "relation_fits_text": true,
+   "is_condition": true
+  },
+  {
+   "no": 421,
+   "relation": "lessThan",
+   "relation_fits_text": true,
+   "is_condition": true
+  },
+  {
+   "no": 1191,
+   "relation": "reached",
+   "relation_fits_text": true,
+   "is_condition": true
+  }
+ ]
+}

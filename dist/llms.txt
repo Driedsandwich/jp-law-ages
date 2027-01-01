@@ -2,7 +2,7 @@
 
 > 2027-01-01 を基準日とした、法律の本則に書かれた年齢条件のデータ。
 
-入力 2,771 行（197 法律）。条件 2,391 件（190 法律、46 種類の年）。条件に数えなかった行 380 件。原文で読み直して決めた行 112 件は、入力行の内数。
+入力 2,771 行（197 法律）。条件 2,370 件（190 法律、46 種類の年）。条件に数えなかった行 401 件。原文で読み直して決めた行 133 件は、入力行の内数。
 
 ## URL
 
@@ -13,6 +13,7 @@
 - https://driedsandwich.github.io/jp-law-ages/2027-01-01/data/conditions.ttl 条件の Turtle
 - https://driedsandwich.github.io/jp-law-ages/ns.html 語彙と比べ方
 - https://driedsandwich.github.io/jp-law-ages/changes/2027-04-01.json 2027 年 4 月 1 日に変わる年齢（条文の前と後・頁は同じ名の .html）
+- https://driedsandwich.github.io/jp-law-ages/lesson.html 学習指導要領の文から、名前が出る法律の年齢の条件へ（学習指導要領LOD とのつながりの例）
 - https://driedsandwich.github.io/jp-law-ages/shapes.ttl SHACL
 
 法律の頁は https://driedsandwich.github.io/jp-law-ages/2027-01-01/law/<law_id>.html 。

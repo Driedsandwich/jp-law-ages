@@ -15,9 +15,9 @@
     "pension_rows": 784,
     "input": 2771,
     "input_laws": 197,
-    "conditions": 2391,
-    "excluded": 380,
-    "decisions": 112,
+    "conditions": 2370,
+    "excluded": 401,
+    "decisions": 133,
     "laws": 190,
     "ages": 46
   },
@@ -60,10 +60,10 @@
     },
     {
       "age": 3,
-      "count": 123,
+      "count": 105,
       "by_relation": {
-        "lessThan": 68,
-        "atLeast": 40,
+        "lessThan": 57,
+        "atLeast": 33,
         "reached": 8,
         "fiscalYearEndAfterReaching": 6,
         "turning": 0,
@@ -330,9 +330,9 @@
     },
     {
       "age": 20,
-      "count": 138,
+      "count": 135,
       "by_relation": {
-        "lessThan": 74,
+        "lessThan": 71,
         "atLeast": 30,
         "reached": 33,
         "fiscalYearEndAfterReaching": 0,

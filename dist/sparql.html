@@ -119,6 +119,21 @@ ORDER BY ?法律">20 歳と 18 歳の両方が出てくる法律</button></li>
 PREFIX schema: &lt;https://schema.org/&gt;
 PREFIX oa: &lt;http://www.w3.org/ns/oa#&gt;
 PREFIX dcterms: &lt;http://purl.org/dc/terms/&gt;
+PREFIX rdfs: &lt;http://www.w3.org/2000/01/rdf-schema#&gt;
+
+SELECT ?法律 ?年齢 ?条文 ?出典 WHERE {
+  ?l rdfs:seeAlso &lt;https://w3id.org/jp-cos/8323233211400000&gt; ;
+     schema:name ?法律 .
+  ?条件 schema:isPartOf ?l ;
+        ns:years ?年齢 ;
+        oa:hasTarget/oa:hasSource/schema:text ?条文 ;
+        dcterms:source ?出典 .
+}
+ORDER BY ?年齢">学習指導要領の文の URI から年齢の条件へ</button></li>
+<li><button type="button" data-query="PREFIX ns: &lt;https://driedsandwich.github.io/jp-law-ages/ns#&gt;
+PREFIX schema: &lt;https://schema.org/&gt;
+PREFIX oa: &lt;http://www.w3.org/ns/oa#&gt;
+PREFIX dcterms: &lt;http://purl.org/dc/terms/&gt;
 
 SELECT ?法律 ?年齢 ?条文 ?出典 WHERE {
   ?条件 ns:writtenWith &quot;年&quot; ;

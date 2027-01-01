@@ -14,6 +14,7 @@ from xml.etree import ElementTree as ET
 
 import sparql_page
 import changes_page
+import lesson_page
 import view
 
 ROOT = Path(__file__).resolve().parent
@@ -68,6 +69,7 @@ INPUT_FIELDS = (
 ABOUT = "「18 歳で何が変わる？」に条文で答えるオープンデータ。いまの日本の法律に書かれた年齢の条件を、年齢と法律の名前から引けます。"
 LAW_NOTES = json.loads(Path(__file__).with_name("law_notes.json").read_text(encoding="utf-8"))
 LAW_LINKS = json.loads(Path(__file__).with_name("input").joinpath("law_links.json").read_text(encoding="utf-8"))
+SAMPLE = json.loads(Path(__file__).with_name("input").joinpath("sample.json").read_text(encoding="utf-8"))
 LAW_FIELDS = ("law_id", "law", "law_num", "in_force_since", "revision")
 RECORD_FIELDS = INPUT_FIELDS + ("place_order", "fragment", "uri", "duration", "api_url")
 METADATA = {
@@ -86,6 +88,7 @@ DATA_FILES = {
     "conditions.ttl": ("条件（Turtle）", "text/turtle"),
     "not-conditions.csv": ("条件に数えなかった行（CSV）", "text/csv"),
     "decisions.csv": ("原文で読み直して決めた行（CSV）", "text/csv"),
+    "sample.csv": ("無作為に選んで条文と照らした 100 行（CSV）", "text/csv"),
     "ages.json": ("年齢別集計（JSON）", "application/json"),
     "laws.json": ("法律一覧（JSON）", "application/json"),
 }
@@ -270,10 +273,10 @@ def csv_value(value):
     return value
 
 
-def save_csv(root, path, rows, settings):
+def save_csv(root, path, rows, settings, extra=()):
     metadata = settings.metadata()
     with (root / path).open("w", encoding="utf-8", newline="") as file:
-        writer = csv.DictWriter(file, (*RECORD_FIELDS, *metadata), lineterminator="\n",
+        writer = csv.DictWriter(file, (*RECORD_FIELDS, *extra, *metadata), lineterminator="\n",
                                 quoting=csv.QUOTE_ALL)
         writer.writeheader()
         for row in rows:
@@ -801,17 +804,18 @@ def shape_file(root, settings):
   sh:property [ sh:path ns:paragraph ; sh:minCount 1 ; sh:maxCount 1 ; sh:datatype xsd:string ] ;
   sh:property [ sh:path ns:years ; sh:minCount 1 ; sh:maxCount 1 ; sh:datatype xsd:integer ; sh:minInclusive 0 ] ;
   sh:property [ sh:path ns:months ; sh:maxCount 1 ; sh:datatype xsd:integer ; sh:minInclusive 0 ; sh:maxInclusive 11 ] ;
-  sh:property [ sh:path ns:relation ; sh:maxCount 1 ; sh:in ( {relation_values} ) ; sh:class skos:Concept ] ;
+  sh:property [ sh:path ns:relation ; sh:minCount 1 ; sh:maxCount 1 ; sh:in ( {relation_values} ) ; sh:class skos:Concept ] ;
   sh:property [ sh:path schema:duration ; sh:maxCount 1 ; sh:datatype xsd:duration ; sh:pattern "^P([0-9]+Y([0-9]+M)?|[0-9]+M)$" ] ;
-  sh:property [ sh:path dcterms:source ; sh:maxCount 1 ; sh:nodeKind sh:IRI ] ;
-  sh:property [ sh:path prov:wasDerivedFrom ; sh:maxCount 1 ; sh:nodeKind sh:IRI ] ;
-  sh:property [ sh:path oa:hasTarget ; sh:maxCount 1 ; sh:node <#Target> ] ;
+  sh:property [ sh:path dcterms:source ; sh:minCount 1 ; sh:maxCount 1 ; sh:nodeKind sh:IRI ] ;
+  sh:property [ sh:path prov:wasDerivedFrom ; sh:minCount 1 ; sh:maxCount 1 ; sh:nodeKind sh:IRI ] ;
+  sh:property [ sh:path oa:hasTarget ; sh:minCount 1 ; sh:maxCount 1 ; sh:node <#Target> ] ;
   sh:sparql <#ExactSpan> .
 
 <#Target> a sh:NodeShape ;
   sh:class oa:SpecificResource ;
   sh:property [ sh:path oa:hasSource ; sh:minCount 1 ; sh:maxCount 1 ; sh:node <#Sentence> ] ;
-  sh:property [ sh:path oa:hasSelector ; sh:maxCount 2 ; sh:xone ( <#Quote> <#Position> ) ] .
+  sh:property [ sh:path oa:hasSelector ; sh:minCount 2 ; sh:maxCount 2 ; sh:xone ( <#Quote> <#Position> ) ] ;
+  sh:property [ sh:path oa:hasSelector ; sh:qualifiedValueShape <#Quote> ; sh:qualifiedMinCount 1 ; sh:qualifiedMaxCount 1 ] .
 
 <#Sentence> a sh:NodeShape ;
   sh:property [ sh:path schema:text ; sh:minCount 1 ; sh:maxCount 1 ; sh:datatype rdf:langString ; sh:languageIn ( "ja" ) ] .
@@ -873,6 +877,17 @@ SELECT ?法律 (COUNT(DISTINCT ?a) AS ?十八歳) (COUNT(DISTINCT ?b) AS ?二十
 }
 GROUP BY ?法律
 ORDER BY ?法律"""),
+        ("学習指導要領の文の URI から年齢の条件へ", head + """PREFIX rdfs: <http://www.w3.org/2000/01/rdf-schema#>
+
+SELECT ?法律 ?年齢 ?条文 ?出典 WHERE {
+  ?l rdfs:seeAlso <https://w3id.org/jp-cos/8323233211400000> ;
+     schema:name ?法律 .
+  ?条件 schema:isPartOf ?l ;
+        ns:years ?年齢 ;
+        oa:hasTarget/oa:hasSource/schema:text ?条文 ;
+        dcterms:source ?出典 .
+}
+ORDER BY ?年齢"""),
         ("「歳」でなく「年」と書く条文", head + """
 SELECT ?法律 ?年齢 ?条文 ?出典 WHERE {
   ?条件 ns:writtenWith "年" ;
@@ -912,7 +927,8 @@ def text_files(root, settings, counts, age_stats, urls):
 - {settings.url(settings.data_path("conditions.jsonld"))} 条件の JSON-LD
 - {settings.url(settings.data_path("conditions.ttl"))} 条件の Turtle
 - {settings.url("ns.html")} 語彙と比べ方
-{changes}- {settings.url("shapes.ttl")} SHACL
+{changes}- {settings.url("lesson.html")} 学習指導要領の文から、名前が出る法律の年齢の条件へ（学習指導要領LOD とのつながりの例）
+- {settings.url("shapes.ttl")} SHACL
 
 法律の頁は {settings.url(settings.snapshot + "law/<law_id>.html")} 。
 条件の URI は {settings.url(settings.snapshot + "law/<law_id>#a<article>-p<paragraph>[-i<item>[-s<subitem1>[-t<subitem2>]]]-n<場所内の順>")} 。
@@ -1041,6 +1057,10 @@ def render(root, settings, rows):
         ("conditions.csv", conditions), ("not-conditions.csv", exclusions), ("decisions.csv", decisions),
     ):
         save_csv(root, settings.data_path(name), records, settings)
+    by_no = {row["no"]: row for row in rows}
+    save_csv(root, settings.data_path("sample.csv"), [by_no[item["no"]] | {
+        "relation": item["relation"], "relation_fits_text": item["relation_fits_text"], "is_condition": item["is_condition"],
+    } for item in SAMPLE["rows"]], settings, ("relation_fits_text", "is_condition"))
     for name, entries in (("ages", ages), ("laws", laws)):
         save_json(root, settings.data_path(name + ".json"), {
             "metadata": settings.metadata(), "counts": totals, name: list(entries.values()),
@@ -1065,6 +1085,12 @@ def render(root, settings, rows):
     ), [page_node(settings.url("sparql.html"), "SPARQL を試す")]))
     sparql_page.assets(root)
     put(root, "version.js", Path(__file__).with_name("version.js").read_text(encoding="utf-8"))
+    urls.append(settings.url("lesson.html"))
+    put(root, "lesson.html", html_page(settings, "lesson.html", lesson_page.TITLE, lesson_page.content(
+        laws.values(), by_law,
+        lambda name, listed: view.block(name, "", listed, lambda row: view.row_html(row, location_label(row), quote_html(row), view.age_words(row)), "h3", "other"),
+        settings.url("sparql.html"),
+    ), [page_node(settings.url("lesson.html"), lesson_page.TITLE)]))
     for change in changes_page.load():
         path = f"changes/{change['date']}"
         name = changes_page.title(change)

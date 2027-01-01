@@ -45,14 +45,20 @@ def site_header(settings, title_tag="p"):
             f'<nav aria-label="全体">{links}<a href="{escape(settings.url("ai.html"))}">AI から使う</a></nav></header>')
 
 
-def row_html(row, where, quote):
+def age_words(row):
+    """年齢と区切り方を短く。例: 18 歳に満たない・15 歳になった年度の終わりまで"""
+    words = {"lessThan": "に満たない", "atLeast": "から", "reached": "になる時", "fiscalYearEndAfterReaching": "になった年度の終わり"}
+    return f'{row["age"]} 歳{words.get(row["relation"], "")}'
+
+
+def row_html(row, where, quote, head=None):
     who = row.get("who") or ""
     who = f'{who}：' if who and not who.endswith("者") or "、" in who or "又は" in who else ""
     stopped = '<span class="stopped">施行停止中</span>' if row["law_id"] in LAW_NOTES else ""
     what = f'<span class="what">{escape(who + row["for"])}</span>' if row.get("for") else ""
     source = f'<a href="{escape(row["source"])}">e-Gov で条文を開く</a>' if row.get("source") else ""
     months = f'（{row["age"]} 歳 {row["months"]} か月）' if row.get("months") else ""
-    return (f'<li><details><summary><span class="law">{escape(row["law"])}</span> <span class="place">{escape(where)}{months}</span>{stopped}{what}</summary>'
+    return (f'<li><details><summary><span class="law">{escape(head or row["law"])}</span> <span class="place">{escape(where)}{months}</span>{stopped}{what}</summary>'
             f'{quote}<p class="go">{source}<a href="{escape(row["uri"])}">このデータの頁</a></p></details></li>')
 
 
@@ -117,7 +123,7 @@ def about(settings, totals):
     top = f'古い年金の額を計算し直すための法律 {totals["pension_laws"]} 本だけで {totals["pension_rows"]:,} 件あります。' if totals.get("pension_laws") else ""
     return f"""<section class="about"><h2>こんな時に</h2>
 <ul class="uses">
-<li><b>授業で</b>「18 歳で何が変わる？」に、条文そのもので答える。</li>
+<li><b>授業で</b>「18 歳で何が変わる？」に、条文そのもので答える。<a href="{escape(settings.url("lesson.html"))}">学習指導要領の文から引く</a></li>
 <li><b>記事や資料の確認で</b>「何歳から」と書く前に、もとの条と号を確かめる。</li>
 <li><b>道具やAIを作る時に</b>年齢の条件を、法律の番号と条番号のついた形で読みこむ。</li>
 </ul>
@@ -132,8 +138,9 @@ def about(settings, totals):
 def ai_body(settings):
     u = lambda p: escape(settings.url(p))
     one = settings.url(settings.age_path(18) + ".json")
-    return f"""<p class="lead">ChatGPT や Claude などの AI に、下の文をそのまま貼って使います。Web の頁を読める AI なら、このデータを引いて答えます。答えは、付いてきたリンクから条文で確かめてください。</p>
+    return f"""<p class="lead">ChatGPT や Claude などの AI に、下の文をそのまま貼って使います。Web の頁を読める AI で使います。答えは、付いてきたリンクから条文で確かめてください。</p>
 <pre class="ask">{u("llms.txt")} を読んで、18 歳になると法律で変わることを 5 つ、条番号と条文のリンクつきで教えて。</pre>
+<p>試したのは Claude Sonnet で 1 回だけで、llms.txt からデータまで辿り、5 つとも条番号と条文のリンクを付けて答えました（2027-01-01）。ほかの AI では試していません。</p>
 <h2>プログラムから使う</h2>
 <dl><dt>年齢で引く</dt><dd><a href="{escape(one)}">{escape(one)}</a><br>18 を別の年齢に替えると、その年齢の条件が JSON で返ります。登録も API キーも要りません。</dd>
 <dt>軽い一覧</dt><dd><a href="{escape(one[:-5] + ".txt")}">{escape(one[:-5] + ".txt")}</a><br>同じ条件を 1 件 1 行の文字で並べた物です。AI に読ませる時はこちらが軽く済みます。</dd>

@@ -15,9 +15,9 @@
     "pension_rows": 784,
     "input": 2771,
     "input_laws": 197,
-    "conditions": 2391,
-    "excluded": 380,
-    "decisions": 112,
+    "conditions": 2370,
+    "excluded": 401,
+    "decisions": 133,
     "laws": 190,
     "ages": 46
   },
@@ -365,7 +365,7 @@
       "law_num": "昭和二十二年法律第百六十四号",
       "in_force_since": "20261225",
       "revision": "322AC0000000164_20261225_506AC0000000069",
-      "count": 52,
+      "count": 49,
       "url": "https://driedsandwich.github.io/jp-law-ages/2027-01-01/law/322AC0000000164",
       "links": {
         "wikidata": "Q11388807",
@@ -1491,7 +1491,7 @@
       "law_num": "昭和四十六年法律第七十三号",
       "in_force_since": "20250601",
       "revision": "346AC0000000073_20250601_504AC0000000068",
-      "count": 19,
+      "count": 5,
       "url": "https://driedsandwich.github.io/jp-law-ages/2027-01-01/law/346AC0000000073",
       "links": {
         "wikidata": "Q11388792",
@@ -2471,7 +2471,7 @@
       "law_num": "平成二十三年法律第百七号",
       "in_force_since": "20250601",
       "revision": "423AC0000000107_20250601_504AC0000000068",
-      "count": 46,
+      "count": 42,
       "url": "https://driedsandwich.github.io/jp-law-ages/2027-01-01/law/423AC0000000107",
       "links": {
         "wikidata": "Q11482901",

@@ -128,6 +128,9 @@
           "@id": "https://driedsandwich.github.io/jp-law-ages/2027-01-01/data/decisions.csv"
         },
         {
+          "@id": "https://driedsandwich.github.io/jp-law-ages/2027-01-01/data/sample.csv"
+        },
+        {
           "@id": "https://driedsandwich.github.io/jp-law-ages/2027-01-01/data/ages.json"
         },
         {
@@ -346,6 +349,48 @@
       }
     },
     {
+      "@id": "https://driedsandwich.github.io/jp-law-ages/2027-01-01/data/sample.csv",
+      "@type": "dcat:Distribution",
+      "dcterms:source": {
+        "@id": "https://laws.e-gov.go.jp/"
+      },
+      "dcterms:license": {
+        "@id": "https://creativecommons.org/licenses/by/4.0/"
+      },
+      "dcterms:rights": [
+        {
+          "@value": "出典：e-Gov 法令検索（https://laws.e-gov.go.jp/）の法令データ、公共データ利用規約（第1.0版）。条文から年齢の条件を取り出して加工したのは、この作品の作者です。",
+          "@language": "ja"
+        },
+        {
+          "@value": "法律ごとの外のデータへのつながりは、Wikidata（CC0）と、国立国会図書館の Web NDL Authorities から取得した典拠データ、日本法令索引の番号（Wikidata にある値）、DBpedia Japanese、学習指導要領LOD（CC BY 4.0）です。Wikidata とは e-Gov の法令 ID の一致で、典拠とは法律の題の一致でつなぎました。",
+          "@language": "ja"
+        },
+        {
+          "@value": "データは CC BY 4.0（https://creativecommons.org/licenses/by/4.0/）。",
+          "@language": "ja"
+        },
+        {
+          "@value": "プログラムは MIT。",
+          "@language": "ja"
+        }
+      ],
+      "dcterms:description": {
+        "@value": "見ているのは法律の本則だけです。附則、別表、政令、省令は入っていません。「成年」や「出生の日から三年」のように、年齢の数字を書かない条文も入っていません。",
+        "@language": "ja"
+      },
+      "dcterms:title": {
+        "@value": "無作為に選んで条文と照らした 100 行（CSV）",
+        "@language": "ja"
+      },
+      "dcat:downloadURL": {
+        "@id": "https://driedsandwich.github.io/jp-law-ages/2027-01-01/data/sample.csv"
+      },
+      "dcat:mediaType": {
+        "@id": "https://www.iana.org/assignments/media-types/text/csv"
+      }
+    },
+    {
       "@id": "https://driedsandwich.github.io/jp-law-ages/2027-01-01/data/ages.json",
       "@type": "dcat:Distribution",
       "dcterms:source": {
@@ -437,8 +482,8 @@
 <header class="site"><p class="brand"><a href="https://driedsandwich.github.io/jp-law-ages/">何歳何条</a></p><nav aria-label="全体"><a href="https://driedsandwich.github.io/jp-law-ages/2027-01-01/law/index.html">法律の名前で引く</a><a href="https://driedsandwich.github.io/jp-law-ages/2027-01-01/data/index.html">データを受け取る</a><a href="https://driedsandwich.github.io/jp-law-ages/ai.html">AI から使う</a></nav></header>
 <main class="plain">
 <h1>データを受け取る</h1>
-<p class="lead">2027-01-01 に効いている法律の本則から、年齢の条件 2,391 件を取り出したデータです。もとは e-Gov 法令検索の条文で、法律 190 本に当たります。表計算で開くなら CSV、プログラムで使うなら JSON、ほかのデータとつなぐなら JSON-LD か Turtle を選んでください。</p>
-<p>年齢の書き方は 2,771 か所ありました。このうち 380 か所は、ほかの条文の読み替えや制度の名前の一部なので、条件に数えていません。2 つの方法の読みが割れるなどした 112 か所は、条文を読み直して決めました。</p>
+<p class="lead">2027-01-01 に効いている法律の本則から、年齢の条件 2,370 件を取り出したデータです。もとは e-Gov 法令検索の条文で、法律 190 本に当たります。表計算で開くなら CSV、プログラムで使うなら JSON、ほかのデータとつなぐなら JSON-LD か Turtle を選んでください。</p>
+<p>年齢の書き方は 2,771 か所ありました。このうち 401 か所は、ほかの条文の読み替えや制度の名前の一部なので、条件に数えていません。2 つの方法の読みが割れるなどした 133 か所は、条文を読み直して決めました。</p>
 <h2>データ</h2>
 <ul>
 <li><a href="https://driedsandwich.github.io/jp-law-ages/2027-01-01/data/conditions.csv">条件（CSV）</a></li>
@@ -446,6 +491,7 @@
 <li><a href="https://driedsandwich.github.io/jp-law-ages/2027-01-01/data/conditions.ttl">条件（Turtle）</a></li>
 <li><a href="https://driedsandwich.github.io/jp-law-ages/2027-01-01/data/not-conditions.csv">条件に数えなかった行（CSV）</a></li>
 <li><a href="https://driedsandwich.github.io/jp-law-ages/2027-01-01/data/decisions.csv">原文で読み直して決めた行（CSV）</a></li>
+<li><a href="https://driedsandwich.github.io/jp-law-ages/2027-01-01/data/sample.csv">無作為に選んで条文と照らした 100 行（CSV）</a></li>
 <li><a href="https://driedsandwich.github.io/jp-law-ages/2027-01-01/data/ages.json">年齢別集計（JSON）</a></li>
 <li><a href="https://driedsandwich.github.io/jp-law-ages/2027-01-01/data/laws.json">法律一覧（JSON）</a></li>
 </ul>

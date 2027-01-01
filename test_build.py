@@ -203,9 +203,9 @@ class BuildTests(unittest.TestCase):
 
     def test_input_counts_and_preservation(self):
         self.assertEqual(len(self.source), 2771)
-        self.assertEqual(len(self.conditions), 2391)
-        self.assertEqual(len(self.exclusions), 380)
-        self.assertEqual(len(self.decisions), 112)
+        self.assertEqual(len(self.conditions), 2370)
+        self.assertEqual(len(self.exclusions), 401)
+        self.assertEqual(len(self.decisions), 133)
         original = {row["no"]: row for row in self.source}
         rows = {row["no"]: row for row in self.conditions + self.exclusions}
         self.assertEqual(len(rows), len(self.source))
@@ -479,6 +479,28 @@ class BuildTests(unittest.TestCase):
     def test_shacl_accepts_snapshot(self):
         conforms, _, details = validate(self.ttl, shacl_graph=self.shapes, inference="none")
         self.assertTrue(conforms, details)
+
+    def test_shacl_rejects_missing_fields(self):
+        path = self.law_dir / (self.conditions[0]["law_id"] + ".ttl")
+        node = URIRef(self.conditions[0]["uri"])
+        for name in (self.ns.relation, OA.hasTarget, DC.source, PROV.wasDerivedFrom):
+            invalid = Graph().parse(path, format="turtle")
+            self.assertTrue(list(invalid.objects(node, name)), name)
+            invalid.remove((node, name, None))
+            conforms, _, _ = validate(invalid, shacl_graph=self.shapes, inference="none")
+            self.assertFalse(conforms, name)
+        for kind in (OA.TextQuoteSelector, OA.TextPositionSelector):
+            invalid = Graph().parse(path, format="turtle")
+            target = invalid.value(node, OA.hasTarget)
+            selector = next(item for item in invalid.objects(target, OA.hasSelector) if (item, RDF.type, kind) in invalid)
+            invalid.remove((target, OA.hasSelector, selector))
+            self.assertFalse(validate(invalid, shacl_graph=self.shapes, inference="none")[0], kind)
+
+    def test_sample_is_published(self):
+        sample = list(read_csv(self.data / "sample.csv", self.metadata))
+        self.assertEqual(len({row["no"] for row in sample}), 100)
+        conditions = {row["no"] for row in self.conditions}
+        self.assertEqual({row["no"] for row in sample if row["is_condition"] == "true"}, {row["no"] for row in sample} & conditions)
 
     def test_shacl_rejects_changed_value(self):
         path = self.law_dir / (self.conditions[0]["law_id"] + ".ttl")

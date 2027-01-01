@@ -31,17 +31,18 @@
   sh:property [ sh:path ns:paragraph ; sh:minCount 1 ; sh:maxCount 1 ; sh:datatype xsd:string ] ;
   sh:property [ sh:path ns:years ; sh:minCount 1 ; sh:maxCount 1 ; sh:datatype xsd:integer ; sh:minInclusive 0 ] ;
   sh:property [ sh:path ns:months ; sh:maxCount 1 ; sh:datatype xsd:integer ; sh:minInclusive 0 ; sh:maxInclusive 11 ] ;
-  sh:property [ sh:path ns:relation ; sh:maxCount 1 ; sh:in ( ns:lessThan ns:atLeast ns:reached ns:fiscalYearEndAfterReaching ns:turning ns:atMost ns:exact ns:moreThan ns:upTo ns:definedAge ns:unclassified ) ; sh:class skos:Concept ] ;
+  sh:property [ sh:path ns:relation ; sh:minCount 1 ; sh:maxCount 1 ; sh:in ( ns:lessThan ns:atLeast ns:reached ns:fiscalYearEndAfterReaching ns:turning ns:atMost ns:exact ns:moreThan ns:upTo ns:definedAge ns:unclassified ) ; sh:class skos:Concept ] ;
   sh:property [ sh:path schema:duration ; sh:maxCount 1 ; sh:datatype xsd:duration ; sh:pattern "^P([0-9]+Y([0-9]+M)?|[0-9]+M)$" ] ;
-  sh:property [ sh:path dcterms:source ; sh:maxCount 1 ; sh:nodeKind sh:IRI ] ;
-  sh:property [ sh:path prov:wasDerivedFrom ; sh:maxCount 1 ; sh:nodeKind sh:IRI ] ;
-  sh:property [ sh:path oa:hasTarget ; sh:maxCount 1 ; sh:node <#Target> ] ;
+  sh:property [ sh:path dcterms:source ; sh:minCount 1 ; sh:maxCount 1 ; sh:nodeKind sh:IRI ] ;
+  sh:property [ sh:path prov:wasDerivedFrom ; sh:minCount 1 ; sh:maxCount 1 ; sh:nodeKind sh:IRI ] ;
+  sh:property [ sh:path oa:hasTarget ; sh:minCount 1 ; sh:maxCount 1 ; sh:node <#Target> ] ;
   sh:sparql <#ExactSpan> .
 
 <#Target> a sh:NodeShape ;
   sh:class oa:SpecificResource ;
   sh:property [ sh:path oa:hasSource ; sh:minCount 1 ; sh:maxCount 1 ; sh:node <#Sentence> ] ;
-  sh:property [ sh:path oa:hasSelector ; sh:maxCount 2 ; sh:xone ( <#Quote> <#Position> ) ] .
+  sh:property [ sh:path oa:hasSelector ; sh:minCount 2 ; sh:maxCount 2 ; sh:xone ( <#Quote> <#Position> ) ] ;
+  sh:property [ sh:path oa:hasSelector ; sh:qualifiedValueShape <#Quote> ; sh:qualifiedMinCount 1 ; sh:qualifiedMaxCount 1 ] .
 
 <#Sentence> a sh:NodeShape ;
   sh:property [ sh:path schema:text ; sh:minCount 1 ; sh:maxCount 1 ; sh:datatype rdf:langString ; sh:languageIn ( "ja" ) ] .
